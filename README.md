@@ -40,6 +40,7 @@ Mỗi quy trình trong đây tồn tại vì đã có người làm sai trước
 - **QA:** [Bug Handling](./06-qa/qa-bugs-handling/) → [Bug Logging](./06-qa/qa-bugs-logs/)
 - **PO:** [Planning](./05-product-owner/po-planning/) → [Kick-off](./05-product-owner/po-kick-off/) → [Bàn giao](./05-product-owner/po-handover/)
 - **HR:** [Đón newbie](./07-hr/admin-welcoming-newbie/) → [Getting Started](./07-hr/newbie-getting-started/)
+- **COO:** [Vòng tròn một ngày](./12-coo/) → [CHECK](./12-coo/coo-check/) → [WATCH](./12-coo/coo-watch/) → [FIX](./12-coo/coo-fix/) → [REPORT](./12-coo/coo-report/)
 
 ---
 
@@ -84,6 +85,13 @@ handbook/
 │   └── leader-policy-issuance/  #   Ban hành chính sách
 │
 ├── 🎬 08-media/                 # Media & VJ
+│
+├── 🧭 12-coo/                   # Dành cho COO — vòng tròn một ngày
+│   ├── coo-check/               #   CHECK: tin nhắn khách, tiến độ board, delta source code
+│   ├── coo-watch/               #   WATCH: họp Retrospective cùng các team
+│   ├── coo-fix/                 #   FIX: sửa quy trình, duyệt, triển khai (Poka-yoke)
+│   └── coo-report/              #   REPORT: báo cáo vận hành 1 trang lúc 16:30
+│
 └── 🛠 workflow/                 # Playbook & Template
     ├── playbook.md              #   "Hiến pháp" hướng dẫn viết handbook
     ├── process-template.md      #   Template trang quy trình

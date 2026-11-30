@@ -2,7 +2,7 @@
 type: handbook
 tags: [owners, reference]
 created-date: 2026-08-25
-updated-date: 2026-09-06
+updated-date: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -38,6 +38,7 @@ Bảng tra nhanh: ai là owner (người duyệt PR) cho mục nào trong handbo
 | **Project Onboarding** (tham gia dự án) | `04-developer/dev-project-onboarding/` | Anderson | Tech Lead |
 | **Member Leave** (rời dự án) | `05-product-owner/po-member-leave/` | Anderson | Tech Lead |
 | **Về Handbook** (contributing, playbook) | `02-about-handbook/`, `workflow/` | Anderson | — |
+| **COO** (CHECK, WATCH, FIX, REPORT) | `12-coo/` | Anderson | COO |
 
 > **Chưa có owner cụ thể?** → Mặc định là Anderson cho đến khi gán. Khi team đủ lớn, owner sẽ được chuyển cho người phù hợp nhất.
 
