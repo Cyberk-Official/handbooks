@@ -2,7 +2,7 @@
 type: policy
 tags: [git, source-control, policy, developer, conventional-commits, semver]
 created-date: 2026-09-17
-updated-date: 2026-09-17
+updated-date: 2026-11-30
 author: kane
 status: Đang dùng
 ---
@@ -248,7 +248,7 @@ Mọi sửa đổi, bổ sung Quy chuẩn này do CTO phê duyệt và ban hành
 
 ---
 
-## Liên kết
+## Links
 
 - [Tạo Repository Mới](../dev-new-repo/) — đặt tên repo, branch protection, quyền team khi khởi tạo
 - [Quản lý công việc cá nhân hàng ngày](../dev-daily/) — lấy task từ board trước khi tạo branch

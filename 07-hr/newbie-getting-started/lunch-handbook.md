@@ -2,7 +2,7 @@
 type: hr
 tags: [onboarding, newbie, lunch]
 created: 2026-08-25
-updated: 2026-08-25
+updated: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -33,6 +33,6 @@ Việc chuẩn bị cơm trưa cho 20–30 người là vất vả. Nếu bạn 
 
 ---
 
-## Liên kết
+## Links
 
 - [Getting Started](getting-started-handbook.md)

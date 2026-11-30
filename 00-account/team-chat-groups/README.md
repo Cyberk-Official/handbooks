@@ -2,7 +2,7 @@
 type: team
 tags: [handbook, communication, client-management, setup]
 created-date: 2026-10-22
-updated-date: 2026-10-22
+updated-date: 2026-11-30
 author: neo
 status: Nháp
 ---
@@ -33,7 +33,7 @@ status: Nháp
 
 ---
 
-## Liên kết
+## Links
 
 - [Giao tiếp trong team (Horenso)](../../03-all-team/team-communicate/communicate-handbook.md)
 - [Project Onboarding — tiếp nhận thành viên vào dự án](../../04-developer/dev-project-onboarding/dev-project-onboarding-process.md)

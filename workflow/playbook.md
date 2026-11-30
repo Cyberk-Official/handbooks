@@ -2,7 +2,7 @@
 type: handbook
 tags: [playbook, handbook, process]
 created-date: 2026-08-25
-updated-date: 2026-11-26
+updated-date: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -46,7 +46,7 @@ Handbook là tài liệu sống, lớn dần. Sai lầm chết người là cố
 
 ### 1.4. Nói cả lý do, không chỉ nói làm gì
 Mỗi trang không chỉ ghi "làm X" mà giải thích "vì sao làm X". Lý do giúp người đọc quyết định đúng trong tình huống mới mà trang chưa lường tới, và giúp người sau hiểu bối cảnh khi muốn sửa.
-- *Thực hành:* Mọi quy trình/chính sách đều có một dòng "Tại sao có trang này".
+- *Thực hành:* Mọi quy trình/chính sách đều có mục **Why** — nói rõ tại sao có trang này.
 
 ### Kèm theo: Ai cũng được đề xuất sửa
 Đây là điểm phân biệt handbook sống và tài liệu chết. Nếu chỉ vài người được sửa, nội dung sẽ lỗi thời và tạo tâm lý "phải hỏi mới chắc". Giải pháp: **tách vai trò người ĐỀ XUẤT và người DUYỆT**. Ai cũng đề xuất được (kể cả người mới); người chịu trách nhiệm trang mới là người duyệt. Mở cho đề xuất không nguy hiểm, vì luôn có người gác cổng. Người mới đề xuất còn mang lại góc nhìn tươi mới.
@@ -89,6 +89,10 @@ Khi viết handbook, **luôn dùng đúng tên công cụ** mà CyberK thực t�
 | Email | **Email** (khi cần formal với client) | |
 
 > **Quy tắc:** Khi viết mẫu tin nhắn, mẫu quy trình, hoặc ví dụ — phải dùng đúng tên công cụ trên. VD: viết "gửi qua Telegram" chứ không viết "gửi qua Slack". Viết "đưa task lên board" chứ không viết "tạo ticket trên Jira".
+
+### Tiêu đề khung trang dùng tiếng Anh
+
+Các tiêu đề cố định lặp lại ở mọi trang dùng nhãn tiếng Anh ngắn, đọc lướt nhanh và không bị dịch gượng: **Why · Trigger · Flow · Roles · Steps · Rules · Exceptions · Checklist · Links · Contents**. Tiêu đề tình huống trong trang Handbook vẫn viết bằng tiếng Việt, dạng câu hỏi tự nhiên.
 
 ### Hệ thống 7 loại tài liệu
 
@@ -168,33 +172,33 @@ Bảy template tương ứng 7 loại tài liệu. Copy nguyên khối khi tạo
 **Cập nhật lần cuối:** [ngày]
 **Trạng thái:** [Nháp / Đang dùng / Ngừng dùng]
 
-## Tại sao có trang này
+## Why
 [1–2 câu: quy trình này giải quyết vấn đề gì]
 
-## Khi nào áp dụng (Trigger)
+## Trigger
 [Điều gì kích hoạt quy trình này]
 
-## Vai trò & trách nhiệm
+## Roles
 | Vai trò | Chịu trách nhiệm gì |
 |---------|---------------------|
 | ...     | ...                 |
 [Định nghĩa vai trò TRƯỚC khi liệt kê bước]
 
-## Các bước
+## Steps
 | # | Việc làm | Ai làm | Đầu ra/Ghi chú |
 |---|----------|--------|-----------------|
 | 1 | ...      | ...    | ...             |
 
-## Quy tắc cứng (không được vi phạm) + lý do
+## Rules
 [Các quy tắc bất di bất dịch, mỗi cái KÈM lý do. VD: "người viết không tự duyệt việc của mình — để đảm bảo khách quan"]
 
-## Checklist tự kiểm (nhúng ngay đây)
+## Checklist
 - [ ] ...
 
-## Ngoại lệ & escalation
+## Exceptions
 [Lệch khỏi luồng chính thì làm gì, hỏi ai]
 
-## Liên kết
+## Links
 [Link tới template, trang liên quan — KHÔNG copy lại nội dung]
 ```
 
@@ -215,7 +219,7 @@ Bảy template tương ứng 7 loại tài liệu. Copy nguyên khối khi tạo
 
 ## Câu hỏi thường gặp (FAQ)
 
-## Liên kết
+## Links
 [Trỏ sang chính sách liên quan thay vì nhồi nội dung]
 ```
 
@@ -230,7 +234,7 @@ Bảy template tương ứng 7 loại tài liệu. Copy nguyên khối khi tạo
 ## Trách nhiệm chính
 ## Ai chịu trách nhiệm cho việc gì (bảng)
 ## Cách cộng tác / điểm giao tiếp với team khác (handoff)
-## Liên kết
+## Links
 ```
 
 ### 3.4. Template — Trang CẨM NANG (Handbook)
@@ -262,7 +266,7 @@ Tại sao tồi: [...]
 ## Tóm lại
 [Bảng tóm tắt nhanh hoặc vài dòng gói gọn]
 
-## Liên kết
+## Links
 [Link tới process, example, reference liên quan]
 ```
 
@@ -317,7 +321,7 @@ Bảng tra nhanh — con số, phân loại, tiêu chuẩn. Tối thiểu text, 
 ## Quy tắc đặc biệt
 [Nâng/hạ/tạm dừng...]
 
-## Liên kết
+## Links
 ```
 
 ### 3.7. Template — Trang HƯỚNG DẪN AI (AI Instruction)
@@ -354,7 +358,7 @@ Các quy tắc cần tuân thủ:
 - [ ] Tiêu đề rõ, (nếu là quy trình) bắt đầu bằng động từ
 - [ ] Có **người chịu trách nhiệm** — đúng một người
 - [ ] Có ngày cập nhật lần cuối
-- [ ] Có mục "Tại sao có trang này" hoặc context mở đầu
+- [ ] Có mục **Why** hoặc context mở đầu
 - [ ] Không trùng lặp nội dung với trang khác — nếu trùng thì link, đừng copy
 - [ ] Người mới đọc là làm được, không cần hỏi thêm
 - [ ] Đủ chi tiết để dùng, nhưng không rườm rà

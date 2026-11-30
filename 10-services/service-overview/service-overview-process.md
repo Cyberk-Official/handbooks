@@ -2,7 +2,7 @@
 type: delivery
 tags: [services, service-overview, zero-to-product, source-code-rescue, retainer, process]
 created-date: 2026-11-02
-updated-date: 2026-11-02
+updated-date: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -13,11 +13,11 @@ status: Nháp
 **Cập nhật lần cuối:** 2026-11-02
 **Trạng thái:** Nháp
 
-## Tại sao có trang này
+## Why
 
 Một dự án Zero to Product đi qua tay nhiều nhóm: PO, Design, Team Asimov, Devs, QA, rồi Maintainer. Mỗi nhóm thường chỉ nhìn thấy phần việc của mình, nên dễ giao thiếu cho nhóm sau hoặc làm lại việc nhóm trước đã làm. Trang này vẽ toàn bộ đường đi trên một sơ đồ, để ai cũng biết mình đứng ở đâu, nhận gì từ ai, và giao gì cho ai.
 
-## Khi nào áp dụng (Trigger)
+## Trigger
 
 - Khách ký Zero to Product (có ý tưởng, chưa có code), hoặc
 - Khách đã có source code và đi qua Source Code Rescue trước, hoặc
@@ -25,7 +25,7 @@ Một dự án Zero to Product đi qua tay nhiều nhóm: PO, Design, Team Asimo
 
 ---
 
-## Luồng chính
+## Flow
 
 Sơ đồ vẽ lại từ bản gốc của Anderson (02/11/2026), giữ nguyên bố cục: ba khu xếp dọc, Zero to Product chia theo cột người làm. Màu theo Cyberk Guideline (#0A071B, #717070, #D9212E, nền trắng; font Satoshi): ô navy là PO, ô đỏ nhạt có vạch đỏ là Team Asimov, ô xám là Devs, ô trắng viền navy là QA và Maintainer, ô nét đứt là Design (vai trò hỗ trợ).
 
@@ -35,7 +35,7 @@ Sơ đồ vẽ lại từ bản gốc của Anderson (02/11/2026), giữ nguyên
 
 ---
 
-## Vai trò & trách nhiệm
+## Roles
 
 | Vai trò | Chịu trách nhiệm gì |
 |---------|---------------------|
@@ -73,7 +73,7 @@ Mỗi dự án để lại một bài học về một loại sản phẩm. Nế
 
 ---
 
-## Quy tắc cứng (không được vi phạm) + lý do
+## Rules
 
 | Quy tắc | Lý do |
 |---------|-------|
@@ -85,7 +85,7 @@ Mỗi dự án để lại một bài học về một loại sản phẩm. Nế
 
 ---
 
-## Ngoại lệ & Escalation
+## Exceptions
 
 | Tình huống | Hành động |
 |-----------|----------|
@@ -96,7 +96,7 @@ Mỗi dự án để lại một bài học về một loại sản phẩm. Nế
 
 ---
 
-## Checklist chuyển chặng
+## Checklist
 
 - [ ] Bước 1 → 2: khách đã duyệt design; specs đã viết xong và gửi cho Team Asimov
 - [ ] Bước 2 → 3: base chạy được; Devs đã có quyền vào repo và hạ tầng
@@ -106,7 +106,7 @@ Mỗi dự án để lại một bài học về một loại sản phẩm. Nế
 
 ---
 
-## Liên kết
+## Links
 
 - Mô tả dịch vụ để bán (giá, gói, FAQ): `marketing/services/zero-to-product/zero-to-product.md`, `marketing/services/source-code-rescue/source-code-rescue.md`
 - Tài liệu theo role: [Product Owner](../../05-product-owner/README.md) · [Developer](../../04-developer/README.md) · [QA](../../06-qa/README.md)

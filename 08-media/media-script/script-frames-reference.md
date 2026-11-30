@@ -2,7 +2,7 @@
 type: media
 tags: [media, script, reference]
 created-date: 2026-11-28
-updated-date: 2026-11-28
+updated-date: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -30,7 +30,7 @@ Bảng tra nhanh: mỗi kịch bản thuộc đúng một khung. Khung nói vide
 - **A3** dễ viral nhất khi sản phẩm vui và có twist. Kết vẫn quay về thông điệp build nhanh (VD: *"At least building the app only took 30 days."*).
 - **A4** được viết ngắn (POV, nhạc, biểu cảm, chuyển cảnh), nhưng vẫn phải đủ Visual và Sound.
 
-## Liên kết
+## Links
 
 - [Quy trình viết kịch bản](./script-process.md)
 - [Cẩm nang viết kịch bản](./script-handbook.md)

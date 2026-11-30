@@ -2,7 +2,7 @@
 type: delivery
 tags: [brd, documentation, dev, handbook, context-engineering]
 created: 2026-09-01
-updated: 2026-09-01
+updated: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -201,7 +201,7 @@ flowchart LR
 
 ---
 
-## Liên kết
+## Links
 
 - [Quy trình viết BRD](dev-write-brd-process.md) — Flowchart, bảng bước, quy tắc cứng
 - [Mẫu BRD](dev-write-brd-example.md) — BRD thật cho feature phát sinh

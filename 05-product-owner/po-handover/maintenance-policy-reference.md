@@ -2,7 +2,7 @@
 type: delivery
 tags: [handover, maintenance, reference]
 created-date: 2026-08-25
-updated-date: 2026-09-06
+updated-date: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -29,6 +29,6 @@ Bảng tra nhanh về phạm vi và thời hạn bảo trì sau khi bàn giao s�
 
 > **Nguồn sự thật cho SLA:** [Phân loại Bug — Sổ tay cho QA](../../06-qa/qa-bugs-handling/bug-severity-sla-handbook.md). Mọi mốc phản hồi và xử lý bug tuân theo bảng P0–P3 tại đó. Không hard-code SLA ở nơi khác — luôn link tới nguồn duy nhất.
 
-## Liên kết
+## Links
 - [Quy trình bàn giao](./handover-process.md)
 - [Phân loại Bug & SLA](../../06-qa/qa-bugs-handling/bug-severity-sla-handbook.md)

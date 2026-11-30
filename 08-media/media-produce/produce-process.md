@@ -2,7 +2,7 @@
 type: media
 tags: [media, produce, process]
 created-date: 2026-11-28
-updated-date: 2026-11-28
+updated-date: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -25,19 +25,19 @@ status: Nháp
 >
 > Ngoài ra: VJ tick **Đã quay**, Editor tick **Đã dựng** ở tab SCRIPT, và cập nhật *Số vid source chưa dựng* ở tab Lịch đẩy vid (+N khi quay xong, −N khi dựng xong).
 
-## Tại sao có trang này
+## Why
 
 Kịch bản hay vẫn có thể thành video dở nếu quay thiếu cảnh, thiếu sáng, source thất lạc, hoặc Editor dựng sai ý.
 
 Quy trình này nối VJ và Editor thành một luồng liền mạch, từ lúc bấm máy đến lúc có **bản dựng hoàn chỉnh**, sẵn sàng cho bước duyệt ngay trước khi đăng ở đầu chặng [PUBLISH](../media-publish/publish-process.md). Mục tiêu đã ghi trên tab Lịch đẩy vid: **trong tuần phải quay và dựng xong video của tuần tiếp theo**.
 
-## Khi nào áp dụng (Trigger)
+## Trigger
 
 Kịch bản đã ở trạng thái `Đã xong` trong tab SCRIPT (cuối chặng [Viết kịch bản](../media-script/script-process.md)), có lịch quay trong cột *Cần kiểm tra / ghi chú*.
 
 ---
 
-## Luồng chính
+## Flow
 
 ```mermaid
 flowchart LR
@@ -51,7 +51,7 @@ flowchart LR
 
 ---
 
-## Vai trò & trách nhiệm
+## Roles
 
 | Vai trò | Chịu trách nhiệm gì |
 |---------|---------------------|
@@ -61,7 +61,7 @@ flowchart LR
 
 ---
 
-## Các bước
+## Steps
 
 | # | Việc làm | Ai làm | Đầu ra |
 |---|----------|--------|--------|
@@ -73,7 +73,7 @@ flowchart LR
 
 ---
 
-## Quy tắc cứng (không được vi phạm) + lý do
+## Rules
 
 | Quy tắc | Lý do |
 |---------|-------|
@@ -87,7 +87,7 @@ flowchart LR
 
 ---
 
-## Ngoại lệ & Escalation
+## Exceptions
 
 | Tình huống | Hành động |
 |-----------|----------|
@@ -117,7 +117,7 @@ flowchart LR
 
 ---
 
-## Liên kết
+## Links
 
 - [Cẩm nang Quay & Dựng](./produce-handbook.md)
 - [Quản lý Nguồn Media & NAS](./source-management-policy.md)

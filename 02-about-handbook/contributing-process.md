@@ -2,7 +2,7 @@
 type: handbook
 tags: [contributing, process]
 created-date: 2026-08-25
-updated-date: 2026-09-02
+updated-date: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -13,11 +13,11 @@ status: Nháp
 **Cập nhật lần cuối:** 2026-08-25
 **Trạng thái:** Đang dùng
 
-## Tại sao có trang này
+## Why
 
 Handbook chỉ sống được khi **ai cũng đề xuất sửa được**, nhưng vẫn có người gác cổng đảm bảo chất lượng. Quy trình này tách rõ vai trò **đề xuất** và **duyệt** — mở cho đóng góp mà không mất kiểm soát.
 
-## Khi nào áp dụng (Trigger)
+## Trigger
 
 - Bạn phát hiện thông tin sai hoặc lỗi thời trong handbook
 - Bạn có quy trình/quyết định mới cần ghi lại
@@ -26,7 +26,7 @@ Handbook chỉ sống được khi **ai cũng đề xuất sửa được**, nh�
 
 ---
 
-## Luồng chính
+## Flow
 
 ```mermaid
 flowchart LR
@@ -40,7 +40,7 @@ flowchart LR
 
 ---
 
-## Vai trò & trách nhiệm
+## Roles
 
 | Vai trò | Chịu trách nhiệm gì |
 |---------|---------------------|
@@ -50,7 +50,7 @@ flowchart LR
 
 ---
 
-## Các bước
+## Steps
 
 | # | Việc làm | Ai làm | Đầu ra | Timeline |
 |---|----------|--------|--------|----------|
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## Quy tắc cứng (không được vi phạm) + lý do
+## Rules
 
 | Quy tắc | Lý do |
 |---------|-------|
@@ -77,7 +77,7 @@ flowchart LR
 
 ---
 
-## Ngoại lệ & Escalation
+## Exceptions
 
 | Tình huống | Hành động |
 |-----------|----------|
@@ -92,14 +92,14 @@ flowchart LR
 
 - [ ] Nội dung đúng format theo playbook (xem [playbook.md](../workflow/playbook.md))
 - [ ] Tên file đúng quy ước `[chủ-đề]-[loại].md`
-- [ ] Có mục "Tại sao" hoặc context mở đầu
+- [ ] Có mục **Why** hoặc context mở đầu
 - [ ] Không trùng lặp nội dung với trang khác (link thay vì copy)
 - [ ] Đã tự đọc lại — người mới đọc là hiểu, không cần hỏi thêm
 - [ ] PR có mô tả lý do thay đổi
 
 ---
 
-## Liên kết
+## Links
 
 - [Cách nghĩ khi viết handbook](./contributing-handbook.md)
 - [Bảng tra: ai chịu trách nhiệm mục nào](./owners-reference.md)

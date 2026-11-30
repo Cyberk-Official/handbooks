@@ -2,7 +2,7 @@
 type: process
 tags: [github, repository, setup, developer]
 created-date: 2026-09-06
-updated-date: 2026-09-06
+updated-date: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -13,17 +13,17 @@ status: Nháp
 **Cập nhật lần cuối:** 2026-09-06
 **Trạng thái:** Nháp
 
-## Tại sao có trang này
+## Why
 
 Mỗi dự án tại Cyberk bắt đầu bằng một repository. Tạo sai cấu trúc từ đầu — tên không chuẩn, thiếu nhánh `develop`, thiếu `.gitignore` — gây lộn xộn về sau rất khó sửa. Trang này chuẩn hóa quy trình để mọi repo của Cyberk nhất quán ngay từ ngày đầu.
 
-## Khi nào áp dụng (Trigger)
+## Trigger
 
 - Dự án mới ký hợp đồng và cần khởi động
 - Tách module lớn thành repo riêng
 - Tạo repo phục vụ internal tool / automation
 
-## Vai trò & trách nhiệm
+## Roles
 
 | Vai trò | Chịu trách nhiệm gì |
 |---------|---------------------|
@@ -31,7 +31,7 @@ Mỗi dự án tại Cyberk bắt đầu bằng một repository. Tạo sai cấ
 | **Developer (người tạo)** | Thực hiện các bước tạo và cấu hình trên GitHub |
 | **Mọi Developer** | Clone, setup local, chạy được trên máy mình |
 
-## Các bước
+## Steps
 
 ### Phần A — Tạo Repository trên GitHub
 
@@ -58,7 +58,7 @@ Mỗi dự án tại Cyberk bắt đầu bằng một repository. Tạo sai cấ
 | 4 | Chạy dự án lần đầu, xác nhận không có lỗi | Developer | App chạy được trên local |
 | 5 | Tạo nhánh cá nhân đầu tiên từ `develop`, commit nhỏ để test flow | Developer | Đã biết workflow Git |
 
-## Quy tắc cứng
+## Rules
 
 | Quy tắc | Lý do |
 |---------|-------|
@@ -69,7 +69,7 @@ Mỗi dự án tại Cyberk bắt đầu bằng một repository. Tạo sai cấ
 | **`.env` không bao giờ commit** — phải trong `.gitignore` từ ngày đầu | Tránh lộ secrets lên GitHub |
 | **README tối thiểu phải có setup guide** | Người mới vào dự án tự setup được mà không cần hỏi |
 
-## Checklist tự kiểm
+## Checklist
 
 **Sau khi tạo xong, kiểm tra:**
 - [ ] Tên repo đúng quy ước `[client]-[project]`, kebab-case
@@ -82,7 +82,7 @@ Mỗi dự án tại Cyberk bắt đầu bằng một repository. Tạo sai cấ
 - [ ] Team members đã được add với đúng permission
 - [ ] Team đã nhận thông báo qua Telegram
 
-## Ngoại lệ & escalation
+## Exceptions
 
 | Tình huống | Xử lý |
 |------------|--------|
@@ -90,7 +90,7 @@ Mỗi dự án tại Cyberk bắt đầu bằng một repository. Tạo sai cấ
 | Tech Lead muốn dùng org khác (không phải `Cyberk-Official`) | Thảo luận với Anderson |
 | Không có `.env.example` từ template cũ | Tự tạo, liệt kê tất cả key cần thiết (để trống giá trị) |
 
-## Liên kết
+## Links
 
 - [Cẩm nang tạo repo — cách nghĩ & tốt/tồi](./dev-new-repo-handbook.md)
 - [Quy chuẩn Quản lý Source Code và Git](../dev-source-code-git/dev-source-code-git-policy.md) — nguồn chính thức cho tên branch, commit message, quy tắc PR và tag release

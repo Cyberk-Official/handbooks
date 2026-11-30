@@ -2,7 +2,7 @@
 type: team
 tags: [process, communication, client-management, setup]
 created-date: 2026-10-22
-updated-date: 2026-11-26
+updated-date: 2026-11-30
 author: neo
 status: Nháp
 ---
@@ -13,7 +13,7 @@ status: Nháp
 **Cập nhật lần cuối:** 2026-10-22
 **Trạng thái:** Nháp
 
-## Tại sao có trang này
+## Why
 
 Nếu mỗi group được mở vào một lúc khác nhau, tuỳ người nhớ, thì sẽ có lúc khách cần hỏi về hoá đơn mà group Management chưa có. Khách sẽ hỏi ở group nào đang có sẵn, thường là group của dev. Từ giờ Account tạo cả 4 group trong một lần khi khách đồng ý, còn PO add người khi dự án bắt đầu.
 
@@ -24,14 +24,14 @@ Nếu mỗi group được mở vào một lúc khác nhau, tuỳ người nhớ
 | Devs | Làm việc dự án hằng ngày với khách | Telegram, hoặc WhatsApp nếu khách yêu cầu | Tiếng Anh |
 | Internal | Team trao đổi với nhau mà không làm phiền khách. Nói chuyện thoải mái được | Chỉ Telegram | Tiếng Việt |
 
-## Khi nào áp dụng (Trigger)
+## Trigger
 
 - Khách đồng ý: làm bước 1, tạo cả 4 group.
 - Dự án bắt đầu: làm bước 2, add người vào Devs và Internal.
 
 ---
 
-## Luồng chính
+## Flow
 
 ```mermaid
 flowchart LR
@@ -43,7 +43,7 @@ flowchart LR
 
 ---
 
-## Vai trò & trách nhiệm
+## Roles
 
 | Vai trò | Chịu trách nhiệm gì |
 |---------|---------------------|
@@ -82,7 +82,7 @@ Khi tên đúng, gõ tên dự án vào ô search của Telegram sẽ ra đủ 3
 
 ---
 
-## Các bước
+## Steps
 
 ### Bước 1 — Tạo cả 4 group, khi khách đồng ý
 
@@ -108,7 +108,7 @@ Người của Cyberk được add theo [Project Onboarding](../../04-developer/
 
 ---
 
-## Quy tắc cứng (không được vi phạm) + lý do
+## Rules
 
 | Quy tắc | Lý do |
 |---------|-------|
@@ -120,7 +120,7 @@ Người của Cyberk được add theo [Project Onboarding](../../04-developer/
 
 ---
 
-## Ngoại lệ & Escalation
+## Exceptions
 
 | Tình huống | Hành động |
 |-----------|----------|
@@ -135,7 +135,7 @@ Trang này chưa mô tả việc bot Neo và Smith làm trong từng group.
 
 ---
 
-## Liên kết
+## Links
 
 - [Project Onboarding — add member, PRD, GitHub repo](../../04-developer/dev-project-onboarding/dev-project-onboarding-process.md)
 - [Cẩm nang đặt tên group và add đúng người](chat-groups-handbook.md)

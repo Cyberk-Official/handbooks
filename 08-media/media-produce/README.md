@@ -3,7 +3,7 @@
 > Đọc folder này: **VJ, Editor, Media Manager**.
 > Chặng tiếp theo: [`media-publish/`](../media-publish/)
 
-## Mục lục
+## Contents
 
 | File | Loại | Mô tả |
 |------|------|-------|

@@ -2,7 +2,7 @@
 type: handbook
 tags: [solana, smart-contract, handbook, developer]
 created-date: 2026-11-19
-updated-date: 2026-11-19
+updated-date: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -394,7 +394,7 @@ Dự án tham chiếu chạy một lead và ba worker song song. Những quy ư�
 
 ---
 
-## Liên kết
+## Links
 
 - [Quy trình làm dự án Solana contract](./dev-solana-contract-process.md)
 - [Bảng giới hạn runtime Solana](./solana-runtime-limits-reference.md)

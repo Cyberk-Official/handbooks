@@ -2,7 +2,7 @@
 type: hr
 tags: [onboarding, manager, hr]
 created: 2026-08-25
-updated: 2026-08-25
+updated: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -12,11 +12,11 @@ status: Nháp
 **Người chịu trách nhiệm:** [HR / Line Manager]
 **Trạng thái:** Nháp
 
-## Tại sao có trang này
+## Why
 
 Ngày đầu tiên quyết định ấn tượng của người mới về cả công ty. Nếu Manager/Buddy không chuẩn bị trước, newbie sẽ bỡ ngỡ, ngồi chờ, và mất niềm tin ngay từ đầu. Quy trình này giúp việc đón người mới diễn ra **chuyên nghiệp, ấm áp, và không thiếu sót**.
 
-## Khi nào áp dụng (Trigger)
+## Trigger
 
 Mỗi khi có nhân sự mới sắp vào Cyberk — bắt đầu chuẩn bị **trước ngày họ đến**.
 
@@ -28,7 +28,7 @@ Mỗi khi có nhân sự mới sắp vào Cyberk — bắt đầu chuẩn bị *
 
 ---
 
-## Luồng chính
+## Flow
 
 ```mermaid
 flowchart LR
@@ -46,7 +46,7 @@ flowchart LR
 
 ---
 
-## Vai trò & trách nhiệm
+## Roles
 
 | Vai trò | Chịu trách nhiệm gì |
 |---------|---------------------|
@@ -56,7 +56,7 @@ flowchart LR
 
 ---
 
-## Các bước
+## Steps
 
 | # | Việc | Ai | Đầu ra | Timeline |
 |---|------|----|--------|----------|
@@ -75,7 +75,7 @@ flowchart LR
 
 ---
 
-## Quy tắc cứng
+## Rules
 
 | Quy tắc | Lý do |
 |---------|-------|
@@ -87,7 +87,7 @@ flowchart LR
 
 ---
 
-## Ngoại lệ & Escalation
+## Exceptions
 
 | Tình huống | Hành động |
 |-----------|----------|
@@ -124,7 +124,7 @@ flowchart LR
 
 ---
 
-## Liên kết
+## Links
 
 - [Getting Started — Cẩm nang cho Newbie](../newbie-getting-started/getting-started-handbook.md) — Gửi link này cho newbie đọc
 - [Nhận & Cài đặt máy](../newbie-getting-started/device-setup-handbook.md) — Hướng dẫn newbie kiểm tra thiết bị, bảo mật và cài đặt công cụ

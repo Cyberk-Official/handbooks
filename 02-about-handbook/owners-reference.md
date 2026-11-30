@@ -49,7 +49,7 @@ Bảng tra nhanh: ai là owner (người duyệt PR) cho mục nào trong handbo
 - Owner có nghĩa vụ review PR trong **2 ngày làm việc**
 - Mỗi quý, owner rà lại phần của mình — đánh dấu trang lỗi thời
 
-## Liên kết
+## Links
 
 - [Quy trình đề xuất & duyệt](./contributing-process.md)
 - [Cách nghĩ khi viết handbook](./contributing-handbook.md)

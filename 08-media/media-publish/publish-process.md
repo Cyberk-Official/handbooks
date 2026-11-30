@@ -2,7 +2,7 @@
 type: media
 tags: [media, publish, ads, process]
 created-date: 2026-11-28
-updated-date: 2026-11-28
+updated-date: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -18,7 +18,7 @@ status: Nháp
 > - **Tab Lịch đẩy vid:** mỗi video đăng là một hàng: **Ngày up**, **Kênh**, **Trạng thái** (`Đã upload`), **Link Tik Tok**, **View (first 1 week)**, **Drop rate** (mốc người xem rời đi nhiều nhất, VD `0:01`).
 > - **Tab ADS:** mỗi lần chạy ads là một bản **Kế hoạch** (mục tiêu, giả thuyết, nhắm mục tiêu, ngân sách, ngưỡng dừng, ngưỡng đạt, người bật/tắt ads, người duyệt ngân sách) và một bảng **Theo dõi hằng ngày**.
 
-## Tại sao có trang này
+## Why
 
 Đây là **bước duyệt duy nhất** của cả quy trình, đặt ngay trước khi đăng. Đăng xong mới là nửa việc: nửa còn lại là học từ người xem, để video sau tốt hơn video trước. Các video bài giảng ở tuần 39–42 phần lớn chỉ được 200–700 view; video con mèo kể chuyện thật theo khung viral đạt **5,276 view**. Những con số như vậy chỉ có ý nghĩa khi có người đọc và mang bài học về.
 
@@ -32,13 +32,13 @@ Chỉ đo **3 chỉ số**:
 
 **Ngưỡng chạy ads:** video đạt cả 3 chỉ số sau 72h đăng organic *(đề xuất)*.
 
-## Khi nào áp dụng (Trigger)
+## Trigger
 
 Editor đã gửi link bản dựng hoàn chỉnh (cuối chặng [Quay & Dựng](../media-produce/produce-process.md)).
 
 ---
 
-## Luồng chính
+## Flow
 
 ```mermaid
 flowchart LR
@@ -52,7 +52,7 @@ flowchart LR
 
 ---
 
-## Vai trò & trách nhiệm
+## Roles
 
 | Vai trò | Chịu trách nhiệm gì |
 |---------|---------------------|
@@ -63,7 +63,7 @@ flowchart LR
 
 ---
 
-## Các bước
+## Steps
 
 | # | Việc làm | Ai làm | Đầu ra |
 |---|----------|--------|--------|
@@ -75,7 +75,7 @@ flowchart LR
 
 ---
 
-## Quy tắc cứng (không được vi phạm) + lý do
+## Rules
 
 | Quy tắc | Lý do |
 |---------|-------|
@@ -88,7 +88,7 @@ flowchart LR
 
 ---
 
-## Ngoại lệ & Escalation
+## Exceptions
 
 | Tình huống | Hành động |
 |-----------|----------|
@@ -118,7 +118,7 @@ flowchart LR
 
 ---
 
-## Liên kết
+## Links
 
 - [Cẩm nang Duyệt, Đăng & Chạy ads](./publish-handbook.md)
 - [Chặng trước: Quay & Dựng](../media-produce/produce-process.md)

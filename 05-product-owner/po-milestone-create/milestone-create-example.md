@@ -2,7 +2,7 @@
 type: delivery
 tags: [example, milestone, estimate, board, google-sheet]
 created-date: 2026-11-26
-updated-date: 2026-11-26
+updated-date: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -146,7 +146,7 @@ Next: estimate the implementation (bridge + recovery records) with the Tech Lead
 
 ---
 
-## Liên kết
+## Links
 
 - [Cẩm nang Tạo Milestone](./milestone-create-handbook.md)
 - [Cẩm nang Board](../po-board-create/board-create-handbook.md) — 8 cột

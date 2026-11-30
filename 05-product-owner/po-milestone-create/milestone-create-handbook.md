@@ -2,7 +2,7 @@
 type: delivery
 tags: [handbook, milestone, estimate, board, google-sheet]
 created-date: 2026-11-26
-updated-date: 2026-11-26
+updated-date: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -120,7 +120,7 @@ Vì vậy task mới lên board lúc nào cũng có số giờ, ước lượng 
 
 ---
 
-## Liên kết
+## Links
 
 - [Quy trình Tạo Milestone](./milestone-create-process.md) — `DEFINE → BREAKDOWN → ESTIMATE`
 - [Mẫu Milestone & Task](./milestone-create-example.md)

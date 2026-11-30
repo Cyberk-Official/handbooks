@@ -2,7 +2,7 @@
 type: delivery
 tags: [brd, documentation, dev, process, spec-driven]
 created: 2026-09-01
-updated: 2026-09-01
+updated: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -13,7 +13,7 @@ status: Nháp
 **Cập nhật lần cuối:** 2026-09-01
 **Trạng thái:** Nháp
 
-## Tại sao có trang này
+## Why
 
 Trước khi dự án bắt đầu, PRD/BRD cần sẵn sàng. Nhưng trong thực tế, **yêu cầu mới phát sinh liên tục** — đang code mới phát hiện thiếu một workflow, khách hàng chủ động đưa thêm yêu cầu, hoặc team phát hiện edge case chưa ai nghĩ tới.
 
@@ -23,7 +23,7 @@ Cách mới: **Dev tự viết BRD** cho phần việc phát sinh → Dev Lead/P
 
 Đây cũng là một phần quan trọng của **Context Engineering** — bạn đang tạo context chất lượng cao cho AI và cho đồng đội. Viết BRD tốt = AI hiểu đúng = code đúng = ít sửa.
 
-## Khi nào áp dụng (Trigger)
+## Trigger
 
 - Đang code, phát hiện **thiếu workflow / tính năng** chưa có trong PRD
 - Khách hàng **đưa thêm yêu cầu** mới ngoài scope ban đầu
@@ -32,7 +32,7 @@ Cách mới: **Dev tự viết BRD** cho phần việc phát sinh → Dev Lead/P
 
 ---
 
-## Luồng chính
+## Flow
 
 ```mermaid
 flowchart LR
@@ -48,7 +48,7 @@ flowchart LR
 
 ---
 
-## Vai trò & trách nhiệm
+## Roles
 
 | Vai trò | Chịu trách nhiệm gì |
 |---------|---------------------|
@@ -58,7 +58,7 @@ flowchart LR
 
 ---
 
-## Các bước
+## Steps
 
 | # | Việc làm | Ai | Đầu ra | Timeline |
 |---|----------|----|--------|----------|
@@ -69,7 +69,7 @@ flowchart LR
 
 ---
 
-## Quy tắc cứng (không được vi phạm) + lý do
+## Rules
 
 | Quy tắc | Lý do |
 |---------|-------|
@@ -81,7 +81,7 @@ flowchart LR
 
 ---
 
-## Ngoại lệ & Escalation
+## Exceptions
 
 | Tình huống | Hành động |
 |-----------|----------|
@@ -92,7 +92,7 @@ flowchart LR
 
 ---
 
-## Checklist viết BRD
+## Checklist
 
 - [ ] Có **Executive Summary** — vấn đề gì, giải pháp gì, tại sao cần (3-5 câu)
 - [ ] Có ít nhất **1 Business Requirement** (BR-XXX) với:
@@ -105,7 +105,7 @@ flowchart LR
 
 ---
 
-## Liên kết
+## Links
 
 - [Cẩm nang viết BRD cho Dev](dev-write-brd-handbook.md) — Cách viết từng section, mẫu tốt/tồi
 - [Mẫu BRD](dev-write-brd-example.md) — BRD thật cho feature phát sinh

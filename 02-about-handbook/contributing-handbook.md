@@ -2,7 +2,7 @@
 type: handbook
 tags: [contributing, handbook]
 created-date: 2026-08-25
-updated-date: 2026-09-02
+updated-date: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -151,7 +151,7 @@ VD: `handbook/add-code-review-guidelines`, `handbook/fix-onboarding-typo`
 
 ---
 
-## Liên kết
+## Links
 
 - [Quy trình đề xuất & duyệt](./contributing-process.md)
 - [Bảng tra: ai chịu trách nhiệm mục nào](./owners-reference.md)

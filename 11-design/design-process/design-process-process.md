@@ -2,7 +2,7 @@
 type: process
 tags: [design, process, handbook, internal]
 created-date: 2026-11-15
-updated-date: 2026-11-16
+updated-date: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -13,7 +13,7 @@ status: Nháp
 **Cập nhật lần cuối:** 2026-11-15
 **Trạng thái:** Nháp
 
-## Tại sao có trang này
+## Why
 
 Designer cần một quy trình rõ ràng để biết **làm gì, làm đến đâu là đủ, và bàn giao cái gì** ở mỗi giai đoạn. Trang này là bản nội bộ chi tiết — mở rộng từ [quy trình 4 bước gửi khách hàng](../client-documents/design-process-client-vi.md), thêm bước thứ 5 (Portfolio) và đặc biệt nhấn mạnh việc **lưu đủ bằng chứng công việc** xuyên suốt quy trình.
 
@@ -28,14 +28,14 @@ Tại sao?
 - **Designer mới tiếp quản được** — khi có người thay, họ hiểu ngay vì sao thiết kế như thế
 - **Behance dựng nhanh** — bằng chứng đã lưu sẵn, chỉ cần chọn và trình bày
 
-## Khi nào áp dụng (Trigger)
+## Trigger
 
 - Bắt đầu thiết kế cho một dự án mới (app, web, dashboard...)
 - Thiết kế lại (redesign) một sản phẩm đã có
 
 ---
 
-## Luồng chính
+## Flow
 
 ```mermaid
 flowchart LR
@@ -72,7 +72,7 @@ flowchart LR
 
 ---
 
-## Vai trò & trách nhiệm
+## Roles
 
 | Vai trò | Chịu trách nhiệm gì |
 |---------|---------------------|
@@ -83,7 +83,7 @@ flowchart LR
 
 ---
 
-## Các bước
+## Steps
 
 ### Discovery
 
@@ -192,7 +192,7 @@ flowchart LR
 
 ---
 
-## Quy tắc cứng (không được vi phạm) + lý do
+## Rules
 
 | # | Quy tắc | Lý do |
 |---|---------|-------|
@@ -205,7 +205,7 @@ flowchart LR
 ---
 
 
-## Liên kết
+## Links
 
 - [Quy trình 4 bước — Bản gửi khách hàng (VI)](../client-documents/design-process-client-vi.md)
 - [Quy trình 4 bước — Bản gửi khách hàng (EN)](../client-documents/design-process-client-en.html)

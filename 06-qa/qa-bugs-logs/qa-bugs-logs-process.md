@@ -10,18 +10,18 @@ author: Kate
 **Owner (DRI):** QA Lead
 **Trạng thái:** Nháp
 
-## Tại sao có trang này
+## Why
 
 Một bug report sơ sài, thiếu dữ liệu kỹ thuật, phân loại sai mức độ nghiêm trọng hoặc log nhầm tính năng do không nắm rõ tài liệu sẽ khiến Developer mất nhiều thời gian tranh luận, bug dễ bị bỏ sót và làm chậm tiến độ release. Quy trình này chuẩn hóa **toàn bộ các bước tạo bug issue trên GitHub** — từ bước đối chiếu requirement, thu thập bằng chứng kỹ thuật đến phân loại, phân công xử lý và theo dõi cả những trường hợp đặc biệt (thiếu evidence / khó tái hiện).
 
-## Khi nào áp dụng (Trigger)
+## Trigger
 
 - Ngay khi QA phát hiện lỗi mới trong quá trình kiểm thử nội bộ (Internal QA / Manual / Automation / Regression).
 - Sau khi QA đã xác nhận (validate) thành công lỗi do khách hàng hoặc các bên liên quan báo về.
 
 ---
 
-## Luồng chính
+## Flow
 
 ```mermaid
 flowchart LR
@@ -51,7 +51,7 @@ flowchart LR
 
 ---
 
-## Vai trò & trách nhiệm
+## Roles
 
 | Vai trò | Chịu trách nhiệm |
 |---------|-------------------|
@@ -61,7 +61,7 @@ flowchart LR
 
 ---
 
-## Các bước
+## Steps
 
 | # | Việc | Ai | Đầu ra | Timeline |
 |---|------|----|--------|----------|
@@ -75,7 +75,7 @@ flowchart LR
 
 ---
 
-## Quy tắc cứng
+## Rules
 
 | Quy tắc | Lý do |
 |---------|-------|
@@ -89,7 +89,7 @@ flowchart LR
 
 ---
 
-## Ngoại lệ & Escalation
+## Exceptions
 
 | Tình huống | Hành động |
 |-----------|----------|
@@ -103,7 +103,7 @@ flowchart LR
 
 ---
 
-## Checklist mỗi bug
+## Checklist
 
 - [ ] **Đã đối chiếu lại Requirement / PRD / Figma** xác nhận hành vi sai so với tài liệu hiện tại
 - [ ] Tiêu đề đúng chuẩn `[Module][Môi trường] Tóm tắt lỗi`
@@ -118,7 +118,7 @@ flowchart LR
 
 ---
 
-## Liên kết
+## Links
 
 - [Cẩm nang tạo Bug trên GitHub](qa-bugs-logs-handbook.md) — Hướng dẫn chi tiết cách viết từng mục, mẫu report và ví dụ tốt/tồi
 - [Quy trình Xử lý Bugs](../qa-bugs-handling/bug-handling-process.md) — Quy trình end-to-end xử lý bug từ tiếp nhận đến đóng

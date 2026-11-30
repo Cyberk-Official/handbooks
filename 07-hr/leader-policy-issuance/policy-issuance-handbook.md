@@ -2,7 +2,7 @@
 type: handbook
 tags: [policy, governance, decision-making, cyberk-way]
 created: 2026-09-01
-updated: 2026-08-29
+updated: 2026-11-30
 author: anderson
 ---
 
@@ -202,7 +202,7 @@ Tại sao tồi: Admin không biết gửi kênh nào, viết subject gì, body 
 
 ---
 
-## Liên kết
+## Links
 
 - [Quy trình ban hành Policy](./policy-issuance-process.md) — Flowchart, bảng bước, checklist
 - [Skill soạn Policy](../skills/create-decision/SKILL.md) — Pipeline MD → HTML → PDF

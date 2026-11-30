@@ -2,7 +2,7 @@
 type: media
 tags: [media, script, process]
 created-date: 2026-11-28
-updated-date: 2026-11-28
+updated-date: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -24,11 +24,11 @@ status: Nháp
 > | **Đã quay**, **Đã dựng** | VJ, Editor | Tick ở chặng [PRODUCE](../media-produce/produce-process.md) |
 > | **Cần kiểm tra / ghi chú** | Mọi người | Lịch quay, việc còn phải hỏi |
 
-## Tại sao có trang này
+## Why
 
 Marketing là kể **một câu chuyện đáng để kể**, và chuyện đáng kể nhất về Cyberk nằm sẵn trong công việc của các dự án. Quy trình này giúp Content Writer chọn đúng chuyện, rồi kể nó theo một khung đã viral, để VJ cầm kịch bản lên là quay được. Cách nghĩ đằng sau từng bước: xem [Cẩm nang viết kịch bản](./script-handbook.md).
 
-## Khi nào áp dụng (Trigger)
+## Trigger
 
 - **Mỗi ngày:** Content Writer làm IDEAS và viết kịch bản (xem [Một ngày của Content Writer](../content-writer-daily-process.md)).
 - **Mỗi tuần:** tại New Media Meeting (thứ Ba, 14:00), chọn kịch bản cho tuần sau. Mục tiêu: **trong tuần phải quay và dựng xong video của tuần tiếp theo**.
@@ -36,7 +36,7 @@ Marketing là kể **một câu chuyện đáng để kể**, và chuyện đán
 
 ---
 
-## Luồng chính
+## Flow
 
 ```mermaid
 flowchart LR
@@ -50,7 +50,7 @@ flowchart LR
 
 ---
 
-## Vai trò & trách nhiệm
+## Roles
 
 | Vai trò | Chịu trách nhiệm gì |
 |---------|---------------------|
@@ -60,7 +60,7 @@ flowchart LR
 
 ---
 
-## Các bước
+## Steps
 
 | # | Việc làm | Ai làm | Đầu ra |
 |---|----------|--------|--------|
@@ -71,7 +71,7 @@ flowchart LR
 
 ---
 
-## Quy tắc cứng (không được vi phạm) + lý do
+## Rules
 
 | Quy tắc | Lý do |
 |---------|-------|
@@ -85,7 +85,7 @@ flowchart LR
 
 ---
 
-## Ngoại lệ & Escalation
+## Exceptions
 
 | Tình huống | Hành động |
 |-----------|----------|
@@ -115,7 +115,7 @@ flowchart LR
 
 ---
 
-## Liên kết
+## Links
 
 - [Cẩm nang viết kịch bản](./script-handbook.md)
 - [Mẫu kịch bản](./script-example.md)

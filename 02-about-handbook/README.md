@@ -2,7 +2,7 @@
 
 > Folder này giải thích **cách handbook hoạt động** — ai sửa, sửa thế nào, quy ước viết ra sao. Đọc trước khi đóng góp.
 
-## Mục lục
+## Contents
 
 | File | Loại | Mô tả |
 |------|------|-------|

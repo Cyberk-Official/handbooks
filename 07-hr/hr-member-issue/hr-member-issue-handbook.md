@@ -2,7 +2,7 @@
 type: handbook
 tags: [hr, performance, disciplinary, termination]
 created-date: 2026-09-06
-updated-date: 2026-09-06
+updated-date: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -61,6 +61,6 @@ Tại sao tồi: [TODO]
 |-----------|----------------|----------------|
 | [TODO] | [TODO] | [TODO] |
 
-## Liên kết
+## Links
 
 - [Quy trình từng bước](./hr-member-issue-process.md)

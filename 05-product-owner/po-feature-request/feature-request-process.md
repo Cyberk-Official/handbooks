@@ -2,7 +2,7 @@
 type: delivery
 tags: [process, project-management, client-management, workflow]
 created-date: 2026-11-19
-updated-date: 2026-11-26
+updated-date: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -13,13 +13,13 @@ status: Nháp
 **Cập nhật lần cuối:** 2026-11-19
 **Trạng thái:** Nháp
 
-## Tại sao có trang này
+## Why
 
 Trong quá trình làm dự án, khi thấy sản phẩm dần hình thành, khách hàng sẽ nảy sinh thêm ý tưởng và muốn bổ sung tính năng mới. Nếu PO tiếp nhận cảm tính — gật đầu nhận làm ngay hoặc từ chối cứng nhắc — dự án sẽ rơi vào một trong hai bẫy: **vỡ timeline cam kết** vì phình phạm vi (*scope creep*), hoặc **làm cụt hứng khách hàng và đánh mất cơ hội mở rộng hợp đồng**.
 
 Quy trình này đảm bảo mọi **Feature Request** đều được tiếp nhận, đánh giá tác động và phản hồi theo cùng một chuẩn: **bảo vệ cam kết của dự án hiện tại**, đồng thời **chuyển hóa nhu cầu mới của khách thành giai đoạn phát triển tiếp theo một cách minh bạch**.
 
-## Khi nào áp dụng (Trigger)
+## Trigger
 
 Áp dụng mỗi khi khách hàng đề xuất một **Yêu cầu tính năng mới (Feature Request)** trên bất kỳ kênh giao tiếp nào (Telegram, buổi họp Daily Demo, Email, hoặc comment trên Figma/GitHub):
 - Là một **tính năng mới**, không nằm trong user flow đã có.
@@ -30,7 +30,7 @@ Quy trình này đảm bảo mọi **Feature Request** đều được tiếp nh
 
 ---
 
-## Luồng chính
+## Flow
 
 ```mermaid
 flowchart LR
@@ -46,7 +46,7 @@ flowchart LR
 
 ---
 
-## Vai trò & trách nhiệm
+## Roles
 
 | Vai trò | Chịu trách nhiệm gì |
 |---------|---------------------|
@@ -56,7 +56,7 @@ flowchart LR
 
 ---
 
-## Các bước
+## Steps
 
 | # | Việc làm | Ai làm | Đầu ra |
 |---|----------|--------|--------|
@@ -67,7 +67,7 @@ flowchart LR
 
 ---
 
-## Quy tắc cứng (không được vi phạm) + lý do
+## Rules
 
 | Quy tắc | Lý do |
 |---------|-------|
@@ -81,7 +81,7 @@ flowchart LR
 
 ---
 
-## Ngoại lệ & Escalation
+## Exceptions
 
 | Tình huống | Hành động |
 |-----------|----------|
@@ -94,7 +94,7 @@ flowchart LR
 
 ---
 
-## Checklist mỗi Feature Request
+## Checklist
 
 - [ ] **Understand:** Đã thảo luận rõ yêu cầu với khách, viết xong **BRD** và gửi tin nhắn sau họp thông báo quy trình tiếp theo của Cyberk + đơn giá mở rộng **`$25/giờ`**
 - [ ] **Estimate:** Tech Lead đã hoàn thành báo cáo trong **≤ 24h** *(nếu quá 24h đã báo Anderson)*, đủ 4 hạng mục (UX/UI, System Design, Source code & side effects, Team effort kèm buffer 30%–50%)
@@ -104,7 +104,7 @@ flowchart LR
 
 ---
 
-## Liên kết
+## Links
 
 - [Tạo Milestone](../po-milestone-create/milestone-create-process.md) — Mỗi Feature Request là một Milestone mới: đặt tên, tách task, estimate
 - [Xử lý Feature Request — Cẩm nang cho PO](./feature-request-handbook.md) — Định nghĩa, hướng dẫn cách nghĩ, mẫu tốt/tồi

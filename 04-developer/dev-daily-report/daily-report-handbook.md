@@ -2,7 +2,7 @@
 type: delivery
 tags: [daily-report, handbook]
 created: 2026-08-25
-updated: 2026-11-26
+updated: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -220,7 +220,7 @@ Việc nào thay đổi kế hoạch vì một vấn đề, thì ghi ở câu 4 
 
 ---
 
-## Liên kết
+## Links
 
 - [Quy trình Daily Report](daily-report-process.md) — Flowchart, bảng bước, quy tắc cứng
 - [Mẫu Daily Report](daily-report-example.md) — Ví dụ chưa tốt / tốt, template trống

@@ -2,7 +2,7 @@
 type: delivery
 tags: [process, milestone, estimate, board, google-sheet]
 created-date: 2026-11-26
-updated-date: 2026-11-26
+updated-date: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -13,13 +13,13 @@ status: Nháp
 **Cập nhật lần cuối:** 2026-11-26
 **Trạng thái:** Nháp
 
-## Tại sao có trang này
+## Why
 
 Mọi con số sau này của dự án đều bắt đầu từ đây: báo giá gửi khách, số người cần cho team, ngày bàn giao. Một Milestone được phân tích vội thường rơi vào một trong hai chuyện. Một là **thiếu hạng mục**: task chỉ có luồng chạy đúng, không có UX/UI, QA, xử lý lỗi, nên Estimate thấp hơn thực tế và team phải gánh phần chênh lệch. Hai là **tên mơ hồ**: một Milestone tên `Backend` hay `Phase 2` thì không ai hình dung ra bên trong phải làm gì, kể cả người đã estimate nó.
 
 Quy trình này đi từ yêu cầu của khách tới ba thứ: **tên Milestone, danh sách task, và số giờ của từng task.** Quy trình không cần team dự án đã được thành lập, vì việc estimate thường diễn ra từ lúc làm proposal, trước khi có team.
 
-## Khi nào áp dụng (Trigger)
+## Trigger
 
 Mỗi khi cần một Milestone mới:
 - Làm proposal hoặc báo giá cho khách, trước khi ký hợp đồng.
@@ -29,7 +29,7 @@ Mỗi khi cần một Milestone mới:
 
 ---
 
-## Luồng chính
+## Flow
 
 ```mermaid
 flowchart LR
@@ -43,7 +43,7 @@ flowchart LR
 
 ---
 
-## Vai trò & trách nhiệm
+## Roles
 
 | Vai trò | Chịu trách nhiệm gì |
 |---------|---------------------|
@@ -52,7 +52,7 @@ flowchart LR
 
 ---
 
-## Các bước
+## Steps
 
 | # | Việc làm | Ai làm | Đầu ra | Timeline |
 |---|----------|--------|--------|----------|
@@ -62,7 +62,7 @@ flowchart LR
 
 ---
 
-## Quy tắc cứng (không được vi phạm) + lý do
+## Rules
 
 | Quy tắc | Lý do |
 |---------|-------|
@@ -73,7 +73,7 @@ flowchart LR
 
 ---
 
-## Ngoại lệ & Escalation
+## Exceptions
 
 | Tình huống | Hành động |
 |-----------|----------|
@@ -85,7 +85,7 @@ flowchart LR
 
 ---
 
-## Checklist mỗi Milestone
+## Checklist
 
 - [ ] **Define:** Tên Milestone có đối tượng + việc cần làm, có mô tả phạm vi 1–2 câu, Milestone làm được dưới 1 tuần
 - [ ] **Breakdown:** Có đủ task cho luồng chạy đúng, xử lý lỗi, UX/UI, QA, Code Refactor; không task nào quá 4 tiếng; tên task khách đọc là hiểu
@@ -93,7 +93,7 @@ flowchart LR
 
 ---
 
-## Liên kết
+## Links
 
 - [Cẩm nang Tạo Milestone](./milestone-create-handbook.md) — Độ lớn, cách đặt tên, tách task, estimate cùng Tech Lead
 - [Mẫu Milestone & Task](./milestone-create-example.md) — Mẫu tốt/chưa tốt

@@ -2,7 +2,7 @@
 type: hr
 tags: [onboarding, manager, hr]
 created: 2026-08-25
-updated: 2026-08-25
+updated: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -132,7 +132,7 @@ Nguyên tắc xuyên suốt: **Chuẩn bị trước. Đón tiếp ấm áp. Kh�
 
 ---
 
-## Liên kết
+## Links
 
 - [Quy trình Đón Người Mới](welcoming-newbie-process.md) — Checklist đầy đủ
 - [Getting Started — gửi cho Newbie](../newbie-getting-started/getting-started-handbook.md)

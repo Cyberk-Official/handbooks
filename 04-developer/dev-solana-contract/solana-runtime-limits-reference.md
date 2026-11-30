@@ -2,7 +2,7 @@
 type: handbook
 tags: [solana, smart-contract, reference, developer]
 created-date: 2026-11-19
-updated-date: 2026-11-19
+updated-date: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -103,7 +103,7 @@ Với hằng số trong source: mở file Agave ghi ở cột Nguồn tại tag 
 
 ---
 
-## Liên kết
+## Links
 
 - [Quy trình làm dự án Solana contract](./dev-solana-contract-process.md)
 - [Cẩm nang Solana contract](./dev-solana-contract-handbook.md)

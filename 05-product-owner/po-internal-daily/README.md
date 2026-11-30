@@ -2,7 +2,7 @@
 
 > Folder này dành cho **PO**: dẫn buổi họp nội bộ hằng ngày của team dự án, cập nhật board và gửi báo cáo cho khách.
 
-## Mục lục
+## Contents
 
 | File | Loại | Mô tả |
 |------|------|-------|

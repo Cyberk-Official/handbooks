@@ -2,7 +2,7 @@
 type: process
 tags: [solana, smart-contract, process, developer]
 created-date: 2026-11-19
-updated-date: 2026-11-19
+updated-date: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -13,7 +13,7 @@ status: Nháp
 **Cập nhật lần cuối:** 2026-11-19
 **Trạng thái:** Nháp
 
-## Tại sao có trang này
+## Why
 
 Bug trong contract làm mất tiền của user, và tiền đã mất thì không lấy lại được bằng một bản vá như bug web. Trên Solana còn thêm một điều: giới hạn của runtime (kích thước tx, số account, độ sâu CPI, compute unit, rent) quyết định hình dạng thiết kế, nên sai từ thiết kế thì phải viết lại. Trang này là các bước để **làm theo**, mỗi bước có tiêu chí "xong khi" rõ ràng. Kiến thức và lý do nằm ở [cẩm nang](./dev-solana-contract-handbook.md), các con số nằm ở [bảng giới hạn runtime](./solana-runtime-limits-reference.md).
 
@@ -29,7 +29,7 @@ Tại sao?
 - **Giới hạn runtime thay đổi.** Con số đúng năm ngoái có thể sai hôm nay, nên số nào cũng cần ngày kiểm.
 - **Người sau biết chỗ nào còn mỏng.** Nhãn `[U]` là việc phải làm, không phải chỗ để trống.
 
-## Khi nào áp dụng (Trigger)
+## Trigger
 
 - Bắt đầu một program Solana mới sẽ giữ tài sản hoặc quyền của user
 - Thêm instruction mới hoặc đổi account model của program đã có
@@ -39,7 +39,7 @@ Tại sao?
 
 ---
 
-## Luồng chính
+## Flow
 
 ```mermaid
 flowchart LR
@@ -70,7 +70,7 @@ Hai vòng lặp: Spike quay lại Thiết kế khi số đo lật thiết kế; 
 
 ---
 
-## Vai trò & trách nhiệm
+## Roles
 
 | Vai trò | Chịu trách nhiệm gì |
 |---------|---------------------|
@@ -83,7 +83,7 @@ Một vai có thể do người hoặc AI session đảm nhận, và một ngư�
 
 ---
 
-## Các bước
+## Steps
 
 ### Thiết kế
 
@@ -203,7 +203,7 @@ Một vai có thể do người hoặc AI session đảm nhận, và một ngư�
 
 ---
 
-## Quy tắc cứng (không được vi phạm) + lý do
+## Rules
 
 Các lý do dưới đây lấy từ kinh nghiệm thật của dự án tham chiếu (11/2026), một dự án mới tới devnet. Quy tắc 6 và 7 chưa có bằng chứng từ mainnet.
 
@@ -219,7 +219,7 @@ Các lý do dưới đây lấy từ kinh nghiệm thật của dự án tham ch
 
 ---
 
-## Ngoại lệ & Escalation
+## Exceptions
 
 | Tình huống | Hành động |
 |-----------|----------|
@@ -244,7 +244,7 @@ Các lý do dưới đây lấy từ kinh nghiệm thật của dự án tham ch
 
 ---
 
-## Liên kết
+## Links
 
 - [Cẩm nang: vì sao của từng bước, gotcha, ví dụ từ dự án tham chiếu](./dev-solana-contract-handbook.md)
 - [Bảng giới hạn runtime Solana](./solana-runtime-limits-reference.md)

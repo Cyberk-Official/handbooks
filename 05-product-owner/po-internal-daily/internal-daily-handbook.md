@@ -2,7 +2,7 @@
 type: delivery
 tags: [handbook, dev-daily, board, google-sheet]
 created-date: 2026-11-26
-updated-date: 2026-11-26
+updated-date: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -179,7 +179,7 @@ Tin nhắn summary không lặp lại cả bản PDF. Nó là 3–5 dòng để 
 
 ---
 
-## Liên kết
+## Links
 
 - [Quy trình Internal Daily](./internal-daily-process.md) — Luồng `DEMO → CHANGE → REPORT`, quy tắc cứng, checklist
 - [Internal Daily — Mẫu](./internal-daily-example.md) — Mẫu Daily Report, tin nhắn summary

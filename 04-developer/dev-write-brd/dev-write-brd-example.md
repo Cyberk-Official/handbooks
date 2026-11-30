@@ -2,7 +2,7 @@
 type: delivery
 tags: [brd, documentation, dev, example]
 created: 2026-09-01
-updated: 2026-09-01
+updated: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -231,7 +231,7 @@ project: [Tên dự án]
 
 ---
 
-## Liên kết
+## Links
 
 - [Quy trình viết BRD](dev-write-brd-process.md) — Flowchart, bảng bước
 - [Cẩm nang viết BRD](dev-write-brd-handbook.md) — Cách viết từng section

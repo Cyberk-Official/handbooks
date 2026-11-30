@@ -2,7 +2,7 @@
 type: media
 tags: [media, role]
 created-date: 2026-11-28
-updated-date: 2026-11-28
+updated-date: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -63,7 +63,7 @@ Mọi tab nằm trong Google Sheet `Media-Team` ([mở bảng](https://docs.goog
 
 ---
 
-## Liên kết
+## Links
 
 - [Cẩm nang Team Media](./README.md)
 - [Quy chuẩn NAS](./media-produce/source-management-policy.md)

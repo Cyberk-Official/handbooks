@@ -2,7 +2,7 @@
 type: delivery
 tags: [planning, process]
 created-date: 2026-08-27
-updated-date: 2026-11-26
+updated-date: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -13,19 +13,19 @@ status: Nháp
 **Cập nhật lần cuối:** 2026-11-26
 **Trạng thái:** Nháp
 
-## Tại sao có trang này
+## Why
 
 Internal Planning Meeting là buổi họp quan trọng nhất trước khi bắt tay vào phát triển — quyết định cả team có cùng hiểu đúng yêu cầu, cùng thống nhất kế hoạch, hay mạnh ai nấy hiểu. Planning tốt thì dự án chạy mượt từ sprint đầu; planning hời hợt thì 2 tuần sau mới phát hiện mỗi người hiểu một kiểu.
 
 Tại Cyberk, PO đã dựng xong board trước buổi họp: đủ Milestone, đủ task, mỗi task có số giờ và ngày xong dự kiến. Team bước vào buổi họp với mọi thứ đã sẵn sàng. Buổi Planning tập trung vào hai việc: tìm ra **Key Success Features** và đưa chúng lên đầu board, rồi **chia việc** — mỗi người nhận việc, soát kỹ phần của mình, và cam kết ngày release. Cả team cam kết xong, PO gửi thẳng board cho khách.
 
-## Khi nào áp dụng (Trigger)
+## Trigger
 
 Khi board đã được dựng theo [Khởi tạo Board](../po-board-create/board-create-process.md), PRD đã sẵn sàng, và team đã được assign vào dự án — **trước khi bắt đầu sprint đầu tiên**.
 
 ---
 
-## Luồng chính
+## Flow
 
 ```mermaid
 flowchart LR
@@ -39,7 +39,7 @@ flowchart LR
 
 ---
 
-## Vai trò & trách nhiệm
+## Roles
 
 | Vai trò | Chịu trách nhiệm gì |
 |---------|---------------------|
@@ -51,7 +51,7 @@ flowchart LR
 
 ---
 
-## Các bước
+## Steps
 
 | # | Việc làm | Ai làm | Đầu ra | Timeline |
 |---|----------|--------|--------|----------|
@@ -61,7 +61,7 @@ flowchart LR
 
 ---
 
-## Quy tắc cứng (không được vi phạm) + lý do
+## Rules
 
 | Quy tắc | Lý do |
 |---------|-------|
@@ -75,7 +75,7 @@ flowchart LR
 
 ---
 
-## Ngoại lệ & Escalation
+## Exceptions
 
 | Tình huống | Hành động |
 |-----------|----------|
@@ -117,7 +117,7 @@ flowchart LR
 
 ---
 
-## Liên kết
+## Links
 
 - [Cách nghĩ khi planning — triết lý & mẫu tốt/tồi](./planning-handbook.md)
 - [Khởi tạo Board](../po-board-create/board-create-process.md) — Bước trước: PO dựng board đầy đủ

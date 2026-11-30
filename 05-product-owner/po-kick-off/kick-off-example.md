@@ -2,7 +2,7 @@
 type: delivery
 tags: [kick-off, templates, client-management]
 created-date: 2026-08-27
-updated-date: 2026-11-26
+updated-date: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -225,7 +225,7 @@ Best,
 
 ---
 
-## Liên kết
+## Links
 
 - [Quy trình kick-off với client](./kick-off-process.md)
 - [Cách nghĩ khi kick-off](./kick-off-handbook.md)

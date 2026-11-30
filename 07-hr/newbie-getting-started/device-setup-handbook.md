@@ -2,7 +2,7 @@
 type: hr
 tags: [onboarding, newbie, setup, handbook]
 created: 2026-11-09
-updated: 2026-11-09
+updated: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -185,7 +185,7 @@ Khi đã hoàn thành các bước trên, máy của bạn đã sẵn sàng cho 
 
 ---
 
-## Checklist tự kiểm khi nhận máy
+## Checklist
 
 - [ ] Kiểm tra ngoại quan máy (màn hình, bàn phím, vỏ, cổng kết nối) và phụ kiện đi kèm (sạc, cáp...)
 - [ ] Ký xác nhận biên bản bàn giao thiết bị với HR/Admin (ghi chú/chụp ảnh nếu có vết xước sẵn)
@@ -211,7 +211,7 @@ Khi đã hoàn thành các bước trên, máy của bạn đã sẵn sàng cho 
 
 ---
 
-## Liên kết
+## Links
 
 - [Quy trình Getting Started](getting-started-process.md) — Luồng tổng thể và checklist ngày đầu tiên
 - [Bắt đầu tại Cyberk — Cẩm nang cho Newbie](getting-started-handbook.md) — Cách hoà nhập nhanh trong tuần đầu

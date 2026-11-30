@@ -2,7 +2,7 @@
 
 > Folder này dành cho **PO**: phân tích yêu cầu, đặt tên Milestone, tách task và estimate — dùng được cả khi làm proposal, trước khi có team.
 
-## Mục lục
+## Contents
 
 | File | Loại | Mô tả |
 |------|------|-------|

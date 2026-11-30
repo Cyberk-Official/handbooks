@@ -2,7 +2,7 @@
 type: team
 tags: [handbook, offboarding, project, team-management]
 created: 2026-09-03
-updated: 2026-11-26
+updated: 2026-11-30
 author: Brian
 status: Đang dùng
 ---
@@ -26,7 +26,7 @@ status: Đang dùng
 
 ---
 
-## Liên kết
+## Links
 
 - [Nhóm chat của dự án](../../00-account/team-chat-groups/chat-groups-handbook.md)
 - [Dev Project Onboarding](../../04-developer/dev-project-onboarding/README.md)

@@ -2,7 +2,7 @@
 type: media
 tags: [media, produce, handbook]
 created-date: 2026-11-28
-updated-date: 2026-11-28
+updated-date: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -125,7 +125,7 @@ Và quan trọng hơn cả: **thumbnail phải hứa đúng điều hook hứa.*
 
 ---
 
-## Liên kết
+## Links
 
 - [Quy trình Quay & Dựng — `SHOOT → PACK → EDIT`](./produce-process.md)
 - [Chặng tiếp theo: Duyệt & Đăng](../media-publish/publish-handbook.md)

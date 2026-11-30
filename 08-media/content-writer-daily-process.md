@@ -2,7 +2,7 @@
 type: media
 tags: [media, daily, process]
 created-date: 2026-11-28
-updated-date: 2026-11-28
+updated-date: 2026-11-30
 author: anderson
 status: Nháp
 notes: improve
@@ -16,17 +16,17 @@ notes: improve
 
 > 📝 Trang ghi nhanh để khỏi quên. Anderson sẽ bổ sung và hoàn thiện sau.
 
-## Tại sao có trang này
+## Why
 
 > 📝 TODO
 
-## Khi nào áp dụng (Trigger)
+## Trigger
 
 Mỗi ngày làm việc của Content Writer.
 
 ---
 
-## Luồng chính
+## Flow
 
 ```mermaid
 flowchart LR
@@ -40,7 +40,7 @@ flowchart LR
 
 ---
 
-## Các bước
+## Steps
 
 | # | Việc làm | Đầu ra |
 |---|----------|--------|
@@ -50,7 +50,7 @@ flowchart LR
 
 ---
 
-## Checklist cuối ngày
+## Checklist
 
 - [ ] Đã săn và giải mã 5 video tiềm năng
 - [ ] Đã thu thập chất liệu mới từ Cyberk
@@ -59,7 +59,7 @@ flowchart LR
 
 ---
 
-## Liên kết
+## Links
 
 - [Săn video viral](./media-hunt/hunt-process.md)
 - [Viết kịch bản](./media-script/script-process.md)

@@ -2,7 +2,7 @@
 type: hr
 tags: [onboarding, newbie]
 created: 2026-08-25
-updated: 2026-08-25
+updated: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -105,7 +105,7 @@ Nguyên tắc xuyên suốt: **Chủ động. Hỏi sớm. Đọc tài liệu. K
 
 ---
 
-## Liên kết
+## Links
 
 - [Quy trình Getting Started](getting-started-process.md) — Checklist đầy đủ
 - [Nhận & Cài đặt máy](device-setup-handbook.md) — Kiểm tra thiết bị, bảo mật và cài đặt công cụ chuẩn

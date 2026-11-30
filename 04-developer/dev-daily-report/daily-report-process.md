@@ -2,7 +2,7 @@
 type: delivery
 tags: [daily-report, process]
 created: 2026-08-25
-updated: 2026-11-26
+updated: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -12,19 +12,19 @@ status: Nháp
 **Người chịu trách nhiệm:** PO / Product Owner
 **Trạng thái:** Nháp
 
-## Tại sao có trang này
+## Why
 
 Khách hàng quốc tế cần biết dự án đang ở đâu mỗi ngày. Daily report không chỉ là "báo cáo" — mà là công cụ để **phát hiện risk sớm, giữ tiến độ, và xây dựng niềm tin** với khách hàng. Report mơ hồ = khách lo lắng. Report cụ thể = khách yên tâm.
 
 Daily Report nằm ở **đầu tab sprint** trong file Management, ngay trên bảng task. Mỗi ngày PO export tab này ra PDF và gửi khách, nên khách đọc report và nhìn thấy board trong cùng một trang.
 
-## Khi nào áp dụng (Trigger)
+## Trigger
 
 Mỗi ngày làm việc, ở bước **CHANGE** của [Internal Daily](../../05-product-owner/po-internal-daily/internal-daily-process.md), ngay sau khi board đã cập nhật.
 
 ---
 
-## Luồng chính
+## Flow
 
 ```mermaid
 flowchart LR
@@ -40,7 +40,7 @@ flowchart LR
 
 ---
 
-## Vai trò & trách nhiệm
+## Roles
 
 | Vai trò | Chịu trách nhiệm gì |
 |---------|---------------------|
@@ -50,7 +50,7 @@ flowchart LR
 
 ---
 
-## Các bước
+## Steps
 
 | # | Việc | Ai | Đầu ra | Timeline |
 |---|------|----|--------|----------|
@@ -61,7 +61,7 @@ flowchart LR
 
 ---
 
-## Quy tắc cứng
+## Rules
 
 | Quy tắc | Lý do |
 |---------|-------|
@@ -75,7 +75,7 @@ flowchart LR
 
 ---
 
-## Ngoại lệ & Escalation
+## Exceptions
 
 | Tình huống | Hành động |
 |-----------|----------|
@@ -86,7 +86,7 @@ flowchart LR
 
 ---
 
-## Checklist mỗi ngày
+## Checklist
 
 - [ ] Board đúng thực tế: Status, Progress đã cập nhật, task `Doing` quá 2 ngày đã bôi đỏ
 - [ ] Production Metrics *(nếu đã launch)*: có Users, Business KPIs, Bugs — đều có số + nguồn data
@@ -98,7 +98,7 @@ flowchart LR
 
 ---
 
-## Liên kết
+## Links
 
 - [Cẩm nang Daily Report](daily-report-handbook.md) — Cách nghĩ khi viết từng câu
 - [Mẫu Daily Report](daily-report-example.md) — Ví dụ chưa tốt / tốt, template trống

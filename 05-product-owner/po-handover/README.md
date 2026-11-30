@@ -3,7 +3,7 @@
 > Folder này dành cho **Product Owner / PO** — hướng dẫn cách chuẩn bị và thực hiện buổi bàn giao sản phẩm cho khách hàng.
 > Tài liệu dành cho client (meeting agenda): xem [`po-handover/`](./)
 
-## Mục lục
+## Contents
 
 | File | Loại | Mô tả |
 |------|------|-------|

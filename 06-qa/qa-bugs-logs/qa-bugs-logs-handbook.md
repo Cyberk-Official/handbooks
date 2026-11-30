@@ -221,7 +221,7 @@ Nguyên tắc cốt lõi: **Đầy đủ — Rõ ràng — Dễ tái hiện — 
 
 ---
 
-## Liên kết
+## Links
 
 - [Quy trình tạo bug](qa-bugs-logs-process.md)
 - [Xử lý Bugs](../qa-bugs-handling/bug-handling-handbook.md)

@@ -2,7 +2,7 @@
 type: team
 tags: [communication, horenso, handbook]
 created-date: 2026-08-27
-updated-date: 2026-09-02
+updated-date: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -183,6 +183,6 @@ Tại sao tồi: Leader không biết bạn đã nghĩ gì, đã thử gì, mu�
 
 ---
 
-## Liên kết
+## Links
 
 - [Tài liệu Horenso gốc (Cyberk)](../02-culture/horenso.md)

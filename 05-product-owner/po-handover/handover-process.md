@@ -2,7 +2,7 @@
 type: delivery
 tags: [handover, process]
 created-date: 2026-08-25
-updated-date: 2026-09-06
+updated-date: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -13,17 +13,17 @@ status: Nháp
 **Cập nhật lần cuối:** 2026-08-25
 **Trạng thái:** Nháp
 
-## Tại sao có trang này
+## Why
 
 Bàn giao sản phẩm là khoảnh khắc quyết định ấn tượng cuối cùng với khách hàng — làm tốt thì mở ra cơ hội tiếp theo, làm tệ thì mất luôn relationship dù sản phẩm tốt đến mấy.
 
-## Khi nào áp dụng (Trigger)
+## Trigger
 
 Khi dự án hoàn thành giai đoạn development — tất cả features trong scope đã được build và pass QA trên môi trường production.
 
 ---
 
-## Luồng chính
+## Flow
 
 ```mermaid
 flowchart LR
@@ -34,7 +34,7 @@ flowchart LR
 
 ---
 
-## Vai trò & trách nhiệm
+## Roles
 
 | Vai trò | Chịu trách nhiệm gì |
 |---------|---------------------|
@@ -45,7 +45,7 @@ flowchart LR
 
 ---
 
-## Các bước
+## Steps
 
 | # | Việc làm | Ai làm | Đầu ra/Ghi chú |
 |---|----------|--------|-----------------|
@@ -56,7 +56,7 @@ flowchart LR
 
 ---
 
-## Quy tắc cứng (không được vi phạm) + lý do
+## Rules
 
 | Quy tắc | Lý do |
 |---------|-------|
@@ -67,7 +67,7 @@ flowchart LR
 
 ---
 
-## Checklist tự kiểm (nhúng ngay đây)
+## Checklist
 
 - [ ] Dự án đã pass QA, không còn bug critical
 - [ ] Slide/tài liệu handover đã hoàn chỉnh
@@ -79,7 +79,7 @@ flowchart LR
 
 ---
 
-## Ngoại lệ & escalation
+## Exceptions
 
 | Tình huống | Hành động |
 |-----------|----------|
@@ -89,7 +89,7 @@ flowchart LR
 
 ---
 
-## Liên kết
+## Links
 
 - [Cẩm nang bàn giao — cách nghĩ từng giai đoạn](./handover-handbook.md)
 - [Mẫu tin nhắn & email](./handover-example.md)

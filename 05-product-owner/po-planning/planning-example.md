@@ -2,7 +2,7 @@
 type: delivery
 tags: [example, planning, client-management]
 created-date: 2026-11-26
-updated-date: 2026-11-26
+updated-date: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -59,7 +59,7 @@ Best,
 
 ---
 
-## Liên kết
+## Links
 
 - [Quy trình Internal Planning](./planning-process.md) — bước SEND
 - [Cẩm nang Planning](./planning-handbook.md)

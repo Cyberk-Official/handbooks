@@ -28,8 +28,7 @@ Tài liệu dành cho **Developer** tại Cyberk. Mọi quy trình, cẩm nang v
 
 ---
 
-## Mục lục đầy đủ
-
+## Contents
 | # | Folder | Nội dung | Ai đọc |
 |---|--------|----------|--------|
 | 0 | [dev-source-code-git/](./dev-source-code-git/) | Quy chuẩn Quản lý Source Code và Git — branch, commit, PR, tag, AI Agent (`CYBERK-DEV-001`) | Bắt buộc với mọi người viết code |

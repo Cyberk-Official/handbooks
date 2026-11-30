@@ -2,7 +2,7 @@
 type: process
 tags: [policy, governance, decision-making, cyberk-way]
 created: 2026-09-01
-updated: 2026-08-29
+updated: 2026-11-30
 author: anderson
 ---
 
@@ -12,18 +12,18 @@ author: anderson
 **Cập nhật lần cuối:** 2026-08-29
 **Trạng thái:** Đang dùng
 
-## Tại sao có trang này
+## Why
 
 Để các quyết định, chính sách của công ty được ban hành bài bản — thay vì C-level thích ra thì ra. Quy trình này giúp Leaders biết trước, nhân viên có cơ hội góp ý (khi cần), và mọi người nhận thông tin qua kênh chính thức.
 
-## Khi nào áp dụng (Trigger)
+## Trigger
 
 - CEO hoặc C-level muốn ban hành chính sách mới
 - Cần sửa đổi lớn hoặc thay thế policy đang có hiệu lực
 
 ---
 
-## Luồng chính
+## Flow
 
 ```mermaid
 flowchart LR
@@ -35,7 +35,7 @@ flowchart LR
 
 ---
 
-## Vai trò & trách nhiệm
+## Roles
 
 | Vai trò | Chịu trách nhiệm gì |
 |---------|---------------------|
@@ -46,7 +46,7 @@ flowchart LR
 
 ---
 
-## Các bước
+## Steps
 
 | # | Việc làm | Mô tả |
 |---|----------|-------|
@@ -60,8 +60,7 @@ flowchart LR
 
 ---
 
-## Quy tắc cứng + lý do
-
+## Rules
 | Quy tắc | Lý do |
 |---------|-------|
 | Mọi policy phải qua Bước 1 (trình bày Leaders) — không có ngoại lệ | Leaders cần biết trước để không bị động khi nhân viên hỏi |
@@ -70,7 +69,7 @@ flowchart LR
 
 ---
 
-## Ngoại lệ & Escalation
+## Exceptions
 
 | Tình huống | Hành động |
 |-----------|----------|
@@ -89,7 +88,7 @@ flowchart LR
 
 ---
 
-## Liên kết
+## Links
 
 - [Cẩm nang ban hành Policy](./policy-issuance-handbook.md) — Mẫu tin nhắn tốt/tồi cho từng bước
 - [Skill soạn Policy](../../policy/skills/create-decision/SKILL.md) — Pipeline MD → HTML → PDF

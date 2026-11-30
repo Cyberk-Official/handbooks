@@ -2,7 +2,7 @@
 type: qa
 tags: [bug-handling, process, workflow]
 created: 2026-08-25
-updated: 2026-08-25
+updated: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -12,17 +12,17 @@ status: Nháp
 **Owner (DRI):** QA Lead
 **Trạng thái:** Nháp
 
-## Tại sao có trang này
+## Why
 
 Khách hàng báo lỗi qua nhiều kênh (Telegram, GitHub). Nếu không có quy trình chuẩn, mỗi QA xử lý một kiểu → khách nhận phản hồi không nhất quán → mất niềm tin. Quy trình này đảm bảo **mọi bug đều được tiếp nhận, theo dõi, và đóng** theo cùng một cách.
 
-## Khi nào áp dụng (Trigger)
+## Trigger
 
 Mỗi khi nhận bug report từ khách hàng — bất kể kênh nào.
 
 ---
 
-## Luồng chính
+## Flow
 
 ```mermaid
 flowchart LR
@@ -47,7 +47,7 @@ flowchart LR
 
 ---
 
-## Vai trò & trách nhiệm
+## Roles
 
 | Vai trò | Chịu trách nhiệm |
 |---------|-------------------|
@@ -57,7 +57,7 @@ flowchart LR
 
 ---
 
-## Các bước
+## Steps
 
 | # | Việc | Ai | Đầu ra | Timeline |
 |---|------|----|--------|----------|
@@ -73,7 +73,7 @@ flowchart LR
 
 ---
 
-## Quy tắc cứng
+## Rules
 
 | Quy tắc | Lý do |
 |---------|-------|
@@ -85,7 +85,7 @@ flowchart LR
 
 ---
 
-## Ngoại lệ & Escalation
+## Exceptions
 
 | Tình huống | Hành động |
 |-----------|----------|
@@ -97,7 +97,7 @@ flowchart LR
 
 ---
 
-## Checklist mỗi bug
+## Checklist
 
 - [ ] Reply khách theo SLA severity (có tracking + timeline)
 - [ ] Tạo task validate trên board
@@ -109,7 +109,7 @@ flowchart LR
 
 ---
 
-## Liên kết
+## Links
 
 - [Xử lý Bugs — Cẩm nang chi tiết](bug-handling-handbook.md) — Hướng dẫn cách nghĩ, mẫu tin nhắn tốt/tồi
 - [Phân loại Severity & SLA](bug-severity-sla-handbook.md) — Bảng P0→P3, chart phân loại, deadline

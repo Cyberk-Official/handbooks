@@ -2,7 +2,7 @@
 type: delivery
 tags: [brd, documentation, dev, spec-driven]
 created: 2026-09-01
-updated: 2026-09-01
+updated: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -17,7 +17,7 @@ Folder này hướng dẫn **lập trình viên (Dev)** cách tự viết Busine
 
 ---
 
-## Mục lục
+## Contents
 
 | File | Loại | Đọc khi nào |
 |------|------|-------------|
@@ -27,7 +27,7 @@ Folder này hướng dẫn **lập trình viên (Dev)** cách tự viết Busine
 
 ---
 
-## Liên kết
+## Links
 
 - [BRD Template đầy đủ](../../../bootstrap/skills/write-prd/templates/brd-template.md) — Template gốc
 - [Dev Tasks Logs — Tạo task từ BRD](../dev-tasks-logs/dev-tasks-logs-process.md) — Sau khi có BRD → tạo task

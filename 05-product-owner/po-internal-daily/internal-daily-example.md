@@ -2,7 +2,7 @@
 type: delivery
 tags: [example, dev-daily, client-management, board, google-sheet]
 created-date: 2026-11-26
-updated-date: 2026-11-26
+updated-date: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -106,7 +106,7 @@ Tin nhắn chỉ có bốn dòng, khách đọc trên điện thoại là biết
 
 ---
 
-## Liên kết
+## Links
 
 - [Quy trình Internal Daily](./internal-daily-process.md)
 - [Cẩm nang Internal Daily](./internal-daily-handbook.md)

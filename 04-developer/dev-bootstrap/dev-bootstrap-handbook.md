@@ -2,7 +2,7 @@
 type: handbook
 tags: [bootstrap, setup, project-kickoff, developer, cto]
 created-date: 2026-09-06
-updated-date: 2026-09-06
+updated-date: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -165,7 +165,7 @@ Team: [clone về, lỗi, không biết cần .env gì, không biết port mặc
 | Bootstrap bao lâu? | 3–5 ngày. Quá 7 ngày → escalate |
 | Handover thế nào? | Demo live + README đủ tự setup + ADR document |
 
-## Liên kết
+## Links
 
 - [Quy trình các bước chi tiết](./dev-bootstrap-process.md)
 - [Tạo repo mới — Milestone 0](../dev-new-repo/dev-new-repo-process.md)

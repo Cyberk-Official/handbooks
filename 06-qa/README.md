@@ -4,7 +4,7 @@ Tài liệu dành cho **QA** tại Cyberk. QA là người đảm bảo chất l
 
 ---
 
-## Mục lục
+## Contents
 
 | Folder / File | Nội dung | Khi nào dùng |
 |---------------|----------|--------------|

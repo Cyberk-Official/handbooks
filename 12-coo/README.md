@@ -67,7 +67,7 @@ flowchart LR
 | **1** | [`coo-check/`](./coo-check/) | CHECK | `LISTEN → TRACK → SCAN`: tin nhắn khách, tiến độ file Management, delta report source code | 🟢 Đã có bản nháp |
 | **2** | [`coo-watch/`](./coo-watch/) | WATCH | `ANNOUNCE → WATCH → CORRECT` trong buổi Retrospective của các team | 🟢 Đã có bản nháp |
 | **3** | [`coo-fix/`](./coo-fix/) | FIX | `FIX → DISCUSS → DEPLOY`: sửa handbook, thảo luận & duyệt, triển khai xuống team | 🟢 Đã có bản nháp |
-| **4** | [`coo-report/`](./coo-report/) | REPORT | Báo cáo cuối ngày 3 phần: Tiến độ → Hiện tượng → Giải pháp | 🟢 Đã có bản nháp |
+| **4** | [`coo-report/`](./coo-report/) | REPORT | Báo cáo cuối ngày 4 mục: Tiến độ → Hiện tượng → Giải pháp → Chờ quyết định | 🟢 Đã có bản nháp |
 
 
 ---

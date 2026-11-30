@@ -2,7 +2,7 @@
 type: team
 tags: [onboarding, project, team]
 created: 2026-08-25
-updated: 2026-11-26
+updated: 2026-11-30
 author: Brian
 status: Đang dùng
 ---
@@ -182,7 +182,7 @@ Tại sao tồi: Tạo tâm lý tiêu cực cho tập thể và bỏ lỡ cơ h�
 
 ---
 
-## Liên kết
+## Links
 
 - [Quy trình Onboarding Dự Án (Process)](dev-project-onboarding-process.md)
 - [Quy trình Tạo Repository Mới](../dev-new-repo/dev-new-repo-process.md)

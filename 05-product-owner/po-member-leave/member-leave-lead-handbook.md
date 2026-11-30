@@ -2,7 +2,7 @@
 type: team
 tags: [offboarding, project, team, lead]
 created: 2026-09-03
-updated: 2026-09-07
+updated: 2026-11-30
 author: Brian
 status: Đang dùng
 ---
@@ -282,7 +282,7 @@ Tại sao tốt: Tạo kết thúc đẹp, giữ gìn mối quan hệ đồng ng
 
 ---
 
-## Liên kết
+## Links
 
 - [Quy trình Rời Dự Án (Process)](member-leave-process.md)
 - [Cẩm nang Rời Dự Án cho Thành viên (Member Handbook)](member-leave-member-handbook.md)

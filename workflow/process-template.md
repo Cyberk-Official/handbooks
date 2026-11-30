@@ -2,7 +2,7 @@
 type: template
 tags: [handbook, template, process]
 created: 2026-08-25
-updated: 2026-08-25
+updated: 2026-11-30
 author: anderson
 ---
 
@@ -12,17 +12,17 @@ author: anderson
 **Cập nhật lần cuối:** [ngày]
 **Trạng thái:** [Nháp / Đang dùng / Ngừng dùng]
 
-## Tại sao có trang này
+## Why
 
 [1–2 câu: quy trình này giải quyết vấn đề gì]
 
-## Khi nào áp dụng (Trigger)
+## Trigger
 
 [Điều gì kích hoạt quy trình này]
 
 ---
 
-## Luồng chính
+## Flow
 
 ```mermaid
 flowchart LR
@@ -33,7 +33,7 @@ flowchart LR
 
 ---
 
-## Vai trò & trách nhiệm
+## Roles
 
 | Vai trò | Chịu trách nhiệm gì |
 |---------|---------------------|
@@ -41,7 +41,7 @@ flowchart LR
 
 ---
 
-## Các bước
+## Steps
 
 | # | Việc làm | Ai làm | Đầu ra | Timeline |
 |---|----------|--------|--------|----------|
@@ -49,7 +49,7 @@ flowchart LR
 
 ---
 
-## Quy tắc cứng (không được vi phạm) + lý do
+## Rules
 
 | Quy tắc | Lý do |
 |---------|-------|
@@ -57,7 +57,7 @@ flowchart LR
 
 ---
 
-## Ngoại lệ & Escalation
+## Exceptions
 
 | Tình huống | Hành động |
 |-----------|----------|
@@ -71,6 +71,6 @@ flowchart LR
 
 ---
 
-## Liên kết
+## Links
 
 [Link tới handbook, example, reference liên quan — KHÔNG copy nội dung]

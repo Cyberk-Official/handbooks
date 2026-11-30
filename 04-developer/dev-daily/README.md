@@ -2,7 +2,7 @@
 type: team
 tags: [handbook, dev-daily, personal-management, board, google-sheet]
 created: 2026-09-01
-updated: 2026-11-26
+updated: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -23,7 +23,7 @@ status: Nháp
 
 ---
 
-## Liên kết
+## Links
 
 - [Cẩm nang Board — Tổng quan quản lý dự án](../../05-product-owner/po-board-create/board-create-handbook.md)
 - [Daily Report — Báo cáo hàng ngày](../../04-developer/dev-daily-report/daily-report-process.md)

@@ -2,7 +2,7 @@
 
 > Folder này dành cho **tất cả thành viên Cyberk** — hướng dẫn cách giao tiếp, báo cáo, và phối hợp trong công việc hàng ngày.
 
-## Mục lục
+## Contents
 
 | File | Loại | Mô tả |
 |------|------|-------|

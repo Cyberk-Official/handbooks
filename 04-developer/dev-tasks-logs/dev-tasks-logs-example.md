@@ -2,7 +2,7 @@
 type: delivery
 tags: [tasks, github, dev, example, ai-driven]
 created: 2026-09-01
-updated: 2026-09-01
+updated: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -43,7 +43,7 @@ Context từ PRD:
 ## Mục tiêu
 Tạo endpoint POST /api/auth/refresh cho FR-003. User gửi refresh token, nhận về access token mới + refresh token mới (rotation).
 
-## Checklist công việc
+## Checklist
 - [ ] Tạo POST /api/auth/refresh endpoint
 - [ ] Validate refresh token (expiry, signature, blacklisted)
 - [ ] Generate new access token (15 min expiry)
@@ -73,7 +73,7 @@ Tạo endpoint POST /api/auth/refresh cho FR-003. User gửi refresh token, nh�
 ## Mục tiêu
 Viết unit tests cho endpoint POST /api/auth/refresh, đảm bảo happy path + error cases.
 
-## Checklist công việc
+## Checklist
 - [ ] Test case: valid refresh token → new access token + new refresh token
 - [ ] Test case: expired refresh token → 401
 - [ ] Test case: revoked/blacklisted refresh token → 401
@@ -106,7 +106,7 @@ Tốt vì:
 Fix bug: old refresh token vẫn valid sau khi rotation. 
 Vi phạm acceptance criteria FR-003: "Refresh token rotation (revoke old, issue new)".
 
-## Checklist công việc
+## Checklist
 - [ ] Add old token to blacklist table sau khi issue new token
 - [ ] Add unit test: old token MUST return 401 after rotation
 - [ ] Verify trên staging
@@ -256,7 +256,7 @@ Output yêu cầu cho MỖI task:
 ## Mục tiêu
 [1-2 câu: kết quả cần đạt. Reference Feature ID]
 
-## Checklist công việc
+## Checklist
 - [ ] [Đầu việc cụ thể 1]
 - [ ] [Đầu việc cụ thể 2]
 - [ ] [Đầu việc cụ thể 3]
@@ -276,7 +276,7 @@ gh issue create \
   --body "## Mục tiêu
 [Kết quả cần đạt — reference FR-XXX]
 
-## Checklist công việc
+## Checklist
 - [ ] [Đầu việc 1]
 - [ ] [Đầu việc 2]
 
@@ -319,7 +319,7 @@ gh issue create \
 
 ---
 
-## Liên kết
+## Links
 
 - [Quy trình tạo Task](dev-tasks-logs-process.md) — Flowchart, bảng bước, quy tắc cứng
 - [Cẩm nang tạo Task](dev-tasks-logs-handbook.md) — Cách nghĩ khi prompt AI, review, push

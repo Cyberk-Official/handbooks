@@ -2,7 +2,7 @@
 type: media
 tags: [media, hunt, viral, handbook]
 created-date: 2026-11-28
-updated-date: 2026-11-28
+updated-date: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -156,7 +156,7 @@ Chép xong, điền cột **Ideas**: đọc lại text gốc và hỏi *"Chuyệ
 
 ---
 
-## Liên kết
+## Links
 
 - [Quy trình săn video viral — `SCROLL → DECODE → TEXT`](./hunt-process.md)
 - [Mẫu ghi video viral](./hunt-example.md)

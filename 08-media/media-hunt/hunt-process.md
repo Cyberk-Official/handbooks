@@ -2,7 +2,7 @@
 type: media
 tags: [media, hunt, viral, process]
 created-date: 2026-11-28
-updated-date: 2026-11-28
+updated-date: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -13,7 +13,7 @@ status: Nháp
 **Cập nhật lần cuối:** 2026-11-28
 **Trạng thái:** Nháp
 
-## Tại sao có trang này
+## Why
 
 Mỗi video trên 500k views là **một thí nghiệm đã chạy xong**: hook này giữ được người xem, nhịp này khiến người ta xem tới cuối. Quy trình này biến việc lướt TikTok thành một kho video viral đã giải mã, kèm nguyên văn text gốc, để chặng [SCRIPT](../media-script/script-process.md) viết lại bằng chuyện thật của Cyberk. Cách nghĩ đằng sau: xem [Cẩm nang săn video viral](./hunt-handbook.md).
 
@@ -35,14 +35,14 @@ Một video săn về chỉ có giá trị khi đạt 3 điều:
 | **Status** | Cả 3 bước | `todo` → `doing` → `done` (hoặc `canceled`) |
 | **Notes** | Cả 3 bước | Số view, ngày đăng, ghi chú khác (VD: `đang lên`) |
 
-## Khi nào áp dụng (Trigger)
+## Trigger
 
 - **Mỗi ngày:** Content Writer lướt TikTok có chủ đích, lựa ra **5 video tiềm năng** (xem [Một ngày của Content Writer](../content-writer-daily-process.md)).
 - **Bất cứ lúc nào:** ai ở Cyberk lướt thấy video viral hợp với Cyberk thì thả link vào kho, Content Writer giải mã tiếp.
 
 ---
 
-## Luồng chính
+## Flow
 
 ```mermaid
 flowchart LR
@@ -56,7 +56,7 @@ flowchart LR
 
 ---
 
-## Vai trò & trách nhiệm
+## Roles
 
 | Vai trò | Chịu trách nhiệm gì |
 |---------|---------------------|
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## Các bước
+## Steps
 
 | # | Việc làm | Ai làm | Đầu ra |
 |---|----------|--------|--------|
@@ -77,7 +77,7 @@ flowchart LR
 
 ---
 
-## Quy tắc cứng (không được vi phạm) + lý do
+## Rules
 
 | Quy tắc | Lý do |
 |---------|-------|
@@ -90,7 +90,7 @@ flowchart LR
 
 ---
 
-## Ngoại lệ & Escalation
+## Exceptions
 
 | Tình huống | Hành động |
 |-----------|----------|
@@ -118,7 +118,7 @@ flowchart LR
 
 ---
 
-## Liên kết
+## Links
 
 - [Cẩm nang săn video viral](./hunt-handbook.md)
 - [Mẫu ghi video viral](./hunt-example.md)

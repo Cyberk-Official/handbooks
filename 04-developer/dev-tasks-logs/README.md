@@ -11,7 +11,7 @@
 | [dev-tasks-logs-handbook.md](./dev-tasks-logs-handbook.md) | Handbook | Cẩm nang cách nghĩ khi tạo task |
 | [dev-tasks-logs-example.md](./dev-tasks-logs-example.md) | Example | Mẫu task tốt/tồi |
 
-## Liên kết
+## Links
 
 - [Cẩm nang Board](../../05-product-owner/po-board-create/board-create-handbook.md) — Quản lý board tổng quan
 - [Dev Daily](../../04-developer/dev-daily/) — Quản lý công việc cá nhân

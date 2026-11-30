@@ -2,7 +2,7 @@
 type: process
 tags: [hr, retraining, pip, performance, skill]
 created-date: 2026-09-06
-updated-date: 2026-09-06
+updated-date: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -13,13 +13,13 @@ status: Nháp
 **Cập nhật lần cuối:** 2026-09-06
 **Trạng thái:** Nháp
 
-## Tại sao có trang này
+## Why
 
 Không phải mọi vấn đề đều đến từ thái độ hay vi phạm. Đôi khi nhân viên **không đủ kỹ năng** để hoàn thành công việc được giao — vì dự án thay đổi tech stack, vì kỹ năng bị lỗi thời, vì onboarding ban đầu chưa đủ, hoặc vì vị trí đòi hỏi cao hơn khả năng hiện tại.
 
 Quy trình này **không phải kỷ luật** — đây là cơ hội cuối cùng được đầu tư để nhân viên chứng minh khả năng thích nghi. Kết quả rõ ràng: đạt → tiếp tục, không đạt → chấm dứt.
 
-## Khi nào áp dụng (Trigger)
+## Trigger
 
 **Đến từ performance/skill (không nhất thiết từ vi phạm):**
 - Nhân viên liên tục không hoàn thành task đúng chất lượng, nhưng thái độ ổn
@@ -30,7 +30,7 @@ Quy trình này **không phải kỷ luật** — đây là cơ hội cuối cù
 - Sau `hr-member-warning` vẫn cải thiện một phần — nghi ngờ vấn đề là năng lực, không phải thái độ
 - Vi phạm hành vi nhiều lần + chất lượng công việc kém → cần reset toàn bộ
 
-## Vai trò & trách nhiệm
+## Roles
 
 | Vai trò | Chịu trách nhiệm gì |
 |---------|---------------------|
@@ -38,7 +38,7 @@ Quy trình này **không phải kỷ luật** — đây là cơ hội cuối cù
 | **CTO / Brian (Tech Lead)** | Thiết kế chương trình đào tạo, giao task cụ thể, đánh giá hàng tuần |
 | **Nhân viên** | Cam kết theo chương trình, hoàn thành các mốc được giao, chủ động hỏi khi kẹt |
 
-## Các bước
+## Steps
 
 ### Phần A — Thiết kế chương trình Retraining (Ngày 1–2)
 
@@ -65,7 +65,7 @@ Quy trình này **không phải kỷ luật** — đây là cơ hội cuối cù
 | 9 | Anderson review báo cáo và quyết định | Anderson | Quyết định bằng văn bản |
 | 10 | Họp thông báo kết quả với nhân viên | Anderson | Nhân viên biết kết quả |
 
-## Quy tắc cứng
+## Rules
 
 | Quy tắc | Lý do |
 |---------|-------|
@@ -74,7 +74,7 @@ Quy trình này **không phải kỷ luật** — đây là cơ hội cuối cù
 | **Thời gian tối đa 30 ngày** | Kéo dài = tốn nguồn lực, thiếu công bằng với team |
 | **Không giao task production quan trọng trong Retraining** | Tránh rủi ro cho dự án khi nhân viên đang trong giai đoạn đánh giá |
 
-## Checklist tự kiểm
+## Checklist
 
 - [ ] Gap kỹ năng đã được xác định rõ dựa trên bằng chứng
 - [ ] Retraining Plan đã có mục tiêu cụ thể theo tuần
@@ -91,7 +91,7 @@ Quy trình này **không phải kỷ luật** — đây là cơ hội cuối cù
 | ⚠️ Đạt một phần — còn tiềm năng | Anderson quyết định case-by-case: gia hạn 15 ngày hoặc chuyển sang vị trí phù hợp hơn |
 | ❌ Không đạt | Chuyển sang [hr-member-left](../hr-member-left/) |
 
-## Liên kết
+## Links
 
 - [Có thể đến từ → Member Warning](../hr-member-warning/hr-member-warning-process.md)
 - [Nếu không đạt → Member Left](../hr-member-left/hr-member-left-process.md)

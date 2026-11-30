@@ -2,7 +2,7 @@
 type: delivery
 tags: [daily-report, example, template]
 created: 2026-08-25
-updated: 2026-11-26
+updated: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -151,7 +151,7 @@ What we chose and why
 
 ---
 
-## Liên kết
+## Links
 
 - [Quy trình Daily Report](daily-report-process.md)
 - [Cẩm nang Daily Report](daily-report-handbook.md)

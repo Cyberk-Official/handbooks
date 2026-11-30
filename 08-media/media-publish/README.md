@@ -2,7 +2,7 @@
 
 > Đọc folder này: **Content Writer** (người chốt video, kiêm Content Writer), **Editor**, **Anderson**.
 
-## Mục lục
+## Contents
 
 | File | Loại | Mô tả |
 |------|------|-------|

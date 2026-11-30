@@ -2,7 +2,7 @@
 type: hr
 tags: [onboarding, newbie]
 created: 2026-08-25
-updated: 2026-08-25
+updated: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -12,17 +12,17 @@ status: Nháp
 **Người chịu trách nhiệm:** [HR / Line Manager]
 **Trạng thái:** Nháp
 
-## Tại sao có trang này
+## Why
 
 Ngày đầu tiên ở công ty mới ai cũng bỡ ngỡ. Trang này giúp bạn biết **phải làm gì, theo thứ tự nào** — từ lúc bước vào văn phòng đến khi bạn tự tin làm việc độc lập.
 
-## Khi nào áp dụng (Trigger)
+## Trigger
 
 Ngày đầu tiên bạn đi làm tại Cyberk.
 
 ---
 
-## Luồng chính
+## Flow
 
 ```mermaid
 flowchart LR
@@ -40,7 +40,7 @@ flowchart LR
 
 ---
 
-## Vai trò & trách nhiệm
+## Roles
 
 | Vai trò | Chịu trách nhiệm gì |
 |---------|---------------------|
@@ -50,7 +50,7 @@ flowchart LR
 
 ---
 
-## Các bước
+## Steps
 
 | # | Việc | Ai | Đầu ra | Timeline |
 |---|------|----|--------|----------|
@@ -67,7 +67,7 @@ flowchart LR
 
 ---
 
-## Quy tắc cứng
+## Rules
 
 | Quy tắc | Lý do |
 |---------|-------|
@@ -77,7 +77,7 @@ flowchart LR
 
 ---
 
-## Checklist Ngày 1
+## Checklist
 
 - [ ] Nhận máy làm việc, kiểm tra ngoại quan/phụ kiện & ký biên bản bàn giao (xem [Nhận & Cài đặt máy](device-setup-handbook.md))
 - [ ] Reset máy về trạng thái sạch (*Erase All Content and Settings* / *Reset PC*) nếu máy còn dữ liệu từ người dùng trước
@@ -91,7 +91,7 @@ flowchart LR
 - [ ] Đọc: [Cơm trưa](lunch-handbook.md)
 - [ ] Nhận task đầu tiên
 
-## Checklist Tuần 1–2
+## Checklist
 
 - [ ] Đọc The Cyberk Way (sứ mệnh, giá trị, cơ cấu)
 - [ ] Đọc Horenso (cách giao tiếp)
@@ -101,7 +101,7 @@ flowchart LR
 
 ---
 
-## Liên kết
+## Links
 
 - [Nhận & Cài đặt máy](device-setup-handbook.md) — Kiểm tra thiết bị, bảo mật và cài đặt công cụ chuẩn
 - [Trang phục](outfit-handbook.md) — Mặc gì đi làm

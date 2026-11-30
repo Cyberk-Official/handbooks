@@ -33,8 +33,8 @@ Bản tiếng Việt chưa có. Bản HTML không ghi timeline vì timeline chư
 
 | Cần gì | Xem mục |
 |--------|---------|
-| Tiêu chí qua từng bước | "Xong khi" trong [process](./dev-solana-contract-process.md#các-bước) |
-| Việc gì tuyệt đối không làm | [Quy tắc cứng](./dev-solana-contract-process.md#quy-tắc-cứng-không-được-vi-phạm--lý-do) |
+| Tiêu chí qua từng bước | "Xong khi" trong [process](./dev-solana-contract-process.md#steps) |
+| Việc gì tuyệt đối không làm | [Quy tắc cứng](./dev-solana-contract-process.md#rules) |
 | Fuzz xanh có đáng tin không | [Planted control](./dev-solana-contract-handbook.md#planted-control) |
 | Build xong mà program chạy sai | [Gotcha thực tế](./dev-solana-contract-handbook.md#gotcha-thực-tế) |
 | Những điều owner chưa quyết | [Chưa chốt](./dev-solana-contract-process.md#chưa-chốt-cần-owner-quyết) |

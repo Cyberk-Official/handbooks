@@ -2,7 +2,7 @@
 type: team
 tags: [offboarding, project, developer, handbook]
 created-date: 2026-09-17
-updated-date: 2026-11-26
+updated-date: 2026-11-30
 status: Nháp
 ---
 
@@ -145,7 +145,7 @@ Tại sao tồi: Thu hồi quyền không xóa thông tin bạn đã tiếp cậ
 
 ---
 
-## Liên kết
+## Links
 
 - [Quy trình off-boarding — Các bước và checklist](./dev-project-offboarding-process.md)
 - [Member Leave — Lịch và điều phối bàn giao](../../05-product-owner/po-member-leave/member-leave-process.md)

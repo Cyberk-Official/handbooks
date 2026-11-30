@@ -2,7 +2,7 @@
 type: delivery
 tags: [tasks, ai-instruction, template]
 created: 2026-09-01
-updated: 2026-09-01
+updated: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -27,7 +27,7 @@ status: Nháp
 ## Mục tiêu
 [1-2 câu: kết quả cần đạt được. Reference Feature ID và mô tả ngắn từ PRD.]
 
-## Checklist công việc
+## Checklist
 - [ ] [Đầu việc cụ thể 1 — đo lường được, verify được]
 - [ ] [Đầu việc cụ thể 2]
 - [ ] [Đầu việc cụ thể 3]

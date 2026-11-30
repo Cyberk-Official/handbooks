@@ -2,7 +2,7 @@
 type: delivery
 tags: [board, google-sheet, project-management, process, setup]
 created-date: 2026-09-01
-updated-date: 2026-11-26
+updated-date: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -13,7 +13,7 @@ status: Nháp
 **Cập nhật lần cuối:** 2026-11-26
 **Trạng thái:** Nháp
 
-## Tại sao có trang này
+## Why
 
 Board là bản mô phỏng trạng thái thực tế của dự án. Sếp không ngồi cạnh dev cả ngày — nhưng mở board ra, **dưới 10 giây phải biết:** tuần này team đang ở đâu, có ai bị kẹt không, có task nào trễ hạn không. Nếu phải hỏi thêm mới hiểu — board đã thất bại.
 
@@ -21,7 +21,7 @@ Một board dựng vội — task không có số giờ, không có người nh�
 
 Quy trình này là việc PO làm **trước buổi Internal Planning**, để team bước vào buổi họp với mọi thứ đã sẵn sàng: **đủ Milestone, đủ task, mỗi task có số giờ và ngày hoàn thành dự kiến.** Trong buổi Planning, team chỉ còn soát lại kế hoạch và chia việc.
 
-## Khi nào áp dụng (Trigger)
+## Trigger
 
 Áp dụng ngay sau khi dự án được ký hợp đồng — **trước buổi [Internal Planning](../po-planning/planning-process.md)**:
 - Dự án mới vừa ký hợp đồng.
@@ -30,7 +30,7 @@ Quy trình này là việc PO làm **trước buổi Internal Planning**, để 
 
 ---
 
-## Luồng chính
+## Flow
 
 ```mermaid
 flowchart LR
@@ -44,7 +44,7 @@ flowchart LR
 
 ---
 
-## Vai trò & trách nhiệm
+## Roles
 
 | Vai trò | Chịu trách nhiệm gì |
 |---------|---------------------|
@@ -53,7 +53,7 @@ flowchart LR
 
 ---
 
-## Các bước
+## Steps
 
 | # | Việc làm | Ai làm | Đầu ra | Timeline |
 |---|----------|--------|--------|----------|
@@ -63,7 +63,7 @@ flowchart LR
 
 ---
 
-## Quy tắc cứng (không được vi phạm) + lý do
+## Rules
 
 | Quy tắc | Lý do |
 |---------|-------|
@@ -82,7 +82,7 @@ flowchart LR
 
 ---
 
-## Ngoại lệ & Escalation
+## Exceptions
 
 | Tình huống | Hành động |
 |-----------|----------|
@@ -92,7 +92,7 @@ flowchart LR
 
 ---
 
-## Checklist mỗi board mới
+## Checklist
 
 - [ ] **Template:** Board copy từ `TEMPLATE`, tên đúng `[Project]-Management`, nằm trong folder Project Management, đã xoá hết task mẫu và tên dự án cũ *(kể cả tab `Members`)*
 - [ ] **Estimate:** Mọi Milestone đã đi qua [Tạo Milestone](../po-milestone-create/milestone-create-process.md), mọi task có **Estimate (h)**, tên Task và Milestone khách đọc là hiểu, mỗi Milestone đạt Board Rule
@@ -100,7 +100,7 @@ flowchart LR
 
 ---
 
-## Liên kết
+## Links
 
 - [Cẩm nang Board — Triết lý & cách nghĩ](./board-create-handbook.md) — Vì sao dùng Sheet, 8 cột, các tab, mẹo khi Estimate / Plan, mẫu tốt/tồi
 - [Tạo Milestone](../po-milestone-create/milestone-create-handbook.md) — Cách đặt tên, tách task, estimate cùng Dev

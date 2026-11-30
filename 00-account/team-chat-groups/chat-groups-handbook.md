@@ -2,7 +2,7 @@
 type: team
 tags: [handbook, communication, client-management, setup]
 created-date: 2026-10-22
-updated-date: 2026-11-26
+updated-date: 2026-11-30
 author: neo
 status: Nháp
 ---
@@ -201,7 +201,7 @@ Nếu lỡ add người phía khách vào Internal, xoá họ khỏi group ngay 
 
 ---
 
-## Liên kết
+## Links
 
 - [Lập 4 group — các bước và quy tắc đặt tên](chat-groups-setup-process.md)
 - [Project Onboarding — add member, PRD, GitHub repo](../../04-developer/dev-project-onboarding/dev-project-onboarding-process.md)

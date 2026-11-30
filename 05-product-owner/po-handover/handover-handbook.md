@@ -2,7 +2,7 @@
 type: delivery
 tags: [handover, handbook, client-management]
 created-date: 2026-08-25
-updated-date: 2026-09-06
+updated-date: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -243,7 +243,7 @@ Buổi họp kết thúc không có nghĩa là xong. Có 3 việc cần làm nga
 | Open Talk | Lắng nghe, mở cơ hội, không commit tại chỗ | Kết thúc lạnh lẽo |
 | Sau bàn giao | Gửi tài liệu, ghi action items, follow up | Họp xong là xong |
 
-## Liên kết
+## Links
 - [Quy trình bàn giao](./handover-process.md)
 - [Mẫu tin nhắn](./handover-example.md)
 - [Bảng tra SLA bảo trì](./maintenance-policy-reference.md)

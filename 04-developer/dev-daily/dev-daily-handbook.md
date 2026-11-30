@@ -2,7 +2,7 @@
 type: team
 tags: [handbook, dev-daily, personal-management, board, google-sheet]
 created: 2026-09-02
-updated: 2026-11-26
+updated: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -240,7 +240,7 @@ Tại sao tồi: Board nói dối — task xong vẫn hiện đang làm, task m�
 
 ---
 
-## Liên kết
+## Links
 
 - [Dev Daily Process — Quy trình từng bước](dev-daily-process.md)
 - [Cẩm nang Board — Tổng quan quản lý dự án](../../05-product-owner/po-board-create/board-create-handbook.md)

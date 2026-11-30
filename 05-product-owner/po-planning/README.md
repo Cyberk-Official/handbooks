@@ -3,7 +3,7 @@
 > Folder này dành cho **Product Owner / PO** — hướng dẫn cách tổ chức Internal Planning Meeting: team soát kế hoạch PO đã dựng trên board và chia việc.
 > Tài liệu dành cho buổi kick-off với khách hàng: xem [`po-kick-off/`](../po-kick-off/)
 
-## Mục lục
+## Contents
 
 | File | Loại | Mô tả |
 |------|------|-------|

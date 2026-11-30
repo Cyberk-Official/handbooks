@@ -2,7 +2,7 @@
 type: media
 tags: [media, publish, handbook]
 created-date: 2026-11-28
-updated-date: 2026-11-28
+updated-date: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -107,7 +107,7 @@ Tại sao tồi: 📝 TODO
 
 ---
 
-## Liên kết
+## Links
 
 - [Quy trình](./publish-process.md)
 

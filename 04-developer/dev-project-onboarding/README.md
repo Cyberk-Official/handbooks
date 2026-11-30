@@ -2,7 +2,7 @@
 type: team
 tags: [handbook, onboarding, project, team-management]
 created: 2026-09-03
-updated: 2026-09-07
+updated: 2026-11-30
 author: Brian
 status: Đang dùng
 ---
@@ -23,7 +23,7 @@ status: Đang dùng
 
 ---
 
-## Liên kết
+## Links
 
 - [Tạo Repository Mới — Quy ước `.env` và `.env.example`](../dev-new-repo/dev-new-repo-process.md)
 - [Dev Daily — Quản lý công việc cá nhân hàng ngày](../dev-daily/dev-daily-process.md)

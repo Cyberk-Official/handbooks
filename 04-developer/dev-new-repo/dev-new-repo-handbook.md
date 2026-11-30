@@ -2,7 +2,7 @@
 type: handbook
 tags: [github, repository, setup, developer]
 created-date: 2026-09-06
-updated-date: 2026-09-06
+updated-date: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -190,7 +190,7 @@ Không phải ai cũng cần `Admin` permission. Dùng quyền tối thiểu c�
 | README | Setup guide đủ để tự chạy | "To run: npm start" |
 | Branch protection | Ngay sau khi tạo repo | "Thêm sau cũng được" |
 
-## Liên kết
+## Links
 
 - [Quy trình các bước chi tiết](./dev-new-repo-process.md)
 - [Quy chuẩn Quản lý Source Code và Git](../dev-source-code-git/dev-source-code-git-policy.md) — nguồn chính thức cho tên branch, commit message, quy tắc PR và tag release

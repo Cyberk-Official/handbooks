@@ -2,7 +2,7 @@
 type: delivery
 tags: [planning, handbook]
 created-date: 2026-08-27
-updated-date: 2026-11-26
+updated-date: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -321,7 +321,7 @@ Tại sao tốt: Client nhận board trong ngày → cảm thấy team professio
 
 ---
 
-## Liên kết
+## Links
 
 - [Quy trình planning — `PRIORITY → ASSIGN → SEND`](./planning-process.md)
 - [Khởi tạo Board](../po-board-create/board-create-process.md) — Board dựng trước buổi họp

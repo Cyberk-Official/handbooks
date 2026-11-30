@@ -3,7 +3,7 @@
 > Folder này dành cho **Content Writer**, người đi săn những video đã viral trên TikTok và giải mã khung kể của chúng để team kể chuyện Cyberk.
 > Chặng tiếp theo: [`media-script/`](../media-script/)
 
-## Mục lục
+## Contents
 
 | File | Loại | Mô tả |
 |------|------|-------|

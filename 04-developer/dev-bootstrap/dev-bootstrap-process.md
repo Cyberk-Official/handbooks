@@ -2,7 +2,7 @@
 type: process
 tags: [bootstrap, setup, project-kickoff, developer, cto]
 created-date: 2026-09-06
-updated-date: 2026-09-06
+updated-date: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -13,7 +13,7 @@ status: Nháp
 **Cập nhật lần cuối:** 2026-09-06
 **Trạng thái:** Nháp
 
-## Tại sao có trang này
+## Why
 
 ### Vấn đề hiện tại
 
@@ -37,7 +37,7 @@ Bootstrap là công việc kỹ thuật thuần túy — không cần nhiều gi
 
 ---
 
-## Khi nào áp dụng (Trigger)
+## Trigger
 
 - Hợp đồng đã ký, deposit đã nhận
 - Internal Planning Meeting đã xong, có PRD/BRD
@@ -50,7 +50,7 @@ Nếu quá 7 ngày → escalate lên Anderson, xem xét lại scope Bootstrap.
 
 ---
 
-## Vai trò & trách nhiệm
+## Roles
 
 | Vai trò | Chịu trách nhiệm gì |
 |---------|---------------------|
@@ -61,7 +61,7 @@ Nếu quá 7 ngày → escalate lên Anderson, xem xét lại scope Bootstrap.
 
 ---
 
-## Các bước
+## Steps
 
 ### Milestone 0 — Chuẩn bị (Ngày 1 sáng)
 
@@ -127,7 +127,7 @@ Nếu quá 7 ngày → escalate lên Anderson, xem xét lại scope Bootstrap.
 
 ---
 
-## Quy tắc cứng
+## Rules
 
 | Quy tắc | Lý do |
 |---------|-------|
@@ -138,7 +138,7 @@ Nếu quá 7 ngày → escalate lên Anderson, xem xét lại scope Bootstrap.
 | **Không Bootstrap quá 7 ngày** | Bootstrap kéo dài = scope quá lớn hoặc team thiếu năng lực. Cần escalate |
 | **CTO phải review trước khi Handover** | Không để technical debt ngay từ ngày đầu |
 
-## Checklist tự kiểm — trước khi khai báo Bootstrap Done
+## Checklist
 
 - [ ] Repo tồn tại trên `github.com/Cyberk-Official/`, Private, đúng tên
 - [ ] Nhánh `main` và `develop` đã có, Branch Protection đã bật
@@ -154,7 +154,7 @@ Nếu quá 7 ngày → escalate lên Anderson, xem xét lại scope Bootstrap.
 - [ ] ADR document ghi lại quyết định kiến trúc chính
 - [ ] Đã demo cho team — mọi người tự clone + chạy được
 
-## Ngoại lệ & escalation
+## Exceptions
 
 | Tình huống | Xử lý |
 |------------|--------|
@@ -163,7 +163,7 @@ Nếu quá 7 ngày → escalate lên Anderson, xem xét lại scope Bootstrap.
 | Tech stack client yêu cầu team chưa biết | CTO báo Anderson ngay — không tự quyết |
 | Client muốn xem tiến độ trong khi đang Bootstrap | PO handle, giải thích "đang setup nền tảng, Sprint 1 sẽ show feature" |
 
-## Liên kết
+## Links
 
 - [Cẩm nang Bootstrap — cách nghĩ & các quyết định quan trọng](./dev-bootstrap-handbook.md)
 - [Tạo Repository mới](../dev-new-repo/dev-new-repo-process.md)

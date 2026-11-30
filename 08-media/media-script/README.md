@@ -3,7 +3,7 @@
 > Folder này dành cho **Content Writer** (VJ hoặc Content Manager kiêm), hướng dẫn cách biến công việc sản phẩm hằng ngày của Cyberk thành kịch bản video.
 > Chặng trước: [`media-hunt/`](../media-hunt/) · Chặng tiếp theo: [`media-produce/`](../media-produce/)
 
-## Mục lục
+## Contents
 
 | File | Loại | Mô tả |
 |------|------|-------|

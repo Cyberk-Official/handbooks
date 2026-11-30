@@ -16,7 +16,7 @@
 2. Mở **process**, đối chiếu từng bước với lịch bàn giao PO đã xác nhận.
 3. Cập nhật bằng chứng vào hồ sơ bàn giao trước khi gửi link qua Telegram.
 
-## Liên kết
+## Links
 
 - [Developer — Mục lục](../README.md)
 - [Member Leave — PO điều phối, chốt timeline và sign-off](../../05-product-owner/po-member-leave/member-leave-process.md)

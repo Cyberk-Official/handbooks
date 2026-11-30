@@ -2,7 +2,7 @@
 type: team
 tags: [offboarding, project, team, member]
 created: 2026-08-25
-updated: 2026-09-07
+updated: 2026-11-30
 author: Brian
 status: Đang dùng
 ---
@@ -172,7 +172,7 @@ Tại sao tốt: Tiết kiệm hàng giờ đồng hồ cho người tiếp qu�
 
 ---
 
-## Liên kết
+## Links
 
 - [Quy trình Rời Dự Án (Process)](member-leave-process.md)
 - [Cẩm nang Rời Dự Án cho Product Owner (Lead Handbook)](member-leave-lead-handbook.md)

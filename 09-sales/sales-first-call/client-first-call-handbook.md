@@ -2,7 +2,7 @@
 type: sales
 tags: [sales, handbook, client-management, communication]
 created-date: 2026-10-15
-updated-date: 2026-10-26
+updated-date: 2026-11-30
 author: neo
 status: Nháp
 voice-check: pending
@@ -245,7 +245,7 @@ Kết thúc bằng một bước tiếp theo có ngày cụ thể. Trong ngày, 
 
 ---
 
-## Liên kết
+## Links
 
 - Gói dịch vụ: [zero-to-product.md](../../../marketing/services/zero-to-product/zero-to-product.md)
 - Danh sách dịch vụ và giá: [services/readme.md](../../../marketing/services/readme.md)

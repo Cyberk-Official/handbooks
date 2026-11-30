@@ -2,7 +2,7 @@
 type: delivery
 tags: [tasks, github, dev, handbook, ai-driven, spec-driven]
 created: 2026-09-01
-updated: 2026-09-01
+updated: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -171,7 +171,7 @@ Task kéo dài hơn dự kiến? → Comment trong issue, báo Lead, tách task 
 
 ---
 
-## Liên kết
+## Links
 
 - [Quy trình tạo Task](dev-tasks-logs-process.md) — Flowchart, quy tắc cứng
 - [Mẫu Task tốt/tồi](dev-tasks-logs-example.md) — Template, GH CLI scripts

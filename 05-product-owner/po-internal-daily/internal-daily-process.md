@@ -2,7 +2,7 @@
 type: delivery
 tags: [process, dev-daily, board, google-sheet, client-management]
 created-date: 2026-11-26
-updated-date: 2026-11-26
+updated-date: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -13,7 +13,7 @@ status: Nháp
 **Cập nhật lần cuối:** 2026-11-26
 **Trạng thái:** Nháp
 
-## Tại sao có trang này
+## Why
 
 Cyberk sống với triết lý *"Trăm nghe không bằng một thấy"*: chúng ta không nói "sắp xong rồi", chúng ta cho người khác thấy sản phẩm chạy được. Sprint của Cyberk dài 1 tuần, nhưng vòng lặp phản hồi diễn ra **mỗi ngày** — sai hướng thì sửa ngay ngày mai, không phải tuần sau.
 
@@ -21,13 +21,13 @@ Nếu buổi họp hằng ngày chỉ là mỗi người đọc lại việc mì
 
 Quy trình này giữ cho mỗi ngày đi qua cùng một vòng: team xem sản phẩm, sửa board theo những gì vừa thấy, rồi gửi khách **bản PDF export thẳng từ board**.
 
-## Khi nào áp dụng (Trigger)
+## Trigger
 
 Mỗi ngày làm việc của dự án, từ ngày đầu Sprint 1 đến ngày [bàn giao](../po-handover/handover-process.md) — sau khi board đã được dựng theo [quy trình Khởi tạo Board](../po-board-create/board-create-process.md).
 
 ---
 
-## Luồng chính
+## Flow
 
 ```mermaid
 flowchart LR
@@ -41,7 +41,7 @@ flowchart LR
 
 ---
 
-## Vai trò & trách nhiệm
+## Roles
 
 | Vai trò | Chịu trách nhiệm gì |
 |---------|---------------------|
@@ -52,7 +52,7 @@ flowchart LR
 
 ---
 
-## Các bước
+## Steps
 
 | # | Việc làm | Ai làm | Đầu ra | Timeline |
 |---|----------|--------|--------|----------|
@@ -62,7 +62,7 @@ flowchart LR
 
 ---
 
-## Quy tắc cứng (không được vi phạm) + lý do
+## Rules
 
 | Quy tắc | Lý do |
 |---------|-------|
@@ -74,7 +74,7 @@ flowchart LR
 
 ---
 
-## Ngoại lệ & Escalation
+## Exceptions
 
 | Tình huống | Hành động |
 |-----------|----------|
@@ -87,7 +87,7 @@ flowchart LR
 
 ---
 
-## Checklist mỗi ngày
+## Checklist
 
 - [ ] **Demo:** Cả team đã show sản phẩm chạy thật phần làm xong hôm qua, đã thử các trường hợp lỗi liên quan, PO đã ghi lại mọi thay đổi, task mới và bug
 - [ ] **Change:** Task mới và bug đã lên tab sprint đủ 8 cột, task cũ đã điều chỉnh cho hợp lý, member đã cập nhật Status và Progress, Daily Report ở đầu tab đã viết xong
@@ -95,7 +95,7 @@ flowchart LR
 
 ---
 
-## Liên kết
+## Links
 
 - [Cẩm nang Internal Daily](./internal-daily-handbook.md) — Cách dẫn từng bước, đọc board mỗi ngày, dấu hiệu quản lý dự án chưa tốt
 - [Internal Daily — Mẫu](./internal-daily-example.md) — Mẫu Daily Report, tin nhắn summary

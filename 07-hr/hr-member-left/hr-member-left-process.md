@@ -2,7 +2,7 @@
 type: process
 tags: [hr, termination, offboarding, left]
 created-date: 2026-09-06
-updated-date: 2026-09-06
+updated-date: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -13,11 +13,11 @@ status: Nháp
 **Cập nhật lần cuối:** 2026-09-06
 **Trạng thái:** Nháp
 
-## Tại sao có trang này
+## Why
 
 Chấm dứt hợp đồng là quyết định nặng nề — nhưng đôi khi là cần thiết để bảo vệ team, dự án và công ty. Quy trình này đảm bảo quyết định được thực hiện **đúng pháp luật, có phẩm giá cho cả hai bên, và không gây gián đoạn dự án**.
 
-## Khi nào áp dụng (Trigger)
+## Trigger
 
 **Từ quy trình nội bộ:**
 - Không vượt qua Retraining (hr-member-retraining) sau 30 ngày
@@ -34,7 +34,7 @@ Chấm dứt hợp đồng là quyết định nặng nề — nhưng đôi khi 
 **Nhân viên tự nguyện rời đi:**
 - Cũng dùng checklist offboarding này (bỏ qua Bước 1–3)
 
-## Vai trò & trách nhiệm
+## Roles
 
 | Vai trò | Chịu trách nhiệm gì |
 |---------|---------------------|
@@ -43,7 +43,7 @@ Chấm dứt hợp đồng là quyết định nặng nề — nhưng đôi khi 
 | **CTO** | Đánh giá rủi ro kỹ thuật khi nhân viên rời — đặc biệt với dev có quyền cao |
 | **Nhân viên** | Bàn giao đầy đủ, hợp tác với quy trình |
 
-## Các bước
+## Steps
 
 ### Phần A — Chuẩn bị (Trước khi thông báo)
 
@@ -96,7 +96,7 @@ Chấm dứt hợp đồng là quyết định nặng nề — nhưng đôi khi 
 | 20 | Lưu hồ sơ toàn bộ (từ Issue/Warning/Retraining đến Termination) | Leader | Hồ sơ đầy đủ |
 | 21 | Đánh giá nội bộ: vấn đề này có thể ngăn chặn từ đầu không? Cập nhật quy trình nếu cần | Anderson + Leader | Lesson learned |
 
-## Quy tắc cứng
+## Rules
 
 | Quy tắc | Lý do |
 |---------|-------|
@@ -106,7 +106,7 @@ Chấm dứt hợp đồng là quyết định nặng nề — nhưng đôi khi 
 | **Không nói lý do sa thải với team** | Tôn trọng quyền riêng tư, tránh gây chia rẽ |
 | **Thanh toán đầy đủ trước hoặc cùng ngày cuối** | Nghĩa vụ pháp lý và đạo đức |
 
-## Checklist tự kiểm — trước ngày cuối
+## Checklist
 
 - [ ] Anderson đã thông báo 1:1 với nhân viên
 - [ ] Ngày cuối và timeline bàn giao đã thống nhất
@@ -117,7 +117,7 @@ Chấm dứt hợp đồng là quyết định nặng nề — nhưng đôi khi 
 - [ ] Team đã được thông báo ngắn gọn
 - [ ] Hồ sơ đầy đủ đã lưu trữ
 
-## Liên kết
+## Links
 
 - [Thường đến từ → Member Retraining](../hr-member-retraining/hr-member-retraining-process.md)
 - [Hoặc từ → Member Warning](../hr-member-warning/hr-member-warning-process.md)

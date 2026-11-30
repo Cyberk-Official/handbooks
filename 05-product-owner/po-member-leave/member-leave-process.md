@@ -2,7 +2,7 @@
 type: team
 tags: [offboarding, member-leave, process]
 created: 2026-08-25
-updated: 2026-11-26
+updated: 2026-11-30
 author: Brian
 status: Đang dùng
 ---
@@ -13,11 +13,11 @@ status: Đang dùng
 **Cập nhật lần cuối:** 2026-11-26
 **Trạng thái:** Đang dùng
 
-## Tại sao có trang này
+## Why
 
 Ở Cyberk, một thành viên có thể rời dự án bất cứ lúc nào mà dự án vẫn chạy tiếp. Nhờ quy trình Asimov, tri thức không nằm trong đầu một người: việc nằm trên board, code nằm trong PR, cách làm nằm trong handbook. Vì vậy rời dự án phải thật đơn giản, chỉ 4 bước `THANK-YOU → HANDOVER → REMOVE → AGREEMENT`: cảm ơn những người đã làm cùng, để lại kinh nghiệm bảo trì phần code mình viết, gỡ hết quyền truy cập, và ký cam kết đã làm đủ.
 
-## Khi nào áp dụng (Trigger)
+## Trigger
 
 - Thành viên chủ động xin rời dự án.
 - Ban Quản lý điều chuyển thành viên sang dự án khác.
@@ -25,7 +25,7 @@ status: Đang dùng
 
 ---
 
-## Luồng chính
+## Flow
 
 ```mermaid
 flowchart LR
@@ -41,7 +41,7 @@ flowchart LR
 
 ---
 
-## Vai trò & trách nhiệm
+## Roles
 
 | Vai trò | Chịu trách nhiệm gì |
 |---------|---------------------|
@@ -51,7 +51,7 @@ flowchart LR
 
 ---
 
-## Các bước
+## Steps
 
 | # | Việc làm | Ai làm | Đầu ra | Timeline |
 |---|----------|--------|--------|----------|
@@ -62,7 +62,7 @@ flowchart LR
 
 ---
 
-## Quy tắc cứng (không được vi phạm) + lý do
+## Rules
 
 | Quy tắc | Lý do |
 |---------|-------|
@@ -73,7 +73,7 @@ flowchart LR
 
 ---
 
-## Ngoại lệ & Escalation
+## Exceptions
 
 | Tình huống | Hành động |
 |-----------|----------|
@@ -94,7 +94,7 @@ flowchart LR
 
 ---
 
-## Liên kết
+## Links
 
 - [Template kinh nghiệm bảo trì](./template/maintenance-notes-template.md)
 - [Cam kết Hoàn tất Rời dự án](../../../policy/agreements/cyberk-member-leave-agreement.md)

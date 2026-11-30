@@ -2,7 +2,7 @@
 type: delivery
 tags: [handbook, project-management, client-management, communication]
 created-date: 2026-11-19
-updated-date: 2026-11-26
+updated-date: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -204,7 +204,7 @@ Toàn bộ cẩm nang xử lý Feature Request (`> 20h`) gói gọn trong bảng
 
 ---
 
-## Liên kết
+## Links
 
 - [Quy trình Tiếp nhận & Xử lý Feature Request](./feature-request-process.md) — Flowchart, vai trò, quy tắc cứng & checklist
 - [Mẫu BRD & Báo giá mở rộng](./template/feature-request-brd-template.md) — File mẫu BRD kèm báo giá mở rộng cho PO copy sử dụng ngay

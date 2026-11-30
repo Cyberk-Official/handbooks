@@ -2,7 +2,7 @@
 type: handbook
 tags: [media, sop, nas, storage, vj, editor, process]
 created-date: 2026-09-03
-updated-date: 2026-11-26
+updated-date: 2026-11-30
 author: Media Manager
 status: Đang dùng
 ---
@@ -178,6 +178,6 @@ Cyberk Media NAS Root/
 
 ---
 
-## Liên kết
+## Links
 
 - [Quy trình Quay & Dựng](./produce-process.md): các bước SHOOT → PACK → EDIT và checklist

@@ -2,7 +2,7 @@
 type: team
 tags: [process, dev-daily, personal-management, board, google-sheet]
 created: 2026-09-02
-updated: 2026-11-26
+updated: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -13,7 +13,7 @@ status: Nháp
 **Cập nhật lần cuối:** 2026-09-01
 **Trạng thái:** Nháp
 
-## Tại sao có trang này
+## Why
 
 Hầu hết con người có trí nhớ rất kém. Chúng ta không thể nhớ hết việc cần làm — đặc biệt khi làm việc trong nhiều Epic, nhiều dự án cùng lúc. Não bộ giỏi *suy nghĩ*, nhưng tệ ở việc *lưu trữ*. Nếu bạn đang giữ danh sách công việc trong đầu, bạn sẽ quên — không phải "có thể quên", mà là **chắc chắn sẽ quên**.
 
@@ -21,7 +21,7 @@ Vì vậy, việc đầu tiên của một developer chuyên nghiệp không ph�
 
 > Phần task của bạn trên board là "bộ nhớ ngoài" của bạn. Não bạn dùng để giải quyết vấn đề, board dùng để nhớ.
 
-## Khi nào áp dụng (Trigger)
+## Trigger
 
 **Mỗi ngày làm việc — phản xạ đầu tiên.**
 
@@ -35,8 +35,7 @@ Nếu bạn ngồi xuống và lập tức bắt đầu code mà không kiểm t
 ---
 
 
-## Luồng chính — Vòng lặp Daily Circle
-
+## Flow — Daily Circle
 Một ngày của developer là một vòng lặp khép kín. Board là trung tâm — mọi thứ bắt đầu và kết thúc ở board.
 
 ```mermaid
@@ -56,7 +55,7 @@ flowchart TD
 
 ---
 
-## Vai trò & trách nhiệm
+## Roles
 
 | Vai trò | Chịu trách nhiệm gì |
 |---------|---------------------|
@@ -65,7 +64,7 @@ flowchart TD
 
 ---
 
-## Các bước
+## Steps
 
 | # | Việc làm | Ai làm | Đầu ra | Timeline |
 |---|----------|--------|--------|----------|
@@ -138,8 +137,7 @@ Nhìn vào phần task của một developer trên board 5 giây là biết deve
 
 ---
 
-## Quy tắc cứng — tóm gọn
-
+## Rules
 Năm quy tắc trên gói lại thành 5 câu không bao giờ vi phạm:
 
 | # | Quy tắc | Một câu lý do |
@@ -152,7 +150,7 @@ Năm quy tắc trên gói lại thành 5 câu không bao giờ vi phạm:
 
 ---
 
-## Ngoại lệ & Escalation
+## Exceptions
 
 | Tình huống | Hành động |
 |-----------|----------|
@@ -164,7 +162,7 @@ Năm quy tắc trên gói lại thành 5 câu không bao giờ vi phạm:
 
 ---
 
-## Liên kết
+## Links
 
 - [Dev Daily Handbook — Cẩm nang cách nghĩ](dev-daily-handbook.md)
 - [Quy chuẩn Quản lý Source Code và Git](../dev-source-code-git/dev-source-code-git-policy.md) — nguồn chính thức cho tên branch, commit message, quy tắc PR và tag release

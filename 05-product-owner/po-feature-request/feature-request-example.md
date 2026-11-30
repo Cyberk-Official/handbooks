@@ -2,7 +2,7 @@
 type: delivery
 tags: [templates, communication, client-management]
 created-date: 2026-11-19
-updated-date: 2026-11-26
+updated-date: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -408,7 +408,7 @@ Since both are essential baseline flows and take less than 8 hours in total, we'
 
 ---
 
-## Liên kết
+## Links
 
 - [Quy trình Tiếp nhận & Xử lý Feature Request](./feature-request-process.md) — Luồng 4 bước `UNDERSTAND → ESTIMATE → APPROVAL → PROPOSAL`
 - [Mẫu BRD & Báo giá mở rộng](./template/feature-request-brd-template.md) — File mẫu đính kèm trong tin nhắn & Email chốt confirm

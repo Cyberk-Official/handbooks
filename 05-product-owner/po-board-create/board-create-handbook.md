@@ -2,7 +2,7 @@
 type: delivery
 tags: [board, google-sheet, project-management, handbook, setup]
 created-date: 2026-09-01
-updated-date: 2026-11-26
+updated-date: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -218,7 +218,7 @@ Cần khi: Dự án có ≥ 5 Milestone chạy song song. PO muốn biết "Ligh
 
 ---
 
-## Liên kết
+## Links
 
 - [Quy trình tạo Board](./board-create-process.md) — Luồng `TEMPLATE → ESTIMATE → PLAN`, Board Rule, quy tắc cứng, checklist
 - [Tạo Milestone](../po-milestone-create/milestone-create-handbook.md) — Đặt tên Milestone, tách task, estimate cùng Dev

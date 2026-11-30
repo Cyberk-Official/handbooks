@@ -2,7 +2,7 @@
 type: delivery
 tags: [kick-off, handbook, client-management]
 created-date: 2026-08-27
-updated-date: 2026-11-26
+updated-date: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -240,7 +240,7 @@ Email tổng kết cần có:
 
 ---
 
-## Liên kết
+## Links
 
 - [Quy trình kick-off với client — từng bước](./kick-off-process.md)
 - [Mẫu agenda, tin nhắn & email](./kick-off-example.md)

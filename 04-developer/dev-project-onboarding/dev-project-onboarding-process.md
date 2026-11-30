@@ -2,7 +2,7 @@
 type: team
 tags: [onboarding, project, team]
 created: 2026-08-25
-updated: 2026-11-26
+updated: 2026-11-30
 author: Brian
 status: Đang dùng
 ---
@@ -12,7 +12,7 @@ status: Đang dùng
 **Người chịu trách nhiệm:** Product Owner  
 **Trạng thái:** Đang dùng  
 
-## Tại sao có trang này
+## Why
 
 Quy trình này nhằm đảm bảo việc tiếp nhận và hướng dẫn thành viên mới gia nhập dự án diễn ra nhanh chóng, chuẩn xác, giúp nhân sự bắt nhịp công việc sớm mà không làm gián đoạn tiến độ chung hay gây rủi ro về an toàn thông tin của Cyberk và khách hàng.
 
@@ -23,7 +23,7 @@ Mục tiêu chính:
 - **Đến Ngày thứ 2 (Day 2):** Hoàn thành và được merge Pull Request đầu tiên (First PR) dưới sự review của Product Owner.
 - **Ngày thứ 3 (Day 3):** Đánh giá hoàn tất quy trình tiếp nhận, chính thức phân bổ công việc vào Sprint của dự án.
 
-## Khi nào áp dụng (Trigger)
+## Trigger
 
 Quy trình được kích hoạt khi:
 - Thành viên mới gia nhập Cyberk và được phân công vào dự án.
@@ -32,7 +32,7 @@ Quy trình được kích hoạt khi:
 
 ---
 
-## Luồng chính
+## Flow
 
 ```mermaid
 flowchart TD
@@ -44,7 +44,7 @@ flowchart TD
 
 ---
 
-## Vai trò & trách nhiệm
+## Roles
 
 | Vai trò | Chịu trách nhiệm gì |
 |---------|---------------------|
@@ -53,7 +53,7 @@ flowchart TD
 
 ---
 
-## Các bước
+## Steps
 
 | # | Việc làm | Ai làm | Đầu ra | Timeline |
 |---|----------|--------|--------|----------|
@@ -67,7 +67,7 @@ flowchart TD
 
 ---
 
-## Quy tắc cứng (không được vi phạm) + lý do
+## Rules
 
 | Quy tắc | Lý do |
 |---------|-------|
@@ -80,7 +80,7 @@ flowchart TD
 
 ---
 
-## Ngoại lệ & Escalation
+## Exceptions
 
 | Tình huống | Hành động |
 |-----------|----------|
@@ -121,7 +121,7 @@ flowchart TD
 
 ---
 
-## Liên kết
+## Links
 
 - [Cẩm nang Onboarding Dự Án (Handbook)](dev-project-onboarding-handbook.md)
 - [Quy trình Tạo Repository Mới](../dev-new-repo/dev-new-repo-process.md)

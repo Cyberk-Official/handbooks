@@ -2,7 +2,7 @@
 type: media
 tags: [media, script, handbook]
 created-date: 2026-11-28
-updated-date: 2026-11-28
+updated-date: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -257,7 +257,7 @@ Còn những lỗi nhỏ, như một câu VO vấp khi nói, thì đừng sợ. 
 
 ---
 
-## Liên kết
+## Links
 
 - [Quy trình viết kịch bản — `IDEAS → CONTENT`](./script-process.md)
 - [Khung nội dung A1–A4](./script-frames-reference.md)

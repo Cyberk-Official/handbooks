@@ -139,6 +139,29 @@ Tại sao tốt: một câu là đủ hiểu quy trình cần đổi gì. Anders
 
 ---
 
+## Chờ quyết định viết thế nào?
+
+Đưa vào mục này những việc **vượt quá quyền của COO**: lùi deadline với khách, đổi người trong dự án, thay đổi scope, chi tiền, duyệt thay đổi quy trình. Viết thành **câu hỏi** Anderson trả lời được bằng "OK" hoặc "Không", kèm lựa chọn bạn đề xuất.
+
+**❌ Cách tồi:**
+
+```
+- Koto có thể trễ, anh xem thế nào.
+```
+
+Tại sao tồi: Anderson phải tự nghĩ ra các phương án rồi mới trả lời được.
+
+**✅ Cách tốt:**
+
+```
+- Chưa có API trước 10:00 ngày 01/12 thì cho Koto release Points System đúng hạn,
+  lùi Competition ~2 ngày?
+```
+
+Tại sao tốt: có sẵn phương án và mốc thời gian. Anderson chỉ cần "OK" hoặc "Không".
+
+---
+
 ## Hôm nay không có gì để báo thì sao?
 
 Vẫn gửi đúng 16:30. Viết ngắn:
@@ -147,6 +170,7 @@ Vẫn gửi đúng 16:30. Viết ngắn:
 1. Tiến độ: 4 dự án đều 🟢 đúng hạn.
 2. Hiện tượng: không có.
 3. Giải pháp: không có.
+4. Chờ quyết định: không có.
 ```
 
 "Mọi thứ ổn" cũng là thông tin — Anderson yên tâm mà không phải hỏi. Báo cáo đều đặn mỗi ngày mới tạo được thói quen, theo đúng tinh thần [Horenso](../../03-all-team/team-communicate/communicate-handbook.md).

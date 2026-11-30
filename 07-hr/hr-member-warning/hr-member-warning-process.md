@@ -2,7 +2,7 @@
 type: process
 tags: [hr, warning, formal, disciplinary]
 created-date: 2026-09-06
-updated-date: 2026-09-06
+updated-date: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -13,20 +13,20 @@ status: Nháp
 **Cập nhật lần cuối:** 2026-09-06
 **Trạng thái:** Nháp
 
-## Tại sao có trang này
+## Why
 
 Cảnh cáo chính thức là bước leo thang nghiêm trọng — áp dụng khi hành vi đã gây hậu quả thật sự (ảnh hưởng client, dự án, team) hoặc sau khi đã cảnh báo email mà vẫn tái diễn.
 
 Khác với email cảnh báo nhẹ (hr-member-issue), cảnh cáo chính thức **có chữ ký Anderson, nhân viên phải ký nhận, và được lưu vào hồ sơ pháp lý**. Đây là bước cuối trước khi chuyển sang đào tạo lại (retraining) hoặc chấm dứt hợp đồng.
 
-## Khi nào áp dụng (Trigger)
+## Trigger
 
 - Hành vi gây hậu quả trực tiếp: bug nghiêm trọng không báo cáo, mất deadline gây ảnh hưởng client, xung đột với team ảnh hưởng dự án
 - Vấn đề đã xử lý ở `hr-member-issue` nhưng **tái diễn lần 2 hoặc 3**
 - Vi phạm chính sách bảo mật mức độ trung bình (chưa đến Zero-Tolerance)
 - Thái độ không phù hợp với giá trị Cyberk sau khi đã nhắc nhở
 
-## Vai trò & trách nhiệm
+## Roles
 
 | Vai trò | Chịu trách nhiệm gì |
 |---------|---------------------|
@@ -34,7 +34,7 @@ Khác với email cảnh báo nhẹ (hr-member-issue), cảnh cáo chính thức
 | **Anderson (CEO)** | Phê duyệt, chủ trì họp 3 bên, ký văn bản cảnh cáo |
 | **Nhân viên** | Giải trình, ký nhận văn bản, cam kết cải thiện bằng hành động cụ thể |
 
-## Các bước
+## Steps
 
 | # | Việc làm | Ai làm | Đầu ra |
 |---|----------|--------|--------|
@@ -47,7 +47,7 @@ Khác với email cảnh báo nhẹ (hr-member-issue), cảnh cáo chính thức
 | 7 | Lưu vào hồ sơ pháp lý nhân sự | Leader + Anderson | Hồ sơ hoàn chỉnh |
 | 8 | Theo dõi 30 ngày — Leader báo cáo Anderson hàng tuần | Leader | Báo cáo tracking |
 
-## Quy tắc cứng
+## Rules
 
 | Quy tắc | Lý do |
 |---------|-------|
@@ -56,7 +56,7 @@ Khác với email cảnh báo nhẹ (hr-member-issue), cảnh cáo chính thức
 | **Nếu nhân viên từ chối ký nhận** | Ghi "Nhân viên từ chối ký" + chữ ký của Leader và Anderson làm chứng |
 | **Văn bản phải nêu rõ hệ quả tiếp theo** | Nhân viên biết cảnh cáo này có thể dẫn đến retraining hoặc chấm dứt |
 
-## Checklist tự kiểm
+## Checklist
 
 - [ ] Hồ sơ đầy đủ đã gửi Anderson (bằng chứng + hồ sơ cũ nếu có)
 - [ ] Anderson đã xác nhận tiến hành
@@ -73,7 +73,7 @@ Khác với email cảnh báo nhẹ (hr-member-issue), cảnh cáo chính thức
 | ⚠️ Cải thiện một phần hoặc vấn đề skill/năng lực | Chuyển sang [hr-member-retraining](../hr-member-retraining/) |
 | ❌ Không cải thiện / gây hậu quả tiếp | Chuyển sang [hr-member-left](../hr-member-left/) — báo Anderson ngay |
 
-## Liên kết
+## Links
 
 - [Bước trước → Member Issue](../hr-member-issue/hr-member-issue-process.md)
 - [Nếu vấn đề là skill → Member Retraining](../hr-member-retraining/hr-member-retraining-process.md)

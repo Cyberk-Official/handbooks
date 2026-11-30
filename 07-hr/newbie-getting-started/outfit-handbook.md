@@ -2,7 +2,7 @@
 type: hr
 tags: [onboarding, newbie, outfit]
 created: 2026-08-25
-updated: 2026-08-25
+updated: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -54,6 +54,6 @@ Không phải vì luật lệ, mà vì nó **thật sự ảnh hưởng tới c�
 
 ---
 
-## Liên kết
+## Links
 
 - [Getting Started](getting-started-handbook.md)

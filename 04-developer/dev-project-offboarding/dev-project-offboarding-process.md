@@ -2,7 +2,7 @@
 type: team
 tags: [offboarding, project, developer, process]
 created-date: 2026-09-17
-updated-date: 2026-11-26
+updated-date: 2026-11-30
 status: Nháp
 ---
 
@@ -14,11 +14,11 @@ status: Nháp
 
 **Trạng thái:** Nháp
 
-## Tại sao có trang này
+## Why
 
 Push code xong chưa có nghĩa là bàn giao xong. Quy trình này giúp Developer để lại công việc **tìm được, chạy được, tiếp tục được**: code trên remote, task có người nhận, tài liệu đúng thực tế và quyền truy cập được chuyển giao có xác nhận.
 
-## Khi nào áp dụng (Trigger)
+## Trigger
 
 - Bạn chủ động xin rời dự án, được điều chuyển hoặc nghỉ việc tại Cyberk.
 - PO đã tiếp nhận thông báo và cần bạn chuẩn bị bàn giao phần việc đang phụ trách.
@@ -31,7 +31,7 @@ Phạm vi trang này là bàn giao công việc kỹ thuật tại từng dự �
 
 ---
 
-## Vai trò & trách nhiệm
+## Roles
 
 | Vai trò | Chịu trách nhiệm gì |
 |---------|---------------------|
@@ -45,7 +45,7 @@ Developer chịu trách nhiệm đọc và ký NDA bảo mật sau khi rời d�
 
 ---
 
-## Luồng chính
+## Flow
 
 ```mermaid
 flowchart TD
@@ -64,7 +64,7 @@ Luồng trên dành cho bàn giao theo kế hoạch. Khi phải khóa quyền kh
 
 ---
 
-## Các bước
+## Steps
 
 | # | Việc làm | Ai làm | Đầu ra | Timeline |
 |---|----------|--------|--------|----------|
@@ -79,7 +79,7 @@ Luồng trên dành cho bàn giao theo kế hoạch. Khi phải khóa quyền kh
 
 ---
 
-## Quy tắc cứng (không được vi phạm) + lý do
+## Rules
 
 | Quy tắc | Lý do |
 |---------|-------|
@@ -94,7 +94,7 @@ Luồng trên dành cho bàn giao theo kế hoạch. Khi phải khóa quyền kh
 
 ---
 
-## Ngoại lệ & Escalation
+## Exceptions
 
 | Tình huống | Hành động |
 |-----------|----------|
@@ -108,7 +108,7 @@ Luồng trên dành cho bàn giao theo kế hoạch. Khi phải khóa quyền kh
 
 ---
 
-## Checklist tự kiểm
+## Checklist
 
 - [ ] Đã xác nhận với PO ngày cuối, Cutoff Date, Receiver, lịch demo và thu hồi quyền.
 - [ ] Đã rà task của mình trên board dự án, issue, PR và các cam kết/risk còn mở trong Daily Report.
@@ -123,7 +123,7 @@ Luồng trên dành cho bàn giao theo kế hoạch. Khi phải khóa quyền kh
 
 ---
 
-## Liên kết
+## Links
 
 - [Cẩm nang off-boarding cho Developer](./dev-project-offboarding-handbook.md)
 - [Member Leave — Timeline và trách nhiệm điều phối của PO](../../05-product-owner/po-member-leave/member-leave-process.md)

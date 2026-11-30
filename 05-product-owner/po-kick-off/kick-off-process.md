@@ -2,7 +2,7 @@
 type: delivery
 tags: [kick-off, process]
 created-date: 2026-08-27
-updated-date: 2026-11-26
+updated-date: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -13,19 +13,19 @@ status: Nháp
 **Cập nhật lần cuối:** 2026-11-16
 **Trạng thái:** Nháp
 
-## Tại sao có trang này
+## Why
 
 Kick-off Meeting là buổi họp chính thức đầu tiên với khách hàng — ấn tượng đầu tiên quyết định cách client nhìn nhận team trong suốt dự án. Đây là lúc client thấy được: team này có chuyên nghiệp không, có hiểu dự án không, có đáng tin để giao tiền không.
 
 Kick-off tốt: client yên tâm, biết mình sẽ làm việc với ai, hiểu team sẽ approach thế nào. Kick-off tệ: client lo lắng, mất tin tưởng trước khi sprint đầu tiên bắt đầu.
 
-## Khi nào áp dụng (Trigger)
+## Trigger
 
 Ngay sau khi [Internal Planning](../po-planning/planning-process.md) hoàn tất và board đã chia việc xong — **cùng ngày hoặc ngày hôm sau**.
 
 ---
 
-## Luồng chính
+## Flow
 
 ```mermaid
 flowchart LR
@@ -36,7 +36,7 @@ flowchart LR
 
 ---
 
-## Vai trò & trách nhiệm
+## Roles
 
 | Vai trò | Chịu trách nhiệm gì |
 |---------|---------------------|
@@ -46,7 +46,7 @@ flowchart LR
 
 ---
 
-## Các bước
+## Steps
 
 | # | Việc làm | Ai làm | Đầu ra | Timeline |
 |---|----------|--------|--------|----------|
@@ -57,7 +57,7 @@ flowchart LR
 
 ---
 
-## Quy tắc cứng (không được vi phạm) + lý do
+## Rules
 
 | Quy tắc | Lý do |
 |---------|-------|
@@ -97,7 +97,7 @@ flowchart LR
 
 ---
 
-## Ngoại lệ & Escalation
+## Exceptions
 
 | Tình huống | Hành động |
 |-----------|----------|
@@ -110,7 +110,7 @@ flowchart LR
 
 ---
 
-## Liên kết
+## Links
 
 - [Cách nghĩ khi kick-off — triết lý & mẫu tốt/tồi](./kick-off-handbook.md)
 - [Mẫu agenda, tin nhắn & email](./kick-off-example.md)

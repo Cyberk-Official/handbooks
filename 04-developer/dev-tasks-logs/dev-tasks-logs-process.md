@@ -2,7 +2,7 @@
 type: delivery
 tags: [tasks, github, dev, process, ai-driven, spec-driven]
 created: 2026-09-01
-updated: 2026-09-01
+updated: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -13,11 +13,11 @@ status: Nháp
 **Cập nhật lần cuối:** 2026-09-01
 **Trạng thái:** Nháp
 
-## Tại sao có trang này
+## Why
 
 Task tạo tay, không gắn requirement → task "trôi nổi", không ai biết nó thuộc feature nào, không verify được scope, không trace được khi có vấn đề. Quy trình này đảm bảo: **mỗi task đều sinh ra từ PRD/BRD**, được AI phân tích trước khi tạo, và được push lên board bằng automation — không manual.
 
-## Khi nào áp dụng (Trigger)
+## Trigger
 
 - Khi nhận Epic/Feature mới cần breakdown thành tasks
 - Khi phát hiện việc cần làm trong quá trình code (phải tạo/cập nhật BRD trước)
@@ -25,7 +25,7 @@ Task tạo tay, không gắn requirement → task "trôi nổi", không ai biế
 
 ---
 
-## Luồng chính
+## Flow
 
 ```mermaid
 flowchart LR
@@ -53,7 +53,7 @@ flowchart LR
 
 ---
 
-## Vai trò & trách nhiệm
+## Roles
 
 | Vai trò | Chịu trách nhiệm gì |
 |---------|---------------------|
@@ -64,7 +64,7 @@ flowchart LR
 
 ---
 
-## Các bước
+## Steps
 
 | # | Việc làm | Ai làm | Đầu ra | Timeline |
 |---|----------|--------|--------|----------|
@@ -75,7 +75,7 @@ flowchart LR
 
 ---
 
-## Quy tắc cứng (không được vi phạm) + lý do
+## Rules
 
 | Quy tắc | Lý do |
 |---------|-------|
@@ -91,7 +91,7 @@ flowchart LR
 
 ---
 
-## Ngoại lệ & Escalation
+## Exceptions
 
 | Tình huống | Hành động |
 |-----------|----------|
@@ -102,7 +102,7 @@ flowchart LR
 
 ---
 
-## Checklist tạo task
+## Checklist
 
 ### Trước khi prompt AI
 - [ ] Feature ID (`BR-XXX` hoặc `FR-XXX`) đã tồn tại trong PRD/BRD
@@ -129,7 +129,7 @@ flowchart LR
 
 ---
 
-## Liên kết
+## Links
 
 - [Cẩm nang tạo Task cho Dev](dev-tasks-logs-handbook.md) — Cách prompt AI, review output, xử lý edge case
 - [Mẫu Task tốt/tồi](dev-tasks-logs-example.md) — Template copy-paste + GH CLI commands

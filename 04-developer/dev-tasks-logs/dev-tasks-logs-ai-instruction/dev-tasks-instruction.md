@@ -2,7 +2,7 @@
 type: delivery
 tags: [tasks, ai-instruction, breakdown, spec-driven]
 created: 2026-09-01
-updated: 2026-09-01
+updated: 2026-11-30
 author: anderson
 status: Nháp
 ---
@@ -69,7 +69,7 @@ Cho mỗi task, output:
 ## Mục tiêu
 [1-2 câu: kết quả cần đạt. Ghi rõ Feature ID]
 
-## Checklist công việc
+## Checklist
 - [ ] [Đầu việc cụ thể 1]
 - [ ] [Đầu việc cụ thể 2]
 - [ ] [Đầu việc cụ thể 3]
@@ -134,7 +134,7 @@ Tech: Node.js, Express, jsonwebtoken, PostgreSQL
 ## Mục tiêu
 Tạo migration table `refresh_tokens` cho FR-003: lưu token, user_id, expiry, revoked status.
 
-## Checklist công việc
+## Checklist
 - [ ] Tạo migration: table refresh_tokens (id, user_id, token_hash, expires_at, revoked_at, created_at)
 - [ ] Add index trên user_id và token_hash
 - [ ] Run migration trên dev environment
@@ -155,7 +155,7 @@ Tạo migration table `refresh_tokens` cho FR-003: lưu token, user_id, expiry, 
 ## Mục tiêu
 Tạo POST /api/auth/refresh: validate refresh token → issue new access token + new refresh token (rotation) → revoke old.
 
-## Checklist công việc
+## Checklist
 - [ ] Tạo POST /api/auth/refresh route
 - [ ] Validate refresh token (check expiry, signature, revoked status)
 - [ ] Generate new access token (15 min expiry)
@@ -178,7 +178,7 @@ Tạo POST /api/auth/refresh: validate refresh token → issue new access token 
 ## Mục tiêu
 Unit tests cho endpoint POST /api/auth/refresh — happy path + error cases.
 
-## Checklist công việc
+## Checklist
 - [ ] Test: valid refresh token → 200 + new access token + new refresh token
 - [ ] Test: expired refresh token → 401
 - [ ] Test: revoked refresh token → 401
