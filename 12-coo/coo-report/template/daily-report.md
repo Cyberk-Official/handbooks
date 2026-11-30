@@ -31,8 +31,6 @@ status: Nháp
 
 - [Đề xuất thay đổi quy trình]
 
-## 4. Chờ quyết định
+**Chờ quyết định:** [câu hỏi + lựa chọn COO đề xuất, hoặc "Không có"]
 
-*Việc vượt quá quyền của COO — VD: lùi deadline với khách, đổi người trong dự án, thay đổi scope, chi tiền, duyệt thay đổi quy trình. Viết thành câu hỏi Anderson trả lời được bằng "OK" hoặc "Không", kèm lựa chọn COO đề xuất. VD: "Chưa có API trước 10:00 ngày 01/12 thì cho Koto release Points System đúng hạn, lùi Competition ~2 ngày?" Không có thì ghi "Không có".*
-
-- [Câu hỏi + lựa chọn COO đề xuất]
+*Nhắc Anderson những việc vượt quá quyền của COO — VD: lùi deadline với khách, đổi người, thay đổi scope, chi tiền, duyệt thay đổi quy trình. Viết thành câu hỏi trả lời được bằng "OK" hoặc "Không".*

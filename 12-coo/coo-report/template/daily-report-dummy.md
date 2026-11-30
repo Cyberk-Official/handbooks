@@ -33,7 +33,4 @@ status: Nháp
 - Khi dự án dừng hoặc kết thúc, PO cần báo COO để lưu trữ board.
 - Cho Koto dùng thử cột Risk thêm 1 tuần, có ích thì đưa vào chuẩn board.
 
-## 4. Chờ quyết định
-
-- Nếu 10:00 ngày 01/12 chưa có API, cho Koto release Points System đúng hạn, lùi Competition ~2 ngày?
-- Duyệt thêm dòng tiến độ tổng vào Daily Report?
+**Chờ quyết định:** nếu 10:00 ngày 01/12 chưa có API, cho Koto release Points System đúng hạn, lùi Competition ~2 ngày? · Duyệt thêm dòng tiến độ tổng vào Daily Report?

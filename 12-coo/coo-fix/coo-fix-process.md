@@ -59,7 +59,7 @@ flowchart LR
 | # | Việc làm | Ai làm | Đầu ra |
 |---|----------|--------|--------|
 | 1 | **FIX — Sửa quy trình:** *(Sau các buổi họp, trước 16:30)* sửa trang handbook liên quan cho khớp với cách làm cần có. Sửa nhỏ, mỗi lần một thay đổi. Ưu tiên cách **chống sai lỗi** theo [Poka-yoke](./coo-fix-handbook.md#fix--sửa-thế-nào-để-lỗi-không-lặp-lại-poka-yoke): bỏ bước, tự động, chặn, hoặc để lỗi tự lộ ra — trước khi thêm một lời nhắc. Thay đổi lớn *(đổi cách làm hằng ngày của nhiều team)* thì ghi rõ là **thử trên 1 team trong 1 tuần** trước | COO | Bản handbook đã sửa, chờ duyệt |
-| 2 | **DISCUSS — Thảo luận & duyệt:** *(Trong ngày; chưa kịp thì nêu trong mục Chờ quyết định của [báo cáo 16:30](../coo-report/coo-report-process.md))* trao đổi với Anderson về thay đổi: hiện tượng nào dẫn tới thay đổi này, sửa gì, vì sao. Anderson trả lời một trong ba: **Duyệt** · **Không** · **Thử trước** trên 1 team. Chưa duyệt thì chưa triển khai | COO + Anderson | Thay đổi được duyệt, bỏ, hoặc chuyển sang thử |
+| 2 | **DISCUSS — Thảo luận & duyệt:** *(Trong ngày; chưa kịp thì nêu trong mục Giải pháp của [báo cáo 16:30](../coo-report/coo-report-process.md))* trao đổi với Anderson về thay đổi: hiện tượng nào dẫn tới thay đổi này, sửa gì, vì sao. Anderson trả lời một trong ba: **Duyệt** · **Không** · **Thử trước** trên 1 team. Chưa duyệt thì chưa triển khai | COO + Anderson | Thay đổi được duyệt, bỏ, hoặc chuyển sang thử |
 | 3 | **DEPLOY — Triển khai xuống các team:** *(Ngay sau khi được duyệt)* báo trên Telegram cho các team liên quan, nói rõ từ bây giờ ai làm khác điều gì, kèm link trang handbook. Nhắc lại và hướng dẫn trong buổi họp của team ở bước WATCH. **Kết quả triển khai** — team đã làm theo chưa, hiện tượng cũ còn không — báo trong mục **Hiện tượng** của báo cáo cuối ngày | COO | Team biết và làm theo quy trình mới |
 
 ---
@@ -83,7 +83,7 @@ flowchart LR
 |-----------|----------|
 | Thay đổi **ảnh hưởng tới khách hoặc tiền** *(giá, cam kết, hợp đồng)* | Thảo luận trực tiếp với Anderson trước khi sửa handbook |
 | Anderson trả lời **"Thử trước"** | Chọn 1 team thử trong 1 tuần, báo kết quả ở mục Hiện tượng. Có ích thì thảo luận lại để triển khai cho tất cả |
-| Thay đổi **chưa được duyệt** sau 2 ngày | Nêu lại trong mục Chờ quyết định của báo cáo hôm sau |
+| Thay đổi **chưa được duyệt** sau 2 ngày | Nêu lại trong mục Giải pháp của báo cáo hôm sau |
 | Đã triển khai mà hiện tượng **vẫn lặp lại** | Báo ở mục Hiện tượng, quay lại FIX với cách sửa khác |
 
 ---

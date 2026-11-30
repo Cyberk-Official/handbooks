@@ -116,7 +116,7 @@ Tại sao tốt: thấy được quy trình còn hở, và tìm ra cách làm t�
 
 ## Giải pháp viết sao cho đúng?
 
-Giải pháp chỉ cần nói **quy trình nên đổi thế nào**, bằng một câu đơn giản. Không cần ghi sửa file nào, dòng nào — việc sửa chi tiết nằm ở bước [FIX](../coo-fix/coo-fix-process.md). Việc cần Anderson chọn thì đưa xuống mục **Chờ quyết định**.
+Giải pháp chỉ cần nói **quy trình nên đổi thế nào**, bằng một câu đơn giản. Không cần ghi sửa file nào, dòng nào — việc sửa chi tiết nằm ở bước [FIX](../coo-fix/coo-fix-process.md). Việc cần Anderson chọn thì ghi vào dòng nhắc **Chờ quyết định** cuối báo cáo.
 
 **❌ Cách tồi:**
 
@@ -141,7 +141,7 @@ Tại sao tốt: một câu là đủ hiểu quy trình cần đổi gì. Anders
 
 ## Chờ quyết định viết thế nào?
 
-Đưa vào mục này những việc **vượt quá quyền của COO**: lùi deadline với khách, đổi người trong dự án, thay đổi scope, chi tiền, duyệt thay đổi quy trình. Viết thành **câu hỏi** Anderson trả lời được bằng "OK" hoặc "Không", kèm lựa chọn bạn đề xuất.
+**Chờ quyết định** là một dòng nhắc nhỏ cuối báo cáo, để Anderson không bỏ sót. Ghi vào đây những việc **vượt quá quyền của COO**: lùi deadline với khách, đổi người trong dự án, thay đổi scope, chi tiền, duyệt thay đổi quy trình. Viết thành **câu hỏi** Anderson trả lời được bằng "OK" hoặc "Không", kèm lựa chọn bạn đề xuất.
 
 **❌ Cách tồi:**
 
@@ -170,7 +170,7 @@ Vẫn gửi đúng 16:30. Viết ngắn:
 1. Tiến độ: 4 dự án đều 🟢 đúng hạn.
 2. Hiện tượng: không có.
 3. Giải pháp: không có.
-4. Chờ quyết định: không có.
+Chờ quyết định: không có.
 ```
 
 "Mọi thứ ổn" cũng là thông tin — Anderson yên tâm mà không phải hỏi. Báo cáo đều đặn mỗi ngày mới tạo được thói quen, theo đúng tinh thần [Horenso](../../03-all-team/team-communicate/communicate-handbook.md).

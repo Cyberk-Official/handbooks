@@ -17,7 +17,7 @@ status: Nháp
 | File | Loại | Mô tả |
 |------|------|-------|
 | [coo-report-process.md](./coo-report-process.md) | Process | Luồng `GATHER → WRITE → SEND`, trạng thái dự án, quy tắc cứng, checklist |
-| [template/daily-report.md](./template/daily-report.md) | Template | Mẫu trống 1 trang: Tiến độ → Hiện tượng → Giải pháp → Chờ quyết định |
+| [template/daily-report.md](./template/daily-report.md) | Template | Mẫu trống 1 trang: Tiến độ → Hiện tượng → Giải pháp |
 | [template/daily-report-dummy.md](./template/daily-report-dummy.md) | Example | Mẫu đã điền (kèm bản PDF) |
 | [coo-report-handbook.md](./coo-report-handbook.md) | Handbook | Cách viết từng mục, ước lượng số ngày trễ, phân biệt vấn đề và hiện tượng, xử lý lệch quy trình — mẫu tốt / tồi |
 
