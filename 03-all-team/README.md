@@ -25,3 +25,4 @@ Tài liệu trong folder này áp dụng cho **tất cả mọi role**. Các tà
 |--------|------|------|
 | Giao tiếp team (Horenso) | [communicate-handbook](team-communicate/communicate-handbook.md) | Handbook |
 | 4 group chat cho mỗi khách hàng | [team-chat-groups/](team-chat-groups/README.md) | Process + Handbook + Example |
+| Retrospective cuối sprint | [team-retrospective/](team-retrospective/README.md) | Process + Handbook |
