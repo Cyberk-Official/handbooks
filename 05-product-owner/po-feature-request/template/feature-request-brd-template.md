@@ -9,7 +9,7 @@ author: "[PO Name]"
 tech-lead: "[Tech Lead Name]"
 approver: "[Anderson / Brian]"
 created-date: 2026-11-19
-updated-date: 2026-11-26
+updated-date: 2026-12-01
 status: Nháp
 ---
 
@@ -18,7 +18,12 @@ status: Nháp
 HƯỚNG DẪN SỬ DỤNG CHO PO & TECH LEAD (XÓA KHỐI NÀY TRƯỚC KHI XUẤT PDF GỬI KHÁCH)
 ================================================================================
 1. BƯỚC UNDERSTAND (PO):
-   - Ngay sau buổi họp làm rõ yêu cầu với khách, PO điền Mục 1, 2 và 3.
+   - Ngay sau buổi họp làm rõ yêu cầu với khách, PO điền Mục 1, 2 và 3
+     (có thể dùng template/feature-request-brd-ai-instruction.md để AI viết nháp, PO review lại).
+   - BRD là góc nhìn business: KHÔNG viết database, API, kiến trúc — đó là Mục 4 của Tech Lead.
+   - Mục 1.4 phải có chỉ số đo được. Mỗi mục Out of Scope phải có lý do.
+   - Mỗi BR có Statement (MUST/SHOULD), Rationale, Acceptance Criteria kiểm chứng được
+     (cấm "works well", "fast", "user-friendly").
    - Gửi link/bản nháp phần BRD này kèm tin nhắn báo quy trình tiếp theo & đơn giá chuẩn $25/giờ.
 
 2. BƯỚC ESTIMATE — DEADLINE ≤ 24H (Tech Lead):
@@ -65,6 +70,9 @@ HƯỚNG DẪN SỬ DỤNG CHO PO & TECH LEAD (XÓA KHỐI NÀY TRƯỚC KHI XU�
 ### 1.3. Relationship to Current Contract Scope
 This capability introduces a net-new user flow outside the baseline `[v1.0 Scope of Work / Proposal dated YYYY-MM-DD]`. Documenting and scoping it separately ensures full engineering quality while protecting the committed launch schedule.
 
+### 1.4. Success Metrics
+- `[Measurable outcome — e.g., ≥ 25% of new signups come through referral links within 60 days after release]`
+
 ---
 
 ## 2. Scope Boundary
@@ -76,6 +84,7 @@ This capability introduces a net-new user flow outside the baseline `[v1.0 Scope
 - `[Item 4 — e.g., Admin overview table to monitor payouts and flag self-referrals]`
 
 ### 2.2. Out of Scope (Excluded — Future Phases)
+<!-- Bắt buộc có. Mỗi mục kèm lý do: deferred to Phase 2 / separate milestone / not needed yet -->
 - `[Excluded item 1 — e.g., Multi-tier / MLM commission structures (Tier 2, Tier 3) — deferred to Phase 2]`
 - `[Excluded item 2 — e.g., Custom influencer promo codes with variable commission rates]`
 
@@ -87,6 +96,11 @@ This capability introduces a net-new user flow outside the baseline `[v1.0 Scope
 
 **Requirement Statement:**
 > The system **MUST** `[specific action/behavior]` so that `[business outcome]`.
+
+**Business Rationale:**
+`[2–3 sentences: why this is needed and what happens without it]`
+
+**Priority:** `[Critical / High / Medium / Low]`
 
 **Business Rules & Constraints:**
 - `[Rule 1 — e.g., A referee can only be linked to one referrer permanently at signup.]`
@@ -119,9 +133,17 @@ Scenario: Edge case — Self-referral attempt is rejected
 **Requirement Statement:**
 > The system **MUST / SHOULD** `[specific action/behavior]` so that `[business outcome]`.
 
+**Business Rationale:**
+`[Why this is needed]`
+
 **Acceptance Criteria:**
 - [ ] `[Criterion 1]`
 - [ ] `[Criterion 2]`
+
+<!-- TUỲ CHỌN — chỉ thêm khi tính năng phức tạp:
+### Non-Functional Requirements: hiệu năng / bảo mật khách nêu rõ (VD: "Rebate dashboard loads in < 2s")
+### Business Risks: rủi ro business rõ ràng (Likelihood / Impact / Mitigation)
+-->
 
 ---
 

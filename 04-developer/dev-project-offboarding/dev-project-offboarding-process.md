@@ -99,7 +99,7 @@ Luồng trên dành cho bàn giao theo kế hoạch. Khi phải khóa quyền kh
 | Tình huống | Hành động |
 |-----------|----------|
 | **Chưa có Receiver** | Báo PO ngay khi xác nhận kế hoạch. PO tiếp nhận tạm thời theo Member Leave; vẫn chuẩn bị tài liệu và kiểm chứng kỹ thuật, không chờ có người mới mới bàn giao. |
-| **Task không kịp hoàn thành / phát sinh yêu cầu sau Cutoff Date** | Cập nhật issue: đã làm gì, còn gì, blocker và ETA; báo PO qua Telegram ngay. PO quyết định chuyển Receiver hoặc điều chỉnh kế hoạch. Requirement mới đi theo [Dev Write BRD](../dev-write-brd/dev-write-brd-process.md). |
+| **Task không kịp hoàn thành / phát sinh yêu cầu sau Cutoff Date** | Cập nhật issue: đã làm gì, còn gì, blocker và ETA; báo PO qua Telegram ngay. PO quyết định chuyển Receiver hoặc điều chỉnh kế hoạch. Requirement mới báo PO để xử lý theo [Feature Request](../../05-product-owner/po-feature-request/feature-request-process.md). |
 | **Receiver không chạy được hoặc tài liệu thiếu bước** | Ghi lỗi và kết quả đã thử, bổ sung tài liệu rồi chạy lại. Nếu xử lý kỹ thuật quá 30 phút chưa xong, báo PO theo [quy tắc onboarding](../dev-project-onboarding/dev-project-onboarding-process.md). Chưa kiểm chứng đạt thì chưa đánh dấu bàn giao đạt. |
 | **Dịch vụ gắn email cá nhân / chỉ client có quyền đổi Owner** | Gửi PO tên dịch vụ, owner hiện tại và phụ thuộc ngay khi kiểm kê. PO làm việc với người quản trị/client để chuyển quyền; theo dõi bằng task có owner và ETA. Không gửi tài khoản cá nhân cho Receiver dùng chung. |
 | **Nghỉ đột xuất hoặc đã bị khóa quyền** | Báo PO vị trí commit/PR gần nhất, task dở và tài liệu hiện có khi có thể. PO kích hoạt luồng khẩn cấp trong [Member Leave](../../05-product-owner/po-member-leave/member-leave-process.md); không dùng tài khoản người khác để truy cập lại. |
@@ -129,6 +129,6 @@ Luồng trên dành cho bàn giao theo kế hoạch. Khi phải khóa quyền kh
 - [Member Leave — Timeline và trách nhiệm điều phối của PO](../../05-product-owner/po-member-leave/member-leave-process.md)
 - [Project Onboarding — Người nhận setup và kiểm chứng](../dev-project-onboarding/dev-project-onboarding-process.md)
 - [Dev Daily — Board phản ánh thực tế](../dev-daily/dev-daily-process.md)
-- [Dev Tasks Logs — Task và Feature ID](../dev-tasks-logs/dev-tasks-logs-process.md)
+- [Dev Tasks Logs — Thêm task phát sinh lên board](../dev-tasks-logs/dev-tasks-logs-process.md)
 - [Daily Report — Vấn đề, giải pháp và lựa chọn](../dev-daily-report/daily-report-process.md)
 - [Tạo Repository — Git workflow và cấu hình môi trường](../dev-new-repo/dev-new-repo-process.md)

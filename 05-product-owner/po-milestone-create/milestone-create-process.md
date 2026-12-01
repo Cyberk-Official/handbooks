@@ -2,7 +2,7 @@
 type: delivery
 tags: [process, milestone, estimate, board, google-sheet]
 created-date: 2026-11-26
-updated-date: 2026-11-30
+updated-date: 2026-12-01
 author: anderson
 status: Nháp
 ---
@@ -57,7 +57,7 @@ flowchart LR
 | # | Việc làm | Ai làm | Đầu ra | Timeline |
 |---|----------|--------|--------|----------|
 | 1 | **DEFINE — Phân tích yêu cầu & đặt tên Milestone:** PO đọc đầu vào *(proposal, PRD, BRD của Feature Request, hoặc ghi chú buổi Demo)* và trả lời: Milestone này xong thì khách dùng được gì mới? Từ câu trả lời đó, đặt tên theo dạng **đối tượng + việc cần làm** *(VD `Lighter Platform Integration`)*, rồi viết 1–2 câu mô tả phạm vi. Kiểm độ lớn: 1 người hoặc team dưới 5 người làm dưới 1 tuần. Lớn hơn thì tách thành 2 Milestone | PO | **Tên Milestone** + **mô tả phạm vi 1–2 câu** | Ngay khi có đầu vào |
-| 2 | **BREAKDOWN — Tách Milestone thành task:** PO cùng Tech Lead liệt kê các task để hoàn thành Milestone:<br>• Các task cho luồng chạy đúng<br>• Task xử lý lỗi *(dữ liệu sai, server lỗi, giao dịch treo...)*<br>• 1 task UX/UI, 1 task QA, 1 task Code Refactor<br>Mỗi task không quá 4 tiếng, tên task viết sao cho khách đọc là hiểu | PO + Tech Lead | **Danh sách task** của Milestone | Sau DEFINE |
+| 2 | **BREAKDOWN — Tách Milestone thành task:** PO cùng Tech Lead liệt kê các task để hoàn thành Milestone:<br>• Các task cho luồng chạy đúng<br>• Task xử lý lỗi *(dữ liệu sai, server lỗi, giao dịch treo...)*<br>• 1 task UX/UI, 1 task QA, 1 task Code Refactor<br>Mỗi task không quá 4 tiếng, tên task = hành động + đối tượng, khách đọc là hiểu. Mỗi task truy ngược được về một yêu cầu trong đầu vào *(BR-XXX, mục In Scope)*. Có thể dùng [AI Instruction tách task](./template/milestone-create-ai-instruction.md) để có bản nháp, rồi soát theo [cẩm nang](./milestone-create-handbook.md#dùng-ai-tách-task-từ-brd--po-và-tech-lead-chốt-lại) | PO + Tech Lead | **Danh sách task** của Milestone | Sau DEFINE |
 | 3 | **ESTIMATE — Ước lượng số giờ:** PO ngồi cùng Tech Lead đi qua từng task, ghi số giờ vào cột **Estimate (h)**, rồi cộng tổng giờ của cả Milestone. Ghi **số giờ thật, chưa cộng buffer** — buffer cộng ở bước báo giá *(VD bước Estimate của [Feature Request](../po-feature-request/feature-request-process.md))* | PO + Tech Lead | **Bảng `Milestones · Tasks · Estimate (h)`** + **tổng giờ** của Milestone, sẵn sàng dán vào board hoặc đưa vào proposal | Sau BREAKDOWN |
 
 ---
@@ -70,6 +70,9 @@ flowchart LR
 | Milestone đạt [Board Rule](../po-board-create/board-create-process.md): đủ task UX/UI, QA, Code Refactor, mỗi task không quá 4 tiếng | Một luật, một nơi: Board Rule nằm ở quy trình Khởi tạo Board và tab `README` của Sheet |
 | Mọi task có Estimate (h) | Tổng giờ của Milestone là con số để báo giá và lên kế hoạch |
 | PO estimate cùng Tech Lead hoặc Dev có kinh nghiệm | Người làm kỹ thuật thấy được những hạng mục PO không thấy |
+| Mỗi task truy ngược được về một yêu cầu trong đầu vào; không thêm task ngoài phạm vi đó | Task không truy ngược được là scope thừa — tốn giờ mà khách không yêu cầu, và làm sai số báo giá |
+| Bản nháp task do AI tách chỉ là điểm bắt đầu — số giờ luôn do PO chốt cùng Tech Lead | AI không biết code hiện tại và phần hệ thống đang mong manh của dự án |
+| Chỉ PO tạo Milestone mới. Dev chỉ được thêm task phát sinh vào Milestone đã có theo [Dev Tasks Logs](../../04-developer/dev-tasks-logs/dev-tasks-logs-process.md) | Milestone mới là scope mới, effort mới — cần PO (và AM nếu ảnh hưởng chi phí) quyết |
 
 ---
 
@@ -88,7 +91,7 @@ flowchart LR
 ## Checklist
 
 - [ ] **Define:** Tên Milestone có đối tượng + việc cần làm, có mô tả phạm vi 1–2 câu, Milestone làm được dưới 1 tuần
-- [ ] **Breakdown:** Có đủ task cho luồng chạy đúng, xử lý lỗi, UX/UI, QA, Code Refactor; không task nào quá 4 tiếng; tên task khách đọc là hiểu
+- [ ] **Breakdown:** Có đủ task cho luồng chạy đúng, xử lý lỗi, UX/UI, QA, Code Refactor; không task nào quá 4 tiếng; tên task khách đọc là hiểu; mỗi task truy ngược được về một yêu cầu, không yêu cầu nào thiếu task
 - [ ] **Estimate:** Đã ngồi cùng Tech Lead, mọi task có Estimate (h), đã cộng tổng giờ của Milestone
 
 ---
@@ -99,3 +102,5 @@ flowchart LR
 - [Mẫu Milestone & Task](./milestone-create-example.md) — Mẫu tốt/chưa tốt
 - [Khởi tạo Board](../po-board-create/board-create-process.md) — Đưa Milestone lên board, Assign và Plan
 - [Feature Request](../po-feature-request/feature-request-process.md) — Khi Milestone mới đến từ yêu cầu của khách
+- [AI Instruction tách task](./template/milestone-create-ai-instruction.md) — Bản nháp danh sách task từ BRD/PRD
+- [Dev Tasks Logs](../../04-developer/dev-tasks-logs/dev-tasks-logs-process.md) — Dev thêm task phát sinh vào Milestone đã có

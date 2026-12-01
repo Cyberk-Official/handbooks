@@ -27,8 +27,7 @@ Bảng tra nhanh: ai là owner (người duyệt PR) cho mục nào trong handbo
 | **Kick-off** | `05-product-owner/po-kick-off/` | Anderson | Tech Lead |
 | **Board Create** (khởi tạo board) | `05-product-owner/po-board-create/` | Anderson | Tech Lead |
 | **Daily Report** | `04-developer/dev-daily-report/` | Anderson | Tech Lead |
-| **Dev Tasks Logs** (tạo task AI-driven) | `04-developer/dev-tasks-logs/` | Anderson | Tech Lead |
-| **Dev Write BRD** | `04-developer/dev-write-brd/` | Anderson | Tech Lead |
+| **Dev Tasks Logs** (thêm task phát sinh) | `04-developer/dev-tasks-logs/` | Anderson | Tech Lead |
 | **Bug Handling** | `06-qa/qa-bugs-handling/` | Kate | Anderson |
 | **Bug Logging** | `06-qa/qa-bugs-logs/` | Kate | Anderson |
 | **Board Management** | `05-product-owner/po-board-create/`, `po-milestone-create/`, `po-internal-daily/` | Anderson | Tech Lead |

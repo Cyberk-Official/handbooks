@@ -150,5 +150,5 @@ Tại sao tồi: Thu hồi quyền không xóa thông tin bạn đã tiếp cậ
 - [Quy trình off-boarding — Các bước và checklist](./dev-project-offboarding-process.md)
 - [Member Leave — Lịch và điều phối bàn giao](../../05-product-owner/po-member-leave/member-leave-process.md)
 - [Project Onboarding — Cách Receiver tiếp nhận dự án](../dev-project-onboarding/dev-project-onboarding-process.md)
-- [Dev Write BRD — Ghi lại requirement còn thiếu](../dev-write-brd/dev-write-brd-process.md)
+- [Feature Request (PO) — Requirement còn thiếu báo PO viết BRD](../../05-product-owner/po-feature-request/feature-request-process.md)
 - [Dev Bootstrap — Các tài liệu nền tảng cần dẫn link](../dev-bootstrap/dev-bootstrap-process.md)

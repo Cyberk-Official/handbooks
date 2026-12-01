@@ -1,328 +1,153 @@
 ---
 type: delivery
-tags: [tasks, github, dev, example, ai-driven]
+tags: [tasks, google-sheet, dev, example, board]
 created: 2026-09-01
-updated: 2026-11-30
+updated: 2026-12-01
 author: anderson
 status: Nháp
 ---
 
-# Mẫu Task trên GitHub — Tốt vs Không Tốt
+# Mẫu task phát sinh — Chưa tốt vs Tốt
 
-**Người chịu trách nhiệm:** [Tech Lead]
-**Cập nhật lần cuối:** 2026-09-01
+**Người chịu trách nhiệm:** Tech Lead
+**Cập nhật lần cuối:** 2026-12-01
 
-> Quy tắc: Mọi task PHẢI link Feature ID (`FR-XXX` / `BR-XXX`). Task do AI tạo, Dev review, push bằng GH CLI.
-
----
-
-## ✅ Mẫu TỐT
-
-### 1. AI prompt → Task output (Feature mới)
-
-**Input — Dev prompt AI:**
-
-```
-Breakdown FR-003 (JWT Refresh Token) thành tasks cho GitHub Projects.
-
-Context từ PRD:
-- FR-003: "Implement JWT refresh token endpoint"
-- POST /api/auth/refresh nhận refresh token, trả access token mới
-- Refresh token rotation (revoke old, issue new)  
-- Return 401 nếu token invalid/expired
-- Tech: Node.js, Express, jsonwebtoken, PostgreSQL
-- Branch naming: feat/FR-XXX-short-desc
-- Constraint: task < 4h, 1 assignee
-```
-
-**Output — AI generates:**
-
-#### Task 1: `[FR-003] Implement refresh token endpoint`
-
-```markdown
-## Mục tiêu
-Tạo endpoint POST /api/auth/refresh cho FR-003. User gửi refresh token, nhận về access token mới + refresh token mới (rotation).
-
-## Checklist
-- [ ] Tạo POST /api/auth/refresh endpoint
-- [ ] Validate refresh token (expiry, signature, blacklisted)
-- [ ] Generate new access token (15 min expiry)
-- [ ] Implement token rotation (issue new refresh token, revoke old)
-- [ ] Return proper error codes (401 invalid, 401 expired)
-
-## Tài liệu / Lưu ý
-> Feature: FR-003 (JWT Refresh Token) — [link to PRD]
-> Branch: `feat/FR-003-refresh-endpoint`
-> Estimate: 3h
-```
-
-| Field | Giá trị |
-|-------|--------|
-| Assignees | `@hungdn-cyberk` |
-| Target date | `2026-09-05` |
-| Labels | `dev` |
-| Epic | `User Authentication` |
-| Milestone | `W36` |
-| Week | `36` |
-| Status | `Backlog` |
-| Branch | `feat/FR-003-refresh-endpoint` |
-
-#### Task 2: `[FR-003] Write unit tests for refresh token flow`
-
-```markdown
-## Mục tiêu
-Viết unit tests cho endpoint POST /api/auth/refresh, đảm bảo happy path + error cases.
-
-## Checklist
-- [ ] Test case: valid refresh token → new access token + new refresh token
-- [ ] Test case: expired refresh token → 401
-- [ ] Test case: revoked/blacklisted refresh token → 401
-- [ ] Test case: invalid signature → 401
-- [ ] Đảm bảo coverage ≥ 80% cho auth module
-
-## Tài liệu / Lưu ý
-> Feature: FR-003 (JWT Refresh Token)
-> Branch: `feat/FR-003-refresh-tests`
-> Depends on: Task 1 (endpoint phải implement trước)
-> Estimate: 2h
-```
-
-Tốt vì:
-- Mỗi task gắn Feature ID `[FR-003]` — trace ngược về PRD
-- Title = hành động cụ thể
-- Body có acceptance criteria rõ từ PRD
-- Branch name follow convention
-- Estimate < 4h
-- 6 trường bắt buộc đủ
+> Tình huống chung: Shota đang làm task `Withdraw from Lighter to Koto` (4h) thuộc Milestone `Lighter Platform Integration` của Koto, sprint 16–20/11.
 
 ---
 
-### 2. Task Bug fix (gắn Feature ID)
+## 1. User flow PO bỏ sót
 
-**Title:** `[FR-003] Fix: refresh token not revoked after rotation`
+Làm tới nơi, Shota thấy chưa có gì xử lý lúc bridge treo giữa chừng — người dùng mất dấu tiền.
 
-```markdown
-## Mục tiêu
-Fix bug: old refresh token vẫn valid sau khi rotation. 
-Vi phạm acceptance criteria FR-003: "Refresh token rotation (revoke old, issue new)".
+### Mẫu chưa tốt
 
-## Checklist
-- [ ] Add old token to blacklist table sau khi issue new token
-- [ ] Add unit test: old token MUST return 401 after rotation
-- [ ] Verify trên staging
+Shota làm luôn trong task Withdraw, không thêm dòng nào. Task 4 tiếng đứng ở `Doing` 2 ngày; khách nhận PDF nhắn hỏi PO *"withdraw sao lâu vậy?"*, PO phải đi hỏi Shota.
 
-## Tài liệu / Lưu ý
-> Feature: FR-003 (JWT Refresh Token)
-> Bug report: #215
-> Branch: `fix/FR-003-token-revocation`
-> Reproduce: Login → refresh → dùng old refresh token → vẫn thành công (BUG)
-```
+### Mẫu tốt
 
-| Field | Giá trị |
-|-------|--------|
-| Assignees | `@truonglx-cyberk` |
-| Target date | `2026-09-03` |
-| Labels | `bug` |
-| Epic | `User Authentication` |
-| Milestone | `W36` |
-| Week | `36` |
+| Milestones | Tasks | Assignee | Status | Progress | Estimate (h) | Expected done date | Notes |
+|---|---|---|---|---|---|---|---|
+| Lighter Platform Integration | Withdraw from Lighter to Koto | Shota | Doing | 60% | 4 | 2026-11-18 | |
+| Lighter Platform Integration | Show recovery steps when a Lighter withdrawal gets stuck | Shota | Todo | 0% | 3 | 2026-11-19 | Found while building withdraw — no handling for a stuck bridge transfer |
 
-Tốt vì:
-- Bug gắn Feature ID — biết ngay thuộc feature nào
-- Mô tả cụ thể vi phạm acceptance criteria nào
-- Có steps to reproduce
-- Branch prefix `fix/` thay vì `feat/`
+Task mới nằm ngay dưới task gốc, cùng Milestone, khách đọc là hiểu. Notes nói rõ vì sao phát sinh. Shota nêu task này trong Internal Daily sáng hôm sau.
 
 ---
 
-### 3. GH CLI — Script push nhiều task
+## 2. Code Refactor
 
-```bash
-#!/bin/bash
-# Push tasks cho FR-003 lên board
-REPO="Cyberk-Official/koto-backend"
-PROJECT_NUMBER=1
+Hàm làm tròn số tiền dùng chung cho deposit và withdraw làm tròn sai, phải sửa thì withdraw mới đúng số.
 
-# Task 1
-ISSUE_URL=$(gh issue create \
-  --repo $REPO \
-  --title "[FR-003] Implement refresh token endpoint" \
-  --body-file task1-body.md \
-  --label "dev" \
-  --assignee "hungdn-cyberk" \
-  --milestone "W36" \
-  | grep -oE 'https://[^ ]+')
+### Mẫu chưa tốt
 
-gh project item-add $PROJECT_NUMBER \
-  --owner Cyberk-Official \
-  --url "$ISSUE_URL"
+| Milestones | Tasks | Assignee | Status | Progress | Estimate (h) | Expected done date | Notes |
+|---|---|---|---|---|---|---|---|
+| Lighter Platform Integration | refactor roundUtil + useWithdrawHook | Shota | Doing | 30% | | | |
 
-echo "✅ Task 1 created: $ISSUE_URL"
+Tên viết bằng ngôn ngữ dev, khách không hiểu. Không có Estimate, không có ngày. Không biết vì sao phải refactor.
 
-# Task 2
-ISSUE_URL=$(gh issue create \
-  --repo $REPO \
-  --title "[FR-003] Write unit tests for refresh token flow" \
-  --body-file task2-body.md \
-  --label "dev" \
-  --assignee "hungdn-cyberk" \
-  --milestone "W36" \
-  | grep -oE 'https://[^ ]+')
+### Mẫu tốt
 
-gh project item-add $PROJECT_NUMBER \
-  --owner Cyberk-Official \
-  --url "$ISSUE_URL"
+| Milestones | Tasks | Assignee | Status | Progress | Estimate (h) | Expected done date | Notes |
+|---|---|---|---|---|---|---|---|
+| Lighter Platform Integration | Code Refactor: fix amount rounding shared by deposit and withdraw | Shota | Todo | 0% | 2 | 2026-11-18 | Withdraw sends slightly less than shown — must fix before withdraw is done |
 
-echo "✅ Task 2 created: $ISSUE_URL"
-```
-
-Tốt vì:
-- Automation — chạy 1 lần push nhiều task
-- Body từ file markdown — dễ review trước khi push
-- Reproducible — chạy lại được nếu cần
+Tên nói tác dụng, không nói tên hàm. Notes cho PO câu để giải thích với khách nếu được hỏi.
 
 ---
 
-## ❌ Mẫu KHÔNG TỐT
+## 3. Research
 
-### 1. Task không có Feature ID ("trôi nổi")
+Chưa rõ cách đưa tiền từ Lighter về Koto vì Lighter chưa hỗ trợ đường trực tiếp.
 
-```
-Title: "Implement authentication"
-Body: (trống)
-Assignees: (trống)
-Feature ID: ❌ KHÔNG CÓ
-```
+### Mẫu chưa tốt
 
-Tại sao tồi: Task này thuộc feature nào? Ai yêu cầu? Acceptance criteria là gì? Scope đến đâu? Không ai trả lời được → code sai direction, sprint fail.
+| Milestones | Tasks | Assignee | Status | Progress | Estimate (h) | Expected done date | Notes |
+|---|---|---|---|---|---|---|---|
+| Lighter Platform Integration | Research Lighter API | Dennis | Done | 100% | | | |
 
-### 2. Task tạo manual trên GitHub UI
+Không biết đang tìm hiểu để giải quyết chuyện gì, không có Estimate, `Done` mà Notes trống — kết quả nằm trong đầu Dennis.
 
-```
-Dev mở GitHub → New Issue → gõ title → quên điền Labels, Epic, Week → Submit
-```
+### Mẫu tốt
 
-Tại sao tồi: Manual = thiếu trường, không nhất quán, không audit trail. Sprint Board filter theo Week — task này không xuất hiện. Bugs Board filter theo `bug` — task này cũng không xuất hiện.
+| Milestones | Tasks | Assignee | Status | Progress | Estimate (h) | Expected done date | Notes |
+|---|---|---|---|---|---|---|---|
+| Lighter Platform Integration | Research: how to move funds from Lighter back to Koto | Dennis | Done | 100% | 4 | 2026-11-17 | Report: [link] |
 
-### 3. Skip review AI output
-
-```
-AI output 10 tasks → Dev: "Looks good" → push hết
-→ 3 task ngoài scope, 2 task 8 giờ, 1 task duplicate
-```
-
-Tại sao tồi: AI hallucinate — thêm feature không có trong PRD. Task 8 giờ không ai track được. Sprint bị phình.
-
-### 4. Prompt AI thiếu context
-
-```
-"Tạo tasks cho feature login"
-→ AI output: 15 tasks bao gồm OAuth, 2FA, SSO, biometric...
-→ PRD chỉ yêu cầu email + password login
-```
-
-Tại sao tồi: Prompt không có Feature ID, không có acceptance criteria, không có scope → AI tưởng tượng ra scope. 15 tasks khi chỉ cần 4.
+Báo cáo theo mẫu ở [Tạo Milestone — Task research](../../05-product-owner/po-milestone-create/milestone-create-example.md#3-task-research): các cách giải quyết, cách đã chọn và lý do.
 
 ---
 
-## 📋 Template trống (copy để dùng)
+## 4. "Hôm nay bạn đã làm gì?"
 
-### AI Prompt template
+Cuối ngày, Jon nhắn vào group: *"Hi Shota, what did you work on today? Withdraw still shows in progress."*
+
+### Mẫu chưa tốt
+
+Board của Shota chỉ có dòng `Withdraw from Lighter to Koto — Doing 60%` từ hôm qua. Shota trả lời:
 
 ```
-Breakdown [FR-XXX] ([Tên feature]) thành tasks cho GitHub Projects.
-
-Context từ PRD:
-- [FR-XXX]: "[Mô tả từ PRD]"
-- Acceptance Criteria:
-  - [Criteria 1]
-  - [Criteria 2]
-- Tech: [stack]
-- Database: [DB + relevant schema]
-- Branch naming: feat/FR-XXX-short-desc (hoặc fix/FR-XXX-short-desc)
-- Constraint: task < 4h, 1 assignee
-
-Output yêu cầu cho MỖI task:
-- Title: [FR-XXX] + hành động
-- Body: Mục tiêu + Checklist công việc + Tài liệu
-- Labels, Epic, Milestone, Week
-- Branch name
-- Estimate (giờ)
+Hi Jon, today I fixed some rounding stuff, looked into the bridge,
+and fixed a few other things for withdraw 🙏
 ```
 
-### Task body template
+Tại sao chưa tốt: Shota làm cả ngày, nhưng câu trả lời nghe như thanh minh. "Some rounding stuff", "a few other things" — Jon không biết đó là việc gì, tốn bao lâu, có liên quan gì tới withdraw. PO cũng không có gì để giải thích thêm.
 
-```markdown
-## Mục tiêu
-[1-2 câu: kết quả cần đạt. Reference Feature ID]
+### Mẫu tốt
 
-## Checklist
-- [ ] [Đầu việc cụ thể 1]
-- [ ] [Đầu việc cụ thể 2]
-- [ ] [Đầu việc cụ thể 3]
+Board có đủ các dòng phát sinh ở mục 1–3. Shota trả lời:
 
-## Tài liệu / Lưu ý
-> Feature: [FR-XXX] ([Tên feature]) — [link to PRD]
-> Branch: `[feat/FR-XXX-short-desc]`
-> Estimate: [X]h
+```
+Hi Jon! Today on Lighter Platform Integration:
+• Fixed amount rounding shared by deposit and withdraw (done) — withdraw was sending slightly less than shown
+• Researched how to move funds from Lighter back to Koto (done) — we'll route through the Mayan bridge, report is linked on the board
+• Withdraw itself is at 60%, expected done tomorrow, plus recovery steps for stuck transfers
 ```
 
-### GH CLI — single task
-
-```bash
-gh issue create \
-  --repo Cyberk-Official/[repo-name] \
-  --title "[FR-XXX] [Hành động + đối tượng]" \
-  --body "## Mục tiêu
-[Kết quả cần đạt — reference FR-XXX]
-
-## Checklist
-- [ ] [Đầu việc 1]
-- [ ] [Đầu việc 2]
-
-## Tài liệu / Lưu ý
-> Feature: FR-XXX
-> Branch: feat/FR-XXX-short-desc" \
-  --label "dev" \
-  --assignee "[github-id]" \
-  --milestone "[W-number]"
-```
-
-### Checklist review trước khi push
-
-```markdown
-- [ ] Feature ID (FR-XXX / BR-XXX) present in title & body
-- [ ] Title = [FR-XXX] + hành động + đối tượng
-- [ ] Body: Mục tiêu + Checklist + Tài liệu
-- [ ] Task ≤ 4 giờ
-- [ ] Branch name: feat/FR-XXX-short-desc
-- [ ] Assignee: GitHub ID chính xác
-- [ ] Target date: YYYY-MM-DD
-- [ ] Labels, Epic, Milestone, Week đủ
-- [ ] Scope không vượt FR/BR trong PRD
-- [ ] Status = Backlog
-```
+Tại sao tốt: mỗi ý là một dòng có thật trên board, khách đọc là hiểu, đối chiếu được với bản PDF. Jon thấy ngay withdraw chậm vì có lý do chính đáng — không cần hỏi thêm.
 
 ---
 
-## Nguyên tắc chung
+## 5. Việc lớn — phải báo PO, không tự thêm
 
-| Không nên | Nên |
-|-----------|-----|
-| Title: "Authentication" | Title: "[FR-003] Implement refresh token endpoint" |
-| Task không có Feature ID | Mọi task gắn `FR-XXX` hoặc `BR-XXX` |
-| Prompt AI: "tạo tasks cho login" | Prompt AI: "Breakdown FR-003 với acceptance criteria + constraints" |
-| Approve AI output không đọc | Review scope, estimate, fields, hallucination |
-| Tạo task click tay trên GitHub UI | Push bằng `gh issue create` + `gh project item-add` |
-| Skip PRD, tạo task trước | Tạo/kiểm tra PRD trước, có Feature ID rồi mới tạo task |
-| Task 8 giờ "để nguyên" | Breakdown thành 2-3 task < 4h |
+Làm Withdraw, Shota thấy hoàn toàn chưa có màn hình lịch sử rút tiền. Không thuộc Milestone nào, ước chừng 10–12h.
+
+### Mẫu chưa tốt
+
+Shota tự tạo Milestone `Withdraw History` với 4 task trên board rồi bắt đầu làm.
+
+Tại sao chưa tốt: Milestone mới là scope mới. Có thể khách chưa cần, có thể đây là Feature Request cần báo giá — Shota vừa quyết thay PO và AM.
+
+### Mẫu tốt
+
+Shota nhắn PO trên group Internal:
+
+```
+Anh ơi, làm Withdraw em thấy thiếu hẳn phần lịch sử giao dịch rút tiền —
+người dùng không xem lại được lệnh rút nào đã xong, lệnh nào đang treo.
+Không thuộc Milestone nào trên board, em ước chừng 10–12h (UI + lưu trạng thái).
+Anh xem có cần thêm Milestone không ạ?
+```
+
+PO quyết: đây là phần thiếu của scope đã ký → chạy [Tạo Milestone](../../05-product-owner/po-milestone-create/milestone-create-process.md); hoặc là tính năng mới → [Feature Request](../../05-product-owner/po-feature-request/feature-request-process.md).
+
+---
+
+## Tóm tắt nhanh
+
+| Tình huống | Phản xạ sai | Phản xạ đúng |
+|---|---|---|
+| Nhánh nhỏ bị sót | Làm luôn trong task gốc, không ghi | Thêm task dưới cùng Milestone, Notes ghi lý do |
+| Code cũ phải viết lại | Tên task theo tên hàm, không Estimate | `Code Refactor:` + tác dụng, đủ 8 cột |
+| Chưa biết cách làm | `Research X`, xong không để lại gì | `Research:` + vấn đề cần giải, link báo cáo |
+| Bị hỏi *"hôm nay bạn đã làm gì?"* | Kể lại bằng trí nhớ: *"fixed some stuff"* | Mở board, đọc lại các dòng task đã làm — mỗi ý là một task có tên |
+| Việc lớn / không thuộc Milestone nào | Tự tạo Milestone mới | Nhắn PO: thiếu gì, ở đâu, ảnh hưởng gì, ước chừng bao nhiêu giờ |
 
 ---
 
 ## Links
 
-- [Quy trình tạo Task](dev-tasks-logs-process.md) — Flowchart, bảng bước, quy tắc cứng
-- [Cẩm nang tạo Task](dev-tasks-logs-handbook.md) — Cách nghĩ khi prompt AI, review, push
-- [AI Instruction](dev-tasks-logs-ai-instruction/dev-tasks-instruction.md) — Quy tắc cho AI
-- [Cẩm nang Board](../../05-product-owner/po-board-create/board-create-handbook.md) — Tổng quan quản lý dự án
-- [PRD/BRD Templates](../../../bootstrap/skills/write-prd/templates/) — Viết requirement
+- [Quy trình thêm task phát sinh](./dev-tasks-logs-process.md)
+- [Cẩm nang thêm task phát sinh](./dev-tasks-logs-handbook.md)
+- [Mẫu Milestone & Task (PO)](../../05-product-owner/po-milestone-create/milestone-create-example.md)

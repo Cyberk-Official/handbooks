@@ -35,6 +35,7 @@ Bộ tài liệu này gồm 4 loại, mỗi loại phục vụ một mục đíc
 | 2 | [Xử lý Feature Request — Cẩm nang cho PO](./feature-request-handbook.md) | Handbook | Định nghĩa, cách nghĩ từng chặng + mẫu ứng xử tốt/tồi |
 | 3 | [Mẫu tin nhắn & phản hồi](./feature-request-example.md) | Example | Mẫu tin nhắn Telegram/Email thực tế xuyên suốt 4 bước |
 | 4 | [Mẫu BRD & Báo giá mở rộng](./template/feature-request-brd-template.md) | Template | File mẫu BRD kèm 4 hạng mục Estimate & báo giá gửi khách hàng |
+| 5 | [AI Instruction viết BRD](./template/feature-request-brd-ai-instruction.md) | Template | Đưa cho AI cùng ghi chú buổi họp để có bản nháp BRD Mục 1–3 |
 
 ---
 

@@ -1,180 +1,141 @@
 ---
 type: delivery
-tags: [tasks, github, dev, handbook, ai-driven, spec-driven]
+tags: [tasks, google-sheet, dev, handbook, board]
 created: 2026-09-01
-updated: 2026-11-30
+updated: 2026-12-01
 author: anderson
 status: Nháp
 ---
 
-# Tạo Task trên Board — Cẩm nang cho Dev
+# Thêm task phát sinh lên Board — Cẩm nang cho Dev
 
-**Người chịu trách nhiệm:** [Tech Lead]
-**Cập nhật lần cuối:** 2026-09-01
+**Người chịu trách nhiệm:** Tech Lead
+**Cập nhật lần cuối:** 2026-12-01
 **Trạng thái:** Nháp
 
-Ở Cyberk, task không phải thứ bạn nghĩ ra rồi gõ tay lên board. Task là **output của AI** — bạn cho AI context, AI breakdown, bạn duyệt, AI push lên board. Trang này giúp bạn làm đúng từng bước.
+Task trên board phần lớn do PO tạo, cùng Tech Lead estimate từ trước. Nhưng bạn là người duy nhất nhìn thấy những việc chỉ lộ ra khi bắt tay vào code. Trang này giúp bạn đưa những việc đó lên board đúng cách — và biết lúc nào phải dừng lại để PO xử lý.
 
 ---
 
-## Tại sao phải logs tasks đầy đủ và khớp với tài liệu?
+## Vì sao phải đưa việc phát sinh lên board?
 
-Đây là **quy trình engineering của Cyberk** — không phải thêm việc cho bạn, mà là cách giúp bạn **làm ít hơn** mà hiệu quả hơn.
+Bạn nhận task `Withdraw from Lighter to Koto` 4 tiếng. Làm tới nơi mới thấy: hàm làm tròn số cũ sai, phải viết lại; và chưa ai nghĩ tới lúc bridge treo giữa chừng thì người dùng thấy gì. Hai ngày sau task mới xong.
 
-### 1. Traceability — trace mọi thứ dễ dàng
+Nếu hai việc kia không lên board:
+- **Khách** nhận PDF thấy task 4 tiếng đứng ở `Doing` 2 ngày → nhắn hỏi PO.
+- **PO** không biết vì sao, phải đi hỏi bạn, rồi giải thích lại cho khách.
+- **Lần báo giá sau** vẫn estimate thiếu đúng chỗ đó, vì dữ liệu cũ không ghi lại.
+- **Bạn** làm thêm 12 tiếng mà không có dòng nào ghi nhận công sức đó.
 
-Khi tasks trên board khớp với PRD/BRD (Feature ID), mọi thứ tự liên kết:
+Thêm 2 dòng lên board mất 2 phút. Không thêm thì cả team trả giá.
+
+### "Hôm nay bạn đã làm gì?"
+
+Bạn đi làm cả ngày, nhưng mở board ra không có dòng nào mang tên việc bạn đã làm. Rồi PO hỏi — hoặc tệ hơn, khách hỏi thẳng trong group — *"Hôm nay bạn đã làm gì?"*
+
+Lúc đó bạn chỉ còn cách kể lại bằng trí nhớ: *"Em sửa cái hàm làm tròn, rồi tìm hiểu bridge, rồi fix thêm mấy chỗ..."*. Không có tên task, không có số giờ, không có link báo cáo — nghe như đang **thanh minh**, dù bạn làm thật và làm nhiều. Khách không thấy được công sức của bạn, PO không có gì để bảo vệ bạn, và chính bạn cuối tuần cũng không nhớ nổi 5 ngày qua đã đi đâu.
+
+**Việc không có tên trên board là việc vô hình.** Tránh mọi kiểu làm việc "không tên":
+- Làm một việc mà không có task nào mang tên việc đó.
+- Nhét việc mới vào task cũ cho đỡ phải thêm dòng — task gốc phình ra, không ai hiểu vì sao trễ.
+- Ghi task chung chung kiểu `Fix bugs`, `Research`, `Update code` — có dòng nhưng vẫn không trả lời được câu hỏi.
+
+Log đủ thì câu trả lời có sẵn trên board, bạn chỉ cần mở ra:
 
 ```
-PRD (FR-003) → Tasks trên board → Branch (feat/FR-003-...) → PR → Code
+Hôm nay em làm 3 việc trên board, Milestone Lighter Platform Integration:
+- Code Refactor: fix amount rounding shared by deposit and withdraw — Done, 2h
+- Research: how to move funds from Lighter back to Koto — Done, 4h, báo cáo ở Notes
+- Withdraw from Lighter to Koto — Doing 60%, dự kiến xong mai
 ```
 
-Bạn nhìn 1 task biết ngay nó thuộc feature nào. Nhìn 1 branch biết ngay task nào. Nhìn 1 PR biết ngay scope gì. **Không ai cần hỏi bạn "đang làm gì" — board tự trả lời.**
+Không cần giải thích, không cần nhớ — board nói thay bạn.
 
-### 2. Context Engineering — chìa khóa để AI làm việc cho bạn
-
-Đây là phần quan trọng nhất. Khi tasks, docs, code đồng bộ với nhau, bạn đang tạo **context chất lượng cao** — và AI đọc được context đó. Kết quả:
-
-- **AI tạo tasks cho bạn** — từ docs, AI breakdown feature thành tasks với title, description, branch name, estimate. Chuyên nghiệp hơn viết tay.
-- **AI viết daily report cho bạn** — AI đọc board, biết bạn làm gì hôm nay, tự viết report. Bạn chỉ duyệt.
-- **AI quản lý dự án cho bạn** — sprint nào trễ, task nào block, ai đang overload — AI nhìn board trả lời được ngay.
-
-**Effort quy trình và báo cáo của bạn giảm gần như về 0.** Nhưng điều này chỉ hoạt động khi tasks trên board đầy đủ và khớp với tài liệu. Thiếu context = AI không giúp được = bạn phải làm tay.
-
-### 3. AI-first — AI tạo tasks, không phải bạn
-
-Ở Cyberk, **AI là người tạo tasks**. Bạn là người duyệt. Cụ thể:
-
-- AI đọc PRD/BRD → breakdown thành tasks với title, description, acceptance criteria, branch name
-- AI viết description chuyên nghiệp từ docs — đầy đủ Mục tiêu, Checklist, Feature ID
-- AI push lên board bằng GH CLI — đúng format, đủ trường, không thiếu sót
-- **Bạn chỉ cần: cho AI context đúng → duyệt output → approve**
-
-Nói ngắn: **logs tasks đầy đủ không phải thêm việc — mà là cách để AI làm việc thay bạn.**
+Board còn là **context cho AI**: AI đọc board để viết Daily Report, tìm task trễ, tổng hợp effort. Board thiếu việc thật thì AI báo cáo sai.
 
 ---
 
-## Bước 1: Kiểm tra Feature ID
+## 3 loại task bạn được tự thêm
 
-Trước khi prompt AI, bạn cần **Feature ID** (`FR-XXX` hoặc `BR-XXX`) từ PRD/BRD của dự án.
+### 1. User flow PO bỏ sót
 
-**Có Feature ID rồi?** → Nhảy sang Bước 2.
+Một nhánh nhỏ **của chính tính năng đang làm** mà task hiện có chưa bao gồm: trạng thái rỗng, một trường hợp lỗi, một bước xác nhận. Khách đã yêu cầu tính năng này — chỉ là lúc tách task chưa ai nghĩ tới nhánh đó.
 
-**Chưa có?** → Hai lựa chọn:
-1. **Liên hệ Dev Lead / PO** — nói rõ: "Feature X chưa có trong PRD, tôi cần Feature ID để tạo task."
-2. **Tự viết BRD** nếu bạn hiểu rõ yêu cầu — xem [quy trình viết BRD](../dev-write-brd/dev-write-brd-handbook.md). Chỉ cần 3 section, mất 15-30 phút.
+Tên task viết như mọi task khác: hành động + đối tượng, khách đọc là hiểu — `Show recovery steps when a Lighter withdrawal gets stuck`.
 
-> Không tự nghĩ ra Feature ID. Không skip bước này.
+> **Ranh giới:** nhánh nhỏ của tính năng **khách đã yêu cầu** → bạn thêm. Một **tính năng mới** khách chưa yêu cầu, dù bạn thấy rất nên có → báo PO. Đó là [Feature Request](../../05-product-owner/po-feature-request/feature-request-process.md), có thể là cơ hội mở rộng hợp đồng — không phải việc làm thêm miễn phí.
 
----
+### 2. Code Refactor
 
-## Bước 2: Break tasks — cách nghĩ trước khi prompt AI
+Mỗi Milestone đã có sẵn một task Code Refactor. Nhưng có lúc bạn gặp một đoạn code cũ **phải viết lại thì mới làm tiếp được**, hoặc thấy nợ kỹ thuật sẽ sinh lỗi nếu để lâu. Thêm task riêng, bắt đầu bằng `Code Refactor:`, và viết tên theo **tác dụng**, không theo tên hàm:
 
-AI breakdown rất nhanh, nhưng **bạn cần nghĩ trước** để output chính xác. Đây là kinh nghiệm break tasks:
+- ✅ `Code Refactor: fix amount rounding shared by deposit and withdraw`
+- ❌ `refactor roundUtil + useOrderHook`
 
-### Nguyên tắc break tasks
+Chưa chắc có đáng refactor ngay không → hỏi Tech Lead trước khi thêm.
 
-| Tình huống | Cách xử lý |
-|-----------|-----------|
-| **Milestone quá lớn** | Chia thành nhiều Epic nhỏ. Mỗi Epic = 1 tính năng, 1 team < 5 người hoàn thành trong 1 tuần |
-| **Task mơ hồ** — "Implement authentication" | Dừng lại. Hỏi rõ Dev Lead / PO / khách hàng: scope đến đâu? Login thôi hay cả register, reset password? |
-| **Task estimate > 4 giờ** | Break thành nhiều task con. VD: "Implement auth" → task 1: DB schema, task 2: API endpoint, task 3: unit tests |
-| **Nhiều task con (sub-tasks)** | Tạo **parent task** làm task tổng để quản lý domain. VD: `[FR-003] Auth — parent task` rồi sub-tasks bên dưới |
-| **Task không có Epic** | Không tạo. Mọi task PHẢI có Epic để trace. Task không có Epic = task trôi nổi, không ai biết nó thuộc feature nào |
+### 3. Research
 
-### Prompt AI
+Chưa biết cách làm thì đừng đoán, và đừng ngồi tìm hiểu "chui". Thêm task bắt đầu bằng `Research:`, tên nói rõ **đang tìm cách giải quyết chuyện gì**: `Research: how to move funds from Lighter back to Koto`, không phải `Research Lighter API`.
 
-Context đã có sẵn trong BRD (Feature ID, scope, acceptance criteria) và architect docs (tech stack). **Bạn không cần nhập lại.** Prompt chỉ cần tập trung vào **quy tắc break tasks:**
+Task research cũng không quá 4 tiếng, và **phải kết thúc bằng một báo cáo ngắn**:
+1. Có những cách giải quyết nào?
+2. Chọn cách nào, tại sao?
 
-**✅ Prompt tốt:**
-
-```
-Đọc BRD [link file BRD trong repo] và breakdown thành tasks cho GitHub Projects.
-
-Quy tắc:
-- Mỗi task < 4 giờ. Nếu lớn hơn, tách thành sub-tasks
-- Sub-tasks phải có parent task để quản lý domain
-- Mỗi task phải gắn Epic: [tên Epic]
-- Branch naming: feat/FR-XXX-short-desc
-- Task status mặc định: Backlog
-- Output: title, body (Mục tiêu + Checklist), branch name, estimate, label
-```
-
-**❌ Prompt tồi:**
-
-```
-Tạo tasks cho feature authentication
-```
-
-Tồi vì: không link BRD, không có quy tắc break. AI sẽ tự đoán scope, tự đoán cách chia — output không khớp quy trình.
-
-### Khi nào dừng lại hỏi thay vì prompt AI?
-
-- **Bạn đọc PRD mà không hiểu feature cần gì** → hỏi PO/khách hàng
-- **Acceptance criteria mơ hồ** ("hoạt động tốt", "nhanh") → yêu cầu con số cụ thể
-- **Không biết task này thuộc Epic nào** → hỏi Dev Lead
-- **Scope có thể overlap với feature khác** → confirm với team trước
-
-> **Quy tắc vàng:** Thà dừng 5 phút hỏi rõ scope, còn hơn tạo 10 task sai direction rồi phải xoá.
-
-## Bước 3: Duyệt — Tasks có khớp plan của bạn không?
-
-AI output danh sách tasks. Bạn chỉ cần trả lời **một câu hỏi:**
-
-> **Danh sách tasks này có khớp với kế hoạch triển khai của tôi không?**
-
-- **Khớp** → approve, sang Bước 4.
-- **Không khớp** → sửa prompt, bổ sung context, chạy lại. Hoặc thêm/bớt task cho đúng plan.
-
-Đừng lo AI sai trường hay thiếu field — AI đã được train output đúng format. Việc của bạn là **đảm bảo scope và thứ tự triển khai hợp lý với thực tế dự án.**
+Link báo cáo ở cột Notes. Nếu cách được chọn sinh ra thêm việc lớn → báo PO để estimate cùng Tech Lead. Xem [mẫu báo cáo research](../../05-product-owner/po-milestone-create/milestone-create-example.md#3-task-research).
 
 ---
 
-## Bước 4: AI push lên board
+## Lúc nào phải dừng lại báo PO thay vì tự thêm?
 
-Sau khi duyệt, dùng GH CLI để push. Không click tay trên GitHub UI.
+Bạn **chỉ thêm task vào Milestone đã có**. Không tạo Milestone mới, kể cả khi bạn chắc chắn cần. Dừng lại báo PO khi:
 
-```bash
-gh issue create \
-  --repo Cyberk-Official/[repo-name] \
-  --title "[FR-003] Implement refresh token endpoint" \
-  --body-file task-body.md \
-  --label "dev" \
-  --assignee "hungdn-cyberk" \
-  --milestone "W36"
+| Dấu hiệu | Vì sao |
+|---|---|
+| Việc phát sinh **không thuộc Milestone nào** đang có | Có thể là một Milestone bị thiếu — PO chạy [Tạo Milestone](../../05-product-owner/po-milestone-create/milestone-create-process.md) |
+| Ước chừng **từ 8 giờ trở lên**, hoặc phải thêm nhiều task cho cùng một nhánh | Đủ lớn để ảnh hưởng timeline và chi phí — cần PO và AM quyết |
+| Là **tính năng mới** khách chưa yêu cầu, hoặc **khách nhắn thẳng** cho bạn | Đi theo [Feature Request](../../05-product-owner/po-feature-request/feature-request-process.md) |
+| Là **bug** | Đưa lên GitHub Issue, báo PO — PO tạo task sửa theo [Internal Daily](../../05-product-owner/po-internal-daily/internal-daily-process.md) |
+
+**Cách báo PO tốt:**
+
+```
+Anh ơi, làm Withdraw em thấy thiếu hẳn phần lịch sử giao dịch rút tiền —
+người dùng không xem lại được lệnh rút nào đã xong, lệnh nào đang treo.
+Không thuộc Milestone nào trên board, em ước chừng 10–12h (UI + lưu trạng thái).
+Anh xem có cần thêm Milestone không ạ?
 ```
 
-Có nhiều task? → Xem [script mẫu trong Example](dev-tasks-logs-example.md).
+Có đủ: thiếu gì, ở đâu, ảnh hưởng gì, ước chừng bao nhiêu giờ. PO cầm tin nhắn này là chạy được Tạo Milestone ngay.
 
 ---
 
-## Khi nào đổi trạng thái task?
+## Thêm xong rồi thì sao?
 
-```
-Backlog → Todo:      Task được approve vào Sprint
-Todo → In Progress:  Bạn bắt đầu code (tạo branch)
-In Progress → Done:  PR merged
-```
+Nêu task vừa thêm trong buổi [Internal Daily](../../05-product-owner/po-internal-daily/internal-daily-process.md) gần nhất. PO xác nhận ở bước CHANGE: giữ nguyên, chỉnh tên, dời sprint, hoặc chuyển thành Milestone riêng nếu thấy lớn hơn bạn nghĩ.
 
-Task kéo dài hơn dự kiến? → Comment trong issue, báo Lead, tách task nếu > 4h.
+Nếu task phát sinh **làm trễ ngày xong** của task khác hoặc của Milestone → nhắn PO ngay trên group Internal. PO cần biết trước khi gửi PDF cho khách, không phải sau.
 
 ---
 
 ## Tóm lại
 
-| Bước | Bạn làm gì |
-|------|-----------|
-| 1 | Tìm Feature ID trong PRD. Chưa có → hỏi Dev Lead |
-| 2 | Prompt AI: Feature ID + context + constraints |
-| 3 | Duyệt: tasks có khớp plan của tôi không? |
-| 4 | AI push lên board bằng GH CLI |
+| Câu hỏi | Trả lời |
+|---------|---------|
+| Được tự thêm gì? | Task phát sinh: user flow bị sót, Code Refactor, Research — vào Milestone đã có |
+| Không được làm gì? | Tạo Milestone mới, thêm tính năng khách chưa yêu cầu, sửa/xoá task của người khác |
+| Thêm lúc nào? | Trước khi bắt tay làm |
+| Vì sao phải log đủ? | Khi PO / khách hỏi *"hôm nay bạn đã làm gì?"*, board trả lời thay bạn. Việc không có tên trên board là việc vô hình |
+| Task cần gì? | Đủ 8 cột, không quá 4 tiếng, tên khách đọc là hiểu, Notes ghi lý do phát sinh |
+| Từ 8 giờ trở lên? | Dừng, báo PO |
+| Thêm xong? | Báo PO trong Internal Daily; trễ tiến độ thì nhắn ngay |
 
 ---
 
 ## Links
 
-- [Quy trình tạo Task](dev-tasks-logs-process.md) — Flowchart, quy tắc cứng
-- [Mẫu Task tốt/tồi](dev-tasks-logs-example.md) — Template, GH CLI scripts
-- [AI Instruction](dev-tasks-logs-ai-instruction/dev-tasks-instruction.md) — Quy tắc cho AI
-- [Cẩm nang Board](../../05-product-owner/po-board-create/board-create-handbook.md) — Tổng quan quản lý dự án
-- [Daily Report](../dev-daily-report/daily-report-handbook.md) — Task → report cho khách
+- [Quy trình thêm task phát sinh](./dev-tasks-logs-process.md) — `CHECK → ADD → NOTIFY`
+- [Mẫu task phát sinh](./dev-tasks-logs-example.md)
+- [Tạo Milestone (PO)](../../05-product-owner/po-milestone-create/milestone-create-handbook.md) — Cách PO tách task gốc
+- [Cẩm nang Board](../../05-product-owner/po-board-create/board-create-handbook.md) — 8 cột, Status, Notes
+- [Dev Daily](../dev-daily/dev-daily-process.md)

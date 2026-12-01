@@ -75,7 +75,7 @@ flowchart LR
 | Tên các Task và Milestone phải meaningful, khách hàng đọc phải hiểu | Khách nhận board dưới dạng PDF mỗi ngày |
 | Meeting minutes với khách hàng có tasks mới phải cập nhật vào board ngay | Việc không lên board thì không tồn tại |
 | Sửa bug nào thì có task cho đúng bug đó trong tab sprint, link GitHub Issue ở cột Notes | Bug có giờ, có người nhận, QA biết test lại cái gì |
-| PO có trách nhiệm đưa task lên board, và Assign cho member | Một người chịu trách nhiệm, không đùn đẩy |
+| PO có trách nhiệm đưa task lên board, và Assign cho member. Dev chỉ được tự thêm task phát sinh *(user flow bị sót, Code Refactor, Research)* vào Milestone đã có, theo [Dev Tasks Logs](../../04-developer/dev-tasks-logs/dev-tasks-logs-process.md) — không tạo Milestone mới | Một người chịu trách nhiệm, không đùn đẩy; việc Dev phát hiện vẫn lên board ngay |
 | Member có trách nhiệm cập nhật tiến độ | Người làm là người biết rõ nhất |
 | Luôn copy từ `TEMPLATE`, lưu trong folder Project Management | Mọi board cùng một chuẩn, cả team + COO cùng thấy |
 | Tên tab đặt theo sprint: `sprint_1`, `sprint_2`... | Mọi task luôn thuộc một sprint, có người, có ngày |

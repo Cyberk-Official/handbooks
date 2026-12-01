@@ -60,8 +60,7 @@ handbook/
 │   ├── dev-project-onboarding/  #   Tham gia dự án mới
 │   ├── dev-project-offboarding/ #   Bàn giao khi Developer rời dự án
 │   ├── dev-daily-report/        #   Viết Daily Report gửi khách hàng
-│   ├── dev-tasks-logs/          #   Tạo & quản lý task trên board (AI-driven)
-│   ├── dev-write-brd/           #   Viết BRD khi phát sinh yêu cầu mới
+│   ├── dev-tasks-logs/          #   Thêm task phát sinh vào Milestone đã có
 │   └── dev-solana-contract/     #   Quy trình làm dự án Solana contract
 │
 ├── 🎯 05-product-owner/         # Dành cho Product Owner

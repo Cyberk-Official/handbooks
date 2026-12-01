@@ -134,4 +134,6 @@ flowchart LR
 Các tài liệu dưới đây là file gửi riêng cho khách hàng, biểu mẫu để copy điền chữ hoặc tập lệnh dành cho AI thực thi:
 
 - **Biểu mẫu BRD & Báo giá mở rộng (Feature Request):** [feature-request-brd-template.md](./po-feature-request/template/feature-request-brd-template.md)
+- **AI Instruction viết BRD (Feature Request):** [feature-request-brd-ai-instruction.md](./po-feature-request/template/feature-request-brd-ai-instruction.md)
+- **AI Instruction tách Milestone thành task:** [milestone-create-ai-instruction.md](./po-milestone-create/template/milestone-create-ai-instruction.md)
 - **Cẩm nang bàn giao dành riêng cho Member rời dự án:** [member-leave-member-handbook.md](./po-member-leave/member-leave-member-handbook.md)

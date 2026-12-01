@@ -2,7 +2,7 @@
 type: delivery
 tags: [handbook, project-management, client-management, communication]
 created-date: 2026-11-19
-updated-date: 2026-11-30
+updated-date: 2026-12-01
 author: anderson
 status: Nháp
 ---
@@ -82,7 +82,7 @@ PO (Sai lầm 2 — Hứa ẩu không qua quy trình):
 Tại sao tồi: Sai lầm 1 biến cơ hội mở rộng doanh thu thành cuộc cãi vã hợp đồng. Sai lầm 2 tự trói tay cả team khi chưa biết logic chia phí 20% phức tạp cỡ nào. Và nguy hiểm không kém: trong họp chỉ ậm ừ *"Let me check"* rồi tắt máy im lặng — khiến Jon mặc định team đã nhận làm miễn phí!
 
 👉 **Cách làm đúng của PO Cyberk:**
-1. **Ngay trên buổi call:** Đón nhận cơ hội bằng sự hào hứng, rồi dành 10–15 phút hỏi rõ luồng mong muốn (*Ai được mời? Tính 20% trên phí nào? Trả thưởng lúc nào?*) để lấy đủ nguyên liệu viết **BRD** bằng skill viết BRD.
+1. **Ngay trên buổi call:** Đón nhận cơ hội bằng sự hào hứng, rồi dành 10–15 phút hỏi rõ luồng mong muốn (*Ai được mời? Tính 20% trên phí nào? Trả thưởng lúc nào?*) để lấy đủ nguyên liệu viết **BRD** (xem [cách viết BRD](#viết-brd-sau-buổi-họp--3-phần-bắt-buộc) ngay bên dưới).
 2. **Ngay sau buổi họp:** Gửi tin nhắn trên Telegram đính kèm **BRD** vừa viết, báo rõ **quy trình tiếp theo của Cyberk** (Tech Lead estimate trong 24h → Trình bày Proposal ngày mai) và **báo trước mức phí mở rộng tiêu chuẩn `$25/giờ`** để khách biết chừng.
 
 **✅ Cách tốt (Lời đáp trực tiếp ngay trên buổi họp):**
@@ -90,6 +90,99 @@ Tại sao tồi: Sai lầm 1 biến cơ hội mở rộng doanh thu thành cuộ
 ```
 PO: "Love that idea Jon — a 20% fee rebate loop right after launch will be huge for organic trader growth! Since this is a brand-new flow outside our v1 scope, let's take 10 minutes right now to map out how you want the rebate rules to work. Right after this call, I'll write up a clean BRD and have our Tech Lead estimate the hours within 24 hours so we keep your Nov 28 launch safe!"
 ```
+
+### Viết BRD sau buổi họp — 3 phần bắt buộc
+
+BRD là thứ khách đọc để thấy *"team hiểu đúng ý mình"*, và là đầu vào duy nhất để Tech Lead estimate. Viết sơ sài thì Tech Lead nhẩm mò, khách hiểu một đằng, team làm một nẻo.
+
+**Nguyên tắc gốc: BRD là góc nhìn business — trả lời *"cái gì"* và *"tại sao"*, không trả lời *"làm thế nào"*.** Database, API, cronjob… là việc của Tech Lead ở bước ESTIMATE (Mục 4 của [mẫu BRD](./template/feature-request-brd-template.md)). PO viết tech spec vừa tốn thời gian, vừa dễ trói tay team bằng một giải pháp chưa ai kiểm chứng.
+
+Ngay sau buổi họp, PO điền **Mục 1–3** của [mẫu BRD](./template/feature-request-brd-template.md):
+
+**1. Executive Summary — Vấn đề gì, giải pháp gì, thành công trông thế nào.** Bối cảnh phải có con số hoặc mục tiêu kinh doanh cụ thể, và có ít nhất 1 chỉ số đo được thành công.
+
+```
+❌ Tồi:
+Client wants a referral feature.
+
+✅ Tốt:
+Business Context: Koto launches v1 on Nov 28 and needs organic trader growth
+without paid ads. Jon wants early traders to invite their network in exchange
+for a share of their invitees' trading fees.
+Proposed Solution: Each verified user gets an invite link, tracks invited
+friends, and earns a daily 20% USDC rebate on their invitees' trading fees.
+Success Metric: ≥ 25% of new signups come through referral links within
+60 days after release.
+```
+
+**2. Scope Boundary — Làm gì, và KHÔNG làm gì (kèm lý do).** Out of Scope quan trọng ngang In Scope: nó là hàng rào chống *scope creep* và là căn cứ để Tech Lead không estimate thừa. Mỗi mục Out of Scope phải có lý do — để Phase 2, thuộc Milestone khác, hay chưa cần.
+
+```
+❌ Tồi:
+In Scope: Referral system
+Out of Scope: (để trống)
+
+✅ Tốt:
+In Scope:
+- Invite link per verified user
+- Referral dashboard: invited users, volume, daily rebates
+- Daily 00:00 UTC rebate calculation (20% of net trading fee)
+Out of Scope:
+- Multi-tier commissions (Tier 2, Tier 3) — deferred to Phase 2
+- Custom influencer promo codes — needs a separate pricing discussion
+```
+
+Out of Scope trống = ai cũng có quyền thêm: *"Làm luôn Tier 2 đi em"*, *"Thêm mã cho KOL nữa nhé"* — và con số estimate đã chốt với khách vỡ ngay.
+
+**3. Business Requirements (`BR-XXX`) — Mỗi BR là một nhu cầu cụ thể, có tiêu chí "xong".** Mỗi BR gồm: **Requirement Statement** (hệ thống **MUST / SHOULD** làm gì, để đạt mục tiêu gì), **Business Rationale** (tại sao cần — không có thì sao) và **Acceptance Criteria** kiểm chứng được.
+
+```
+❌ Tồi:
+BR-001: Referral
+Requirement: Users can refer friends.
+Criteria: Works well, fast.
+
+✅ Tốt:
+BR-001: Referral Attribution on Signup
+Requirement: The system MUST permanently link a new user to the referrer
+whose invite link they signed up with, so that rebates are paid to the right person.
+Rationale: Without reliable attribution, rebates can't be calculated and
+referrers lose trust in the program.
+Acceptance Criteria:
+- [ ] A user who signs up via a valid invite link is linked to that referrer
+- [ ] A user can only ever be linked to one referrer
+- [ ] Self-referral (same wallet or device) is flagged and earns no rebate
+```
+
+*"Works well"*, *"nhanh"*, *"đẹp"* không phải tiêu chí — QA không test được, Tech Lead không estimate được, và khách có thể nói *"chưa đúng ý"* mãi không dừng. Mỗi tiêu chí phải trả lời được câu hỏi: **"Làm sao kiểm tra cái này đã đúng?"** Với luồng có logic tiền bạc hoặc trường hợp đặc biệt, thêm **Key Scenarios** dạng `Given / When / Then` như trong mẫu.
+
+> **Viết thêm khi tính năng phức tạp:** **Business Rules** (quy tắc cứng, VD: *"chỉ trả rebate cho giao dịch > $1"*), **Non-Functional Requirements** (yêu cầu hiệu năng, bảo mật cụ thể), **Risks** (rủi ro business rõ ràng). Tính năng thường thì 3 phần trên là đủ.
+
+### Dùng AI viết nháp BRD — PO review, không copy-paste
+
+Bạn không cần viết từ trang trắng. Đưa cho AI ghi chú buổi họp kèm [AI Instruction viết BRD](./template/feature-request-brd-ai-instruction.md):
+
+```
+Đọc AI instruction đính kèm. Dự án Koto (sàn giao dịch, sắp launch v1 ngày 28/11).
+Trong buổi Daily Demo hôm nay, Jon muốn thêm Referral & 20% Fee Rebate:
+- User đã xác minh có link mời riêng
+- Người mời nhận 20% phí giao dịch của người được mời, trả USDC mỗi ngày lúc 00:00 UTC
+- Một người chỉ được gắn với 1 người mời; chặn tự mời chính mình
+- Jon chưa cần hoa hồng nhiều tầng, để sau
+Mục tiêu: tăng user tự nhiên sau launch, không chạy quảng cáo.
+Viết giúp tôi Mục 1–3 của BRD.
+```
+
+AI ra bản nháp → **bạn review và sửa cho đúng những gì khách đã nói**. Bạn là người ngồi trong buổi họp, không phải AI. Đặc biệt soát kỹ 3 chỗ: AI có tự thêm scope mà khách chưa nhắc không, Acceptance Criteria có kiểm chứng được không, Out of Scope có đúng điều đã thống nhất với khách không. Nếu ghi chú quá sơ sài, AI sẽ hỏi lại — đó là dấu hiệu bạn cần hỏi thêm khách trước khi gửi BRD.
+
+> **BRD là file, không phải tin nhắn.** Gửi khách link hoặc file BRD đính kèm tin nhắn, đừng gõ yêu cầu vào khung chat. Tin nhắn trôi mất; file BRD có lịch sử sửa đổi, Tech Lead estimate trên đó, AI đọc được để tách task, và chính file đó sẽ đính kèm Email chốt confirm ở bước Proposal.
+
+**Checklist trước khi gửi BRD cho khách:**
+- [ ] Executive Summary có bối cảnh kinh doanh cụ thể và ít nhất 1 chỉ số thành công đo được
+- [ ] Mỗi mục Out of Scope đều có lý do
+- [ ] Mỗi `BR-XXX` có Statement (MUST/SHOULD), Rationale và Acceptance Criteria kiểm chứng được
+- [ ] Không có tech spec (bảng database, API, kiến trúc) — để dành cho Tech Lead ở Mục 4
+- [ ] Không có scope nào khách chưa nói tới
 
 > 📋 Xem mẫu tin nhắn gửi ngay sau buổi họp kèm mức `$25/hour`: [Bước 1 — Mẫu tin nhắn Understand](./feature-request-example.md#bước-1-understand--tiếp-nhận--làm-rõ-yêu-cầu)
 
@@ -196,7 +289,7 @@ Toàn bộ cẩm nang xử lý Feature Request (`> 20h`) gói gọn trong bảng
 |-------|-----------------------------------|-------------------|
 | **Tâm thế gốc** | Xem yêu cầu mới là **cơ hội tốt** (thêm doanh thu cho công ty, thêm việc cho anh em) | Coi yêu cầu mới của khách là *"việc phiền hà"* |
 | **Ngoại lệ `< 8h`** | Các mục rất nhanh (*Terms & Policy, Forgot Password, 2FA cơ bản...*) → Đưa lên board làm luôn | Máy móc bắt khách họp viết BRD và thu phí lặt vặt |
-| **1. UNDERSTAND** | Hào hứng làm rõ trong họp → Viết **BRD** → Nhắn sau họp báo quy trình tiếp theo & mức **`$25/giờ`** | Phủ đầu *"Ngoài hợp đồng"* hoặc họp xong im lặng không nhắn gì |
+| **1. UNDERSTAND** | Hào hứng làm rõ trong họp → Viết **BRD** đủ 3 phần (Summary có chỉ số, Scope có Out of Scope kèm lý do, `BR-XXX` có tiêu chí kiểm chứng được) → Nhắn sau họp báo quy trình tiếp theo & mức **`$25/giờ`** | Phủ đầu *"Ngoài hợp đồng"*, họp xong im lặng không nhắn gì, hoặc gửi BRD sơ sài / viết tech spec thay Tech Lead |
 | **2. ESTIMATE** | Giao BRD để Tech Lead tính đủ **4 hạng mục + buffer 30%–50%** trong **≤ 24h** *(quá 24h báo Anderson)* | Bắt Tech Lead nhẩm mò khi chưa có BRD; quá 24h để khách tự hỏi |
 | **3. APPROVAL** | Trình **AM (Anderson / Brian)** đủ BRD + 4 mục Estimate + mức phí `$25/h` + bối cảnh khách hàng | Hỏi trống không *"Ca này thu tiền hay free anh?"* |
 | **4. PROPOSAL** | Trình bày **BRD + 4 hạng mục + tổng giờ** + chi phí → Khi khách gật đầu, **gửi Email chốt confirm** chờ khách reply xác nhận | Báo cục giá trơ trọi, lộ chữ *"buffer"*, hoặc chỉ chốt miệng trên call/chat mà không có Email lưu bằng chứng |
@@ -208,4 +301,5 @@ Toàn bộ cẩm nang xử lý Feature Request (`> 20h`) gói gọn trong bảng
 
 - [Quy trình Tiếp nhận & Xử lý Feature Request](./feature-request-process.md) — Flowchart, vai trò, quy tắc cứng & checklist
 - [Mẫu BRD & Báo giá mở rộng](./template/feature-request-brd-template.md) — File mẫu BRD kèm báo giá mở rộng cho PO copy sử dụng ngay
+- [AI Instruction viết BRD](./template/feature-request-brd-ai-instruction.md) — Đưa cho AI cùng ghi chú buổi họp để có bản nháp Mục 1–3
 - [Mẫu tin nhắn Không Tốt vs Tốt](./feature-request-example.md) — Toàn bộ mẫu tin nhắn copy-paste với Jon qua 4 bước

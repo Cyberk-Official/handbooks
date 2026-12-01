@@ -2,7 +2,7 @@
 type: delivery
 tags: [handbook, milestone, estimate, board, google-sheet]
 created-date: 2026-11-26
-updated-date: 2026-11-30
+updated-date: 2026-12-01
 author: anderson
 status: Nháp
 ---
@@ -65,6 +65,29 @@ Xem [mẫu task research và báo cáo](./milestone-create-example.md#3-task-res
 
 ---
 
+## Dùng AI tách task từ BRD — PO và Tech Lead chốt lại
+
+Có BRD hoặc PRD rồi thì bạn không cần tự gõ từng dòng task. Đưa cho AI đầu vào của Milestone kèm [AI Instruction tách task](./template/milestone-create-ai-instruction.md):
+
+```
+Đọc AI instruction đính kèm. Milestone: Referral & Fee Rebate Rollout (dự án Koto).
+Đầu vào: BRD FR-001 đính kèm (Mục 1–3).
+Tách thành task để dán vào board.
+```
+
+AI trả về bảng `Milestones · Tasks · Estimate (h) · Notes` đúng cột của board, đã có đủ task UX/UI, QA, Code Refactor và xử lý lỗi, kèm danh sách *task nào phục vụ BR nào*, các trường hợp đặc biệt AI **gợi ý** nhưng không tự thêm, và câu hỏi mở. Bảng này là **bản nháp** — bạn và Tech Lead vẫn ngồi soát ở bước ESTIMATE.
+
+Khi soát bản nháp, kiểm 4 điều:
+
+1. **Mỗi task truy ngược được về một yêu cầu** trong BRD *(một `BR-XXX` hoặc một mục In Scope)*. Task không truy ngược được là scope thừa — bỏ đi. Một BR không có task nào là bị sót — thêm vào.
+2. **Không bỏ sót tầng.** Đi lần lượt: thiết kế → dữ liệu → xử lý phía server → giao diện → xử lý lỗi → kiểm thử → refactor. Tầng nào cần mà chưa có task là chỗ Estimate sẽ hụt.
+3. **Tên task = hành động + đối tượng cụ thể**, người khác nhận task đọc là biết phải làm gì, khách đọc là hiểu. `Trading` hay `Do backend work` thì chưa đạt.
+4. **Số giờ AI gợi ý chỉ là điểm bắt đầu.** Tech Lead chốt lại từng dòng — AI không biết code hiện tại của dự án, không biết task nào đụng vào phần hệ thống đang mong manh.
+
+> **AI không thay được buổi ngồi cùng Tech Lead.** AI giúp bạn có bảng đủ hạng mục trong 2 phút thay vì 30 phút, để thời gian ngồi với Tech Lead dành cho việc quan trọng: tìm phần còn thiếu và chốt số giờ thật.
+
+---
+
 ## Vì sao PO estimate cùng Tech Lead / Dev?
 
 PO hiểu khách cần gì. Dev hiểu hệ thống cần gì. Estimate một mình thì chỉ thấy một nửa bức tranh.
@@ -103,7 +126,7 @@ Tại sao tốt: Dev chỉ ra phần PO không thấy. Task được tách nhỏ
 
 Khi khách hỏi effort của tuần này, PO không có số để trả lời. Khó thấy hơn là chuyện Estimate còn là dữ liệu để đánh giá team và để báo giá dự án sau. Cột Estimate bỏ trống hoặc điền đại thì số liệu đánh giá và thực tế không khớp nhau, và lần báo giá tới lại phải đoán.
 
-Vì vậy task mới lên board lúc nào cũng có số giờ, ước lượng cùng người sẽ làm — kể cả task phát sinh giữa sprint trong buổi [Internal Daily](../po-internal-daily/internal-daily-process.md).
+Vì vậy task mới lên board lúc nào cũng có số giờ, ước lượng cùng người sẽ làm — kể cả task phát sinh giữa sprint trong buổi [Internal Daily](../po-internal-daily/internal-daily-process.md), và task Dev tự thêm khi phát hiện việc trong lúc làm *(user flow bị sót, Code Refactor, Research — xem [Dev Tasks Logs](../../04-developer/dev-tasks-logs/dev-tasks-logs-process.md))*. Dev chỉ được thêm task vào Milestone đã có; Milestone mới luôn đi qua quy trình này.
 
 ---
 
@@ -117,6 +140,8 @@ Vì vậy task mới lên board lúc nào cũng có số giờ, ước lượng 
 | Tách task cần đủ gì? | UX/UI, QA, Code Refactor, xử lý lỗi, mỗi task ≤ 4 tiếng |
 | Estimate với ai? | PO ngồi cùng Tech Lead / Dev có kinh nghiệm. Ghi giờ thật, buffer cộng ở bước báo giá |
 | Chưa biết cách làm thì sao? | Tạo task research ≤ 4 tiếng, nộp báo cáo: các cách giải quyết, cách chọn và lý do |
+| Dùng AI tách task được không? | Được — AI ra bản nháp đủ hạng mục; PO soát truy ngược về BRD, đủ tầng, tên task; Tech Lead chốt số giờ |
+| Dev phát hiện thêm việc khi đang làm? | Dev tự thêm task vào Milestone đã có. Milestone mới thì Dev báo PO, PO chạy quy trình này |
 
 ---
 
@@ -124,5 +149,7 @@ Vì vậy task mới lên board lúc nào cũng có số giờ, ước lượng 
 
 - [Quy trình Tạo Milestone](./milestone-create-process.md) — `DEFINE → BREAKDOWN → ESTIMATE`
 - [Mẫu Milestone & Task](./milestone-create-example.md)
+- [AI Instruction tách task](./template/milestone-create-ai-instruction.md) — Đưa cho AI cùng BRD/PRD để có bản nháp danh sách task
+- [Dev Tasks Logs](../../04-developer/dev-tasks-logs/dev-tasks-logs-process.md) — Dev thêm task phát sinh vào Milestone đã có
 - [Khởi tạo Board](../po-board-create/board-create-process.md) — Board Rule, 8 cột
 - [Feature Request](../po-feature-request/feature-request-process.md) — Khi khách thêm Milestone mới

@@ -92,7 +92,7 @@ Mỗi dự án để lại một bài học về một loại sản phẩm. Nế
 | Khách cần làm nhanh, chưa xong giấy tờ | Làm design (Bước 1) và giấy tờ hợp đồng cùng lúc. Kick-off không cần đợi PRD |
 | Khách đã có source code | Đi qua Source Code Rescue trước. Báo cáo audit là đầu vào của Bước 1 |
 | Bước 1 kéo dài quá 1 tuần vì specs chưa chốt được | PO báo Anderson, kèm danh sách những điểm còn chưa chốt |
-| Khách đổi yêu cầu giữa Bước 3 | Ghi nhận và đánh giá impact theo [Viết BRD khi phát sinh yêu cầu mới](../../04-developer/dev-write-brd/dev-write-brd-process.md). Không hứa ngay tại buổi call |
+| Khách đổi yêu cầu giữa Bước 3 | Ghi nhận và đánh giá impact theo [quy trình Feature Request](../../05-product-owner/po-feature-request/feature-request-process.md). Không hứa ngay tại buổi call |
 
 ---
 
