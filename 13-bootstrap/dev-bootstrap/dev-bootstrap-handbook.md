@@ -13,7 +13,7 @@ status: Nháp
 **Cập nhật lần cuối:** 2026-09-06
 **Trạng thái:** Nháp
 
-Hợp đồng vừa ký. PRD đã có. Và bạn có **3–5 ngày** để biến một repo trống thành nền tảng đủ vững để cả team nhảy vào làm business logic ngay từ Sprint 1.
+Kick-off vừa xong. Khách đã chơi thử concept từ lúc bidding. Bạn có **3–5 ngày**, song song với design, để biến concept đó thành nền tảng đủ vững cho cả team làm business logic ngay từ ngày 7 của `BUILD`. Đừng dựng lại từ đầu: concept đã có sẵn phần nền.
 
 Trang này giúp bạn hiểu **cách nghĩ đúng** ở từng quyết định trong Bootstrap — không chỉ làm gì, mà tại sao làm vậy, và những gì thường đi sai.
 
@@ -21,7 +21,7 @@ Trang này giúp bạn hiểu **cách nghĩ đúng** ở từng quyết định 
 
 ## 1. Bootstrap không phải "setup nhanh cho có" — đó là đầu tư kiến trúc
 
-Lỗi tư duy phổ biến nhất: Bootstrap = làm nhanh, kịp deadline Sprint 1.
+Lỗi tư duy phổ biến nhất: Bootstrap = làm nhanh, kịp ngày 7.
 
 Sai. Bootstrap là thời điểm duy nhất bạn có thể **quyết định kiến trúc mà không phải trả giá ngay**. Một quyết định sai về naming convention, folder structure, hay database schema ở giai đoạn này sẽ ám ảnh cả dự án 6 tháng sau.
 
@@ -56,7 +56,7 @@ Vấn đề: khi bạn nhớ trong đầu, team còn lại không biết. Và kh
 → Migration lúc đã có data production = đau đầu
 ```
 
-**Quy tắc:** ERD phải được CTO **ký duyệt bằng comment trên PR hoặc message Telegram** trước khi tech lead viết một dòng migration. Không có exception.
+**Quy tắc:** ERD phải được CTO **ký duyệt bằng comment trên PR hoặc message Telegram** trước khi Team Asimov viết một dòng migration. Không có exception.
 
 ---
 
@@ -68,7 +68,8 @@ Vấn đề: khi bạn nhớ trong đầu, team còn lại không biết. Và kh
 
 | Module | Mức độ hoàn thiện |
 |--------|------------------|
-| Repo setup, CI/CD cơ bản | 100% |
+| Repo setup, nhận lại concept | 100% |
+| Môi trường dev, staging, production + CI/CD deploy | 100% |
 | Database schema (tất cả entity) | 100% |
 | Authentication (register/login/logout/refresh) | 100% |
 | RBAC — roles và permissions cơ bản | 100% |
@@ -83,9 +84,9 @@ Vấn đề: khi bạn nhớ trong đầu, team còn lại không biết. Và kh
 - UI polish, animations, responsive
 - Edge cases và error handling nâng cao
 - Performance optimization
-- Feature từ backlog chưa được PO ưu tiên Sprint 1
+- Feature từ backlog chưa được PO ưu tiên cho `BUILD`
 
-> **Nếu developer hỏi "làm thêm X không?"** → câu trả lời luôn là "backlog Sprint 1" trừ khi X là nền tảng bắt buộc.
+> **Nếu developer hỏi "làm thêm X không?"** → câu trả lời luôn là "để vào backlog của `BUILD`" trừ khi X là nền tảng bắt buộc.
 
 ---
 
@@ -113,13 +114,13 @@ Auth là module quan trọng nhất và khó refactor nhất. Quyết định sa
 
 ## 5. Admin Panel — không phải "nice to have"
 
-Nhiều team để Admin Panel sang Sprint 2-3 vì nghĩ là "sau tính". Sai lầm.
+Nhiều team để Admin Panel sang tuần thứ hai, thứ ba của `BUILD` vì nghĩ là "sau tính". Sai lầm.
 
 **Tại sao Admin cần có từ Bootstrap:**
 1. Team cần seed data để test — admin panel là cách nhanh nhất
-2. Client muốn xem data thật khi demo Sprint 1 — không có admin = không có gì để show
+2. Khách muốn xem data thật trong các buổi demo đầu tiên của `BUILD` — không có admin = không có gì để show
 3. QA cần tool để tạo test case — không có admin = tạo data bằng SQL thủ công
-4. Sau Sprint 1 mới làm admin = đã có user data thật, rủi ro cao hơn
+4. Để sau mới làm admin = đã có user data thật, rủi ro cao hơn
 
 **Admin tối thiểu trong Bootstrap:**
 - Login riêng (hoặc dùng role Admin từ RBAC)
@@ -158,11 +159,12 @@ Team: [clone về, lỗi, không biết cần .env gì, không biết port mặc
 
 | Câu hỏi | Câu trả lời đúng |
 |---------|-----------------|
-| Làm Bootstrap để làm gì? | Để Sprint 1 làm được business logic ngay, không mất thời gian setup |
+| Làm Bootstrap để làm gì? | Để `BUILD` làm được business logic ngay từ ngày 7, không mất thời gian setup |
 | Scope Bootstrap đến đâu? | Infrastructure 50–80%, không có business logic |
 | ERD phải làm khi nào? | Trước khi viết một dòng migration |
 | Ai duyệt ERD? | CTO — bắt buộc, không có exception |
-| Bootstrap bao lâu? | 3–5 ngày. Quá 7 ngày → escalate |
+| Bootstrap bao lâu? | 3–5 ngày, song song design, xong trước ngày 7 |
+| Bắt đầu từ đâu? | Từ concept lúc bidding, không dựng lại từ đầu |
 | Handover thế nào? | Demo live + README đủ tự setup + ADR document |
 
 ## Links

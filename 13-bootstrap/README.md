@@ -15,4 +15,4 @@ Quy trình khởi tạo hạ tầng kỹ thuật ban đầu cho mọi dự án m
 | Thứ tự | Chủ đề | Nội dung |
 |---|---|---|
 | 1 | [Tạo Repository mới](./dev-new-repo/dev-new-repo-process.md) | Quy ước đặt tên, cấu hình GitHub và branch protection |
-| 2 | [Bootstrap dự án](./dev-bootstrap/dev-bootstrap-process.md) | Dựng ERD, auth, admin và API scaffold trong 3–5 ngày đầu sau khi ký hợp đồng |
+| 2 | [Bootstrap dự án](./dev-bootstrap/dev-bootstrap-process.md) | Đi tiếp từ concept: môi trường, ERD, auth, admin, API scaffold. Song song design, xong trước ngày 7 |

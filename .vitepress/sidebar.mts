@@ -19,7 +19,6 @@ const SECTION_LABELS: Record<string, string> = {
   '07-hr': '07 · HR & Con người',
   '08-media': '08 · Media',
   '09-sales': '09 · Sales',
-  '10-services': '10 · Services',
   '11-design': '11 · Design',
   '12-coo': '12 · COO',
   '13-bootstrap': '13 · Bootstrap & CI/CD',

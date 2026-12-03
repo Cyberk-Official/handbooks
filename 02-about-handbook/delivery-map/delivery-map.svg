@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 580" width="1000" height="580" font-family="'Be Vietnam Pro', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <title>Bản đồ dự án Cyberk: ba cửa vào, Zero to Product, Tech Labs hoặc Care+, và vòng Sharpen</title>
+  <!--
+    Theo theme handbook: đen trắng, nét mảnh.
+    Ô nền đen = dịch vụ chính (Zero to Product). Ô viền liền = bước khách thấy, hoặc cửa vào chính (Concept).
+    Ô nét đứt = việc nội bộ (Bootstrap) hoặc cửa vào tuỳ trường hợp.
+    Đường nét đứt từ Launch về Concept = vòng Sharpen.
+    Sửa: mỗi ô là một <rect> kèm <text>; mỗi mũi tên là một <path class="edge">.
+  -->
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M1,1 L8,5 L1,9" fill="none" stroke="#000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <style>
+      .bg    { fill:#fff; }
+      .lbl   { font-size:14px; fill:#717070; }
+      .box   { fill:#fff; stroke:#000; stroke-width:1; }
+      .dash  { fill:#fff; stroke:#000; stroke-width:1; stroke-dasharray:5 4; }
+      .main  { fill:#000; stroke:#000; }
+      .t     { font-size:19px; font-weight:600; fill:#000; }
+      .s     { font-size:14.5px; fill:#717070; }
+      .tw    { font-size:19px; font-weight:600; fill:#fff; }
+      .sw    { font-size:14.5px; fill:#d4d4d8; }
+      .gate  { font-size:14px; fill:#000; }
+      .edge  { fill:none; stroke:#000; stroke-width:1.2; }
+      .loop  { fill:none; stroke:#000; stroke-width:1.2; stroke-dasharray:6 5; }
+      .rule  { stroke:#e4e4e7; stroke-width:1; }
+    </style>
+  </defs>
+  <rect class="bg" width="1000" height="580"/>
+
+  <!-- Tầng 1: cửa vào và hành trình dịch vụ -->
+  <text class="lbl" x="40" y="34">Cửa vào và hành trình dịch vụ</text>
+
+  <rect class="dash" x="40" y="52" width="220" height="60" rx="6"/>
+  <text class="t" x="150" y="78" text-anchor="middle">6-day Design</text>
+  <text class="s" x="150" y="99" text-anchor="middle">Muốn thử design trước</text>
+
+  <rect class="box" x="40" y="124" width="220" height="60" rx="6"/>
+  <text class="t" x="150" y="150" text-anchor="middle">Concept</text>
+  <text class="s" x="150" y="171" text-anchor="middle">Lúc bidding · cửa chính</text>
+
+  <rect class="dash" x="40" y="196" width="220" height="60" rx="6"/>
+  <text class="t" x="150" y="222" text-anchor="middle">Source Code Rescue</text>
+  <text class="s" x="150" y="243" text-anchor="middle">Khách đã có code</text>
+
+  <rect class="main" x="370" y="124" width="260" height="60" rx="6"/>
+  <text class="tw" x="500" y="150" text-anchor="middle">Zero to Product</text>
+  <text class="sw" x="500" y="171" text-anchor="middle">30 ngày tới version 1</text>
+
+  <rect class="box" x="740" y="88" width="220" height="60" rx="6"/>
+  <text class="t" x="850" y="114" text-anchor="middle">Tech Labs</text>
+  <text class="s" x="850" y="135" text-anchor="middle">Sản phẩm đang lớn</text>
+
+  <rect class="box" x="740" y="160" width="220" height="60" rx="6"/>
+  <text class="t" x="850" y="186" text-anchor="middle">Care+</text>
+  <text class="s" x="850" y="207" text-anchor="middle">Khách tạm dừng</text>
+
+  <path class="edge" d="M262 82 H315 V146 H364" marker-end="url(#arr)"/>
+  <path class="edge" d="M262 154 H364" marker-end="url(#arr)"/>
+  <path class="edge" d="M262 226 H315 V162 H364" marker-end="url(#arr)"/>
+  <path class="edge" d="M632 154 H685 V118 H734" marker-end="url(#arr)"/>
+  <path class="edge" d="M685 154 V190 H734" marker-end="url(#arr)"/>
+
+  <line class="rule" x1="40" y1="278" x2="960" y2="278"/>
+
+  <!-- Vòng Sharpen: từ Launch quay về Concept -->
+  <text class="gate" x="300" y="300">Sharpen · làm giàu platform core cho Concept lần sau</text>
+  <path class="loop" d="M703 344 V308 H20 V154 H34" marker-end="url(#arr)"/>
+
+  <!-- Tầng 2: bên trong Zero to Product -->
+  <text class="lbl" x="40" y="334">Bên trong Zero to Product</text>
+
+  <rect class="box" x="40" y="346" width="170" height="76" rx="6"/>
+  <text class="t" x="125" y="376" text-anchor="middle">Understand</text>
+  <text class="s" x="125" y="397" text-anchor="middle">Ngày 1–6</text>
+
+  <rect class="dash" x="236" y="346" width="170" height="76" rx="6"/>
+  <text class="t" x="321" y="376" text-anchor="middle">Bootstrap</text>
+  <text class="s" x="321" y="397" text-anchor="middle">Nội bộ · song song</text>
+  <text class="s" x="321" y="414" text-anchor="middle">design, trước ngày 7</text>
+
+  <rect class="box" x="432" y="346" width="170" height="76" rx="6"/>
+  <text class="t" x="517" y="376" text-anchor="middle">Build</text>
+  <text class="s" x="517" y="397" text-anchor="middle">Ngày 7–27</text>
+
+  <rect class="box" x="628" y="346" width="150" height="76" rx="6"/>
+  <text class="t" x="703" y="376" text-anchor="middle">Launch</text>
+  <text class="s" x="703" y="397" text-anchor="middle">Ngày 28</text>
+
+  <rect class="box" x="804" y="346" width="156" height="76" rx="6"/>
+  <text class="t" x="882" y="376" text-anchor="middle">Care</text>
+  <text class="s" x="882" y="397" text-anchor="middle">Sau ngày 30</text>
+
+  <path class="edge" d="M212 384 H230" marker-end="url(#arr)"/>
+  <path class="edge" d="M408 384 H426" marker-end="url(#arr)"/>
+  <path class="edge" d="M604 384 H622" marker-end="url(#arr)"/>
+  <path class="edge" d="M780 384 H798" marker-end="url(#arr)"/>
+
+  <!-- Xong khi -->
+  <text class="lbl" x="40" y="458">Xong khi</text>
+  <text class="gate" x="125" y="482" text-anchor="middle">Khách duyệt</text>
+  <text class="gate" x="125" y="500" text-anchor="middle">specs và design</text>
+  <text class="gate" x="321" y="482" text-anchor="middle">Devs clone về chạy được,</text>
+  <text class="gate" x="321" y="500" text-anchor="middle">môi trường sẵn sàng</text>
+  <text class="gate" x="517" y="482" text-anchor="middle">Qua production</text>
+  <text class="gate" x="517" y="500" text-anchor="middle">review</text>
+  <text class="gate" x="703" y="482" text-anchor="middle">Ổn định</text>
+  <text class="gate" x="703" y="500" text-anchor="middle">sau 24 giờ</text>
+  <text class="gate" x="882" y="482" text-anchor="middle">Báo sự cố</text>
+  <text class="gate" x="882" y="500" text-anchor="middle">trước khách</text>
+
+  <text class="lbl" x="40" y="550">Ô nét đứt: việc nội bộ, hoặc cửa vào tuỳ trường hợp. Ô nền đen: dịch vụ chính. Đường nét đứt: vòng Sharpen.</text>
+</svg>

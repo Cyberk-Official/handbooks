@@ -52,7 +52,8 @@ handbook/
 ├── 📇 00-account/               # Tài khoản & nhóm chat với khách
 │
 ├── 📖 01-cyberk-way/            # Triết lý, bí quyết, cách vận hành
-├── 📋 02-about-handbook/        # Cách đóng góp, owners, quy trình viết
+├── 📋 02-about-handbook/        # Đọc đầu tiên: cách Cyberk làm dự án, cách handbook hoạt động
+│   └── delivery-map/            #   Bản đồ dự án: Bootstrap → Understand → Build → Launch → Care
 │
 ├── 🤝 03-all-team/              # Văn hoá & giao tiếp chung (mọi role)
 │   ├── team-communicate/        #   Horenso — báo cáo, liên lạc, thảo luận
@@ -100,8 +101,6 @@ handbook/
 ├── 💼 09-sales/                 # Bán hàng
 │   └── sales-first-call/        #   Buổi call đầu tiên với đối tác
 │
-├── 🧩 10-services/              # Các gói dịch vụ
-│   └── service-overview/        #   Vận hành một dự án từ ý tưởng tới Retainer
 │
 ├── 🎨 11-design/                # Thiết kế
 │   ├── design-process/          #   Quy trình thiết kế cho Designer

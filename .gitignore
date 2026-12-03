@@ -1,9 +1,25 @@
-node_modules
-/node_modules
+# Dependencies
+node_modules/
+
+# VitePress build & cache
+.vitepress/dist/
+.vitepress/cache/
+.vitepress/*.timestamp-*.mjs
+
+# Cloudflare Wrangler
+.wrangler/
+.dev.vars
+
+# Build outputs & logs
+dist/
+build/
+*.log
+npm-debug.log*
+
+# Local env
+.env
+.env.*
 
 # OS
 .DS_Store
-
-# VitePress
-.vitepress/dist
-.vitepress/cache
+Thumbs.db

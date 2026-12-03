@@ -132,6 +132,11 @@
       "collapsed": true,
       "items": [
         {
+          "text": "How Cyberk delivers",
+          "link": "/02-about-handbook/delivery-map/delivery-map-process",
+          "desc": "Bản đồ từ bidding tới Care+"
+        },
+        {
           "text": "Contribute to the handbook",
           "link": "/02-about-handbook/contributing-process",
           "tabs": [
@@ -693,18 +698,6 @@
       ]
     },
     {
-      "text": "Services",
-      "icon": "layers",
-      "collapsed": true,
-      "items": [
-        {
-          "text": "Run a project end to end",
-          "link": "/10-services/service-overview/service-overview-process",
-          "desc": "Từ ý tưởng tới Retainer"
-        }
-      ]
-    },
-    {
       "text": "Design",
       "icon": "pen",
       "collapsed": true,
@@ -847,7 +840,7 @@
               "link": "/13-bootstrap/dev-bootstrap/dev-bootstrap-handbook"
             }
           ],
-          "desc": "ERD, auth, admin trong 3–5 ngày"
+          "desc": "Đi tiếp từ concept, xong trước ngày 7"
         }
       ]
     },
