@@ -2,18 +2,18 @@
 type: qa-report
 audience: internal
 classification: internal · do not share with the client
-client: Gauld
+client: Helios
 report_id: QA-GLD-20261201
 run: 1–2 Dec 2026
 date: 2 Dec 2026
 result: 26/27 pass, 1 fail, 10 observations, 2 checks pending
 ---
 
-# Gauld QA Report · 1–2 Dec 2026 (INTERNAL)
+# Helios QA Report · 1–2 Dec 2026 (INTERNAL)
 
 > ⚠️ **Internal edition — source of truth for the client report.** Sections marked 🔒 and lines marked 🔧 never go to the client. Build the client HTML from this file with `template/theme.md` and `template/template.html`.
 
-- **Product / env:** Gauld app v3 · app.dev3.gauld.com · admin.dev2.gauld.com
+- **Product / env:** Helios app v3 · app.dev3.helios.example · admin.dev2.helios.example
 - **Test account:** 81-289-00000035 · Personal (Platinum)
 - **Scope:** 27 confirmed scenarios of 142 in the catalogue · run time 1 h 16 min
 
@@ -22,9 +22,9 @@ result: 26/27 pass, 1 fail, 10 observations, 2 checks pending
 | Field | Value |
 |---|---|
 | Report title | Regression Test Report |
-| Client | Gauld |
-| Product | Gauld app v3 |
-| App (cover) | Gauld app v3 (user app + admin portal) |
+| Client | Helios |
+| Product | Helios app v3 |
+| App (cover) | Helios app v3 (user app + admin portal) |
 | QA engineer | Cyberk QA team |
 | Areas | Wallet, Trading, Authentication and Referral |
 | Report ID | QA-GLD-20261201 |
@@ -33,7 +33,7 @@ result: 26/27 pass, 1 fail, 10 observations, 2 checks pending
 | Run | 1–2 Dec 2026 |
 | Prepared by | Cyberk QA |
 | Contact | anderson@cyberk.ai |
-| Environment | app.dev3.gauld.com · admin.dev2.gauld.com |
+| Environment | app.dev3.helios.example · admin.dev2.helios.example |
 | Test account | 81-289-00000035 · Personal (Platinum) |
 
 ## 1. Summary
@@ -381,7 +381,7 @@ Legend: ✅ pass · ❌ fail · ⚠️ observation · ⏳ pending
   - ✅ Confirmation with Ref
   - ✅ Row PENDING APPROVAL
   - ✅ Balance unchanged
-- **Evidence:** 01 Actual: Gauld bank details (`SC-056-01.jpg`) · 02 Actual: Confirmation, Ref highlighted (`SC-056-02.png`)
+- **Evidence:** 01 Actual: Helios bank details (`SC-056-01.jpg`) · 02 Actual: Confirmation, Ref highlighted (`SC-056-02.png`)
 
 ### SC-057
 
@@ -620,7 +620,7 @@ Legend: ✅ pass · ❌ fail · ⚠️ observation · ⏳ pending
 
 ### How this was tested (original)
 
-- **Environment:** app.dev3.gauld.com (v3) and admin.dev2.gauld.com (same data), Claude built-in browser, one tab per role.
+- **Environment:** app.dev3.helios.example (v3) and admin.dev2.helios.example (same data), Claude built-in browser, one tab per role.
 - **Scope:** all 27 Confirmed flows of the Auto Test master (of 142 scenarios).
 - **Roles:** USER runner (Claude Haiku, 4 runners in turn, restarted when their memory grew) and ADMIN runner (Claude Sonnet), controlled by an orchestrator (Claude Opus 5.5). Every money step, admin approve/reject/create, bank number and login code was clicked or typed by the QA tester; the runners did the rest.
 - **Data changed:** 2 bank accounts added (one refused as duplicate); top-ups USD 10 (approved) and SGD 10 credited as 160; withdrawals USD 10 (approved), USD 18.65 (rejected), SGD 10 (rejected), SGD 105.04 (rejected); vault fee SGD 200; conversions EUR 10, SGD 10, USD 100. End balances: USD 836,853.35, EUR 899,768.00, SGD 105.04.
