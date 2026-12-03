@@ -20,7 +20,7 @@ File này là **bộ quy tắc trình bày**: cách biến **báo cáo nội b�
 ③ <Client> QA Report <date>.pdf               gửi khách (hoặc gửi luôn file .html)
 ```
 
-**Đọc theo thứ tự:** file này → [`template.html`](template.html) (14 mẫu trang) → báo cáo mẫu hoàn chỉnh [`../example/`](../example/).
+**Đọc theo thứ tự:** file này → [`template.html`](https://github.com/cyberk-io/gitbook/blob/main/06-qa/qa-bugs-report/template/template.html) (14 mẫu trang) → báo cáo mẫu hoàn chỉnh [`../example/`](../example/helios-qa-report-2026-12-01.md).
 
 ---
 

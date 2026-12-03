@@ -48,7 +48,7 @@ flowchart LR
 
 > Thứ tự: PO dựng board (Chương 1, dùng Chương 2 cho từng Milestone) → cả team họp Planning (Chương 3) → Kick-off với khách (Chương 4).
 
-#### Chương 1: Khởi Tạo Board Dự Án ([`po-board-create/`](./po-board-create/))
+#### Chương 1: Khởi Tạo Board Dự Án ([`po-board-create/`](./po-board-create/board-create-process.md))
 > *Chưa có Board chuẩn thì chưa bắt đầu dự án — nơi mọi tiến độ tự hiển thị trong 10 giây không cần hỏi.*
 
 | Thứ tự | Bài đọc | Loại | Nội dung cốt lõi |

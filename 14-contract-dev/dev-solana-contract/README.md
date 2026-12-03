@@ -19,7 +19,7 @@
 
 | File | Nội dung | Đối tượng |
 |------|----------|-----------|
-| [cyberk-solana-contract-process-en.html](./client-documents/cyberk-solana-contract-process-en.html) | Quy trình 5 bước (EN, 9 trang A4, có minh hoạ): mỗi bước gồm việc Cyberk làm, khách nhận gì, khách cần cung cấp gì, cổng duyệt; kèm trang 7 quy tắc | Khách hàng |
+| [cyberk-solana-contract-process-en.html](https://github.com/cyberk-io/gitbook/blob/main/14-contract-dev/dev-solana-contract/client-documents/cyberk-solana-contract-process-en.html) | Quy trình 5 bước (EN, 9 trang A4, có minh hoạ): mỗi bước gồm việc Cyberk làm, khách nhận gì, khách cần cung cấp gì, cổng duyệt; kèm trang 7 quy tắc | Khách hàng |
 
 Bản tiếng Việt chưa có. Bản HTML không ghi timeline vì timeline chưa chốt. Xuất PDF: mở file trong trình duyệt, Ctrl/Cmd + P, chọn "Save as PDF", khổ A4.
 

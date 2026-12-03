@@ -78,4 +78,4 @@ Khác với email cảnh báo nhẹ (hr-member-issue), cảnh cáo chính thức
 - [Bước trước → Member Issue](../hr-member-issue/hr-member-issue-process.md)
 - [Nếu vấn đề là skill → Member Retraining](../hr-member-retraining/hr-member-retraining-process.md)
 - [Nếu không giải quyết được → Member Left](../hr-member-left/hr-member-left-process.md)
-- [Nội quy lao động CYBERK-HR-001](../../../policy/base-policy/01-noi-quy-lao-dong.pdf)
+- Nội quy lao động CYBERK-HR-001

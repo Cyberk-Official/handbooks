@@ -16,8 +16,8 @@ Cẩm nang này hướng dẫn bạn đi hết một vòng: chạy test xong →
 
 **Tài liệu đi kèm:**
 - [template/theme.md](./template/theme.md): chuẩn trình bày (màu, bố cục, giới hạn chữ, quy tắc ẩn thông tin)
-- [template/template.html](./template/template.html): file mẫu, copy ra để làm
-- [example/](./example/): báo cáo Helios 1–2 Dec 2026 đã hoàn chỉnh. Khi không chắc, làm giống file này.
+- [template/template.html](https://github.com/cyberk-io/gitbook/blob/main/06-qa/qa-bugs-report/template/template.html): file mẫu, copy ra để làm
+- [example/](./example/helios-qa-report-2026-12-01.md): báo cáo Helios 1–2 Dec 2026 đã hoàn chỉnh. Khi không chắc, làm giống file này.
 
 ---
 

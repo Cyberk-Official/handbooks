@@ -39,4 +39,4 @@ status: Nháp
 - [Project Onboarding — tiếp nhận thành viên vào dự án](../../04-developer/dev-project-onboarding/dev-project-onboarding-process.md)
 - [Member Leave — rời dự án, thu hồi quyền](../../05-product-owner/po-member-leave/member-leave-process.md)
 - [Kick-off dự án](../../05-product-owner/po-kick-off/kick-off-process.md)
-- [Quy trình soạn hợp đồng (agreements)](../../../agreements/workflows/02-contracting/contracting-workflow.md)
+- Quy trình soạn hợp đồng (agreements)

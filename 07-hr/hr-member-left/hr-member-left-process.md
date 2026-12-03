@@ -121,4 +121,4 @@ Chấm dứt hợp đồng là quyết định nặng nề — nhưng đôi khi 
 
 - [Thường đến từ → Member Retraining](../hr-member-retraining/hr-member-retraining-process.md)
 - [Hoặc từ → Member Warning](../hr-member-warning/hr-member-warning-process.md)
-- [Nội quy lao động CYBERK-HR-001](../../../policy/base-policy/01-noi-quy-lao-dong.pdf)
+- Nội quy lao động CYBERK-HR-001

@@ -22,7 +22,7 @@ status: Đang dùng
 | 2 | Cẩm nang rời dự án cho Thành viên | [member-handbook](member-leave-member-handbook.md) | Handbook | Thành viên rời đi |
 | 3 | Cẩm nang rời dự án cho Product Owner | [lead-handbook](member-leave-lead-handbook.md) | Handbook | Product Owner |
 | 4 | Template kinh nghiệm bảo trì | [template](template/maintenance-notes-template.md) | Template | Thành viên rời đi |
-| 5 | Cam kết Hoàn tất Rời dự án | [agreement](../../../policy/agreements/cyberk-member-leave-agreement.md) | Agreement | Thành viên rời đi |
+| 5 | Cam kết Hoàn tất Rời dự án | agreement | Agreement | Thành viên rời đi |
 
 ---
 

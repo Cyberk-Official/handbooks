@@ -108,7 +108,7 @@ flowchart LR
 | 3.1 | **Phân loại thành Bug:** mỗi Fail → một issue; mỗi Observation đáng báo → một issue. Gán mã `<CODE>-NN` và severity theo [sổ tay severity](../qa-bugs-handling/bug-severity-sla-handbook.md) | AI đề xuất, QA chốt | Issues register | ≤ 1 giờ |
 | 3.2 | **Log bug:** tạo GitHub issue cho mọi P0/P1 (và P2/P3 nếu dự án yêu cầu) theo [quy trình log bug](../qa-bugs-logs/qa-bugs-logs-process.md); alert P0/P1 theo [quy trình xử lý bug](../qa-bugs-handling/bug-handling-process.md) | QA | Ticket GitHub | Ngay sau 3.1 |
 | 3.3 | **Báo cáo nội bộ:** `<Client> QA Report <date> (internal).md`, gồm kết quả, issues, token, chi phí, sự cố, bài học, flow cần cập nhật | AI | File `.md` | ≤ 1 giờ sau khi chạy xong |
-| 3.4 | **Báo cáo khách:** dựng `.html` từ [template](../qa-bugs-report/template/template.html) theo [theme.md](../qa-bugs-report/template/theme.md); xuất `.pdf` | AI + QA | `.html` + `.pdf` | ≤ 1 giờ |
+| 3.4 | **Báo cáo khách:** dựng `.html` từ [template](https://github.com/cyberk-io/gitbook/blob/main/06-qa/qa-bugs-report/template/template.html) theo [theme.md](../qa-bugs-report/template/theme.md); xuất `.pdf` | AI + QA | `.html` + `.pdf` | ≤ 1 giờ |
 | 3.5 | **Kiểm tra & duyệt:** chạy checklist của theme; PO duyệt verdict và Next steps nếu có P0/P1 | QA + PO | Báo cáo được duyệt | Trong ngày |
 | 3.6 | **Gửi khách** qua team chat chung, kèm tin nhắn tóm tắt | QA | Khách nhận báo cáo | ≤ 1 ngày làm việc sau lần RUN |
 | 3.7 | **Đóng vòng:** đưa "flow cần cập nhật" về giai đoạn SCENARIO; lên lịch re-test các fix | QA | Scenario được cập nhật; lịch re-test | Trong tuần |

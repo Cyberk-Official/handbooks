@@ -72,4 +72,4 @@ Quy trình này giải quyết giai đoạn đầu: **ghi nhận chính thức b
 
 - [Cẩm nang — Cách viết email cảnh báo đúng](./hr-member-issue-handbook.md)
 - [Bước tiếp theo nếu tái diễn → Member Warning](../hr-member-warning/hr-member-warning-process.md)
-- [Nội quy lao động CYBERK-HR-001](../../../policy/base-policy/01-noi-quy-lao-dong.pdf)
+- Nội quy lao động CYBERK-HR-001
