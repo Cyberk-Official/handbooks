@@ -20,10 +20,10 @@ Bản HTML tiếng Anh là bản gốc (source of truth). Bản tiếng Việt v
 
 | Chủ đề | File | Đối tượng |
 |--------|------|-----------|
-| Quy trình thiết kế 4 bước (EN, 8 trang A4, có minh hoạ) | [cyberk-design-process-en.html](./cyberk-design-process-en.html) | Khách hàng |
-| Quy trình thiết kế 4 bước (VI) | [cyberk-quy-trinh-thiet-ke-vi.html](./cyberk-quy-trinh-thiet-ke-vi.html) | Khách hàng |
-| Bản chữ của quy trình (EN) | [design-process-client-en.md](./design-process-client-en.md) | Tra cứu |
-| Bản chữ của quy trình (VI) | [design-process-client-vi.md](./design-process-client-vi.md) | Tra cứu |
-| Checklist kiểm thử thiết kế trước khi code | [design-validation-checklist.md](./design-validation-checklist.md) | Designer (nội bộ) |
+| Quy trình thiết kế 4 bước (EN, 8 trang A4, có minh hoạ) | cyberk-design-process-en.html | Khách hàng |
+| Quy trình thiết kế 4 bước (VI) | cyberk-quy-trinh-thiet-ke-vi.html | Khách hàng |
+| Bản chữ của quy trình (EN) | design-process-client-en.md | Tra cứu |
+| Bản chữ của quy trình (VI) | design-process-client-vi.md | Tra cứu |
+| Checklist kiểm thử thiết kế trước khi code | design-validation-checklist.md | Designer (nội bộ) |
 
 Xuất PDF: mở file HTML trong trình duyệt, Ctrl/Cmd + P, chọn "Save as PDF", khổ A4.

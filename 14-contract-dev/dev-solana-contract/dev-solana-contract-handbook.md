@@ -342,7 +342,7 @@ Tại sao tồi: hash không tái lập được, không ai nối được bản
 
 Dự án tham chiếu chạy một lead và ba worker song song. Những quy ước đã giúp tránh giẫm chân nhau: `Dự án`
 
-- Mỗi worker một git worktree và một branch riêng; chỉ lead merge. Chi tiết branch và commit theo [quy chuẩn Git](../dev-source-code-git/).
+- Mỗi worker một git worktree và một branch riêng; chỉ lead merge. Chi tiết branch và commit theo [quy chuẩn Git](../../04-developer/dev-source-code-git/).
 - Chia ranh giới theo crate, thư mục, module ngay từ kế hoạch, để hai người không sửa cùng file.
 - Hai worktree không dùng chung thư mục build: một bản dependency cũ từ cây bên kia đã lọt vào và sinh lỗi biên dịch giả.
 - Mỗi worker một cổng Surfpool cố định; script dừng nếu cổng đang bận, để không ghi nhầm vào fork của người khác.
@@ -398,6 +398,6 @@ Dự án tham chiếu chạy một lead và ba worker song song. Những quy ư�
 
 - [Quy trình làm dự án Solana contract](./dev-solana-contract-process.md)
 - [Bảng giới hạn runtime Solana](./solana-runtime-limits-reference.md)
-- [Quy chuẩn Source Code & Git](../dev-source-code-git/)
+- [Quy chuẩn Source Code & Git](../../04-developer/dev-source-code-git/)
 - [Solana Operational Security Standard](https://publish.obsidian.md/sos/standard/README)
 - [Production Readiness — solana.com](https://solana.com/docs/tools/production-readiness) (chưa kiểm)

@@ -1,8 +1,8 @@
 ---
 type: team
 tags: [handbook, offboarding, project, team-management]
-created: 2026-09-03
-updated: 2026-11-30
+created-date: 2026-09-03
+updated-date: 2026-11-30
 author: Brian
 status: Đang dùng
 ---

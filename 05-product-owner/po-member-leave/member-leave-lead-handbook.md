@@ -1,8 +1,8 @@
 ---
 type: team
 tags: [offboarding, project, team, lead]
-created: 2026-09-03
-updated: 2026-11-30
+created-date: 2026-09-03
+updated-date: 2026-11-30
 author: Brian
 status: Đang dùng
 ---
@@ -218,7 +218,7 @@ Product Owner kích hoạt **Quy trình Ứng phó Khẩn cấp 4 bước**:
 1. **Khóa quyền truy cập tức thì (Trong vòng 1 giờ):** Lập tức thu hồi mọi quyền truy cập Git, Cloud, Server và Secrets của thành viên để bảo vệ an toàn hệ thống.
 2. **Thu hồi và khôi phục mã nguồn:** Kéo toàn bộ branch mới nhất trên remote Git về máy; kiểm tra lịch sử commit gần nhất; rà soát Board dự án để tổng hợp danh sách task đang dang dở.
 3. **Chỉ định Interim Receiver:** Product Owner trực tiếp tiếp quản tạm thời hoặc phân công một Senior Dev có năng lực đứng ra gánh vác các task critical path để không làm trễ tiến độ Sprint.
-4. **Báo cáo và xử lý chế tài:** Báo cáo tình hình cho Quản lý cấp cao (Anderson); căn cứ quy định tại [[project-bonus-policy|Chính Sách Thưởng Dự Án]] để xem xét bảo lưu quyền lợi pro-rata (nếu có lý do bất khả kháng chính đáng) hoặc hủy thưởng và kỷ luật (nếu cố tình tự ý bỏ việc/ghosting).
+4. **Báo cáo và xử lý chế tài:** Báo cáo tình hình cho Quản lý cấp cao (Anderson); căn cứ quy định tại Chính Sách Thưởng Dự Án để xem xét bảo lưu quyền lợi pro-rata (nếu có lý do bất khả kháng chính đáng) hoặc hủy thưởng và kỷ luật (nếu cố tình tự ý bỏ việc/ghosting).
 
 Tại sao tốt: Giữ cho dự án đứng vững trước khủng hoảng nhân sự, xử lý minh bạch và đúng quy định công ty.
 
@@ -236,7 +236,7 @@ Tại sao tồi: Đến khi tuyển được người mới vào thì toàn bộ
 **✅ Cách tốt:**  
 1. **Tiếp nhận vai trò Receiver trung gian:** Product Owner trực tiếp đứng ra nhận bàn giao từ thành viên rời đi, yêu cầu tài liệu đạt chuẩn Self-explanatory tối đa.
 2. **Lưu trữ tập trung có cấu trúc (Knowledge Hub):** Lưu toàn bộ Handover Doc, sơ đồ kiến trúc, link video record và danh sách credentials vào thư mục Wiki dự án.
-3. **Sẵn sàng kịch bản Onboarding người mới:** Khi có nhân sự mới gia nhập dự án, Product Owner sử dụng trực tiếp bộ tài liệu này kết hợp với [[project-onboarding-process|Quy trình Onboarding Dự Án]] để hướng dẫn người mới cài đặt local trong 24h và hoàn thành First PR trong Ngày 2 mà không bị mất dấu tri thức.
+3. **Sẵn sàng kịch bản Onboarding người mới:** Khi có nhân sự mới gia nhập dự án, Product Owner sử dụng trực tiếp bộ tài liệu này kết hợp với [Quy trình Onboarding Dự Án](../../04-developer/dev-project-onboarding/dev-project-onboarding-process.md) để hướng dẫn người mới cài đặt local trong 24h và hoàn thành First PR trong Ngày 2 mà không bị mất dấu tri thức.
 
 Tại sao tốt: Dự án không bị phụ thuộc vào một cá nhân cụ thể, tri thức được thể chế hóa và dễ dàng chuyển giao cho bất kỳ ai trong tương lai.
 
@@ -254,7 +254,7 @@ Tại sao tồi: Phá vỡ văn hóa công ty, tạo hình ảnh xấu về năn
 
 **✅ Cách tốt:**  
 1. **Ký duyệt hoàn tất (Sign-off):** Product Owner kiểm tra lại toàn bộ checklist: mã nguồn đã dọn dẹp, PR đã xử lý, tài liệu đã lưu trữ, quyền hạn đã thu hồi 100%.
-2. **Đánh giá Thưởng dự án (Bonus Evaluation):** Căn cứ vào thời gian cống hiến thực tế và tinh thần trách nhiệm trong quá trình bàn giao để đề xuất phân bổ thưởng dự án theo tỷ lệ đóng góp (pro-rata) theo đúng [[project-bonus-policy|Chính Sách Thưởng Dự Án]].
+2. **Đánh giá Thưởng dự án (Bonus Evaluation):** Căn cứ vào thời gian cống hiến thực tế và tinh thần trách nhiệm trong quá trình bàn giao để đề xuất phân bổ thưởng dự án theo tỷ lệ đóng góp (pro-rata) theo đúng Chính Sách Thưởng Dự Án.
 3. **Gửi lời cảm ơn và chúc mừng công khai:** Đăng lời cảm ơn trang trọng trên nhóm Telegram chung của team, ghi nhận những đóng góp của thành viên và chúc thành viên gặt hái thành công ở chặng đường tiếp theo.
 
 ```text

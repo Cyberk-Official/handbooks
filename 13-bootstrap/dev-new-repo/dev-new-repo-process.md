@@ -37,7 +37,7 @@ Mỗi dự án tại Cyberk bắt đầu bằng một repository. Tạo sai cấ
 
 | # | Việc làm | Ai làm | Đầu ra |
 |---|----------|--------|--------|
-| 1 | **Đặt tên repo** — theo quy ước `[client]-[project]` (VD: `relmo-backend`, `koto-mobile`). Dùng kebab-case, không dùng camelCase hay underscore. | PO / Tech Lead | Tên repo đã chốt |
+| 1 | **Đặt tên repo** — theo quy ước `[client]-[project]` (VD: `orion-backend`, `helios-mobile`). Dùng kebab-case, không dùng camelCase hay underscore. | PO / Tech Lead | Tên repo đã chốt |
 | 2 | **Tạo repo** trên GitHub tại `github.com/Cyberk-Official/` — **Private** mặc định. Không tạo repo Public trừ khi đã được Anderson duyệt. | Developer | Repo tồn tại trên GitHub |
 | 3 | **Cấu hình Repository Settings** — (xem chi tiết ở Bước 3 của handbook) | Developer | Settings đã đúng chuẩn |
 | 4 | **Khởi tạo nhánh chuẩn** — tạo `main` (production) và `develop` (integration). Set `develop` làm default branch. | Developer | 2 nhánh đã tồn tại |
@@ -62,7 +62,7 @@ Mỗi dự án tại Cyberk bắt đầu bằng một repository. Tạo sai cấ
 
 | Quy tắc | Lý do |
 |---------|-------|
-| **Tên repo dùng kebab-case** (`relmo-backend`, không phải `RelmoBackend`) | Nhất quán, dễ tìm kiếm, tránh lỗi case-sensitive trên Linux server |
+| **Tên repo dùng kebab-case** (`orion-backend`, không phải `RelmoBackend`) | Nhất quán, dễ tìm kiếm, tránh lỗi case-sensitive trên Linux server |
 | **Mặc định Private** — không Public trừ khi có lệnh | Bảo vệ code và thông tin client |
 | **Không push thẳng vào `main`** — mọi thay đổi qua PR | Đảm bảo code review, tránh bug lên production |
 | **`develop` là default branch** | Developer clone về mặc định ở nhánh đúng, không phải main |
@@ -93,7 +93,7 @@ Mỗi dự án tại Cyberk bắt đầu bằng một repository. Tạo sai cấ
 ## Links
 
 - [Cẩm nang tạo repo — cách nghĩ & tốt/tồi](./dev-new-repo-handbook.md)
-- [Quy chuẩn Quản lý Source Code và Git](../dev-source-code-git/dev-source-code-git-policy.md) — nguồn chính thức cho tên branch, commit message, quy tắc PR và tag release
+- [Quy chuẩn Quản lý Source Code và Git](../../04-developer/dev-source-code-git/dev-source-code-git-policy.md) — nguồn chính thức cho tên branch, commit message, quy tắc PR và tag release
 - [Ví dụ tốt — mẫu README, .gitignore, cấu trúc folder](./dev-new-repo-example.md)
-- [Onboarding dự án cho Developer](../dev-project-onboarding/dev-project-onboarding-process.md)
+- [Onboarding dự án cho Developer](../../04-developer/dev-project-onboarding/dev-project-onboarding-process.md)
 - [Board Create — PO khởi tạo board sau khi có repo](../../05-product-owner/po-board-create/board-create-process.md)

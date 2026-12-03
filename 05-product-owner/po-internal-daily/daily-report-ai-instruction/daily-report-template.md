@@ -9,7 +9,7 @@ status: Nháp
 
 # [Project] Daily Report \- [Date]
 
-> Mẫu đầu ra cho AI. Quy tắc: [daily-report-instruction.md](./daily-report-instruction.md). Ví dụ dưới đây phỏng theo board Koto — thay bằng dữ liệu thật của dự án.
+> Mẫu đầu ra cho AI. Quy tắc: [daily-report-instruction.md](./daily-report-instruction.md). Ví dụ dưới đây phỏng theo board Helios — thay bằng dữ liệu thật của dự án.
 
 ## **What we completed**
 
@@ -27,8 +27,8 @@ Lighter Platform Integration: 80% done, on track for the Nov 20 release
 
 ## **What we're stuck on**
 
-* HIGH: Withdraw from Lighter back to Koto doesn't work yet. Lighter has no direct route back. Impact: users can move funds in but not out
-* MEDIUM: Waiting for Jon to provide the Google dev account (day 3). Impact: cannot test Google sign-in on staging
+* HIGH: Withdraw from Lighter back to Helios doesn't work yet. Lighter has no direct route back. Impact: users can move funds in but not out
+* MEDIUM: Waiting for David to provide the Google dev account (day 3). Impact: cannot test Google sign-in on staging
 
 ## **Options**
 
@@ -37,10 +37,10 @@ Lighter Platform Integration: 80% done, on track for the Nov 20 release
   * B. Route funds through the Mayan Swift bridge, reusing our gas sponsorship. About 1 day of work
   * C. Release Lighter on Nov 20 with deposit only, add withdraw later
 * Google dev account
-  * A. Wait for Jon's account before testing Google sign-in
-  * B. Test with a temporary Cyberk account now, re-test when Jon's account arrives. 1 extra hour
+  * A. Wait for David's account before testing Google sign-in
+  * B. Test with a temporary Cyberk account now, re-test when David's account arrives. 1 extra hour
 
 ## **What we chose and why**
 
 * Withdraw route: B. Users can't be stuck with funds they can't withdraw, and B fits before the Nov 20 release. Dennis starts today, Kate tests it tomorrow
-* Google dev account: B. Sign-in is not blocked. Need Jon's account by Nov 19 to re-test before release
+* Google dev account: B. Sign-in is not blocked. Need David's account by Nov 19 to re-test before release

@@ -2,7 +2,7 @@
 type: delivery
 tags: [process, project-management, client-management, workflow]
 created-date: 2026-11-19
-updated-date: 2026-12-01
+updated-date: 2026-12-03
 author: anderson
 status: Nháp
 ---
@@ -90,7 +90,7 @@ flowchart LR
 |-----------|----------|
 | Yêu cầu tốn **dưới 8 giờ (`< 8h`)** — đơn giản hoặc là tính năng nền tảng hầu như ứng dụng nào cũng có *(VD: màn hình Terms & Policy, Forgot Password, 2FA cơ bản...)* | **Bỏ qua quy trình 4 bước này** — team ghi nhận task lên board và thực hiện luôn cho khách hàng để giữ tốc độ phục vụ |
 | Yêu cầu nằm ở mức **từ 8 đến 20 giờ (`8h – 20h`)** | **Vẫn thực hiện đầy đủ quy trình 4 bước** và lên báo giá cụ thể (`số giờ × $25/giờ`). Ở lần phát sinh đầu tiên, AM & PO có thể cân nhắc **offer miễn phí**, nhưng **phải nhắc trước khách hàng rằng các lần phát sinh sau có thể phải tính phí** |
-| Lúc làm mới nhận ra **khách mô tả sai**, hoặc **hai bên hiểu nhầm ý nhau** dẫn tới yêu cầu bị sai *(khách cảm thấy nguyên nhân đến từ vấn đề giao tiếp)* | Không đôi co đổ lỗi hay thu đủ 100% phí (dễ làm khách thấy *"ấm ức"* và mất thiện cảm). PO làm rõ lại BRD + lấy Estimate của TL → trình **AM (Anderson / Brian)** đề xuất **giảm giá sâu 50%** (cùng san sẻ) hoặc **miễn phí lần đầu** |
+| Lúc làm mới nhận ra **khách mô tả sai**, hoặc **hai bên hiểu nhầm ý nhau** dẫn tới yêu cầu bị sai *(khách cảm thấy nguyên nhân đến từ vấn đề giao tiếp)* | Không đôi co đổ lỗi hay thu đủ 100% phí (dễ làm khách thấy *"ấm ức"* và mất thiện cảm). PO làm rõ lại BRD + lấy Estimate của TL → trình **AM (Anderson / Brian)** đề xuất **miễn phí lần đầu**, kèm thống nhất cách xác nhận BRD kỹ hơn cho các lần sau |
 | Việc Estimate **vượt quá 24 giờ** chưa xong | Báo cáo ngay cho **Anderson** — đây là dấu hiệu của một feature rất lớn hoặc tiềm ẩn nhiều *side effects* phức tạp cần nghiên cứu cẩn trọng trước khi cam kết |
 | Khách không đồng ý chi phí mở rộng ở bước **Proposal** | PO **không tự ý giảm giá hay cắt giờ Estimate** tại chỗ. Ghi nhận ý kiến khách → báo lại **AM (Anderson / Brian)** để quyết định (thu gọn scope BRD hoặc điều chỉnh chính sách phí) |
 | Khách muốn chèn ngang feature mới ngay nhưng **không chịu lùi ngày Launch** | Escalate lên **AM** để đàm phán đánh đổi scope (rút tính năng khác tương đương sang Phase sau) |

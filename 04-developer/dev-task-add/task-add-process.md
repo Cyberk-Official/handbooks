@@ -1,8 +1,8 @@
 ---
 type: delivery
 tags: [tasks, google-sheet, dev, process, board]
-created: 2026-09-01
-updated: 2026-12-01
+created-date: 2026-09-01
+updated-date: 2026-12-01
 author: anderson
 status: Nháp
 ---

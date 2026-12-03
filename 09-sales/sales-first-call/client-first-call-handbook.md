@@ -189,7 +189,7 @@ Cột *Câu nói sẵn* là một câu tiếng Anh để nói ngay trong call ho
 
 ### 7.3 Tech Audit / Source Code Rescue
 
-Nhóm này đi với gói [Source Code Rescue](../../../marketing/services/source-code-rescue/source-code-rescue.md). Hiện mới có hai dự án, nên với đối tác thuộc nhóm này, bạn nên kể kỹ một dự án thay vì liệt kê.
+Nhóm này đi với gói Source Code Rescue. Hiện mới có hai dự án, nên với đối tác thuộc nhóm này, bạn nên kể kỹ một dự án thay vì liệt kê.
 
 | Dự án | Bài toán của đối tác | Cyberk làm gì | Câu nói sẵn | Link |
 |---|---|---|---|---|
@@ -203,13 +203,13 @@ Nhóm này đi với gói [Source Code Rescue](../../../marketing/services/sourc
 - Dự án nào còn ghi *(cần bổ sung)* ở cột Link thì mở [Behance của Cyberk](https://www.behance.net/cyberk_io) hoặc mục Selected Works trên cyberk.io thay thế. Đừng gửi link môi trường dev.
 - Gửi qua Telegram: chỉ link đầu tiên hiện preview, nên đặt dự án gần mảng của đối tác nhất lên đầu.
 - Anderson đã cho phép nêu tên thật các đối tác trong bảng trên (26/10/2026). Khi thêm dự án mới, hỏi Anderson trước khi nêu tên.
-- Nguồn dữ liệu: [portfolio-2026.md](../../../marketing/sales-kit/portfolio-2026.md) và `proposal/project-list.csv`. Thêm dự án mới thì cập nhật cả hai nơi và bảng này.
+- Nguồn dữ liệu: portfolio-2026.md và `proposal/project-list.csv`. Thêm dự án mới thì cập nhật cả hai nơi và bảng này.
 
 ---
 
 ## 8. Kết buổi call thế nào?
 
-Nói giá rõ ràng: **Zero to Product, $5,000/tháng, tối thiểu 2 tháng**. Gồm một developer, phần thiết kế UX/UI và nhịp họp hằng ngày. Chi tiết và các role thêm xem [zero-to-product.md](../../../marketing/services/zero-to-product/zero-to-product.md). Không tự đưa ra giá khác.
+Nói giá rõ ràng: **Zero to Product, $5,000/tháng, tối thiểu 2 tháng**. Gồm một developer, phần thiết kế UX/UI và nhịp họp hằng ngày. Chi tiết và các role thêm xem zero-to-product.md. Không tự đưa ra giá khác.
 
 Kết thúc bằng một bước tiếp theo có ngày cụ thể. Trong ngày, gửi đối tác một tin nhắn tóm tắt gồm:
 
@@ -247,10 +247,10 @@ Kết thúc bằng một bước tiếp theo có ngày cụ thể. Trong ngày, 
 
 ## Links
 
-- Gói dịch vụ: [zero-to-product.md](../../../marketing/services/zero-to-product/zero-to-product.md)
-- Danh sách dịch vụ và giá: [services/readme.md](../../../marketing/services/readme.md)
-- Gói Source Code Rescue: [source-code-rescue.md](../../../marketing/services/source-code-rescue/source-code-rescue.md)
-- Dự án tiêu biểu để gửi kèm tin nhắn: [portfolio-2026.md](../../../marketing/sales-kit/portfolio-2026.md)
+- Gói dịch vụ: zero-to-product.md
+- Danh sách dịch vụ và giá: services/readme.md
+- Gói Source Code Rescue: source-code-rescue.md
+- Dự án tiêu biểu để gửi kèm tin nhắn: portfolio-2026.md
 - Triết lý phản hồi hằng ngày: [5.1-sprint-mot-ngay.md](../../01-cyberk-way/5.1-sprint-mot-ngay.md)
 - Bước sau khi ký hợp đồng: [kick-off-handbook.md](../../05-product-owner/po-kick-off/kick-off-handbook.md)
-- Luật viết: [writing-rules.md](../../../marketing/skills/docs/writing-rules.md)
+- Luật viết: writing-rules.md

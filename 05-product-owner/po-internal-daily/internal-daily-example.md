@@ -23,7 +23,7 @@ Daily Report trả lời 4 câu hỏi: team đã làm xong những gì, đang g�
 ### Mẫu chưa tốt
 
 ```
-Koto Daily Report - Nov 18th
+Helios Daily Report - Nov 18th
 
 Done:
 - Worked on frontend
@@ -32,14 +32,14 @@ Done:
 Everything is on track.
 ```
 
-Khách không biết frontend nào, bug nào. "Everything is on track" trong khi chiều rút tiền Lighter → Koto chưa chạy được. Khách sẽ phát hiện ra chuyện này lúc tự dùng thử, và lúc đó là team mất điểm.
+Khách không biết frontend nào, bug nào. "Everything is on track" trong khi chiều rút tiền Lighter → Helios chưa chạy được. Khách sẽ phát hiện ra chuyện này lúc tự dùng thử, và lúc đó là team mất điểm.
 
 ### Mẫu tốt
 
-Phỏng theo board Koto ngày 18/11.
+Phỏng theo board Helios ngày 18/11.
 
 ```
-Koto Daily Report - Nov 18th
+Helios Daily Report - Nov 18th
 
 What we completed
 Lighter Platform Integration: 80% done, on track for the Nov 20 release
@@ -48,7 +48,7 @@ Lighter Platform Integration: 80% done, on track for the Nov 20 release
 - Smoke test passed for account creation, deposit, internal transfer
 
 What we're stuck on
-- HIGH: Withdraw from Lighter back to Koto doesn't work yet. Lighter has no
+- HIGH: Withdraw from Lighter back to Helios doesn't work yet. Lighter has no
   direct route back. Impact: users can move funds in but not out.
 
 Options
@@ -69,7 +69,7 @@ Dòng đầu cho khách biết Milestone đi tới đâu và có kịp ngày rel
 ### Mẫu rất tồi — copy nguyên hướng dẫn của AI vào report
 
 ```
-Koto Daily Report - Nov 18th
+Helios Daily Report - Nov 18th
 
 What we completed
 - Use generic descriptions like "worked on frontend"
@@ -121,10 +121,10 @@ Gửi trong group `[Project] - Cyberk devs`, ngay dưới file PDF.
 hoặc:
 
 ```
-Dear Jon,
+Dear David,
 
 I hope this message finds you well. Please find attached today's daily report
-for the Koto project. Yesterday the team made great progress across several
+for the Helios project. Yesterday the team made great progress across several
 areas including the trading interface, mainnet integration and testing...
 
 (3 đoạn nữa)
@@ -137,10 +137,10 @@ Bản thứ nhất bắt khách mở PDF mới biết có gì. Bản thứ hai d
 ### Mẫu tốt
 
 ```
-Hi Jon, today's report is attached 📎
+Hi David, today's report is attached 📎
 
 Done: mainnet trading and the new trading UI on Lighter are live on staging.
-Issue: withdraw from Lighter back to Koto isn't possible yet.
+Issue: withdraw from Lighter back to Helios isn't possible yet.
 We're routing it through the Mayan bridge (~1 day), so the Nov 20 release stays on track.
 Details and the other options are in the PDF.
 ```
@@ -187,7 +187,7 @@ What we chose and why
 |-----------|-----|
 | "Worked on frontend" | "New trading UI wired to live data: order book, order ticket, positions" |
 | "Project is progressing well" | "Lighter Platform Integration: 80% done, on track for the Nov 20 release" |
-| "Có vấn đề performance" | "HIGH: Withdraw from Lighter back to Koto doesn't work yet. Impact: users can move funds in but not out" |
+| "Có vấn đề performance" | "HIGH: Withdraw from Lighter back to Helios doesn't work yet. Impact: users can move funds in but not out" |
 | "Chưa có risk" | Mở board xem dòng bôi đỏ, task `Pending`, task sắp tới hạn mà Progress còn thấp |
 | Chỉ có một giải pháp | Ít nhất 2 giải pháp, mỗi cái kèm cái giá — "Chờ" cũng là một giải pháp |
 | "We will handle it" | "B. Dennis starts today, Kate tests it tomorrow" |

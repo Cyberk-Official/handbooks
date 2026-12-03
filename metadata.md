@@ -6,7 +6,7 @@ author: anderson
 
 # Handbook — Metadata
 
-Quy ước chung xem [metadata-rule](../../.agents/rules/metadata-rule.md).
+Quy ước chung xem metadata-rule.
 
 ---
 

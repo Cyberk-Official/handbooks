@@ -21,10 +21,10 @@ status: Nháp
 ### ✅ Tên tốt
 
 ```
-relmo-backend
-relmo-mobile
-koto-smart-contract
-atlantis-web
+orion-backend
+orion-mobile
+helios-smart-contract
+lyra-web
 cyberk-internal-analytics
 asimov-sage
 ```
@@ -189,8 +189,8 @@ DATABASE_URL=postgresql://user:password@localhost:5432/dbname
 # Local: postgresql://postgres:postgres@localhost:5432/[project]_dev
 
 # External APIs
-STRIPE_SECRET_KEY=sk_test_...         # Lấy từ 1Password > Relmo > Stripe Test Key
-TELEGRAM_BOT_TOKEN=                   # Lấy từ 1Password > Relmo > Telegram Bot
+STRIPE_SECRET_KEY=sk_test_...         # Lấy từ 1Password > Orion > Stripe Test Key
+TELEGRAM_BOT_TOKEN=                   # Lấy từ 1Password > Orion > Telegram Bot
 
 # Storage
 AWS_ACCESS_KEY_ID=
@@ -233,13 +233,13 @@ Gửi vào group dự án khi hoàn tất setup:
 ```
 🚀 Repo mới đã sẵn sàng!
 
-📦 [relmo-backend](https://github.com/Cyberk-Official/relmo-backend)
+📦 [orion-backend](https://github.com/Cyberk-Official/orion-backend)
 🔒 Private | Default branch: develop
 
 **Setup:**
-1. Clone: git clone git@github.com:Cyberk-Official/relmo-backend.git
+1. Clone: git clone git@github.com:Cyberk-Official/orion-backend.git
 2. Xem README để setup local (15-20 phút)
-3. .env values lấy từ 1Password > Relmo vault
+3. .env values lấy từ 1Password > Orion vault
 
 cc @[tech-lead] @[developer-1] @[developer-2]
 ```
@@ -250,7 +250,7 @@ cc @[tech-lead] @[developer-1] @[developer-2]
 
 | Không nên | Nên |
 |-----------|-----|
-| Tên repo chung chung (`backend`, `app`) | Tên cụ thể theo client-module (`relmo-backend`) |
+| Tên repo chung chung (`backend`, `app`) | Tên cụ thể theo client-module (`orion-backend`) |
 | Bắt đầu code trước khi có `.gitignore` | `.gitignore` là commit đầu tiên |
 | README copy từ dự án cũ, quên sửa | README mới viết, đặc thù cho dự án này |
 | Dùng `main` một mình | Tạo `develop` ngay từ đầu |

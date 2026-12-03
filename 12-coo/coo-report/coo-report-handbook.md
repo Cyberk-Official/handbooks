@@ -26,8 +26,8 @@ Mỗi dự án **một dòng**: trạng thái, trễ khoảng bao nhiêu ngày, 
 **❌ Cách tồi:**
 
 ```
-- Koto hơi chậm, team đang cố.
-- Koto: Volume Collector Todo 0%, Points calculation Doing 40%, Leaderboard UI Todo 0%...
+- Helios hơi chậm, team đang cố.
+- Helios: Volume Collector Todo 0%, Points calculation Doing 40%, Leaderboard UI Todo 0%...
 ```
 
 Tại sao tồi: dòng đầu không có số, Anderson phải hỏi lại "chậm bao nhiêu?". Dòng sau chép task list của PO — chỗ quan trọng bị chìm giữa 25 task.
@@ -35,8 +35,8 @@ Tại sao tồi: dòng đầu không có số, Anderson phải hỏi lại "ch�
 **✅ Cách tốt:**
 
 ```
-- Koto — 🟡 Có nguy cơ trễ ~2 ngày. Release 03/12 đang chờ API của Monochrome.
-- Precept — 🟢 Đúng hạn. 37%, ngày 10/54.
+- Helios — 🟡 Có nguy cơ trễ ~2 ngày. Release 03/12 đang chờ API của Monochrome.
+- Vega — 🟢 Đúng hạn. 37%, ngày 10/54.
 ```
 
 Tại sao tốt: đọc một dòng là biết dự án đang ở đâu, trễ bao nhiêu, vì sao.
@@ -49,7 +49,7 @@ Không cần tính chính xác. Ước lượng là đủ, miễn có cơ sở:
 
 1. Mở file Management, xem Milestone gần nhất: **hạn** và **tiến độ**
 
-   > **Tiến độ (%) tính thế nào?** Lấy **trung bình cột Progress của tất cả các dòng task** trong dự án. VD: dự án có 4 task với Progress 100%, 50%, 0%, 0% → tiến độ = (100 + 50 + 0 + 0) / 4 = **37,5%**. Con số 37% của Precept trong mẫu được tính theo cách này. Muốn xem tiến độ một Milestone thì chỉ lấy trung bình các dòng thuộc Milestone đó.
+   > **Tiến độ (%) tính thế nào?** Lấy **trung bình cột Progress của tất cả các dòng task** trong dự án. VD: dự án có 4 task với Progress 100%, 50%, 0%, 0% → tiến độ = (100 + 50 + 0 + 0) / 4 = **37,5%**. Con số 37% của Vega trong mẫu được tính theo cách này. Muốn xem tiến độ một Milestone thì chỉ lấy trung bình các dòng thuộc Milestone đó.
 
 2. Đếm **số ngày làm việc còn lại** đến hạn
 3. So với **tốc độ team mấy ngày qua**. VD: còn 60% việc, mỗi ngày team làm được khoảng 20% → cần 3 ngày; còn 2 ngày → trễ ~1 ngày
@@ -60,7 +60,7 @@ Nếu board không cập nhật nên không có số để so → ghi **⚪ Khô
 
 ## Hiện tượng khác vấn đề ở chỗ nào?
 
-**Vấn đề** là một chuyện ở một dự án: Koto chờ API. Nó nằm ở mục Tiến độ.
+**Vấn đề** là một chuyện ở một dự án: Helios chờ API. Nó nằm ở mục Tiến độ.
 
 **Hiện tượng** là một dấu hiệu lặp lại trong cách team làm việc, thường sinh ra từ quy trình: *nhiều team cùng mắc một kiểu*, hoặc *áp dụng quy trình A thì ra kết quả B*. Nó nằm ở mục Hiện tượng, và là đầu vào để sửa handbook.
 
@@ -69,7 +69,7 @@ Khi viết hiện tượng, trả lời đủ 3 ý trong một gạch đầu dò
 **❌ Cách tồi:**
 
 ```
-- PO Koto và PO Blockwrap cẩu thả, không sửa tiêu đề.
+- PO Helios và PO Lyra cẩu thả, không sửa tiêu đề.
 ```
 
 Tại sao tồi: đổ lỗi cho người. Nhắc 2 PO thì tuần sau PO thứ ba vẫn mắc đúng lỗi đó — vì quy trình vẫn để hở.
@@ -77,7 +77,7 @@ Tại sao tồi: đổ lỗi cho người. Nhắc 2 PO thì tuần sau PO thứ 
 **✅ Cách tốt:**
 
 ```
-- Tab sprint mới copy từ tab cũ nhưng giữ tiêu đề tuần trước (Koto, Blockwrap)
+- Tab sprint mới copy từ tab cũ nhưng giữ tiêu đề tuần trước (Helios, Lyra)
   → PDF gửi khách bị sai ngày. Quy trình mở sprint không có bước đổi tiêu đề.
 ```
 
@@ -101,13 +101,13 @@ Tại sao tốt: nói về quy trình, có phạm vi (2 team), có hệ quả v�
 - 3/3 PO không viết Daily Report theo chuẩn 4 câu. Cần nhắc làm đúng.
 ```
 
-Tại sao tồi: coi tuân thủ là mục tiêu. Ép Precept quay về 4 câu là làm báo cáo cho khách tệ đi để đúng quy trình.
+Tại sao tồi: coi tuân thủ là mục tiêu. Ép Vega quay về 4 câu là làm báo cáo cho khách tệ đi để đúng quy trình.
 
 **✅ Cách tốt:**
 
 ```
 - Daily Report mỗi PO viết một kiểu. Chuẩn 4 câu thiếu tiến độ tổng — thứ khách
-  cần nhất — nên PO tự chế thêm. Cách của Precept (37%, ngày 10/54) khách đọc dễ nhất.
+  cần nhất — nên PO tự chế thêm. Cách của Vega (37%, ngày 10/54) khách đọc dễ nhất.
 ```
 
 Tại sao tốt: thấy được quy trình còn hở, và tìm ra cách làm tốt ngay trong team để học theo.
@@ -146,7 +146,7 @@ Tại sao tốt: một câu là đủ hiểu quy trình cần đổi gì. Anders
 **❌ Cách tồi:**
 
 ```
-- Koto có thể trễ, anh xem thế nào.
+- Helios có thể trễ, anh xem thế nào.
 ```
 
 Tại sao tồi: Anderson phải tự nghĩ ra các phương án rồi mới trả lời được.
@@ -154,7 +154,7 @@ Tại sao tồi: Anderson phải tự nghĩ ra các phương án rồi mới tr�
 **✅ Cách tốt:**
 
 ```
-- Chưa có API trước 10:00 ngày 01/12 thì cho Koto release Points System đúng hạn,
+- Chưa có API trước 10:00 ngày 01/12 thì cho Helios release Points System đúng hạn,
   lùi Competition ~2 ngày?
 ```
 

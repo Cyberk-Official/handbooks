@@ -229,6 +229,6 @@ Tại sao tồi: "cả team" thì không ai phụ trách, "cố gắng" thì kh�
 
 - [Quy trình Retrospective](./retrospective-process.md) — REVIEW → WRITE → SHARE → ACTIONS
 - [Template & Example trên Sheet](https://docs.google.com/spreadsheets/d/1PA2c5UgSfVdYbqnafB0_hLelpRm8gluAt0MIA2W8vlg/edit?gid=502516729#gid=502516729) — tab Retrospective trong file TEMPLATE
-- [Mẫu Retrospective](./retrospective-example.md) — cell mẫu theo từng role *(đang soạn)*
+- Mẫu Retrospective — cell mẫu theo từng role *(đang soạn)*
 - [Quy trình WATCH của COO](../../12-coo/coo-watch/coo-watch-process.md)
 - [Blameless Postmortem](../../06-qa/blameless-postmortem.md) — khi có sự cố lớn

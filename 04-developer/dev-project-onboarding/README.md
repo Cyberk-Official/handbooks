@@ -1,8 +1,8 @@
 ---
 type: team
 tags: [handbook, onboarding, project, team-management]
-created: 2026-09-03
-updated: 2026-11-30
+created-date: 2026-09-03
+updated-date: 2026-11-30
 author: Brian
 status: Đang dùng
 ---
@@ -25,9 +25,9 @@ status: Đang dùng
 
 ## Links
 
-- [Tạo Repository Mới — Quy ước `.env` và `.env.example`](../dev-new-repo/dev-new-repo-process.md)
+- [Tạo Repository Mới — Quy ước `.env` và `.env.example`](../../13-bootstrap/dev-new-repo/dev-new-repo-process.md)
 - [Dev Routine — Quản lý công việc cá nhân hàng ngày](../dev-routine/routine-process.md)
 - [Member Leave — Quy trình bàn giao khi rời dự án](../../05-product-owner/po-member-leave/member-leave-process.md)
-- [Team Communicate — Cẩm nang giao tiếp](../../03-team/team-communicate/communicate-handbook.md)
+- [Team Communicate — Cẩm nang giao tiếp](../../03-all-team/team-communicate/communicate-handbook.md)
 - [Cẩm nang Board — Cẩm nang quản lý board dự án](../../05-product-owner/po-board-create/board-create-handbook.md)
 - [Internal Daily & Daily Report (PO)](../../05-product-owner/po-internal-daily/internal-daily-process.md)

@@ -131,4 +131,4 @@ Luồng trên dành cho bàn giao theo kế hoạch. Khi phải khóa quyền kh
 - [Dev Routine — Board phản ánh thực tế](../dev-routine/routine-process.md)
 - [Dev Task Add — Thêm task phát sinh lên board](../dev-task-add/task-add-process.md)
 - [Daily Report — Vấn đề, giải pháp và lựa chọn](../../05-product-owner/po-internal-daily/internal-daily-process.md)
-- [Tạo Repository — Git workflow và cấu hình môi trường](../dev-new-repo/dev-new-repo-process.md)
+- [Tạo Repository — Git workflow và cấu hình môi trường](../../13-bootstrap/dev-new-repo/dev-new-repo-process.md)

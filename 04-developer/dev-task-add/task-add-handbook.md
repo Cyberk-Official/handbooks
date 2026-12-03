@@ -1,8 +1,8 @@
 ---
 type: delivery
 tags: [tasks, google-sheet, dev, handbook, board]
-created: 2026-09-01
-updated: 2026-12-01
+created-date: 2026-09-01
+updated-date: 2026-12-01
 author: anderson
 status: Nháp
 ---
@@ -19,7 +19,7 @@ Task trên board phần lớn do PO tạo, cùng Tech Lead estimate từ trướ
 
 ## Vì sao phải đưa việc phát sinh lên board?
 
-Bạn nhận task `Withdraw from Lighter to Koto` 4 tiếng. Làm tới nơi mới thấy: hàm làm tròn số cũ sai, phải viết lại; và chưa ai nghĩ tới lúc bridge treo giữa chừng thì người dùng thấy gì. Hai ngày sau task mới xong.
+Bạn nhận task `Withdraw from Lighter to Helios` 4 tiếng. Làm tới nơi mới thấy: hàm làm tròn số cũ sai, phải viết lại; và chưa ai nghĩ tới lúc bridge treo giữa chừng thì người dùng thấy gì. Hai ngày sau task mới xong.
 
 Nếu hai việc kia không lên board:
 - **Khách** nhận PDF thấy task 4 tiếng đứng ở `Doing` 2 ngày → nhắn hỏi PO.
@@ -45,8 +45,8 @@ Log đủ thì câu trả lời có sẵn trên board, bạn chỉ cần mở ra
 ```
 Hôm nay em làm 3 việc trên board, Milestone Lighter Platform Integration:
 - Code Refactor: fix amount rounding shared by deposit and withdraw — Done, 2h
-- Research: how to move funds from Lighter back to Koto — Done, 4h, báo cáo ở Notes
-- Withdraw from Lighter to Koto — Doing 60%, dự kiến xong mai
+- Research: how to move funds from Lighter back to Helios — Done, 4h, báo cáo ở Notes
+- Withdraw from Lighter to Helios — Doing 60%, dự kiến xong mai
 ```
 
 Không cần giải thích, không cần nhớ — board nói thay bạn.
@@ -76,7 +76,7 @@ Chưa chắc có đáng refactor ngay không → hỏi Tech Lead trước khi th
 
 ### 3. Research
 
-Chưa biết cách làm thì đừng đoán, và đừng ngồi tìm hiểu "chui". Thêm task bắt đầu bằng `Research:`, tên nói rõ **đang tìm cách giải quyết chuyện gì**: `Research: how to move funds from Lighter back to Koto`, không phải `Research Lighter API`.
+Chưa biết cách làm thì đừng đoán, và đừng ngồi tìm hiểu "chui". Thêm task bắt đầu bằng `Research:`, tên nói rõ **đang tìm cách giải quyết chuyện gì**: `Research: how to move funds from Lighter back to Helios`, không phải `Research Lighter API`.
 
 Task research cũng không quá 4 tiếng, và **phải kết thúc bằng một báo cáo ngắn**:
 1. Có những cách giải quyết nào?

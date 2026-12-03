@@ -1,8 +1,8 @@
 ---
 type: template
 tags: [member-leave, handover, template]
-created: 2026-11-26
-updated: 2026-11-26
+created-date: 2026-11-26
+updated-date: 2026-11-26
 author: anderson
 status: Nháp
 ---

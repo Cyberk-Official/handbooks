@@ -1,8 +1,8 @@
 ---
 type: qa
 tags: [bug-handling, communication, client-management, templates]
-created: 2026-08-25
-updated: 2026-08-25
+created-date: 2026-08-25
+updated-date: 2026-08-25
 author: anderson
 ---
 

@@ -34,7 +34,7 @@ Khách đọc không biết `M1` là tính năng gì. `Backend` và `Fix bugs` l
 
 ### Mẫu tốt
 
-Đặt lại tên cho các Milestone đang có trên board Koto và Flux. Cột bên trái là tên đang dùng, cột bên phải là tên nên dùng.
+Đặt lại tên cho các Milestone đang có trên board Helios và Flux. Cột bên trái là tên đang dùng, cột bên phải là tên nên dùng.
 
 | Tên đang dùng | Tên nên dùng |
 |---|---|
@@ -56,7 +56,7 @@ Ba lỗi cơ bản hay gặp nhất khi tách một Milestone thành task: chỉ
 | Lighter Platform Integration | Connect venue, account and market selection | Shota | 4 |
 | Lighter Platform Integration | Market Buy/Sell: submit market orders | Shota | 4 |
 | Lighter Platform Integration | Limit Orders: submit limit orders | Shota | 4 |
-| Lighter Platform Integration | Withdraw from Lighter to Koto | Dennis | 4 |
+| Lighter Platform Integration | Withdraw from Lighter to Helios | Dennis | 4 |
 
 Toàn bộ là luồng người dùng làm đúng và mạng chạy ổn. Không có task nào cho lúc lệnh bị từ chối, sàn trả lỗi rate-limit, hay rút tiền bị treo giữa chừng. Không có task UX/UI, nên dev tự nghĩ ra giao diện cho trạng thái lỗi và trạng thái rỗng. Không có task QA, nên đến ngày release mới thấy chưa ai test trên mainnet.
 
@@ -69,7 +69,7 @@ Toàn bộ là luồng người dùng làm đúng và mạng chạy ổn. Không
 | Lighter Platform Integration | Market Buy/Sell: submit market orders, slippage protection, execution states | Shota | 4 |
 | Lighter Platform Integration | Limit Orders: submit limit orders, handle partial fills | Shota | 4 |
 | Lighter Platform Integration | Error handling: rejected orders, rate-limits, venue downtime messages | Shota | 3 |
-| Lighter Platform Integration | Withdraw from Lighter to Koto, with recovery when a transfer gets stuck | Dennis | 4 |
+| Lighter Platform Integration | Withdraw from Lighter to Helios, with recovery when a transfer gets stuck | Dennis | 4 |
 | Lighter Platform Integration | QA: smoke test account, funding and trading on mainnet | Kate | 3 |
 | Lighter Platform Integration | Code Refactor: clean up order state handling | Shota | 2 |
 
@@ -91,13 +91,13 @@ Dòng 1 không ai hiểu "Trading" là việc gì, có 2 người nhận, thiế
 
 ### Mẫu tốt
 
-Phỏng theo board Koto, sprint 16–20/11. Tên task lấy nguyên từ board, số Estimate và Status điền để minh hoạ.
+Phỏng theo board Helios, sprint 16–20/11. Tên task lấy nguyên từ board, số Estimate và Status điền để minh hoạ.
 
 | Milestones | Tasks | Assignee | Status | Progress | Estimate (h) | Expected done date | Notes |
 |---|---|---|---|---|---|---|---|
 | Lighter Platform Integration | Mainnet Handle: handle rate-limits, verify real book depth/spread aggregation & fee tiers | Shota | Done | 100% | 4 | 2026-11-16 | |
 | Lighter Platform Integration | Wire New Trading UI: orderbook, order ticket, order and positions data | Shota | Done | 100% | 4 | 2026-11-17 | |
-| Lighter Platform Integration | Smoke Test - Account, Funding: account creation/L2 onboarding, deposit, internal transfer, withdraw | Kate | Done | 100% | 3 | 2026-11-17 | Koto → Lighter only (Lighter → Koto pending) |
+| Lighter Platform Integration | Smoke Test - Account, Funding: account creation/L2 onboarding, deposit, internal transfer, withdraw | Kate | Done | 100% | 3 | 2026-11-17 | Helios → Lighter only (Lighter → Helios pending) |
 | Lighter Platform Integration | Smoke Test - Trading: place/cancel limit order with TP/SL | Kate | Doing | 50% | 2 | 2026-11-18 | |
 | Trading UI Audit Fixes | [P1] P-1: Show the amount actually sent after step rounding, with a round-up to the next step | Jimmy | Todo | 0% | 2 | 2026-11-25 | |
 
@@ -119,12 +119,12 @@ Không có Estimate nên không ai biết đã tốn bao nhiêu giờ. Tên task
 
 | Milestones | Tasks | Assignee | Status | Progress | Estimate (h) | Expected done date | Notes |
 |---|---|---|---|---|---|---|---|
-| Lighter Platform Integration | Research: how to move funds from Lighter back to Koto | Dennis | Done | 100% | 4 | 2026-11-17 | Report: [link] |
+| Lighter Platform Integration | Research: how to move funds from Lighter back to Helios | Dennis | Done | 100% | 4 | 2026-11-17 | Report: [link] |
 
-Báo cáo đính kèm ở Notes, phỏng theo board Koto tuần 16–20/11:
+Báo cáo đính kèm ở Notes, phỏng theo board Helios tuần 16–20/11:
 
 ```
-Research: how to move funds from Lighter back to Koto
+Research: how to move funds from Lighter back to Helios
 
 Options
 - A. Wait for Lighter to support a direct route back.

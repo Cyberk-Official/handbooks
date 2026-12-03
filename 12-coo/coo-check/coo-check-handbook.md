@@ -54,7 +54,7 @@ Khách ít khi nói thẳng *"tôi không hài lòng"*. Sự không hài lòng t
 **❌ Cách tồi:**
 
 ```
-LISTEN: khách Koto không phàn nàn gì.
+LISTEN: khách Helios không phàn nàn gì.
 ```
 
 Tại sao tồi: không phàn nàn không có nghĩa là hài lòng. Có thể khách đã ngừng nói vì nói mãi không thấy thay đổi.
@@ -62,7 +62,7 @@ Tại sao tồi: không phàn nàn không có nghĩa là hài lòng. Có thể k
 **✅ Cách tốt:**
 
 ```
-LISTEN: khách Koto 2 ngày không trả lời PDF báo cáo, trước đó báo 3 lỗi ở luồng Referral cơ bản.
+LISTEN: khách Helios 2 ngày không trả lời PDF báo cáo, trước đó báo 3 lỗi ở luồng Referral cơ bản.
 → Dấu hiệu khách đang mất niềm tin vào chất lượng. Hỏi PO và QA trong buổi sáng.
 ```
 
@@ -82,7 +82,7 @@ Mỗi dự án chỉ cần vài phút. Đừng đọc từng task — tìm **đi
 **❌ Cách tồi:**
 
 ```
-TRACK: Koto 84%, ổn.
+TRACK: Helios 84%, ổn.
 ```
 
 Tại sao tồi: 84% của tuần trước, nhưng Milestone mới chỉ 2% và còn 3 ngày làm việc. Nhìn một con số thì không thấy được rủi ro.
@@ -90,7 +90,7 @@ Tại sao tồi: 84% của tuần trước, nhưng Milestone mới chỉ 2% và 
 **✅ Cách tốt:**
 
 ```
-TRACK: Koto — Milestone release 03/12 mới 2%, còn 3 ngày làm việc.
+TRACK: Helios — Milestone release 03/12 mới 2%, còn 3 ngày làm việc.
 Task "Track Monochrome Trading Volume" chờ API từ tuần trước → nguy cơ trễ.
 ```
 
@@ -135,7 +135,7 @@ Tại sao tốt: đối chiếu hai nguồn, tìm ra câu hỏi đúng để man
 **❌ Cách tồi:**
 
 ```
-(Thấy board RIZ 2 ngày không cập nhật, ghi vào tab Operation, để thứ Sáu nói trong Retro.)
+(Thấy board ORION 2 ngày không cập nhật, ghi vào tab Operation, để thứ Sáu nói trong Retro.)
 ```
 
 Tại sao tồi: khách thêm 3 ngày không nhận báo cáo. Đến Retro thì vấn đề đã thành chuyện lớn.
@@ -143,7 +143,7 @@ Tại sao tồi: khách thêm 3 ngày không nhận báo cáo. Đến Retro thì
 **✅ Cách tốt:**
 
 ```
-📌 Board RIZ chưa cập nhật từ 26/11, khách 2 ngày chưa nhận Daily Report.
+📌 Board ORION chưa cập nhật từ 26/11, khách 2 ngày chưa nhận Daily Report.
 Team cập nhật board và gửi PDF cho khách trước 12h hôm nay nhé. Vướng gì báo mình.
 ```
 
@@ -160,7 +160,7 @@ Tin tốt cũng là thông tin quan trọng như tin xấu. Khen **ngay** và **
 **❌ Cách tồi:**
 
 ```
-(Thấy khách Precept khen báo cáo rõ ràng, ghi vào báo cáo cuối ngày, không nói gì với team.)
+(Thấy khách Vega khen báo cáo rõ ràng, ghi vào báo cáo cuối ngày, không nói gì với team.)
 ```
 
 Tại sao tồi: team không biết mình đã làm tốt. Lời khen của khách không đến được người xứng đáng nhận.
@@ -168,7 +168,7 @@ Tại sao tồi: team không biết mình đã làm tốt. Lời khen của khá
 **✅ Cách tốt:**
 
 ```
-👏 Khách Precept vừa khen Daily Report hôm qua rất rõ — nhất là phần tiến độ 37%, ngày 10/54.
+👏 Khách Vega vừa khen Daily Report hôm qua rất rõ — nhất là phần tiến độ 37%, ngày 10/54.
 Cách viết này hay, mình sẽ chia sẻ để các team khác học theo. Cảm ơn Nikita!
 ```
 
@@ -191,8 +191,8 @@ Tại sao tồi: đến lúc ghi đã quên mất chi tiết, và một đoạn 
 **✅ Cách tốt:**
 
 ```
-Tiến độ:   Koto — Milestone 03/12 mới 2%, còn 3 ngày, chờ API
-Hiện tượng: Koto — khách 2 ngày không trả lời PDF, sau 3 lỗi Referral cơ bản
+Tiến độ:   Helios — Milestone 03/12 mới 2%, còn 3 ngày, chờ API
+Hiện tượng: Helios — khách 2 ngày không trả lời PDF, sau 3 lỗi Referral cơ bản
 ```
 
 Tại sao tốt: ngắn, đúng dòng, đến 16:00 chỉ việc chép sang báo cáo.

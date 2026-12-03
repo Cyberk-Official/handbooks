@@ -250,7 +250,7 @@ Mọi sửa đổi, bổ sung Quy chuẩn này do CTO phê duyệt và ban hành
 
 ## Links
 
-- [Tạo Repository Mới](../dev-new-repo/) — đặt tên repo, branch protection, quyền team khi khởi tạo
+- [Tạo Repository Mới](../../13-bootstrap/dev-new-repo/) — đặt tên repo, branch protection, quyền team khi khởi tạo
 - [Quản lý công việc cá nhân hàng ngày](../dev-routine/) — lấy task từ board trước khi tạo branch
 - [Tạo & quản lý task trên board](../dev-task-add/) — nguồn của issue number dùng trong tên branch và commit
 - [Ban hành Policy](../../07-hr/leader-policy-issuance/) — quy trình ban hành và sửa đổi văn bản như Quy chuẩn này

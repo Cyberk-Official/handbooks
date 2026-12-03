@@ -1,7 +1,7 @@
 ---
 type: qa
 tags: [ai-testing, scenario, run, report, process, workflow]
-created: 2026-12-02
+created-date: 2026-12-02
 author: anderson
 status: Nháp
 ---

@@ -1,8 +1,8 @@
 ---
 type: team
 tags: [offboarding, project, team, member]
-created: 2026-08-25
-updated: 2026-11-30
+created-date: 2026-08-25
+updated-date: 2026-11-30
 author: Brian
 status: Đang dùng
 ---
@@ -28,7 +28,7 @@ Khi bạn muốn rời dự án vì lý do cá nhân hoặc định hướng cô
 "Chào anh, ngày mai em nghỉ dự án X nha anh. Code em đã push lên git rồi, mọi người tự lấy về chạy tiếp nha."
 ```
 
-Tại sao tồi: Gây khó khăn cực kỳ lớn cho team, làm vỡ tiến độ dự án, vi phạm quy tắc ứng xử và có thể bị hủy thưởng dự án theo [[project-bonus-policy|Chính Sách Thưởng Dự Án]].
+Tại sao tồi: Gây khó khăn cực kỳ lớn cho team, làm vỡ tiến độ dự án, vi phạm quy tắc ứng xử và có thể bị hủy thưởng dự án theo Chính Sách Thưởng Dự Án.
 
 **✅ Cách tốt:**  
 > Thông báo sớm ít nhất 2 tuần, giải thích lý do rõ ràng, lịch sự và chủ động đề xuất kế hoạch bàn giao chi tiết.
@@ -117,7 +117,7 @@ Tại sao tồi: Product Owner quản lý nhiều đầu việc sẽ nhanh chón
 - Nếu gặp lỗi Timeout từ cổng thanh toán, xem cách debug tại mục Troubleshooting bên dưới.
 ```
 
-Tại sao tốt: Giúp Product Owner dễ dàng lưu trữ và bàn giao lại cho người mới bất cứ lúc nào trong tương lai theo đúng [[project-onboarding-process|Quy trình Onboarding Dự Án]].
+Tại sao tốt: Giúp Product Owner dễ dàng lưu trữ và bàn giao lại cho người mới bất cứ lúc nào trong tương lai theo đúng [Quy trình Onboarding Dự Án](../../04-developer/dev-project-onboarding/dev-project-onboarding-process.md).
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 type: qa
 tags: [bugs, github, logging, handbook]
-created: 2026-09-11
+created-date: 2026-09-11
 author: kate
 status: Nháp
 ---
@@ -24,7 +24,7 @@ Cú pháp chuẩn: `[Tính năng][Môi trường] Tóm tắt ngắn gọn lỗi 
 
 ```text
 [SignIn][Staging] SignIn button bị disabled nếu access token bị expired
-[Riz][Gallery] User vẫn mua thành công credit dù số dư tài khoản thanh toán = 0
+[Orion][Gallery] User vẫn mua thành công credit dù số dư tài khoản thanh toán = 0
 ```
 
 Tại sao tốt: Có feature rõ ràng, mô tả đúng hiện tượng và ngữ cảnh kích hoạt lỗi. Nhìn tiêu đề là dev phân loại và tìm được file code liên quan ngay.
@@ -111,7 +111,7 @@ Một hình ảnh bằng chứng đáng giá bằng mười dòng mô tả. Tuy 
 ```markdown
 ### Evidence & Logs
 - **Screenshot/Video:** ![Withdrawal Bug Demo](https://github.com/user-attachments/assets/...)
-- **Request URL:** `POST https://api-staging.koto.io/api/v1/wallet/withdraw`
+- **Request URL:** `POST https://api-staging.helios.io/api/v1/wallet/withdraw`
 - **Request Payload:**
   ```json
   {
@@ -149,7 +149,7 @@ Dưới đây là template markdown chuẩn cần dùng khi tạo bất kỳ Bug
 ## 🐛 Bug Report
 
 **Severity:** P[0/1/2/3]
-**Project / Module:** [Koto / Riz / America Fun / Skin Agent] — [Module Name]
+**Project / Module:** [Helios / Orion / Vega / Lyra] — [Module Name]
 **Environment:** [Production / Staging / Dev]
 **Device / Browser:** [e.g. Chrome v128 / macOS 14.5 | Safari iOS 17.4 | iPhone 15 Pro]
 **Test Account:** `qa_test_user@cyberk.io`

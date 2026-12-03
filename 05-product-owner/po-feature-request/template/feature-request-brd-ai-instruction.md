@@ -77,8 +77,8 @@ Luôn kết thúc bằng mục **"Open questions for PO"** — liệt kê nhữn
 ### Input từ PO
 
 ```
-Dự án Koto (sàn giao dịch, launch v1 ngày 28/11).
-Trong buổi Daily Demo, Jon muốn thêm Referral & 20% Fee Rebate:
+Dự án Helios (sàn giao dịch, launch v1 ngày 28/11).
+Trong buổi Daily Demo, David muốn thêm Referral & 20% Fee Rebate:
 - User đã xác minh có link mời riêng
 - Người mời nhận 20% phí giao dịch của người được mời, trả USDC mỗi ngày lúc 00:00 UTC
 - Một người chỉ gắn với 1 người mời; chặn tự mời chính mình
@@ -92,7 +92,7 @@ Mục tiêu: tăng user tự nhiên sau launch, không chạy quảng cáo.
 ## 1. Executive Summary
 
 ### 1.1. Business Context & Opportunity
-Koto launches v1 on Nov 28 and needs organic trader growth without paid acquisition.
+Helios launches v1 on Nov 28 and needs organic trader growth without paid acquisition.
 Rewarding early traders for inviting their network turns the existing user base into
 the main growth channel.
 
@@ -149,7 +149,7 @@ Scenario: Self-referral attempt is rejected
 ### Open questions for PO
 - Is the 20% calculated on gross or net trading fee?
 - Is there a minimum rebate amount before payout?
-- Does Jon expect an admin screen to review flagged self-referrals?
+- Does David expect an admin screen to review flagged self-referrals?
 ````
 
 ---

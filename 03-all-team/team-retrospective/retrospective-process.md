@@ -114,7 +114,7 @@ flowchart LR
 
 - [Template & Example trên Sheet](https://docs.google.com/spreadsheets/d/1PA2c5UgSfVdYbqnafB0_hLelpRm8gluAt0MIA2W8vlg/edit?gid=502516729#gid=502516729) — tab Retrospective trong file TEMPLATE
 - [Cẩm nang Retrospective](./retrospective-handbook.md) — cách viết từng câu trả lời, cách dẫn buổi họp
-- [Mẫu Retrospective](./retrospective-example.md) — ví dụ tốt/tồi theo từng role *(đang soạn)*
+- Mẫu Retrospective — ví dụ tốt/tồi theo từng role *(đang soạn)*
 - [Quy trình WATCH của COO](../../12-coo/coo-watch/coo-watch-process.md)
 - [Quy chuẩn Source Code & Git — CYBERK-DEV-001](../../04-developer/dev-source-code-git/dev-source-code-git-policy.md)
 - [Quy trình xử lý bug](../../06-qa/qa-bugs-handling/bug-handling-process.md)

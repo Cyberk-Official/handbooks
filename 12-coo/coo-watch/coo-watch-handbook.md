@@ -80,7 +80,7 @@ Trong lúc team họp, bạn chỉ nghe và ghi. Những dấu hiệu nên ghi n
 **❌ Cách tồi:**
 
 ```
-Hiện tượng: Retro Blockwrap ổn, mọi người tham gia nhiệt tình.
+Hiện tượng: Retro Lyra ổn, mọi người tham gia nhiệt tình.
 ```
 
 Tại sao tồi: không có gì để làm tiếp. Đọc lại tuần sau cũng không nhớ buổi họp đã nói gì.
@@ -88,7 +88,7 @@ Tại sao tồi: không có gì để làm tiếp. Đọc lại tuần sau cũng
 **✅ Cách tốt:**
 
 ```
-Hiện tượng: Retro Blockwrap — dev phải tự nghĩ design vì Milestone tuần này không có task UX/UI.
+Hiện tượng: Retro Lyra — dev phải tự nghĩ design vì Milestone tuần này không có task UX/UI.
 Cần kiểm tra: các Milestone khác có cùng tình trạng không.
 ```
 
@@ -113,7 +113,7 @@ Mike Rother, trong cuốn *Toyota Kata*, mô tả cách các quản lý ở Toyo
 **❌ Cách tồi:**
 
 ```
-COO: Koto đang chậm. Các em tách Competition ra, release Points System trước,
+COO: Helios đang chậm. Các em tách Competition ra, release Points System trước,
      QA test luôn tối nay, mai báo khách.
 ```
 

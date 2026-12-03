@@ -169,4 +169,4 @@ Nếu quá 7 ngày → escalate lên Anderson, xem xét lại scope Bootstrap.
 - [Tạo Repository mới](../dev-new-repo/dev-new-repo-process.md)
 - [Internal Planning — bước trước Bootstrap](../../05-product-owner/po-planning/planning-process.md)
 - [Kick-off với client — bước sau Bootstrap](../../05-product-owner/po-kick-off/kick-off-process.md)
-- [Onboarding developer mới vào dự án — sau Bootstrap](../dev-project-onboarding/dev-project-onboarding-process.md)
+- [Onboarding developer mới vào dự án — sau Bootstrap](../../04-developer/dev-project-onboarding/dev-project-onboarding-process.md)

@@ -21,13 +21,13 @@ Bạn vừa được giao tạo repo cho dự án mới. Trang này giúp bạn 
 
 Tên repo là thứ tồn tại suốt vòng đời dự án. Đổi tên về sau rất đau: link gãy, clone path thay đổi, CI/CD cần cấu hình lại.
 
-**Quy ước:** `[client]-[module]` — ví dụ `relmo-backend`, `koto-mobile`, `atlantis-smart-contract`
+**Quy ước:** `[client]-[module]` — ví dụ `orion-backend`, `helios-mobile`, `lyra-smart-contract`
 
 ✅ **Tên tốt:**
 ```
-relmo-backend
-koto-mobile
-atlantis-smart-contract
+orion-backend
+helios-mobile
+lyra-smart-contract
 cyberk-internal-tools
 ```
 Tại sao tốt: rõ client, rõ module. Nhìn tên là biết repo này của ai, làm gì.
@@ -143,7 +143,7 @@ Nhìn vào repo 6 tháng sau khi bạn đã quên hết, hoặc khi developer m�
 
 ❌ **README tồi:**
 ```markdown
-# Relmo Backend
+# Orion Backend
 To run: npm start
 ```
 Tại sao tồi: không biết cần `.env` gì, không biết cần migrate DB không, không biết port mặc định là bao nhiêu.
@@ -193,6 +193,6 @@ Không phải ai cũng cần `Admin` permission. Dùng quyền tối thiểu c�
 ## Links
 
 - [Quy trình các bước chi tiết](./dev-new-repo-process.md)
-- [Quy chuẩn Quản lý Source Code và Git](../dev-source-code-git/dev-source-code-git-policy.md) — nguồn chính thức cho tên branch, commit message, quy tắc PR và tag release
+- [Quy chuẩn Quản lý Source Code và Git](../../04-developer/dev-source-code-git/dev-source-code-git-policy.md) — nguồn chính thức cho tên branch, commit message, quy tắc PR và tag release
 - [Mẫu README, .gitignore, cấu trúc folder](./dev-new-repo-example.md)
-- [Onboarding khi tham gia dự án đã có sẵn](../dev-project-onboarding/dev-project-onboarding-handbook.md)
+- [Onboarding khi tham gia dự án đã có sẵn](../../04-developer/dev-project-onboarding/dev-project-onboarding-handbook.md)

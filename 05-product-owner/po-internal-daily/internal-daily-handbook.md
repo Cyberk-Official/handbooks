@@ -186,7 +186,7 @@ Mỗi vấn đề có:
 - **Mức độ:** Critical / High / Medium / Low
 - **Ảnh hưởng** tới người dùng hoặc ngày bàn giao, bằng con số nếu có
 - **Ngày thứ mấy** nếu là vấn đề hôm trước chưa giải quyết
-- **Việc khách cần làm** nếu vấn đề phụ thuộc khách *(VD: Waiting for Jon to provide the Google dev account — day 3)*
+- **Việc khách cần làm** nếu vấn đề phụ thuộc khách *(VD: Waiting for David to provide the Google dev account — day 3)*
 
 ```
 ❌ Tồi:
@@ -194,7 +194,7 @@ Mỗi vấn đề có:
 - Chưa có risk gì đáng kể
 
 ✅ Tốt:
-- HIGH: Withdraw from Lighter back to Koto doesn't work yet. Lighter has no
+- HIGH: Withdraw from Lighter back to Helios doesn't work yet. Lighter has no
   direct route back. Impact: users can move funds in but not out.
 ```
 

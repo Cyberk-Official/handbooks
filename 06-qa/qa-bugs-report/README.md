@@ -11,13 +11,13 @@
 | [qa-bugs-report-handbook.md](./qa-bugs-report-handbook.md) | Handbook | Quy trình từ lúc chạy test xong đến lúc gửi khách: ai làm gì, khi nào, cách viết |
 | [template/theme.md](./template/theme.md) | Chuẩn trình bày | Màu, font, bố cục A4 ngang, giới hạn chữ, quy tắc ẩn thông tin nội bộ, checklist |
 | [template/template.html](./template/template.html) | Template | 14 mẫu trang. Theme nằm sẵn trong file, copy ra là dùng được |
-| [example/](./example/) | Ví dụ | Báo cáo Gauld 1–2 Dec 2026: bản nội bộ `.md` và bản khách `.html` hoàn chỉnh |
+| [example/](./example/) | Ví dụ | Báo cáo Helios 1–2 Dec 2026: bản nội bộ `.md` và bản khách `.html` hoàn chỉnh |
 
 ## Đọc theo tình huống
 
 - **Vừa chạy test xong, cần làm báo cáo** → [qa-bugs-report-handbook.md](./qa-bugs-report-handbook.md)
 - **Đang dựng HTML, không chắc dùng class / màu / bố cục nào** → [template/theme.md](./template/theme.md)
-- **Muốn xem báo cáo "đúng chuẩn" trông thế nào** → mở [example/Gauld QA Report 2026-12-01.html](./example/) bằng Chrome
+- **Muốn xem báo cáo "đúng chuẩn" trông thế nào** → mở [example/helios-qa-report-2026-12-01.html](./example/) bằng Chrome
 
 ## Links
 

@@ -1,8 +1,8 @@
 ---
 type: handbook
 tags: [policy, governance, decision-making, cyberk-way]
-created: 2026-09-01
-updated: 2026-11-30
+created-date: 2026-09-01
+updated-date: 2026-11-30
 author: anderson
 ---
 
@@ -205,6 +205,6 @@ Tại sao tồi: Admin không biết gửi kênh nào, viết subject gì, body 
 ## Links
 
 - [Quy trình ban hành Policy](./policy-issuance-process.md) — Flowchart, bảng bước, checklist
-- [Skill soạn Policy](../skills/create-decision/SKILL.md) — Pipeline MD → HTML → PDF
-- [Template HTML quyết định](../skills/create-decision/cyberk-decision-template.html)
+- Skill soạn Policy — Pipeline MD → HTML → PDF
+- Template HTML quyết định
 - [Playbook viết Handbook](../../workflow/playbook.md) — Nguyên tắc viết tài liệu CyberK

@@ -2,7 +2,7 @@
 type: delivery
 tags: [handbook, project-management, client-management, communication]
 created-date: 2026-11-19
-updated-date: 2026-12-01
+updated-date: 2026-12-03
 author: anderson
 status: Nháp
 ---
@@ -67,19 +67,19 @@ Tại Cyberk, phần lớn tính năng mới không đến từ email trang tr�
 
 Sai lầm lớn nhất của PO nằm ở **lời phản hồi ngay trên cuộc họp** và **sự im lặng sau khi tắt máy**.
 
-**❌ Cách tồi (Ngay trong buổi họp với Jon):**
+**❌ Cách tồi (Ngay trong buổi họp với David):**
 
 ```
-Jon: "Hey, watching the trading screen gave me an idea — can we add a Referral & 20% Fee Rebate dashboard so early users invite their friends?"
+David: "Hey, watching the trading screen gave me an idea — can we add a Referral & 20% Fee Rebate dashboard so early users invite their friends?"
 
 PO (Sai lầm 1 — Coi như việc phiền hà, chặn bằng hợp đồng):
-"Hmm, Referral isn't in our v1 contract SoW Jon. If you want that, it'll be an extra paid request."
+"Hmm, Referral isn't in our v1 contract SoW David. If you want that, it'll be an extra paid request."
 
 PO (Sai lầm 2 — Hứa ẩu không qua quy trình):
 "Oh nice idea! Referral links are pretty simple, let me tell the devs to add it!"
 ```
 
-Tại sao tồi: Sai lầm 1 biến cơ hội mở rộng doanh thu thành cuộc cãi vã hợp đồng. Sai lầm 2 tự trói tay cả team khi chưa biết logic chia phí 20% phức tạp cỡ nào. Và nguy hiểm không kém: trong họp chỉ ậm ừ *"Let me check"* rồi tắt máy im lặng — khiến Jon mặc định team đã nhận làm miễn phí!
+Tại sao tồi: Sai lầm 1 biến cơ hội mở rộng doanh thu thành cuộc cãi vã hợp đồng. Sai lầm 2 tự trói tay cả team khi chưa biết logic chia phí 20% phức tạp cỡ nào. Và nguy hiểm không kém: trong họp chỉ ậm ừ *"Let me check"* rồi tắt máy im lặng — khiến David mặc định team đã nhận làm miễn phí!
 
 👉 **Cách làm đúng của PO Cyberk:**
 1. **Ngay trên buổi call:** Đón nhận cơ hội bằng sự hào hứng, rồi dành 10–15 phút hỏi rõ luồng mong muốn (*Ai được mời? Tính 20% trên phí nào? Trả thưởng lúc nào?*) để lấy đủ nguyên liệu viết **BRD** (xem [cách viết BRD](#viết-brd-sau-buổi-họp--3-phần-bắt-buộc) ngay bên dưới).
@@ -88,7 +88,7 @@ Tại sao tồi: Sai lầm 1 biến cơ hội mở rộng doanh thu thành cuộ
 **✅ Cách tốt (Lời đáp trực tiếp ngay trên buổi họp):**
 
 ```
-PO: "Love that idea Jon — a 20% fee rebate loop right after launch will be huge for organic trader growth! Since this is a brand-new flow outside our v1 scope, let's take 10 minutes right now to map out how you want the rebate rules to work. Right after this call, I'll write up a clean BRD and have our Tech Lead estimate the hours within 24 hours so we keep your Nov 28 launch safe!"
+PO: "Love that idea David — a 20% fee rebate loop right after launch will be huge for organic trader growth! Since this is a brand-new flow outside our v1 scope, let's take 10 minutes right now to map out how you want the rebate rules to work. Right after this call, I'll write up a clean BRD and have our Tech Lead estimate the hours within 24 hours so we keep your Nov 28 launch safe!"
 ```
 
 ### Viết BRD sau buổi họp — 3 phần bắt buộc
@@ -106,8 +106,8 @@ Ngay sau buổi họp, PO điền **Mục 1–3** của [mẫu BRD](./template/f
 Client wants a referral feature.
 
 ✅ Tốt:
-Business Context: Koto launches v1 on Nov 28 and needs organic trader growth
-without paid ads. Jon wants early traders to invite their network in exchange
+Business Context: Helios launches v1 on Nov 28 and needs organic trader growth
+without paid ads. David wants early traders to invite their network in exchange
 for a share of their invitees' trading fees.
 Proposed Solution: Each verified user gets an invite link, tracks invited
 friends, and earns a daily 20% USDC rebate on their invitees' trading fees.
@@ -163,12 +163,12 @@ Acceptance Criteria:
 Bạn không cần viết từ trang trắng. Đưa cho AI ghi chú buổi họp kèm [AI Instruction viết BRD](./template/feature-request-brd-ai-instruction.md):
 
 ```
-Đọc AI instruction đính kèm. Dự án Koto (sàn giao dịch, sắp launch v1 ngày 28/11).
-Trong buổi Daily Demo hôm nay, Jon muốn thêm Referral & 20% Fee Rebate:
+Đọc AI instruction đính kèm. Dự án Helios (sàn giao dịch, sắp launch v1 ngày 28/11).
+Trong buổi Daily Demo hôm nay, David muốn thêm Referral & 20% Fee Rebate:
 - User đã xác minh có link mời riêng
 - Người mời nhận 20% phí giao dịch của người được mời, trả USDC mỗi ngày lúc 00:00 UTC
 - Một người chỉ được gắn với 1 người mời; chặn tự mời chính mình
-- Jon chưa cần hoa hồng nhiều tầng, để sau
+- David chưa cần hoa hồng nhiều tầng, để sau
 Mục tiêu: tăng user tự nhiên sau launch, không chạy quảng cáo.
 Viết giúp tôi Mục 1–3 của BRD.
 ```
@@ -206,15 +206,6 @@ Vì vậy, đừng bao giờ nhận từ Tech Lead một con số trơ trọi ki
 
 - **Chưa có BRD → Không bắt Tech Lead nhẩm mò:** Bắt ước lượng qua vài câu kể miệng chắc chắn sẽ bỏ sót *side effects* và hụt giờ thực tế.
 - **Quá 24 giờ chưa xong → Báo ngay cho Anderson:** Đừng ép Tech Lead chốt đại một con số cho kịp giờ. Việc ước lượng vượt quá 24h là dấu hiệu cảnh báo một feature rất lớn chạm sâu vào kiến trúc lõi — hãy báo cáo Anderson để cùng đánh giá kỹ *side effects*, đồng thời chủ động nhắn hẹn lại khách trước khi hết 24h.
-
-### Kinh nghiệm thực chiến: Làm tròn xuống 10%–15% kèm một lý do vui vẻ
-
-Vì Tech Lead đã cộng sẵn **buffer 30%–50%** ở bước Estimate, team đã có vùng đệm an toàn cho các rủi ro phát sinh. Khi tính ra thành tiền (ví dụ `38 giờ × $25/giờ = $950`), thay vì giữ khư khư con số lẻ cứng nhắc, kinh nghiệm thực chiến là **chủ động làm tròn xuống khoảng 10%–15%** (từ `$950` xuống chẵn **`$800`** — thống nhất trước với AM ở bước Approval) kèm một lý do hài hước, thân tình: *"giảm vì hôm nay anh đẹp trai"*, hoặc *"làm tròn còn `$800`, lần tới sang Việt Nam nhớ mời team chầu cafe nhé!"*.
-
-Mẹo nhỏ này giải quyết triệt để tâm lý nhạy cảm khi nói chuyện tiền nong:
-- Khách hàng lập tức **cảm thấy mình được "hời"** ngay cả khi chưa mở lời mặc cả.
-- Xóa tan cảm giác nặng nề rằng agency đang cố đếm từng giờ lẻ để **"bào tiền"** khách.
-- Không khí buổi họp trở nên gần gũi như những người bạn làm sản phẩm cùng nhau, giúp khách gật đầu chốt phương án nhẹ nhàng hơn rất nhiều.
 
 > 📋 Xem mẫu bàn giao cho Tech Lead và mẫu báo khách khi quá 24h: [Bước 2 — Mẫu tin nhắn Estimate](./feature-request-example.md#bước-2-estimate--phối-hợp-tech-lead--giữ-nhịp-24h)
 
@@ -260,24 +251,22 @@ Xét thuần về giấy tờ, lỗi không nằm ở code của team. Nhưng n�
 **❌ Cách tồi (Tranh thắng thua trên câu chữ cũ):**
 
 ```
-"Hi Jon, the team built this exact flow based on what you described in week 1. Rebuilding it will take 24 hours, so it will cost $600."
+"Hi David, the team built this exact flow based on what you described in week 1. Rebuilding it will take 24 hours, so it will cost $600."
 ```
 
 Tại sao tồi: Bạn thắng về lý nhưng thua đứt mối quan hệ. Khách trả `$600` trong sự ấm ức và cảm thấy team vô cảm, chỉ chăm chăm đổ lỗi để thu tiền.
 
 👉 **Cách làm đúng của PO Cyberk:**
 1. **Tuyệt đối không đôi co tìm người có lỗi** (*"tại anh nói thế"* hay *"tại em nghe nhầm"*). Tập trung ngay vào việc làm rõ lại luồng đúng trong **BRD** và nhờ Tech Lead tính số giờ cần chỉnh sửa (**Estimate**).
-2. Khi trình **AM (Anderson / Brian)** ở bước **Approval**, hãy báo rõ nguồn gốc đến từ độ vênh giao tiếp và đề xuất một trong hai phương án thiện chí:
-   - **Giảm giá sâu 50%:** Hai bên cùng chia sẻ mỗi bên một nửa công sức để sửa lại sản phẩm cho trọn vẹn.
-   - **Hoặc miễn phí lần đầu (`$0`):** Hỗ trợ trọn gói ở lần lệch ý đầu tiên (kèm thống nhất cách xác nhận kỹ BRD cho các chặng sau).
+2. Khi trình **AM (Anderson / Brian)** ở bước **Approval**, hãy báo rõ nguồn gốc đến từ độ vênh giao tiếp và đề xuất **miễn phí lần đầu**: Cyberk hỗ trợ trọn gói ở lần lệch ý đầu tiên, kèm thống nhất với khách cách xác nhận kỹ BRD cho các chặng sau. AM là người quyết định cuối cùng.
 
 **✅ Cách tốt (Lời dẫn thấu tình đạt lý với khách):**
 
 ```
-"Hi Jon — glad we caught this gap early during today's demo! Misalignments like this can happen when translating a complex flow into screens. Reworking the settlement logic and UI takes 24 hours of team effort ($600 at our standard rate), but since we're in this together as partners, we'd like to split it 50/50 and cover half on our side — so just $300 to get it rebuilt exactly the way you envisioned."
+"Hi David — glad we caught this gap early during today's demo! Misalignments like this can happen when translating a complex flow into screens. Reworking the settlement logic and UI takes 24 hours of team effort ($600 at our standard rate), but since we're in this together as partners, we'd like to cover this rework on our side this time. Going forward, let's walk through each BRD together before we build, so nothing gets lost in translation."
 ```
 
-Tại sao tốt: Khách vẫn thấy rõ khối lượng 24 giờ công team phải bỏ ra làm lại, nhưng hành động chủ động chịu một nửa (hoặc miễn phí lần đầu) xóa tan 100% sự ấm ức — biến một pha hiểu nhầm thành khoảnh khắc khách nể phục sự tử tế của Cyberk.
+Tại sao tốt: Khách vẫn thấy rõ khối lượng 24 giờ công team phải bỏ ra làm lại, nhưng hành động chủ động hỗ trợ lần đầu xóa tan sự ấm ức — biến một pha hiểu nhầm thành khoảnh khắc khách nể phục sự tử tế của Cyberk.
 
 ---
 
@@ -293,7 +282,7 @@ Toàn bộ cẩm nang xử lý Feature Request (`> 20h`) gói gọn trong bảng
 | **2. ESTIMATE** | Giao BRD để Tech Lead tính đủ **4 hạng mục + buffer 30%–50%** trong **≤ 24h** *(quá 24h báo Anderson)* | Bắt Tech Lead nhẩm mò khi chưa có BRD; quá 24h để khách tự hỏi |
 | **3. APPROVAL** | Trình **AM (Anderson / Brian)** đủ BRD + 4 mục Estimate + mức phí `$25/h` + bối cảnh khách hàng | Hỏi trống không *"Ca này thu tiền hay free anh?"* |
 | **4. PROPOSAL** | Trình bày **BRD + 4 hạng mục + tổng giờ** + chi phí → Khi khách gật đầu, **gửi Email chốt confirm** chờ khách reply xác nhận | Báo cục giá trơ trọi, lộ chữ *"buffer"*, hoặc chỉ chốt miệng trên call/chat mà không có Email lưu bằng chứng |
-| **Lệch ý do giao tiếp** | Không đổ lỗi → Đề xuất với AM **giảm giá sâu 50%** (cùng san sẻ) hoặc **miễn phí lần đầu** để khách không thấy ấm ức | Đôi co *"anh đã duyệt spec cũ"* và bắt khách chịu 100% phí sửa đổi |
+| **Lệch ý do giao tiếp** | Không đổ lỗi → Đề xuất với AM **miễn phí lần đầu** để khách không thấy ấm ức, kèm cách xác nhận BRD kỹ hơn cho các lần sau | Đôi co *"anh đã duyệt spec cũ"* và bắt khách chịu 100% phí sửa đổi |
 
 ---
 
@@ -302,4 +291,4 @@ Toàn bộ cẩm nang xử lý Feature Request (`> 20h`) gói gọn trong bảng
 - [Quy trình Tiếp nhận & Xử lý Feature Request](./feature-request-process.md) — Flowchart, vai trò, quy tắc cứng & checklist
 - [Mẫu BRD & Báo giá mở rộng](./template/feature-request-brd-template.md) — File mẫu BRD kèm báo giá mở rộng cho PO copy sử dụng ngay
 - [AI Instruction viết BRD](./template/feature-request-brd-ai-instruction.md) — Đưa cho AI cùng ghi chú buổi họp để có bản nháp Mục 1–3
-- [Mẫu tin nhắn Không Tốt vs Tốt](./feature-request-example.md) — Toàn bộ mẫu tin nhắn copy-paste với Jon qua 4 bước
+- [Mẫu tin nhắn Không Tốt vs Tốt](./feature-request-example.md) — Toàn bộ mẫu tin nhắn copy-paste với David qua 4 bước

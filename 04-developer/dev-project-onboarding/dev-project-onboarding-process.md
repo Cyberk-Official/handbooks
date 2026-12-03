@@ -1,8 +1,8 @@
 ---
 type: team
 tags: [onboarding, project, team]
-created: 2026-08-25
-updated: 2026-11-30
+created-date: 2026-08-25
+updated-date: 2026-11-30
 author: Brian
 status: Đang dùng
 ---
@@ -124,9 +124,9 @@ flowchart TD
 ## Links
 
 - [Cẩm nang Onboarding Dự Án (Handbook)](dev-project-onboarding-handbook.md)
-- [Quy trình Tạo Repository Mới](../dev-new-repo/dev-new-repo-process.md)
+- [Quy trình Tạo Repository Mới](../../13-bootstrap/dev-new-repo/dev-new-repo-process.md)
 - [Quy trình Rời Dự Án (Member Leave)](../../05-product-owner/po-member-leave/member-leave-process.md)
-- [Cẩm nang Giao tiếp trong Team (Horenso)](../../03-team/team-communicate/communicate-handbook.md)
+- [Cẩm nang Giao tiếp trong Team (Horenso)](../../03-all-team/team-communicate/communicate-handbook.md)
 - [Quy trình Quản lý Công việc Hàng ngày (Dev Routine)](../dev-routine/routine-process.md)
 - [Cẩm nang Quản lý Board Dự Án](../../05-product-owner/po-board-create/board-create-handbook.md)
 - [Internal Daily & Daily Report (PO)](../../05-product-owner/po-internal-daily/internal-daily-process.md)

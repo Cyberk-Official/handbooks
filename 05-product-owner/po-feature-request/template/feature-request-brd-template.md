@@ -9,7 +9,7 @@ author: "[PO Name]"
 tech-lead: "[Tech Lead Name]"
 approver: "[Anderson / Brian]"
 created-date: 2026-11-19
-updated-date: 2026-12-01
+updated-date: 2026-12-03
 status: Nháp
 ---
 
@@ -36,8 +36,8 @@ HƯỚNG DẪN SỬ DỤNG CHO PO & TECH LEAD (XÓA KHỐI NÀY TRƯỚC KHI XU�
 
 3. BƯỚC APPROVAL (AM — Anderson / Brian):
    - PO gửi file đã có Mục 1–4 cho AM duyệt mức phí ở Mục 5.1:
-     • Trường hợp Tính phí: Giữ bảng "Option 1 — Paid Expansion", áp dụng mẹo làm tròn xuống
-       khoảng 10%–15% kèm ghi chú thân thiện (xóa bảng Miễn phí).
+     • Trường hợp Tính phí: Giữ bảng "Trường hợp 1 — Có tính phí", tính đúng số giờ × $25/giờ
+       (xóa bảng Miễn phí).
      • Trường hợp Miễn phí: Giữ bảng "Option 2 — Complimentary Support", vẫn giữ nguyên số giờ
        và giá trị quy đổi ($25/h) để khách thấy rõ giá trị được tài trợ (xóa bảng Tính phí).
 
@@ -50,9 +50,9 @@ HƯỚNG DẪN SỬ DỤNG CHO PO & TECH LEAD (XÓA KHỐI NÀY TRƯỚC KHI XU�
 
 # Feature Expansion Proposal & BRD: `[Feature Name]`
 
-| Project | `[Project Name, e.g., Koto]` | Request ID | `FR-[001]` |
+| Project | `[Project Name, e.g., Helios]` | Request ID | `FR-[001]` |
 |---------|------------------------------|------------|------------|
-| **Client** | `[Client Name, e.g., Jon]` | **Date** | `[YYYY-MM-DD]` |
+| **Client** | `[Client Name, e.g., David]` | **Date** | `[YYYY-MM-DD]` |
 | **Prepared By** | `[PO Name]`, Product Owner | **Tech Review** | `[Tech Lead Name]`, Tech Lead |
 | **Status** | `Draft / Pending Client Confirmation / Confirmed` | **Standard Rate** | `$25 USD / hour` |
 | **Milestone** | `[Object + Action, e.g., Referral & Fee Rebate Rollout]` | | |
@@ -62,7 +62,7 @@ HƯỚNG DẪN SỬ DỤNG CHO PO & TECH LEAD (XÓA KHỐI NÀY TRƯỚC KHI XU�
 ## 1. Executive Summary
 
 ### 1.1. Business Context & Opportunity
-`[2–3 sentences describing why the client wants this feature now and what business value it unlocks. Example: "To accelerate organic user acquisition right after the v1 launch, Koto wants to reward early traders who invite their network with an automated trading-fee rebate."]`
+`[2–3 sentences describing why the client wants this feature now and what business value it unlocks. Example: "To accelerate organic user acquisition right after the v1 launch, Helios wants to reward early traders who invite their network with an automated trading-fee rebate."]`
 
 ### 1.2. Proposed Solution Overview
 `[2–3 sentences summarizing how the feature works from a user perspective — no deep code details yet. Example: "Introduce a single-tier Referral & 20% Fee Rebate module where verified users receive a unique invite link, track referred friends, and earn daily USDC rebates from their invitees' trading fees."]`
@@ -186,8 +186,7 @@ Scenario: Edge case — Self-referral attempt is rejected
 | Item | Calculation / Notes | Amount (USD) |
 |------|---------------------|-------------:|
 | **Standard Expansion Estimate** | `[38]` hours × `$25 / hour` *(standard expansion rate)* | `$[950]` |
-| **Partner Courtesy Adjustment** | Rounded down (~10%–15%) — `[e.g., coffee is on you next visit! ☕]` | `-$[150]` |
-| **Final Agreed Expansion Fee** | **Billed in `[next project invoice / upon sign-off]`** | **`$[800]` USD** |
+| **Final Expansion Fee** | **Billed in `[next project invoice / upon sign-off]`** | **`$[950]` USD** |
 
 ### 5.1. Expansion Budget *(Trường hợp 2: Công ty tài trợ Miễn phí — giữ bảng này, xóa bảng Trường hợp 1)*
 

@@ -15,7 +15,7 @@ status: Nháp
 
 ## Why
 
-Designer cần một quy trình rõ ràng để biết **làm gì, làm đến đâu là đủ, và bàn giao cái gì** ở mỗi giai đoạn. Trang này là bản nội bộ chi tiết — mở rộng từ [quy trình 4 bước gửi khách hàng](../client-documents/design-process-client-vi.md), thêm bước thứ 5 (Portfolio) và đặc biệt nhấn mạnh việc **lưu đủ bằng chứng công việc** xuyên suốt quy trình.
+Designer cần một quy trình rõ ràng để biết **làm gì, làm đến đâu là đủ, và bàn giao cái gì** ở mỗi giai đoạn. Trang này là bản nội bộ chi tiết — mở rộng từ quy trình 4 bước gửi khách hàng, thêm bước thứ 5 (Portfolio) và đặc biệt nhấn mạnh việc **lưu đủ bằng chứng công việc** xuyên suốt quy trình.
 
 ### Triết lý cốt lõi: Lưu bằng chứng — Show the work
 
@@ -131,7 +131,7 @@ flowchart LR
 | 3.2 | Xây dựng các components quan trọng từ system đã chọn | Designer | Bộ components dùng lại | — |
 | 3.3 | Stress test Design System | Designer | Kết quả kiểm tra | Ghi chú các lỗi tìm thấy và cách sửa |
 
-> Chi tiết các phép thử: xem [Design Validation Checklist — STEP 04](../client-documents/design-validation-checklist.md#step-04--design-system--kiểm-tra-độ-bền-của-quy-chuẩn)
+> Chi tiết các phép thử: xem Design Validation Checklist — STEP 04
 
 **📦 Output (đầu ra):**
 - Lựa chọn Design System kèm lý do
@@ -154,7 +154,7 @@ flowchart LR
 | 4.5 | Kiểm tra trên thiết bị thật | Designer | Ghi chú vấn đề (nếu có) | — |
 | 4.6 | Chuẩn bị Handoff | Designer | File Figma sạch, sẵn sàng cho Dev | Ghi chú spacing, interaction, animation bên cạnh mỗi màn hình |
 
-> Chi tiết các phép thử: xem [Design Validation Checklist — STEP 05](../client-documents/design-validation-checklist.md#step-05--detailed-ui--kiểm-tra-độ-phủ--tính-nhất-quán)
+> Chi tiết các phép thử: xem Design Validation Checklist — STEP 05
 
 **📦 Output (đầu ra):**
 - Toàn bộ màn hình (bao gồm edge cases)
@@ -207,7 +207,7 @@ flowchart LR
 
 ## Links
 
-- [Quy trình 4 bước — Bản gửi khách hàng (VI)](../client-documents/design-process-client-vi.md)
-- [Quy trình 4 bước — Bản gửi khách hàng (EN)](../client-documents/design-process-client-en.html)
-- [Design Validation Checklist](../client-documents/design-validation-checklist.md)
-- [Cẩm nang chi tiết từng bước](./design-process-handbook.md)
+- Quy trình 4 bước — Bản gửi khách hàng (VI)
+- Quy trình 4 bước — Bản gửi khách hàng (EN)
+- Design Validation Checklist
+- Cẩm nang chi tiết từng bước

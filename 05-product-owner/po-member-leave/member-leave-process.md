@@ -1,8 +1,8 @@
 ---
 type: team
 tags: [offboarding, member-leave, process]
-created: 2026-08-25
-updated: 2026-11-30
+created-date: 2026-08-25
+updated-date: 2026-11-30
 author: Brian
 status: Đang dùng
 ---

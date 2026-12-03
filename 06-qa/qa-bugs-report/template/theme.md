@@ -1,8 +1,8 @@
 ---
 type: qa
 tags: [qa-report, theme, design, pdf, ai-spec]
-created: 2026-12-02
-updated: 2026-12-02
+created-date: 2026-12-02
+updated-date: 2026-12-02
 author: anderson
 ---
 
@@ -42,9 +42,9 @@ File này là **bộ quy tắc trình bày**: cách biến **báo cáo nội b�
 ├── template/
 │   ├── theme.md                   ← file này: chuẩn trình bày
 │   └── template.html              ← 14 mẫu trang, theme nằm sẵn trong file
-├── example/                       ← báo cáo mẫu đã hoàn chỉnh (Gauld, 1–2 Dec 2026)
-│   ├── Gauld QA Report 2026-12-01 (internal).md
-│   └── Gauld QA Report 2026-12-01.html
+├── example/                       ← báo cáo mẫu đã hoàn chỉnh (Helios, 1–2 Dec 2026)
+│   ├── helios-qa-report-2026-12-01.md
+│   └── helios-qa-report-2026-12-01.html
 └── <client>-<yyyy-mm-dd>/         ← MỘT thư mục cho mỗi lần chạy
     ├── <Client> QA Report <YYYY-MM-DD> (internal).md
     ├── <Client> QA Report <YYYY-MM-DD>.html
@@ -178,10 +178,10 @@ Header của mỗi trang ghi tên trang (`Executive summary`, `Scenario details`
 | Eyebrow | `Prepared for <Client>` | PREPARED FOR GAULD |
 | **Tiêu đề** (Satoshi Black, 68px) | **Tên của báo cáo**, không phải tên khách. Hai dòng, tách bằng `<br>`, mỗi dòng ≤ 14 ký tự | Regression / Test Report |
 | Tuyên bố | Câu cố định: báo cáo do Cyberk thực hiện (copy từ template, không sửa) | Independent quality assurance by Cyberk. Every scenario… |
-| Bảng tham khảo nhỏ (`.cover-ref`) | App · Environment · Test run · QA engineer | Gauld app v3 · app.dev3… · 1–2 Dec 2026 · tên QA |
+| Bảng tham khảo nhỏ (`.cover-ref`) | App · Environment · Test run · QA engineer | Helios app v3 · app.dev3… · 1–2 Dec 2026 · tên QA |
 | Hàng cuối (`.cover-meta`) | Report ID · Version · Issued · Classification | QA-GLD-20261201 · v1.0 · 2 Dec 2026 · Confidential |
 
-Tên khách chỉ xuất hiện ở eyebrow và ở footer (`Gauld · QA Report`).
+Tên khách chỉ xuất hiện ở eyebrow và ở footer (`Helios · QA Report`).
 
 ## 6. Màu sắc
 

@@ -70,7 +70,7 @@ Xem [mẫu task research và báo cáo](./milestone-create-example.md#3-task-res
 Có BRD hoặc PRD rồi thì bạn không cần tự gõ từng dòng task. Đưa cho AI đầu vào của Milestone kèm [AI Instruction tách task](./template/milestone-create-ai-instruction.md):
 
 ```
-Đọc AI instruction đính kèm. Milestone: Referral & Fee Rebate Rollout (dự án Koto).
+Đọc AI instruction đính kèm. Milestone: Referral & Fee Rebate Rollout (dự án Helios).
 Đầu vào: BRD FR-001 đính kèm (Mục 1–3).
 Tách thành task để dán vào board.
 ```

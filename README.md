@@ -35,7 +35,7 @@ Mỗi quy trình trong đây tồn tại vì đã có người làm sai trước
   - `*-policy.md` — Chính sách, quy định
   - `*-role.md` — Vai trò, trách nhiệm
   - `*-ai-instruction/` — Hướng dẫn cho AI sinh nội dung
-- **Người mới:** đọc [01-cyberk-way/](./01-cyberk-way/) + [Giao tiếp](./03-team/team-communicate/) + [Getting Started](./07-hr/newbie-getting-started/), rồi đọc theo vai trò
+- **Người mới:** đọc [01-cyberk-way/](./01-cyberk-way/) + [Giao tiếp](./03-all-team/team-communicate/) + [Getting Started](./07-hr/newbie-getting-started/), rồi đọc theo vai trò
 - **Dev:** [Dev Routine](./04-developer/dev-routine/) → [Board](05-product-owner/po-board-create/board-create-handbook.md) → [Bug Handling](./06-qa/qa-bugs-handling/)
 - **QA:** [Bug Handling](./06-qa/qa-bugs-handling/) → [Bug Logging](./06-qa/qa-bugs-logs/)
 - **PO:** [Planning](./05-product-owner/po-planning/) → [Kick-off](./05-product-owner/po-kick-off/) → [Bàn giao](./05-product-owner/po-handover/)

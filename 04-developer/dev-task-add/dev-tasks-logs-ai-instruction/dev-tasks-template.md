@@ -1,8 +1,8 @@
 ---
 type: delivery
 tags: [tasks, ai-instruction, template]
-created: 2026-09-01
-updated: 2026-11-30
+created-date: 2026-09-01
+updated-date: 2026-11-30
 author: anderson
 status: Nháp
 ---

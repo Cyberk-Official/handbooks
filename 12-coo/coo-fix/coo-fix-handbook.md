@@ -24,7 +24,7 @@ Hỏi **vì sao** team làm khác quy trình, rồi xếp vào một trong ba tr
 **❌ Cách tồi:**
 
 ```
-PO Koto quên bôi đỏ task Doing quá 2 ngày
+PO Helios quên bôi đỏ task Doing quá 2 ngày
 → Viết lại quy trình bôi đỏ cho rõ hơn.
 ```
 
@@ -33,7 +33,7 @@ Tại sao tồi: quy trình đã rõ, PO chỉ quên. Viết lại quy trình kh
 **✅ Cách tốt:**
 
 ```
-PO Koto quên bôi đỏ task → nhắc PO ngay trong buổi họp, không sửa handbook.
+PO Helios quên bôi đỏ task → nhắc PO ngay trong buổi họp, không sửa handbook.
 3/3 PO đều thêm phần tiến độ tổng vào Daily Report dù quy trình không yêu cầu
 → Sửa handbook: Daily Report thêm dòng tiến độ tổng ở đầu.
 ```
@@ -64,7 +64,7 @@ Vì vậy, trước khi viết một quy tắc bắt đầu bằng *"nhớ…"*,
 Hiện tượng: 2/3 board mở sprint mới vẫn giữ tiêu đề tuần cũ.
 Sửa: thêm vào checklist "Nhớ đổi tiêu đề Daily Report khi mở sprint mới".
 
-Hiện tượng: board Koto có trạng thái Delayed.
+Hiện tượng: board Helios có trạng thái Delayed.
 Sửa: thêm quy tắc cứng "Không tự thêm trạng thái".
 ```
 
@@ -76,7 +76,7 @@ Tại sao tồi: cả hai vẫn dựa vào trí nhớ. Luật nằm trong handbo
 Hiện tượng: 2/3 board mở sprint mới vẫn giữ tiêu đề tuần cũ.
 Sửa: tiêu đề Daily Report trong TEMPLATE dùng công thức ngày tự động (mức 2).
 
-Hiện tượng: board Koto có trạng thái Delayed.
+Hiện tượng: board Helios có trạng thái Delayed.
 Sửa: cột Status trong TEMPLATE là dropdown 4 giá trị (mức 3). Handbook giữ quy tắc, kèm lý do.
 ```
 
@@ -117,7 +117,7 @@ Tại sao tồi: chưa có hiện tượng nào ở Cyberk cho thấy cần thay
 **✅ Cách tốt:**
 
 ```
-Retro Blockwrap 28/11: "Dev phải tự nghĩ design, tài liệu chưa tốt."
+Retro Lyra 28/11: "Dev phải tự nghĩ design, tài liệu chưa tốt."
 → Kiểm tra: Milestone tuần này có task UX/UI không? Không có
 → Sửa handbook: khi tạo Milestone, PO xác nhận đã có task UX/UI trước buổi Planning.
 ```
@@ -192,7 +192,7 @@ Tại sao tồi: mới chỉ một team thấy cần. Áp cho tất cả ngay th
 **✅ Cách tốt:**
 
 ```
-Cho Koto dùng thử cột Risk thêm 1 tuần, có ích thì đưa vào chuẩn board.
+Cho Helios dùng thử cột Risk thêm 1 tuần, có ích thì đưa vào chuẩn board.
 ```
 
 Tại sao tốt: rủi ro nhỏ, có kết quả thật để quyết định.
@@ -233,7 +233,7 @@ Tại sao tốt: đọc một dòng là biết ai phải làm gì, từ khi nào
 **❌ Cách tồi:**
 
 ```
-Đã thông báo rồi mà Blockwrap vẫn không đổi tiêu đề. Nhắc nhở PO Blockwrap.
+Đã thông báo rồi mà Lyra vẫn không đổi tiêu đề. Nhắc nhở PO Lyra.
 ```
 
 Tại sao tồi: chưa hỏi vì sao. Có thể bước mới nằm ở chỗ PO không bao giờ đọc tới.
@@ -241,7 +241,7 @@ Tại sao tồi: chưa hỏi vì sao. Có thể bước mới nằm ở chỗ PO
 **✅ Cách tốt:**
 
 ```
-Blockwrap vẫn giữ tiêu đề cũ sau 2 tuần. Hỏi PO: copy tab là thói quen, không nhớ bước đổi tiêu đề.
+Lyra vẫn giữ tiêu đề cũ sau 2 tuần. Hỏi PO: copy tab là thói quen, không nhớ bước đổi tiêu đề.
 → Quay lại FIX: tiêu đề Daily Report trong TEMPLATE dùng ngày tự động, không cần PO nhớ.
 ```
 
@@ -265,7 +265,7 @@ Tại sao tồi: không biết quy trình nào, có tác dụng không.
 
 ```
 - Bước đổi tiêu đề khi mở sprint (triển khai 01/12): 3/4 board đã đúng tiêu đề tuần này.
-  Blockwrap vẫn giữ tiêu đề cũ — đang hỏi lý do.
+  Lyra vẫn giữ tiêu đề cũ — đang hỏi lý do.
 ```
 
 Tại sao tốt: thấy ngay thay đổi có tác dụng tới đâu, chỗ nào còn phải theo dõi.

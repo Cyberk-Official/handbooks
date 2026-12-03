@@ -1,8 +1,8 @@
 ---
 type: delivery
 tags: [tasks, google-sheet, dev, example, board]
-created: 2026-09-01
-updated: 2026-12-01
+created-date: 2026-09-01
+updated-date: 2026-12-01
 author: anderson
 status: Nháp
 ---
@@ -12,7 +12,7 @@ status: Nháp
 **Người chịu trách nhiệm:** Tech Lead
 **Cập nhật lần cuối:** 2026-12-01
 
-> Tình huống chung: Shota đang làm task `Withdraw from Lighter to Koto` (4h) thuộc Milestone `Lighter Platform Integration` của Koto, sprint 16–20/11.
+> Tình huống chung: Shota đang làm task `Withdraw from Lighter to Helios` (4h) thuộc Milestone `Lighter Platform Integration` của Helios, sprint 16–20/11.
 
 ---
 
@@ -28,7 +28,7 @@ Shota làm luôn trong task Withdraw, không thêm dòng nào. Task 4 tiếng đ
 
 | Milestones | Tasks | Assignee | Status | Progress | Estimate (h) | Expected done date | Notes |
 |---|---|---|---|---|---|---|---|
-| Lighter Platform Integration | Withdraw from Lighter to Koto | Shota | Doing | 60% | 4 | 2026-11-18 | |
+| Lighter Platform Integration | Withdraw from Lighter to Helios | Shota | Doing | 60% | 4 | 2026-11-18 | |
 | Lighter Platform Integration | Show recovery steps when a Lighter withdrawal gets stuck | Shota | Todo | 0% | 3 | 2026-11-19 | Found while building withdraw — no handling for a stuck bridge transfer |
 
 Task mới nằm ngay dưới task gốc, cùng Milestone, khách đọc là hiểu. Notes nói rõ vì sao phát sinh. Shota nêu task này trong Internal Daily sáng hôm sau.
@@ -59,7 +59,7 @@ Tên nói tác dụng, không nói tên hàm. Notes cho PO câu để giải th�
 
 ## 3. Research
 
-Chưa rõ cách đưa tiền từ Lighter về Koto vì Lighter chưa hỗ trợ đường trực tiếp.
+Chưa rõ cách đưa tiền từ Lighter về Helios vì Lighter chưa hỗ trợ đường trực tiếp.
 
 ### Mẫu chưa tốt
 
@@ -73,7 +73,7 @@ Không biết đang tìm hiểu để giải quyết chuyện gì, không có Es
 
 | Milestones | Tasks | Assignee | Status | Progress | Estimate (h) | Expected done date | Notes |
 |---|---|---|---|---|---|---|---|
-| Lighter Platform Integration | Research: how to move funds from Lighter back to Koto | Dennis | Done | 100% | 4 | 2026-11-17 | Report: [link] |
+| Lighter Platform Integration | Research: how to move funds from Lighter back to Helios | Dennis | Done | 100% | 4 | 2026-11-17 | Report: [link] |
 
 Báo cáo theo mẫu ở [Tạo Milestone — Task research](../../05-product-owner/po-milestone-create/milestone-create-example.md#3-task-research): các cách giải quyết, cách đã chọn và lý do.
 
@@ -81,31 +81,31 @@ Báo cáo theo mẫu ở [Tạo Milestone — Task research](../../05-product-ow
 
 ## 4. "Hôm nay bạn đã làm gì?"
 
-Cuối ngày, Jon nhắn vào group: *"Hi Shota, what did you work on today? Withdraw still shows in progress."*
+Cuối ngày, David nhắn vào group: *"Hi Shota, what did you work on today? Withdraw still shows in progress."*
 
 ### Mẫu chưa tốt
 
-Board của Shota chỉ có dòng `Withdraw from Lighter to Koto — Doing 60%` từ hôm qua. Shota trả lời:
+Board của Shota chỉ có dòng `Withdraw from Lighter to Helios — Doing 60%` từ hôm qua. Shota trả lời:
 
 ```
-Hi Jon, today I fixed some rounding stuff, looked into the bridge,
+Hi David, today I fixed some rounding stuff, looked into the bridge,
 and fixed a few other things for withdraw 🙏
 ```
 
-Tại sao chưa tốt: Shota làm cả ngày, nhưng câu trả lời nghe như thanh minh. "Some rounding stuff", "a few other things" — Jon không biết đó là việc gì, tốn bao lâu, có liên quan gì tới withdraw. PO cũng không có gì để giải thích thêm.
+Tại sao chưa tốt: Shota làm cả ngày, nhưng câu trả lời nghe như thanh minh. "Some rounding stuff", "a few other things" — David không biết đó là việc gì, tốn bao lâu, có liên quan gì tới withdraw. PO cũng không có gì để giải thích thêm.
 
 ### Mẫu tốt
 
 Board có đủ các dòng phát sinh ở mục 1–3. Shota trả lời:
 
 ```
-Hi Jon! Today on Lighter Platform Integration:
+Hi David! Today on Lighter Platform Integration:
 • Fixed amount rounding shared by deposit and withdraw (done) — withdraw was sending slightly less than shown
-• Researched how to move funds from Lighter back to Koto (done) — we'll route through the Mayan bridge, report is linked on the board
+• Researched how to move funds from Lighter back to Helios (done) — we'll route through the Mayan bridge, report is linked on the board
 • Withdraw itself is at 60%, expected done tomorrow, plus recovery steps for stuck transfers
 ```
 
-Tại sao tốt: mỗi ý là một dòng có thật trên board, khách đọc là hiểu, đối chiếu được với bản PDF. Jon thấy ngay withdraw chậm vì có lý do chính đáng — không cần hỏi thêm.
+Tại sao tốt: mỗi ý là một dòng có thật trên board, khách đọc là hiểu, đối chiếu được với bản PDF. David thấy ngay withdraw chậm vì có lý do chính đáng — không cần hỏi thêm.
 
 ---
 

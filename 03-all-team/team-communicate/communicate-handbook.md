@@ -185,4 +185,4 @@ Tại sao tồi: Leader không biết bạn đã nghĩ gì, đã thử gì, mu�
 
 ## Links
 
-- [Tài liệu Horenso gốc (Cyberk)](../02-culture/horenso.md)
+- Tài liệu Horenso gốc (Cyberk)

@@ -1,8 +1,8 @@
 ---
 type: qa
 tags: [handbook, bug-handling, qa-process]
-created: 2026-08-25
-updated: 2026-08-25
+created-date: 2026-08-25
+updated-date: 2026-08-25
 author: anderson
 ---
 
@@ -39,5 +39,5 @@ Handbook này gồm 4 loại tài liệu, mỗi loại phục vụ mục đích 
 
 ## Tài liệu tham chiếu
 
-- [Board Management Playbook](../../cyberk-process-qa/board-management-playbook.md) — Quản lý board, capacity QA
-- [QA Engineer Bonus Policy](../../gitbook/dev/bonus-policy/qa-engineer.md) — Vai trò & trách nhiệm QA
+- Board Management Playbook — Quản lý board, capacity QA
+- QA Engineer Bonus Policy — Vai trò & trách nhiệm QA

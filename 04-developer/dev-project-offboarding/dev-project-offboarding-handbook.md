@@ -151,4 +151,4 @@ Tại sao tồi: Thu hồi quyền không xóa thông tin bạn đã tiếp cậ
 - [Member Leave — Lịch và điều phối bàn giao](../../05-product-owner/po-member-leave/member-leave-process.md)
 - [Project Onboarding — Cách Receiver tiếp nhận dự án](../dev-project-onboarding/dev-project-onboarding-process.md)
 - [Feature Request (PO) — Requirement còn thiếu báo PO viết BRD](../../05-product-owner/po-feature-request/feature-request-process.md)
-- [Dev Bootstrap — Các tài liệu nền tảng cần dẫn link](../dev-bootstrap/dev-bootstrap-process.md)
+- [Dev Bootstrap — Các tài liệu nền tảng cần dẫn link](../../13-bootstrap/dev-bootstrap/dev-bootstrap-process.md)

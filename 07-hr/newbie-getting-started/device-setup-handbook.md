@@ -1,8 +1,8 @@
 ---
 type: hr
 tags: [onboarding, newbie, setup, handbook]
-created: 2026-11-09
-updated: 2026-11-30
+created-date: 2026-11-09
+updated-date: 2026-11-30
 author: anderson
 status: Nháp
 ---

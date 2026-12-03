@@ -18,7 +18,7 @@ Các quy tắc cần tuân thủ:
 - Trả lời đúng 4 câu hỏi, đúng thứ tự: What we completed → What we're stuck on → Options → What we chose and why.
 - Liệt kê cụ thể các việc đã làm, không thừa, không thiếu. Lấy từ task chuyển sang `Done` kể từ report hôm trước.
 - Nếu các vấn đề của ngày hôm trước đã được giải quyết, viết rõ ở câu 1. Nếu chưa giải quyết thì tiếp tục viết ở câu 2, ghi ngày thứ mấy, không được bỏ qua.
-- Nếu vấn đề phụ thuộc vào khách hàng, viết rõ khách cần làm gì. Ví dụ: đang chờ Jon cung cấp tài khoản Google dev account.
+- Nếu vấn đề phụ thuộc vào khách hàng, viết rõ khách cần làm gì. Ví dụ: đang chờ David cung cấp tài khoản Google dev account.
 - Mỗi vấn đề có ít nhất 2 giải pháp, mỗi giải pháp kèm cái giá (thời gian, chi phí, ảnh hưởng).
 - Giải pháp đã chọn có lý do, người làm và ngày xong.
 - Không viết mục Next Steps: kế hoạch đã nằm ở cột Expected done date trên board.
@@ -94,7 +94,7 @@ Số liệu bug **tích lũy từ ngày launch** (không reset theo sprint). L�
 * Viết rõ vấn đề, nguyên nhân và ảnh hưởng tới người dùng hoặc ngày bàn giao.
 * Nêu lại vấn đề của hôm trước nếu chưa giải quyết, ghi ngày thứ mấy.
 * Nếu vấn đề phụ thuộc vào khách hàng, viết rõ khách cần làm gì.
-* Ví dụ tốt: "HIGH: Withdraw from Lighter back to Koto doesn't work yet. Impact: users can move funds in but not out."
+* Ví dụ tốt: "HIGH: Withdraw from Lighter back to Helios doesn't work yet. Impact: users can move funds in but not out."
 * Ví dụ không tốt: "Có một số vấn đề về performance", "Backend đang bị lỗi", "Chưa có risk gì đáng kể"
 
 ---

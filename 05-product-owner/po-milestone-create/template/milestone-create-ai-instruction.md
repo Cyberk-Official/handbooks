@@ -43,7 +43,7 @@ Nếu đầu vào chưa trả lời được *"Milestone này xong thì khách d
 ### Kích thước & tên task
 - Mỗi task **không quá 4 tiếng** (ước lượng thực tế, không phải trường hợp tốt nhất). Lớn hơn → tách.
 - Tên task = **hành động + đối tượng cụ thể**, viết bằng tiếng Anh, **khách đọc là hiểu** (khách nhận board dạng PDF mỗi ngày). Không dùng ngôn ngữ nội bộ của dev (tên hàm, tên hook, tên bảng).
-  - ✅ `Withdraw from Lighter to Koto, with recovery when a transfer gets stuck`
+  - ✅ `Withdraw from Lighter to Helios, with recovery when a transfer gets stuck`
   - ❌ `Trading` (không có hành động)
   - ❌ `fix rounding util + refactor hook` (ngôn ngữ dev, gộp 2 việc)
 - Mỗi task **tự đứng được**: người khác nhận task đọc tên là biết phải làm gì.
@@ -96,7 +96,7 @@ Nếu tổng giờ cho thấy Milestone **vượt 1 tuần** với 1 người ho
 ### Input từ PO
 
 ```
-Milestone: Referral & Fee Rebate Rollout (Koto)
+Milestone: Referral & Fee Rebate Rollout (Helios)
 Đầu vào: BRD FR-001 — BR-001 Referral Attribution on Signup,
 BR-002 Referral Dashboard, BR-003 Daily Rebate Settlement (20% phí của người được mời,
 trả USDC lúc 00:00 UTC). Out of Scope: hoa hồng nhiều tầng.

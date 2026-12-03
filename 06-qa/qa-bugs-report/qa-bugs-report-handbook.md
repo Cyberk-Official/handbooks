@@ -1,7 +1,7 @@
 ---
 type: qa
 tags: [qa-report, client-report, workflow, handbook]
-created: 2026-12-02
+created-date: 2026-12-02
 author: anderson
 status: Nháp
 ---
@@ -17,7 +17,7 @@ Cẩm nang này hướng dẫn bạn đi hết một vòng: chạy test xong →
 **Tài liệu đi kèm:**
 - [template/theme.md](./template/theme.md): chuẩn trình bày (màu, bố cục, giới hạn chữ, quy tắc ẩn thông tin)
 - [template/template.html](./template/template.html): file mẫu, copy ra để làm
-- [example/](./example/): báo cáo Gauld 1–2 Dec 2026 đã hoàn chỉnh. Khi không chắc, làm giống file này.
+- [example/](./example/): báo cáo Helios 1–2 Dec 2026 đã hoàn chỉnh. Khi không chắc, làm giống file này.
 
 ---
 

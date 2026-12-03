@@ -49,15 +49,6 @@ Board giải quyết 2 vấn đề cốt lõi:
 
 ---
 
-## Đặt tên Board
-
-| Loại | Format | Ví dụ |
-|------|--------|-------|
-| Dự án phần mềm | `[Project]-Management` | `Koto-Management`, `Precept-Management` |
-| Bộ phận | Tên bộ phận, viết thường | `leader`, `design`, `dev`, `qa` |
-
----
-
 ## 8 cột bắt buộc
 
 Bảng task trên mỗi tab sprint có **8 cột**: `Milestones · Tasks · Assignee · Status · Progress · Estimate (h) · Expected done date · Notes`. Mỗi cột giải quyết một câu hỏi cụ thể. Thiếu 1 cột = board không trả lời được 1 câu hỏi. Thêm cột không cần = team phải điền thêm 1 thứ mà không ai dùng.
@@ -102,7 +93,7 @@ Không. Lý do:
 
 4 trạng thái đủ rõ để **ai nhìn cũng hiểu giống nhau.** Thêm trạng thái thứ 5 trở đi = thêm tranh cãi "task này nên để trạng thái nào."
 
-Một task `Pending` có Notes ghi `Waiting for client API key — asked Jon on Nov 24` thì ai đọc cũng biết đang chờ gì và đã hỏi ai. Một task `Pending` 4 ngày với Notes trống thì PO phải đi hỏi từng người.
+Một task `Pending` có Notes ghi `Waiting for client API key — asked David on Nov 24` thì ai đọc cũng biết đang chờ gì và đã hỏi ai. Một task `Pending` 4 ngày với Notes trống thì PO phải đi hỏi từng người.
 
 ### Progress
 
@@ -168,7 +159,7 @@ Cách tốt:
 ```
 Tab: sprint_1 | sprint_2 | Members | README
 
-Thứ 6 chốt sprint, task "Withdraw: Lighter → Koto" chưa xong
+Thứ 6 chốt sprint, task "Withdraw: Lighter → Helios" chưa xong
 → copy sang sprint_2, Notes ghi "Moved from sprint_1",
   Expected done date thứ 3 tuần sau.
 ```
@@ -188,7 +179,7 @@ Bug là các issue của dự án. Cần được phát hiện càng sớm càng
 
 Thấy bug ở đâu *(buổi Demo, khách báo, QA test)* thì chụp ảnh và đưa thẳng lên **GitHub Issue** theo chuẩn của [QA Bugs Logs](../../06-qa/qa-bugs-logs/qa-bugs-logs-process.md) — có severity, bước tái hiện, ảnh chụp. GitHub Issue là nơi duy nhất lưu bug. Board không có danh sách bug riêng.
 
-Khi **sửa** bug nào, PO tạo task tương ứng cho đúng bug đó trong tab sprint, như mọi task khác: nằm trong tab sprint, dưới Milestone mà bug thuộc về, có Estimate, Assignee, Expected done date, và link GitHub Issue ở cột Notes. Gắn mức độ ở đầu tên task để nhìn là biết gấp hay không — VD Milestone `Trading UI Audit Fixes` của Koto: `[P0] O-1: Start the order form with an empty size...`, `[P1] P-3: Type any leverage directly...`. Nhờ vậy bug có giờ trong Estimate, có người nhận, và khách thấy được trong bản PDF.
+Khi **sửa** bug nào, PO tạo task tương ứng cho đúng bug đó trong tab sprint, như mọi task khác: nằm trong tab sprint, dưới Milestone mà bug thuộc về, có Estimate, Assignee, Expected done date, và link GitHub Issue ở cột Notes. Gắn mức độ ở đầu tên task để nhìn là biết gấp hay không — VD Milestone `Trading UI Audit Fixes` của Helios: `[P0] O-1: Start the order form with an empty size...`, `[P1] P-3: Type any leverage directly...`. Nhờ vậy bug có giờ trong Estimate, có người nhận, và khách thấy được trong bản PDF.
 
 Một task là một bug. Task tên `Fix bugs` hay `Fix UI issues` thì khách đọc không biết bug nào đã sửa, QA không biết test lại cái gì, và Estimate không có cơ sở.
 
@@ -210,7 +201,6 @@ Cần khi: Dự án có ≥ 5 Milestone chạy song song. PO muốn biết "Ligh
 |---------|---------|
 | Board là gì? | Bản mô phỏng trạng thái dự án — 10 giây biết có vấn đề |
 | Dùng gì? | Google Sheet, copy từ `TEMPLATE`, nằm trong folder Project Management |
-| Đặt tên? | `[Project]-Management` hoặc tên bộ phận |
 | Bao nhiêu cột? | 8 — không thiếu, không thừa. Estimate bắt buộc |
 | Tab chính? | Mỗi sprint một tab: `sprint_1`, `sprint_2`... |
 | Ai tạo? | PO, estimate cùng Tech Lead *(xem [Tạo Milestone](../po-milestone-create/milestone-create-handbook.md))*. Team nhận việc trong buổi [Planning](../po-planning/planning-process.md) |
