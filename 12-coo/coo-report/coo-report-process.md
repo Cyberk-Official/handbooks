@@ -110,5 +110,5 @@ flowchart LR
 - [Mẫu trống](./template/daily-report.md) · [Mẫu đã điền](./template/daily-report-dummy.md)
 - [Cyberk Overviews](https://docs.google.com/spreadsheets/d/1LltPRDfQwDAtt2BiXZrYwWxB_6GJZ9I6Fkrd2fqynZ4/edit?gid=859723289#gid=859723289) — tab Operation, nơi gom dữ liệu vận hành ở bước GATHER
 - [Vòng tròn một ngày của COO](../README.md) — CHECK → WATCH → FIX → REPORT
-- [Daily Report của PO](../../04-developer/dev-daily-report/daily-report-process.md) — báo cáo gửi khách, khác báo cáo này
+- [Daily Report của PO](../../05-product-owner/po-internal-daily/internal-daily-process.md) — báo cáo gửi khách, khác báo cáo này
 - [Horenso](../../03-all-team/team-communicate/communicate-handbook.md) — báo cáo định kỳ, tin xấu báo sớm

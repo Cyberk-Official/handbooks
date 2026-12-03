@@ -135,10 +135,10 @@ handbook/[mục-lớn]/[chủ-đề]/
 VD thực tế đã triển khai:
 
 ```
-handbook/delivery/dev-daily-report/
-├── daily-report-process.md                ← Kiểm board → viết 4 câu → export PDF → gửi
-├── daily-report-handbook.md               ← Cách nghĩ khi viết từng mục
-├── daily-report-example.md                ← Mẫu tốt/tồi + template trống
+handbook/05-product-owner/po-internal-daily/
+├── internal-daily-process.md              ← DEMO → CHANGE (viết Daily Report) → REPORT (export PDF, gửi)
+├── internal-daily-handbook.md             ← Cách nghĩ khi dẫn từng bước, cách viết từng câu Daily Report
+├── internal-daily-example.md              ← Mẫu tốt/tồi + template trống
 └── daily-report-ai-instruction/           ← Cho AI viết report
     ├── daily-report-instruction.md        ← Quy tắc AI phải tuân theo
     └── daily-report-template.md           ← Mẫu đầu ra

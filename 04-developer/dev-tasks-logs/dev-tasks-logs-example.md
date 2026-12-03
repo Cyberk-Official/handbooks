@@ -141,6 +141,7 @@ PO quyết: đây là phần thiếu của scope đã ký → chạy [Tạo Mile
 | Nhánh nhỏ bị sót | Làm luôn trong task gốc, không ghi | Thêm task dưới cùng Milestone, Notes ghi lý do |
 | Code cũ phải viết lại | Tên task theo tên hàm, không Estimate | `Code Refactor:` + tác dụng, đủ 8 cột |
 | Chưa biết cách làm | `Research X`, xong không để lại gì | `Research:` + vấn đề cần giải, link báo cáo |
+| Task được giao quá 4 tiếng | Ôm nguyên cục, 3 buổi họp liền không có gì để demo | Tự tách thành task demo được riêng, Notes `Split from ...`, báo PO |
 | Bị hỏi *"hôm nay bạn đã làm gì?"* | Kể lại bằng trí nhớ: *"fixed some stuff"* | Mở board, đọc lại các dòng task đã làm — mỗi ý là một task có tên |
 | Việc lớn / không thuộc Milestone nào | Tự tạo Milestone mới | Nhắn PO: thiếu gì, ở đâu, ảnh hưởng gì, ước chừng bao nhiêu giờ |
 

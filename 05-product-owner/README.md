@@ -92,9 +92,9 @@ flowchart LR
 
 | Thứ tự | Bài đọc | Loại | Nội dung cốt lõi |
 |:------:|---------|------|------------------|
-| **5.1** | [Internal Daily — Cẩm nang cho PO](./po-internal-daily/internal-daily-handbook.md) | Handbook | Demo cả trường hợp lỗi, sửa board sau Demo, 17 dấu hiệu quản lý dự án không tốt, Daily Report |
+| **5.1** | [Internal Daily — Cẩm nang cho PO](./po-internal-daily/internal-daily-handbook.md) | Handbook | Demo cả trường hợp lỗi, sửa board sau Demo, dấu hiệu cần sửa ngay trên board, cách viết Daily Report (4 câu hỏi, Production Metrics) |
 | **5.2** | [Quy trình Internal Daily](./po-internal-daily/internal-daily-process.md) | Process | Luồng `DEMO → CHANGE → REPORT` |
-| **5.3** | [Mẫu Daily Report & Tin nhắn Summary](./po-internal-daily/internal-daily-example.md) | Example | Daily Report 4 câu hỏi, tin nhắn summary kèm PDF — bản chưa tốt và bản tốt |
+| **5.3** | [Mẫu Daily Report & Tin nhắn Summary](./po-internal-daily/internal-daily-example.md) | Example | Daily Report 4 câu hỏi, Production Metrics, tin nhắn summary kèm PDF — bản chưa tốt và bản tốt, template trống |
 
 #### Chương 6: Tiếp Nhận & Xử Lý Yêu Cầu Tính Năng Mới ([`po-feature-request/`](./po-feature-request/))
 > *Biến nhu cầu mở rộng sản phẩm của khách thành cơ hội tăng doanh thu mà vẫn bảo vệ tuyệt đối ngày Launch.*
@@ -135,5 +135,6 @@ Các tài liệu dưới đây là file gửi riêng cho khách hàng, biểu m�
 
 - **Biểu mẫu BRD & Báo giá mở rộng (Feature Request):** [feature-request-brd-template.md](./po-feature-request/template/feature-request-brd-template.md)
 - **AI Instruction viết BRD (Feature Request):** [feature-request-brd-ai-instruction.md](./po-feature-request/template/feature-request-brd-ai-instruction.md)
+- **AI Instruction viết Daily Report:** [daily-report-instruction.md](./po-internal-daily/daily-report-ai-instruction/daily-report-instruction.md)
 - **AI Instruction tách Milestone thành task:** [milestone-create-ai-instruction.md](./po-milestone-create/template/milestone-create-ai-instruction.md)
 - **Cẩm nang bàn giao dành riêng cho Member rời dự án:** [member-leave-member-handbook.md](./po-member-leave/member-leave-member-handbook.md)

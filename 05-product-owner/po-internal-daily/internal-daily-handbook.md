@@ -2,7 +2,7 @@
 type: delivery
 tags: [handbook, dev-daily, board, google-sheet]
 created-date: 2026-11-26
-updated-date: 2026-11-30
+updated-date: 2026-12-03
 author: anderson
 status: Nháp
 ---
@@ -13,7 +13,7 @@ status: Nháp
 **Cập nhật lần cuối:** 2026-11-26
 **Trạng thái:** Nháp
 
-Mỗi ngày, PO dẫn team đi qua 3 bước `DEMO → CHANGE → REPORT`: cả team xem sản phẩm đã làm hôm qua, PO sửa board theo những gì vừa thấy, rồi gửi khách bản PDF export từ board. Trang này nói cách dẫn từng bước, và các dấu hiệu cho thấy dự án đang được quản lý chưa tốt.
+Mỗi ngày, PO dẫn team đi qua 3 bước `DEMO → CHANGE → REPORT`: cả team xem sản phẩm đã làm hôm qua, PO sửa board theo những gì vừa thấy, rồi gửi khách bản PDF export từ board. Trang này nói cách dẫn từng bước, các dấu hiệu cần sửa ngay trên board, và cách viết Daily Report gửi khách.
 
 ---
 
@@ -106,34 +106,16 @@ Thứ 2 có 8 task `Todo`, chưa task nào `Doing` hay `Done`. Đến thứ 5 c�
 
 Một sprint khác, đến thứ 5 có 1 `Todo`, 7 `Doing`, 0 `Done`. Bảy task đang làm dở mà chưa cái nào xong, nên gần như chắc chắn sprint này trễ.
 
-### Những dấu hiệu khi quản lý dự án không tốt
+### Những dấu hiệu cần sửa ngay trên board
 
-Ở mỗi buổi Change, PO đi qua danh sách dưới đây. Gặp dấu hiệu nào thì xử lý ngay trong buổi đó.
+Ở mỗi buổi Change, PO nhìn board tìm 4 dấu hiệu dưới đây. Gặp dấu hiệu nào thì sửa ngay trong buổi đó:
 
-#### Dấu hiệu ở cấp team / dự án
-
-- Bạn không rõ, mơ hồ, hoặc không biết mục tiêu cuối cùng của dự án là gì (Scope)? Tháng này phải bàn giao tính năng nào cho khách hàng, tại sao?
-- Không rõ việc cần làm và chờ người quản lý giao việc cho bạn? hoặc bạn không biết mình cần phải làm gì.
-- Bạn không biết đâu là task quan trọng nhất cần phải làm ngay trong hôm nay?
-- Bạn không rõ rủi ro, tính năng nào có rủi ro gì cần lưu ý. Chỗ nào là điểm nóng cần phải giải quyết ngay?
-- Bạn là "Tôn Ngộ Không" gánh team, trong khi những người còn lại là Trư Bát Giới, Sa Tăng.
-- Bạn không có task nào, hoặc task của bạn chỉ có đủ đến hết tuần, và bạn không rõ mình cần làm gì về mặt dài hạn.
-- Bạn được assign task-by-task thay vì theo một Milestone cụ thể.
-- Task tạo ra không có Estimate, Expected done date, Milestone.
-- Task của bạn treo từ tuần này qua tuần khác.
-- Todo bị Abandoned, không có ai làm, hoặc có quá nhiều / quá ít Todo.
-- **Task không gắn Milestone** — không ai biết nó thuộc tính năng nào, không verify được scope.
-
-#### Dấu hiệu ở cấp cá nhân
-
-- **Quá nhiều Todo (> 10 tasks)** — Board thành danh sách mong ước, không phải kế hoạch. Developer bị choáng ngợp, không biết bắt đầu từ đâu.
-- **Quá ít Todo (0–1 tasks)** — Developer đang reactive, chờ ai đó giao việc. Thiếu chủ động review Milestone và tự kéo task.
-- **`Doing` > 3 tasks cùng lúc** — Multitasking giả. Context switching giết năng suất. Thực tế không task nào được tập trung.
 - **Task treo `Doing` > 2 ngày liên tục** — Task quá lớn cần breakdown, hoặc bị block mà không báo. PO bôi đỏ dòng task đó ngay ở bước Change.
-- **Không có task `Done` trong cả tuần** — Hoặc không cập nhật board, hoặc task quá lớn chưa xong. Cả hai đều là vấn đề.
-- **Board không được mở đầu ngày** — Developer code theo quán tính, không theo ưu tiên. Đây là dấu hiệu nghiêm trọng nhất.
+- Task tạo ra không có Estimate, Expected done date, Milestone.
+- **Task không gắn Milestone** — không ai biết nó thuộc tính năng nào, không verify được scope.
+- Todo bị Abandoned, không có ai làm, hoặc có quá nhiều / quá ít Todo.
 
-> 📖 **Xem chi tiết:** [Dev Daily — Quản lý công việc cá nhân](../../04-developer/dev-daily/dev-daily-process.md) — quy trình hàng ngày, ma trận ưu tiên, và cách tự kiểm tra board cá nhân.
+> Các dấu hiệu phải nhìn cả tuần mới thấy *(task treo từ tuần này qua tuần khác, cả tuần không có task `Done`, một người gánh team...)* được cả team tự soi ở buổi [Retrospective](../../03-all-team/team-retrospective/retrospective-handbook.md#tự-soi-mình-bằng-các-dấu-hiệu-quản-lý-dự-án-chưa-tốt) cuối sprint.
 
 ### Chuẩn bị sprint tiếp theo
 
@@ -141,28 +123,130 @@ Một sprint khác, đến thứ 5 có 1 `Todo`, 7 `Doing`, 0 `Done`. Bảy task
 
 ---
 
-## Daily Report và tin nhắn summary cần có gì?
+## Viết Daily Report thế nào?
 
-Khách không ngồi trong buổi Demo. Thứ khách nhận được mỗi ngày là **bản PDF export từ tab sprint**, với Daily Report ở đầu trang và bảng tiến độ bên dưới, cùng một tin nhắn summary ngắn.
+Khách không ngồi trong buổi Demo. Thứ khách nhận được mỗi ngày là **bản PDF export từ tab sprint**, với Daily Report ở đầu trang và bảng tiến độ bên dưới, cùng một tin nhắn summary ngắn. Daily Report viết tốt thì khách yên tâm. Viết mơ hồ thì tối nào khách cũng nhắn hỏi.
 
-Daily Report trả lời 4 câu hỏi:
+Daily Report trả lời **4 câu hỏi cố định**, luôn đúng thứ tự. Dự án đã launch thì thêm **Production Metrics** ngay sau câu 1:
 
-1. Team đã làm xong những gì?
-2. Team đang gặp vấn đề gì?
-3. Có những giải pháp nào?
-4. Team chọn giải pháp nào, tại sao?
+```
+1. What we completed       — Team đã làm xong những gì?
+   Production Metrics      — (nếu đã launch)
+2. What we're stuck on     — Đang gặp vấn đề gì?
+3. Options                 — Có những giải pháp nào?
+4. What we chose and why   — Chọn giải pháp nào, tại sao?
+```
 
 Câu 1 cho khách thấy tiến độ. Ba câu sau cho khách thấy team đang suy nghĩ thế nào. Khách đọc được vấn đề cùng các phương án và lý do chọn, thì khi cần quyết, khách quyết được ngay trong ngày thay vì phải hẹn một buổi họp.
 
-Mỗi dòng ở câu 1 là một việc khách nhìn thấy được trên sản phẩm. *"Worked on frontend"* hay *"Fixed some bugs"* thì khách đọc xong vẫn phải nhắn hỏi PO là frontend nào, bug nào.
+Daily Report viết bằng **tiếng Anh**, vì người đọc là khách. Mẫu đầy đủ của từng phần nằm ở [Internal Daily — Mẫu](./internal-daily-example.md).
+
+### 1. What we completed — Liệt kê cụ thể từng việc
+
+Mở đầu bằng **một dòng tiến độ** của Milestone đang chạy: xong bao nhiêu %, đúng hay chậm so với kế hoạch. **% tiến độ = trung bình cột Progress của các task trong Milestone** — cùng cách COO đọc board ở bước [CHECK](../../12-coo/coo-check/coo-check-process.md), nên con số PO báo khách và con số COO thấy luôn khớp nhau. Đúng hay chậm kế hoạch thì so với Expected done date của Milestone.
+
+Sau đó liệt kê việc đã xong kể từ báo cáo trước. Mỗi dòng là **một task đã chuyển sang `Done`**, đúng tên task trên board, là thứ khách mở sản phẩm ra là thấy. Vấn đề hôm trước đã giải quyết thì ghi ở đây.
+
+```
+❌ Tồi:
+- Worked on frontend
+- Fixed some bugs
+Project is progressing well
+
+✅ Tốt:
+Lighter Platform Integration: 80% done, on track for the Nov 20 release
+- Mainnet trading on Lighter: market orders, rate limits, real order book depth
+- New trading UI wired to live data: order book, order ticket, positions
+- Smoke test passed for account creation, deposit, internal transfer
+```
+
+*"Worked on frontend"* — frontend có 50 component, làm cái nào? *"Fixed some bugs"* — bug nào? *"Progressing well"* — so với cái gì? Khách đọc xong vẫn phải nhắn hỏi PO.
+
+> Câu 1 chỉ đúng khi member log đủ việc trên board — mỗi việc làm trong ngày là một task có tên, kể cả task phát sinh *(xem [Dev Tasks Logs](../../04-developer/dev-tasks-logs/dev-tasks-logs-handbook.md))*. Board thiếu việc thì Daily Report cũng thiếu.
+
+### Production Metrics — Khi dự án đã launch
+
+Sau launch, khách không chỉ hỏi *"dev xong bao nhiêu %"* — khách cần biết sản phẩm **đang sống thế nào**. PO lấy **snapshot cuối ngày hôm trước** của 3 nhóm số, mỗi số ghi rõ nguồn:
+
+| Nhóm | Số liệu | Nguồn |
+|------|---------|-------|
+| **Users** | Active / Total / New today | Firebase, Mixpanel… |
+| **Business** | Revenue / Transactions *(hoặc KPI chính của dự án)* | Stripe, dashboard nội bộ… |
+| **Bugs** | Open *(theo mức độ)* / Fixed / Total từ ngày launch | GitHub Issues |
+
+Chưa lấy được số thì ghi `Awaiting data`, không bỏ trống, không đoán. *"Users tăng"*, *"Doanh thu tốt"* không phải số liệu.
+
+**Biến động bất thường** — users giảm hơn 20%, doanh thu tụt, bug critical tăng — là một vấn đề: đưa lên câu 2 và tìm giải pháp như mọi vấn đề khác.
+
+### 2. What we're stuck on — Phần quan trọng nhất
+
+Mở board ra tìm: dòng bôi đỏ *(task `Doing` quá 2 ngày)*, task `Pending`, task sắp tới Expected done date mà Progress còn thấp. Gần như ngày nào cũng có ít nhất một thứ đáng viết. *"No risks so far"* thường có nghĩa là chưa nhìn kỹ board.
+
+Mỗi vấn đề có:
+- **Mức độ:** Critical / High / Medium / Low
+- **Ảnh hưởng** tới người dùng hoặc ngày bàn giao, bằng con số nếu có
+- **Ngày thứ mấy** nếu là vấn đề hôm trước chưa giải quyết
+- **Việc khách cần làm** nếu vấn đề phụ thuộc khách *(VD: Waiting for Jon to provide the Google dev account — day 3)*
+
+```
+❌ Tồi:
+- Có một số vấn đề về performance
+- Chưa có risk gì đáng kể
+
+✅ Tốt:
+- HIGH: Withdraw from Lighter back to Koto doesn't work yet. Lighter has no
+  direct route back. Impact: users can move funds in but not out.
+```
 
 Viết vấn đề thật, kể cả khi đó là tin xấu. Mục vấn đề để trống cả tuần vì sợ khách lo, rồi đến ngày bàn giao Milestone trễ 3 ngày và khách nghe tin lần đầu, thì mất niềm tin rất khó lấy lại. Khách chấp nhận được một vấn đề khi biết sớm.
 
+> **Vấn đề biến mất khỏi report không có nghĩa là biến mất khỏi dự án.** Chưa giải quyết thì nêu lại, ghi rõ ngày thứ mấy.
+
+### 3. Options — Cho khách thấy team đã cân nhắc
+
+Mỗi vấn đề có **ít nhất 2 giải pháp**, đánh A, B, C, mỗi giải pháp kèm **cái giá**: mất bao lâu, tốn gì, ảnh hưởng gì. Một giải pháp duy nhất thì khách không biết team có nghĩ tới cách khác không. Giải pháp không có cái giá thì khách không tự so được.
+
+**"Chờ" cũng là một giải pháp** — đưa vào danh sách để khách thấy cái giá của việc không làm gì.
+
+```
+❌ Tồi:
+- Fix the bug
+- Ask the client
+
+✅ Tốt:
+- A. Wait for Lighter to support the return route. No date from Lighter.
+- B. Route funds through the Mayan Swift bridge, reusing our gas sponsorship. About 1 day of work.
+- C. Release Lighter on Nov 20 with deposit only, add withdraw later.
+```
+
+### 4. What we chose and why — Quyết định có lý do
+
+Ghi giải pháp đã chọn, **lý do**, **người làm** và **ngày xong**. Không có ngày thì không có cam kết. Lý do nằm ngay cạnh quyết định, để khách hiểu vì sao không chọn cách khác. Giải pháp cần khách duyệt *(tốn thêm chi phí, đổi scope)* thì ghi rõ khách cần trả lời trước ngày nào.
+
+```
+❌ Tồi:
+- We will handle it.
+
+✅ Tốt:
+- B. Users can't be stuck with funds they can't withdraw, and B fits before
+  the Nov 20 release. Dennis starts today, Kate tests it tomorrow.
+```
+
+### Next steps đi đâu?
+
+Daily Report **không có mục Next Steps**. Kế hoạch đã nằm trên board: mỗi task có Expected done date, và bảng task nằm ngay dưới Daily Report trong cùng bản PDF. Viết lại danh sách đó chỉ làm report dài thêm và dễ lệch với board. Kế hoạch nào thay đổi vì một vấn đề thì ghi ở câu 4 kèm ngày mới, rồi sửa Expected done date trên board cho khớp.
+
+### Dùng AI viết nháp Daily Report
+
+Đưa cho AI tab sprint đã cập nhật, ghi chú buổi Demo và Daily Report hôm trước, kèm [AI Instruction Daily Report](./daily-report-ai-instruction/daily-report-instruction.md). AI ra bản nháp đúng 4 câu, PO đọc lại trước khi export.
+
+Lỗi hay gặp nhất khi dùng AI: **copy nguyên câu hướng dẫn vào report** — kiểu *"Use generic descriptions like 'worked on frontend'"* nằm chình ình trong PDF gửi khách. Luôn đọc lại từng dòng: dòng nào không phải là một task, một vấn đề hay một quyết định có thật thì xoá.
+
+### Tin nhắn summary gửi kèm PDF
+
 Tin nhắn summary không lặp lại cả bản PDF. Nó là 3–5 dòng để khách đọc trên điện thoại là biết hôm nay có gì quan trọng, và có cần mở PDF ra xem kỹ không. Gửi mỗi file PDF thì khách phải mở ra mới biết có gì, mà đọc trên điện thoại nhiều khi khách không mở. Summary dài 3 đoạn, có lời chào và lời kết như email, thì khách đọc lướt rồi bỏ qua đúng câu quan trọng.
 
-> 📖 Cách viết từng câu, Production Metrics sau launch: xem [Cẩm nang Daily Report](../../04-developer/dev-daily-report/daily-report-handbook.md)
->
-> 📖 Mẫu Daily Report và tin nhắn summary: xem [Internal Daily — Mẫu](./internal-daily-example.md)
+> 📖 Mẫu Daily Report, Production Metrics và tin nhắn summary: xem [Internal Daily — Mẫu](./internal-daily-example.md)
 
 ---
 
@@ -173,8 +257,9 @@ Tin nhắn summary không lặp lại cả bản PDF. Nó là 3–5 dòng để 
 | Buổi họp để làm gì? | Xem sản phẩm hôm qua, sửa board cho đúng, gửi khách báo cáo từ board |
 | DEMO show gì? | Sản phẩm đang chạy — không phải code, không phải lời kể |
 | CHANGE làm gì? | Cập nhật task mới nhất, bỏ task outdate, điều chỉnh task cho hợp lý, viết Daily Report |
+| Daily Report có gì? | Dòng tiến độ (trung bình Progress của Milestone) + 4 câu: đã xong, vấn đề, giải pháp, chọn & tại sao. Đã launch thì thêm Production Metrics. Không có Next steps |
 | REPORT gửi gì? | PDF export từ tab sprint + tin nhắn summary 3–5 dòng |
-| Khi nào soi dấu hiệu quản lý chưa tốt? | Mỗi buổi Change, 17 dấu hiệu ở cấp team và cá nhân |
+| Khi nào soi dấu hiệu quản lý chưa tốt? | Mỗi buổi Change: 4 dấu hiệu nhìn thấy ngay trên board. Dấu hiệu theo tuần: cả team tự soi ở Retrospective |
 | Khi nào chuẩn bị sprint tới? | Buổi họp thứ 5 – thứ 6 |
 
 ---
@@ -182,7 +267,9 @@ Tin nhắn summary không lặp lại cả bản PDF. Nó là 3–5 dòng để 
 ## Links
 
 - [Quy trình Internal Daily](./internal-daily-process.md) — Luồng `DEMO → CHANGE → REPORT`, quy tắc cứng, checklist
-- [Internal Daily — Mẫu](./internal-daily-example.md) — Mẫu Daily Report, tin nhắn summary
+- [Internal Daily — Mẫu](./internal-daily-example.md) — Mẫu Daily Report, Production Metrics, tin nhắn summary, template trống
+- [AI Instruction Daily Report](./daily-report-ai-instruction/daily-report-instruction.md) — Cho AI viết nháp Daily Report từ board
+- [Retrospective](../../03-all-team/team-retrospective/retrospective-handbook.md) — Nơi cả team soi các dấu hiệu theo tuần
 - [Cẩm nang Board](../po-board-create/board-create-handbook.md) — 8 cột, Board Rule, các tab
 - [Tạo Milestone](../po-milestone-create/milestone-create-handbook.md) — Đặt tên Milestone, tách task, estimate khi có việc mới
 - [Trăm nghe không bằng một thấy](../../01-cyberk-way/3.3-tram-nghe-khong-bang-mot-thay.md) — Gốc triết lý của Daily Demo & Daily Meeting

@@ -95,7 +95,7 @@ Tại sao tồi: Gửi mật khẩu không chuyển được trách nhiệm sở
 
 ## 5. Báo blocker bàn giao trên Telegram thế nào?
 
-Cập nhật issue/hồ sơ trước, sau đó gửi link kèm ảnh hưởng và việc cần người khác hỗ trợ. Vẫn giữ nhịp [Dev Daily](../dev-daily/dev-daily-process.md) và cung cấp dữ liệu cho [Daily Report](../dev-daily-report/daily-report-process.md) đến khi đã chuyển trách nhiệm.
+Cập nhật issue/hồ sơ trước, sau đó gửi link kèm ảnh hưởng và việc cần người khác hỗ trợ. Vẫn giữ nhịp [Dev Daily](../dev-daily/dev-daily-process.md) và cung cấp dữ liệu cho [Daily Report](../../05-product-owner/po-internal-daily/internal-daily-process.md) đến khi đã chuyển trách nhiệm.
 
 **✅ Cách tốt — mẫu chat:**
 

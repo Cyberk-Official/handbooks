@@ -1,8 +1,8 @@
 ---
-type: team
+type: process
 tags: [process, dev-daily, personal-management, board, google-sheet]
-created: 2026-09-02
-updated: 2026-11-30
+created-date: 2026-09-02
+updated-date: 2026-12-03
 author: anderson
 status: Nháp
 ---
@@ -10,14 +10,14 @@ status: Nháp
 # Quản lý công việc cá nhân hàng ngày — Quy trình cho Developer
 
 **Người chịu trách nhiệm:** Brian
-**Cập nhật lần cuối:** 2026-09-01
+**Cập nhật lần cuối:** 2026-12-03
 **Trạng thái:** Nháp
 
 ## Why
 
-Hầu hết con người có trí nhớ rất kém. Chúng ta không thể nhớ hết việc cần làm — đặc biệt khi làm việc trong nhiều Epic, nhiều dự án cùng lúc. Não bộ giỏi *suy nghĩ*, nhưng tệ ở việc *lưu trữ*. Nếu bạn đang giữ danh sách công việc trong đầu, bạn sẽ quên — không phải "có thể quên", mà là **chắc chắn sẽ quên**.
+Hầu hết con người có trí nhớ rất kém. Chúng ta không thể nhớ hết việc cần làm — đặc biệt khi làm việc trong nhiều Milestone, nhiều dự án cùng lúc. Não bộ giỏi *suy nghĩ*, nhưng tệ ở việc *lưu trữ*. Nếu bạn đang giữ danh sách công việc trong đầu, bạn sẽ quên — không phải "có thể quên", mà là **chắc chắn sẽ quên**.
 
-Vì vậy, việc đầu tiên của một developer chuyên nghiệp không phải là code giỏi — mà là **quản lý công việc cá nhân**. Và công cụ để làm điều đó chính là **phần task của mình trên board** trên GitHub Projects — nơi mọi thứ bạn cần làm, đang làm, và đã xong đều hiển thị rõ ràng trong 1 click.
+Vì vậy, việc đầu tiên của một developer chuyên nghiệp không phải là code giỏi — mà là **quản lý công việc cá nhân**. Và công cụ để làm điều đó chính là **phần task của mình trên board** — tab sprint trong file Google Sheet `[Project]-Management`, nơi mọi thứ bạn cần làm, đang làm, và đã xong đều hiển thị rõ ràng trong 1 click.
 
 > Phần task của bạn trên board là "bộ nhớ ngoài" của bạn. Não bạn dùng để giải quyết vấn đề, board dùng để nhớ.
 
@@ -34,21 +34,21 @@ Nếu bạn ngồi xuống và lập tức bắt đầu code mà không kiểm t
 
 ---
 
+## Flow
 
-## Flow — Daily Circle
-Một ngày của developer là một vòng lặp khép kín. Board là trung tâm — mọi thứ bắt đầu và kết thúc ở board.
+Một ngày của developer là một vòng **24 giờ** khép kín: **task nhận ở buổi họp hôm nay, buổi họp hôm sau phải demo được kết quả.** Board là trung tâm — mọi bước bắt đầu và kết thúc ở board.
 
 ```mermaid
-flowchart TD
-    A["📊 Daily Meeting\n(Báo cáo + Capture task ngay)"] --> B["📋 Update Board\n(Cập nhật trạng thái + task mới)"]
-    B --> C["💻 Coding\n(Thực hiện task)"]
-    C --> D["📋 Update Board\n(Cập nhật kết quả)"]
-    D --> A
+flowchart LR
+    A["DEMO"] --> B["PICK"]
+    B --> C["CODE"]
+    C --> D["UPDATE"]
+    D -.-> A
 
     style A fill:#4dabf7,stroke:#333,color:#fff
     style B fill:#ffa94d,stroke:#333,color:#fff
     style C fill:#69db7c,stroke:#333,color:#000
-    style D fill:#ffa94d,stroke:#333,color:#fff
+    style D fill:#9775fa,stroke:#333,color:#fff
 ```
 
 **Nguyên tắc cốt lõi:** Developer luôn phải đảm bảo **mọi công việc** của mình — cần làm, đang làm, đã xong — được hiển thị rõ ràng trên board. Nếu một việc tồn tại mà board không biết, thì việc đó không tồn tại trong mắt team.
@@ -59,8 +59,9 @@ flowchart TD
 
 | Vai trò | Chịu trách nhiệm gì |
 |---------|---------------------|
-| Developer | Chủ động quản lý phần task của mình trên board của mình: cập nhật status, báo blocker, đảm bảo board phản ánh đúng thực tế |
-| Tech Lead / PO | Review board của team để phát hiện bất thường (task treo, overload, board trống), hỗ trợ khi dev bị block |
+| **Developer** | Chủ động quản lý phần task của mình trên board: chọn task theo ưu tiên, cập nhật Status và Progress, báo blocker, thêm task phát sinh theo [Dev Tasks Logs](../dev-tasks-logs/dev-tasks-logs-process.md) |
+| **PO** | Dẫn buổi [Internal Daily](../../05-product-owner/po-internal-daily/internal-daily-process.md), giao việc, xác nhận task phát sinh, viết Daily Report gửi khách từ board |
+| **Tech Lead** | Hỗ trợ khi dev bị block, xem lại task refactor / research, giúp tách task khó |
 
 ---
 
@@ -68,85 +69,29 @@ flowchart TD
 
 | # | Việc làm | Ai làm | Đầu ra | Timeline |
 |---|----------|--------|--------|----------|
-| 1 | **Daily Meeting** — Báo cáo: hôm qua làm gì, hôm nay làm gì, có blocker không | Developer | Team nắm được tiến độ | Đầu ngày |
-| 2 | **⚡ Capture ngay trong meeting** — Trong lúc họp, phát sinh task mới (bug, refactor, việc cần làm)? **Tạo task trên board ngay lập tức** — không chờ PO giao, không ghi giấy "để tạo sau". Đằng nào cũng phải tạo, tạo ngay khi não còn nhớ | Developer | Tasks mới xuất hiện trên board | Ngay trong meeting |
-| 3 | **Mở phần task của mình trên board** — Review toàn bộ task của mình trên board (bao gồm task vừa tạo) | Developer | Biết rõ bức tranh tổng thể | Ngay sau meeting |
-| 4 | **Phân loại ưu tiên** — Dùng ma trận Quan trọng–Khẩn cấp để chọn task | Developer | Task ưu tiên được chọn | Ngay sau bước 3 |
-| 5 | **Update Board** — Chuyển task ưu tiên sang `Doing`, cập nhật status chính xác | Developer | Board phản ánh đúng thực tế | Trước khi code |
-| 6 | **Coding** — Thực hiện task, tập trung vào task đang `Doing` | Developer | Code / deliverable | Trong ngày |
-| 7 | **Xong task → Update Board** — Chuyển `Doing` → `Done`, pick task tiếp theo | Developer | Board cập nhật, task mới bắt đầu | Ngay khi xong |
-| 8 | **Gặp blocker → Báo ngay** — Thông báo trên Telegram, chuyển task sang `Pending` và ghi lý do vào cột Notes | Developer | Blocker visible cho team | Ngay lập tức |
-| 9 | **Cuối ngày — Update Board lần cuối** — Đảm bảo mọi status đúng, chuẩn bị cho Daily Report | Developer | Board sạch, Daily Report có dữ liệu | Cuối ngày |
+| **DEMO — Show kết quả hôm qua & ghi việc mới lên board:** Trong buổi [Internal Daily](../../05-product-owner/po-internal-daily/internal-daily-process.md), mở sản phẩm đang chạy và show phần mình làm xong từ buổi họp hôm qua — bằng sản phẩm thật, không bằng lời kể. Nêu blocker nếu có. Ngay trong buổi họp, ghi mọi việc mới lên board:<br>• Việc PO giao → xác nhận trên board<br>• Việc phát sinh của mình *(user flow bị sót, Code Refactor, Research, task quá 4 tiếng cần tách)* → thêm task theo [Dev Tasks Logs](../dev-tasks-logs/dev-tasks-logs-process.md)<br>• Bug → chụp ảnh, đưa lên GitHub Issue, PO tạo task sửa | Developer | Team thấy tận mắt kết quả 24 giờ qua; việc mới đã có trên board | Giờ họp cố định của team |
+| **PICK — Chọn task sẽ demo được ở buổi họp hôm sau:** Mở tab sprint, lọc cột Assignee theo tên mình. Dùng [ma trận Quan trọng – Khẩn cấp](./dev-daily-handbook.md#ma-trận-ưu-tiên--cách-chọn-task-đầu-ngày) để chọn task, và tự hỏi: *"Đến buổi họp ngày mai, mình show được gì?"* Task không xong kịp trong 24 giờ → tách nhỏ trước khi làm. Chuyển task đã chọn sang `Doing` *(tối đa 3 task)* | Developer | Task của 24 giờ tới đã ở `Doing` | Ngay sau buổi họp, trước khi mở IDE |
+| **CODE — Làm task, board chạy cùng nhịp:** Tập trung vào task đang `Doing`:<br>• Xong task → chuyển `Done`, Progress `100%` ngay, pick task tiếp theo<br>• Phát hiện việc mới → thêm task **trước** khi bắt tay làm<br>• Gặp blocker → chuyển `Pending`, ghi ở Notes đang chờ gì, chờ ai, nhắn Telegram cho PO ngay. Pick task khác trong lúc chờ | Developer | Code / deliverable; board luôn đúng thực tế | Trong ngày |
+| **UPDATE — Dọn board trước khi tắt máy:** Status, Progress đúng thực tế; mọi việc làm hôm nay đều có một task mang đúng tên việc đó; chuẩn bị sẵn thứ sẽ demo ở buổi họp hôm sau. Board là dữ liệu PO dùng để viết Daily Report gửi khách | Developer | Board sạch, không có việc "không tên", sẵn sàng cho DEMO | Cuối ngày |
 
-> **Tại sao phải tạo task ngay trong meeting?**
-> Sau meeting, bạn sẽ mở IDE, bắt đầu code — và những gì vừa thảo luận sẽ **chìm vào quên lãng** trong vòng 30 phút. Chờ PO đến giao việc tạo task cho bạn thì bạn đang **thụ động** — một lập trình viên chuyên nghiệp tự capture, tự tạo, tự quản lý. Tạo task mất 2 phút. Quên task rồi phải hỏi lại mất 2 ngày.
+> **Tại sao là 24 giờ?**
+> Cyberk chạy sprint 1 tuần nhưng [phản hồi mỗi ngày](../../01-cyberk-way/5.1-sprint-mot-ngay.md). Task nhận hôm nay mà ba ngày sau mới show thì ba ngày đó team, PO và khách đều không biết bạn đang đi đúng hay sai hướng. Task xong trong 24 giờ thì sai hướng bị bắt ngay hôm sau — sửa mất vài giờ, không phải vài ngày. Đó cũng là lý do mỗi task không quá 4 tiếng.
 
----
-
-## Board của bạn đang khỏe hay đang bệnh?
-
-Nhìn vào phần task của một developer trên board 5 giây là biết developer đang làm việc hiệu quả hay đang có vấn đề. Dưới đây là 5 cặp ví dụ — bạn đang ở phía nào?
-
-### 1. Số lượng Todo
-
-**❌ Board bệnh:** Todo có **15 tasks** — từ fix CSS button cho đến refactor cả module authentication. Nhìn vào là thấy ngợp, không biết bắt đầu từ đâu. Board trở thành "danh sách mong ước", không phải kế hoạch.
-
-**✅ Board khỏe:** Todo có **4 tasks** cho tuần này — rõ ràng, đếm được trên một bàn tay. Còn lại nằm gọn ở tab sprint tuần sau, khi nào xong mới kéo thêm.
-
-> **Ngưỡng:** 3–5 tasks trong Todo. Quá 10 → đẩy bớt sang sprint sau. Chỉ 0–1 → bạn đang reactive, chờ người khác giao thay vì chủ động kéo task.
-
----
-
-### 2. Số lượng Doing
-
-**❌ Board bệnh:** Doing có **4 tasks** — "API login", "Fix UI dashboard", "Refactor utils", "Write test". Thực tế? Không task nào được tập trung. Context switching liên tục, mỗi lần chuyển task mất 15–25 phút để lấy lại focus.
-
-**✅ Board khỏe:** Doing có **1 task** — "API login". Xong cái này → chuyển sang cái tiếp theo. Một lúc chỉ chiến một mặt trận.
-
-> **Ngưỡng:** Tối đa 2 tasks Doing. Nhiều hơn = không task nào thực sự được làm.
-
----
-
-### 3. Task treo quá lâu
-
-**❌ Board bệnh:** Task "Integrate payment gateway" nằm ở `Doing` đã **5 ngày**. Notes trống, không update. Team nghĩ bạn đang làm, bạn thì đang kẹt mà ngại nói.
-
-**✅ Board khỏe:** Task bị kẹt → **ngay lập tức** chuyển `Pending`, ghi Notes "Blocked: chờ API key từ payment provider, đã ping @PO lúc 10h sáng". Đồng thời pick task khác làm trong lúc chờ — board luôn có task đang chuyển động.
-
-> **Ngưỡng:** Task Doing > 2 ngày → PO bôi đỏ trên board. Phải breakdown nhỏ hơn hoặc báo blocker ngay.
-
----
-
-### 4. Không có task Done
-
-**❌ Board bệnh:** Cả tuần không có task nào ở cột `Done`. Board trông như đang đứng im. PO nhìn vào không biết bạn đang làm gì — đang code chăm chỉ hay đang stuck.
-
-**✅ Board khỏe:** Mỗi ngày có ít nhất **1 task nhỏ Done** — dù chỉ là sub-task. Board có nhịp chuyển động, cả team thấy progress rõ ràng.
-
-> **Ngưỡng:** Nếu không có Done trong 2 ngày → task của bạn quá to. Tách sub-task có thể Done trong ngày.
-
----
-
-### 5. Làm việc "ngoài board"
-
-**❌ Board bệnh:** Client nhờ hotfix gấp, bạn nhảy vào fix ngay — mất 3 tiếng. Board vẫn hiện task khác đang `Doing`. PO hỏi "hôm nay làm gì?" — bạn kể một đống việc không có trên board. Board nói dối.
-
-**✅ Board khỏe:** Client nhờ hotfix → **tạo task trên board TRƯỚC** (chỉ mất 2 phút), chuyển `Doing`, rồi mới làm. Xong → chuyển `Done`. Board luôn phản ánh đúng thực tế — 100% thời gian.
-
-> **Nguyên tắc:** Nếu một việc không có trên board, team không biết, PO không biết — khi có vấn đề, không ai giúp bạn được.
+> **Tại sao phải ghi việc lên board ngay trong buổi họp?**
+> Sau buổi họp, bạn sẽ mở IDE, bắt đầu code — và những gì vừa thảo luận sẽ **chìm vào quên lãng** trong vòng 30 phút. Ghi lên board mất 2 phút. Quên việc rồi phải hỏi lại mất 2 ngày.
 
 ---
 
 ## Rules
-Năm quy tắc trên gói lại thành 5 câu không bao giờ vi phạm:
 
-| # | Quy tắc | Một câu lý do |
-|---|---------|---------------|
-| 1 | **Phản xạ đầu ngày: mở Board, không phải IDE** | Code trước khi check board = có thể đang làm sai việc |
-| 2 | **Board = thực tế — mọi lúc** | Board nói dối → team nhìn sai → quyết định sai |
-| 3 | **Tối đa 2 task Doing** | 3+ task "đang làm" = 0 task được tập trung |
-| 4 | **Blocker → báo Telegram ngay, không chờ Daily** | Chờ 1 ngày = cả team mất 1 ngày |
-| 5 | **Mọi việc phải có trên board** | Việc "vô hình" = không ai giúp được khi kẹt |
+| Quy tắc | Lý do |
+|---------|-------|
+| **Phản xạ đầu ngày: mở Board, không phải IDE** | Code trước khi check board = có thể đang làm sai việc |
+| **Board = thực tế — mọi lúc** | Board nói dối → team nhìn sai → quyết định sai |
+| **Task nhận hôm nay → buổi họp hôm sau demo được kết quả** | Phản hồi mỗi ngày: sai hướng bị bắt sau 24 giờ, không phải sau 3 ngày |
+| **Tối đa 3 task `Doing` cùng lúc** | Nhiều hơn = không task nào được tập trung. Context switching giết năng suất |
+| **Blocker → chuyển `Pending`, ghi Notes, báo Telegram ngay — không chờ buổi họp hôm sau** | Chờ 1 ngày = cả team mất 1 ngày |
+| **Mọi việc phải có trên board, mang đúng tên việc đó** | Việc "vô hình" = không ai giúp được khi kẹt, và không trả lời được *"hôm nay bạn đã làm gì?"* |
 
 ---
 
@@ -154,18 +99,41 @@ Năm quy tắc trên gói lại thành 5 câu không bao giờ vi phạm:
 
 | Tình huống | Hành động |
 |-----------|----------|
-| Không có task nào trên board (board trống) | Chủ động review Milestone còn lại, mở tab sprint tuần sau. Nếu hết task → **báo PO/Tech Lead ngay** trong buổi sáng, không chờ đến hết ngày |
-| Task bị block bởi team khác (Design chưa xong, API chưa có) | Chuyển task sang `Pending`, ghi blocker ở cột Notes, báo Telegram. **Không được ngồi chờ** — pick task khác trong khi đợi |
-| Phát sinh công việc ngoài board (client nhờ gấp, hotfix) | Tạo task trên board TRƯỚC khi làm (dù chỉ 5 phút để tạo). Board phải biết bạn đang làm gì |
-| Ước tính sai — task tưởng 2 giờ hóa ra mất 2 ngày | Cập nhật estimate, chia nhỏ task, báo PO/Lead để điều chỉnh sprint |
+| Không có task nào trên board | Chủ động review Milestone còn lại, mở tab sprint tuần sau. Vẫn hết task → **báo PO ngay** trong buổi sáng, không chờ hết ngày |
+| Task bị block bởi người khác *(Design chưa xong, API chưa có)* | Chuyển `Pending`, ghi ở Notes đang chờ gì, chờ ai; báo Telegram. **Không ngồi chờ** — pick task khác trong lúc đợi |
+| **Khách nhắn thẳng** nhờ làm gấp *(hotfix, yêu cầu mới)* | Không tự nhận làm. Chuyển cho PO ngay — PO xử lý theo [Internal Daily](../../05-product-owner/po-internal-daily/internal-daily-process.md) *(bug)* hoặc [Feature Request](../../05-product-owner/po-feature-request/feature-request-process.md) *(yêu cầu mới)* |
+| Task **không kịp demo** ở buổi họp hôm sau *(VD tưởng 2 giờ hoá ra mất 2 ngày)* | Show phần đã chạy được và nói rõ còn lại gì. Cập nhật Estimate, Progress, Expected done date; tách phần còn lại theo [Dev Tasks Logs](../dev-tasks-logs/dev-tasks-logs-process.md) và báo PO |
+| Task hôm qua **không có giao diện để show** *(backend, hạ tầng, research)* | Show kết quả chạy được: API trả về đúng, test pass, log chạy thật, hoặc link báo cáo research. Chưa có gì chạy được → nói rõ đang kẹt ở đâu |
+| **Vắng buổi họp** *(nghỉ phép, ốm)* | Báo PO trên Telegram trước giờ họp. Board phải đúng từ tối hôm trước để PO hoặc người nhận bàn giao demo thay. Ngày quay lại chạy lại đủ 4 bước |
 
+---
+
+## Checklist
+
+**DEMO**
+- [ ] Đã show trên sản phẩm phần làm xong từ buổi họp hôm qua
+- [ ] Việc mới trong buổi họp đã có trên board
+
+**PICK**
+- [ ] Đã mở tab sprint trước khi mở IDE, lọc theo tên mình
+- [ ] Task đã chọn demo được ở buổi họp hôm sau; task quá to đã tách
+- [ ] Đã chuyển sang `Doing` *(không quá 3 task)*
+
+**CODE**
+- [ ] Việc phát sinh đã thành task trước khi bắt tay làm
+- [ ] Task bị block đã ở `Pending`, Notes ghi đang chờ gì, chờ ai, đã báo Telegram
+
+**UPDATE**
+- [ ] Task xong đã `Done`, `100%`; task dở đã cập nhật Progress
+- [ ] Mọi việc làm hôm nay đều có một task mang đúng tên việc đó
+- [ ] Đã biết ngày mai mình sẽ demo gì
 
 ---
 
 ## Links
 
-- [Dev Daily Handbook — Cẩm nang cách nghĩ](dev-daily-handbook.md)
-- [Quy chuẩn Quản lý Source Code và Git](../dev-source-code-git/dev-source-code-git-policy.md) — nguồn chính thức cho tên branch, commit message, quy tắc PR và tag release
-- [Cẩm nang Board — Tổng quan quản lý dự án](../../05-product-owner/po-board-create/board-create-handbook.md)
-- [Daily Report — Quy trình báo cáo](../../04-developer/dev-daily-report/daily-report-process.md)
-- [Dev Tasks Logs — Quy trình tạo task](../../04-developer/dev-tasks-logs/dev-tasks-logs-process.md)
+- [Dev Daily Handbook — Cẩm nang cách nghĩ](./dev-daily-handbook.md) — Ma trận ưu tiên, board khỏe hay bệnh, các tình huống hằng ngày
+- [Dev Tasks Logs](../dev-tasks-logs/dev-tasks-logs-process.md) — Thêm task phát sinh, tách task quá 4 tiếng
+- [Internal Daily (PO)](../../05-product-owner/po-internal-daily/internal-daily-process.md) — Buổi họp hằng ngày và Daily Report gửi khách
+- [Cẩm nang Board — 8 cột, Status](../../05-product-owner/po-board-create/board-create-handbook.md)
+- [Quy chuẩn Quản lý Source Code và Git](../dev-source-code-git/dev-source-code-git-policy.md) — tên branch, commit message, quy tắc PR và tag release

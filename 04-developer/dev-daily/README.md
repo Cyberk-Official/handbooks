@@ -1,8 +1,8 @@
 ---
-type: team
+type: delivery
 tags: [handbook, dev-daily, personal-management, board, google-sheet]
-created: 2026-09-01
-updated: 2026-11-30
+created-date: 2026-09-01
+updated-date: 2026-12-03
 author: anderson
 status: Nháp
 ---
@@ -18,13 +18,13 @@ status: Nháp
 
 | # | Chủ đề | File | Loại |
 |---|--------|------|------|
-| 1 | Quản lý công việc hàng ngày | [process](dev-daily-process.md) | Process |
-| 2 | Quản lý công việc hàng ngày | [handbook](dev-daily-handbook.md) | Handbook |
+| 1 | Nhịp 24 giờ `DEMO → PICK → CODE → UPDATE`, quy tắc cứng, checklist | [dev-daily-process.md](dev-daily-process.md) | Process |
+| 2 | Ma trận ưu tiên, board khỏe hay bệnh, 5 tình huống hằng ngày | [dev-daily-handbook.md](dev-daily-handbook.md) | Handbook |
 
 ---
 
 ## Links
 
 - [Cẩm nang Board — Tổng quan quản lý dự án](../../05-product-owner/po-board-create/board-create-handbook.md)
-- [Daily Report — Báo cáo hàng ngày](../../04-developer/dev-daily-report/daily-report-process.md)
-- [Dev Tasks Logs — Quy trình tạo task](../../04-developer/dev-tasks-logs/dev-tasks-logs-process.md)
+- [Daily Report — Báo cáo hàng ngày (PO)](../../05-product-owner/po-internal-daily/internal-daily-process.md)
+- [Dev Tasks Logs — Thêm task phát sinh, tách task quá 4 tiếng](../dev-tasks-logs/dev-tasks-logs-process.md)

@@ -2,7 +2,7 @@
 type: handbook
 tags: [retrospective, sprint, team, handbook]
 created-date: 2026-12-01
-updated-date: 2026-12-01
+updated-date: 2026-12-03
 author: anderson
 status: Nháp
 ---
@@ -53,6 +53,35 @@ Tại sao tồi: không nhắc tên ai, không nhắc việc gì, nên không ai
 
 ---
 
+## Tự soi mình bằng các dấu hiệu quản lý dự án chưa tốt
+
+Trước khi viết phần vấn đề, đọc lướt danh sách dưới đây và tự hỏi: **tuần này dấu hiệu nào đúng với mình, với team mình?** Những dấu hiệu này phải nhìn cả tuần mới thấy, nên buổi Internal Daily không bắt được — retro là lúc soi chúng.
+
+Dấu hiệu nào đúng thì viết vào phần *"Vấn đề mới của dự án"* bên dưới, theo đúng công thức: mình đã làm gì, hậu quả là gì, lần sau làm gì.
+
+### Dấu hiệu ở cấp team / dự án
+
+- Bạn không rõ, mơ hồ, hoặc không biết mục tiêu cuối cùng của dự án là gì (Scope)? Tháng này phải bàn giao tính năng nào cho khách hàng, tại sao?
+- Không rõ việc cần làm và chờ người quản lý giao việc cho bạn? hoặc bạn không biết mình cần phải làm gì.
+- Bạn không biết đâu là task quan trọng nhất cần phải làm ngay trong hôm nay?
+- Bạn không rõ rủi ro, tính năng nào có rủi ro gì cần lưu ý. Chỗ nào là điểm nóng cần phải giải quyết ngay?
+- Bạn là "Tôn Ngộ Không" gánh team, trong khi những người còn lại là Trư Bát Giới, Sa Tăng.
+- Bạn không có task nào, hoặc task của bạn chỉ có đủ đến hết tuần, và bạn không rõ mình cần làm gì về mặt dài hạn.
+- Bạn được assign task-by-task thay vì theo một Milestone cụ thể.
+- Task của bạn treo từ tuần này qua tuần khác.
+
+### Dấu hiệu ở cấp cá nhân
+
+- **Quá nhiều Todo (> 10 tasks)** — Board thành danh sách mong ước, không phải kế hoạch. Developer bị choáng ngợp, không biết bắt đầu từ đâu.
+- **Quá ít Todo (0–1 tasks)** — Developer đang reactive, chờ ai đó giao việc. Thiếu chủ động review Milestone và tự kéo task.
+- **`Doing` > 3 tasks cùng lúc** — Multitasking giả. Context switching giết năng suất. Thực tế không task nào được tập trung.
+- **Không có task `Done` trong cả tuần** — Hoặc không cập nhật board, hoặc task quá lớn chưa xong. Cả hai đều là vấn đề.
+- **Board không được mở đầu ngày** — Developer code theo quán tính, không theo ưu tiên. Đây là dấu hiệu nghiêm trọng nhất.
+
+> 📖 Cách tự kiểm tra board cá nhân mỗi ngày: xem [Dev Daily — Quản lý công việc cá nhân](../../04-developer/dev-daily/dev-daily-process.md). Các dấu hiệu nhìn thấy ngay trên board trong ngày *(task `Doing` quá 2 ngày, task thiếu Estimate)* thì PO xử lý ở bước CHANGE của [Internal Daily](../../05-product-owner/po-internal-daily/internal-daily-handbook.md).
+
+---
+
 ## Viết "Vấn đề mới của dự án" thế nào?
 
 **Bắt đầu từ chính mình.** Trước khi nhìn sang người khác, hãy tự hỏi: *tuần này mình đã làm sót, làm chậm hay làm sai ở đâu?*
@@ -85,7 +114,7 @@ Tại sao tồi: đẩy vấn đề sang người khác. Người bị nhắc t�
 - Tuần này ổn, không có vấn đề gì.
 ```
 
-Tại sao chưa tốt: tuần nào cũng có chỗ làm tốt hơn được. Nếu thật sự không nghĩ ra, hãy xem lại các task mình làm trong tuần: task nào bị làm lại, task nào QA trả về, task nào trễ hạn?
+Tại sao chưa tốt: tuần nào cũng có chỗ làm tốt hơn được. Nếu thật sự không nghĩ ra, hãy xem lại các task mình làm trong tuần: task nào bị làm lại, task nào QA trả về, task nào trễ hạn? Và đọc lại [các dấu hiệu quản lý dự án chưa tốt](#tự-soi-mình-bằng-các-dấu-hiệu-quản-lý-dự-án-chưa-tốt) ở trên.
 
 ### Khi nêu vấn đề, giữ 3 nguyên tắc
 
@@ -187,6 +216,7 @@ Tại sao tồi: "cả team" thì không ai phụ trách, "cố gắng" thì kh�
 | Phần trong cell | Bắt đầu từ | Công thức |
 |-----------------|-----------|-----------|
 | Ghi nhận đồng đội | Nỗ lực, tiến bộ của anh em | Ai, làm gì, giúp được gì |
+| Tự soi dấu hiệu | Danh sách dấu hiệu cấp team và cá nhân | Dấu hiệu nào đúng tuần này → viết vào phần vấn đề |
 | Vấn đề mới của dự án | **Chính mình** | Mình đã làm/quên gì, hậu quả, lần sau làm gì |
 | Chỗ code/design muốn sửa | Code, sản phẩm mình đã chạm vào | Vị trí, triệu chứng, bằng chứng |
 | Cách giải quyết | 2–3 hướng làm được ngay | a) b) c) |

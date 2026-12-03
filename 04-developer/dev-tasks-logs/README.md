@@ -8,7 +8,7 @@
 | File | Loại | Mô tả |
 |------|------|-------|
 | [dev-tasks-logs-process.md](./dev-tasks-logs-process.md) | Process | Luồng `CHECK → ADD → NOTIFY`, quy tắc cứng, khi nào phải báo PO |
-| [dev-tasks-logs-handbook.md](./dev-tasks-logs-handbook.md) | Handbook | Vì sao phải đưa việc phát sinh lên board, 3 loại task được tự thêm, ranh giới với Milestone mới |
+| [dev-tasks-logs-handbook.md](./dev-tasks-logs-handbook.md) | Handbook | Vì sao phải đưa việc phát sinh lên board, 4 loại task được tự thêm, ranh giới với Milestone mới |
 | [dev-tasks-logs-example.md](./dev-tasks-logs-example.md) | Example | Mẫu chưa tốt/tốt cho từng loại task phát sinh và mẫu tin nhắn báo PO |
 
 ## Links

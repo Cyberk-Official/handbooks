@@ -129,4 +129,4 @@ flowchart TD
 - [Cẩm nang Giao tiếp trong Team (Horenso)](../../03-team/team-communicate/communicate-handbook.md)
 - [Quy trình Quản lý Công việc Hàng ngày (Dev Daily)](../dev-daily/dev-daily-process.md)
 - [Cẩm nang Quản lý Board Dự Án](../../05-product-owner/po-board-create/board-create-handbook.md)
-- [Quy trình Báo cáo Hàng ngày (Dev Daily Report)](../dev-daily-report/daily-report-process.md)
+- [Internal Daily & Daily Report (PO)](../../05-product-owner/po-internal-daily/internal-daily-process.md)

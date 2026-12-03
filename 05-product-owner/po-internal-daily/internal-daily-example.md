@@ -2,7 +2,7 @@
 type: delivery
 tags: [example, dev-daily, client-management, board, google-sheet]
 created-date: 2026-11-26
-updated-date: 2026-11-30
+updated-date: 2026-12-03
 author: anderson
 status: Nháp
 ---
@@ -42,13 +42,14 @@ Phỏng theo board Koto ngày 18/11.
 Koto Daily Report - Nov 18th
 
 What we completed
+Lighter Platform Integration: 80% done, on track for the Nov 20 release
 - Mainnet trading on Lighter: market orders, rate limits, real order book depth
 - New trading UI wired to live data: order book, order ticket, positions
 - Smoke test passed for account creation, deposit, internal transfer
 
 What we're stuck on
-- Withdraw from Lighter back to Koto doesn't work yet. Lighter has no direct
-  route back, so users can move funds in but not out.
+- HIGH: Withdraw from Lighter back to Koto doesn't work yet. Lighter has no
+  direct route back. Impact: users can move funds in but not out.
 
 Options
 - A. Wait for Lighter to support the return route. No date from Lighter.
@@ -61,11 +62,53 @@ What we chose and why
   the Nov 20 release. Dennis starts today, Kate tests it tomorrow.
 ```
 
-Phần làm xong ghi những thứ khách mở sản phẩm ra là thấy. Phần vấn đề nói thẳng chỗ chưa chạy và ảnh hưởng tới người dùng ra sao. Ba phương án có kèm cái giá của từng cái, nên khách tự đánh giá được. Lý do chọn B nằm ngay cạnh quyết định, kèm tên người làm và ngày test.
+Dòng đầu cho khách biết Milestone đi tới đâu và có kịp ngày release không *(80% là trung bình cột Progress các task của Milestone trên board)*. Phần làm xong ghi những thứ khách mở sản phẩm ra là thấy, đúng tên task `Done` trên board. Phần vấn đề có mức độ, nói thẳng chỗ chưa chạy và ảnh hưởng tới người dùng ra sao. Ba phương án có kèm cái giá của từng cái, nên khách tự đánh giá được. Lý do chọn B nằm ngay cạnh quyết định, kèm tên người làm và ngày test.
 
 ---
 
-## 2. Tin nhắn summary gửi kèm PDF
+### Mẫu rất tồi — copy nguyên hướng dẫn của AI vào report
+
+```
+Koto Daily Report - Nov 18th
+
+What we completed
+- Use generic descriptions like "worked on frontend"
+- [Specific task the client can see]
+```
+
+PO dùng AI viết nháp rồi export luôn, không đọc lại. Khách đọc được câu hướng dẫn và chỗ trống của template ngay trong PDF. Mỗi dòng trong report phải là một task, một vấn đề hoặc một quyết định có thật.
+
+---
+
+## 2. Production Metrics của dự án đã launch
+
+Nằm ngay sau câu 1 của Daily Report.
+
+### Mẫu chưa tốt
+
+```
+Production Metrics
+- Có nhiều người dùng mới
+- Doanh thu tốt
+- Có vài bugs cần fix
+```
+
+Không có số, không có nguồn, không có mức độ. *"Doanh thu tốt"* — tốt so với cái gì?
+
+### Mẫu tốt
+
+```
+Production Metrics (snapshot Dec 2)
+- Users: 1,250 active / 5,000 total / +45 new today (source: Firebase)
+- Business: $12,500 trading volume fees / 320 trades (source: internal dashboard)
+- Bugs: 12 open (2 critical, 4 high) / 85 fixed / 97 total since launch (source: GitHub Issues)
+```
+
+Mỗi dòng có số và nguồn. Bug tính dồn từ ngày launch, chia theo mức độ. Nếu active users hôm nay giảm hơn 20% so với hôm qua, con số đó được đưa lên câu 2 như một vấn đề cần giải pháp.
+
+---
+
+## 3. Tin nhắn summary gửi kèm PDF
 
 Gửi trong group `[Project] - Cyberk devs`, ngay dưới file PDF.
 
@@ -106,8 +149,57 @@ Tin nhắn chỉ có bốn dòng, khách đọc trên điện thoại là biết
 
 ---
 
+## 📋 Template Daily Report trống
+
+```
+[Project] Daily Report - [Date]
+
+What we completed
+[Milestone]: [X]% done, [on track for / N days behind] [date]
+- [Task đã Done, đúng tên trên board]
+- [Task đã Done, đúng tên trên board]
+- [Vấn đề hôm trước]: resolved
+
+Production Metrics (snapshot [Date])   ← bỏ nếu chưa launch
+- Users: [active] active / [total] total / +[new] new today (source: [tool])
+- Business: [KPI chính] (source: [tool])
+- Bugs: [open] open ([critical] critical) / [fixed] fixed / [total] total since launch
+
+What we're stuck on
+- [CRITICAL / HIGH / MEDIUM / LOW]: [Vấn đề]. Impact: [ảnh hưởng tới người dùng / ngày bàn giao]
+- [Nếu chờ khách]: Waiting for [Tên] to provide [gì] (day [N])
+
+Options
+- [Vấn đề]
+  A. [Giải pháp] — [thời gian / chi phí / ảnh hưởng]
+  B. [Giải pháp] — [thời gian / chi phí / ảnh hưởng]
+
+What we chose and why
+- [A/B]. [Lý do]. [Người làm] [việc gì], done by [Date].
+- [Nếu cần khách duyệt]: Need [Tên] to confirm by [Date].
+```
+
+---
+
+## Nguyên tắc chung
+
+| Chưa tốt | Tốt |
+|-----------|-----|
+| "Worked on frontend" | "New trading UI wired to live data: order book, order ticket, positions" |
+| "Project is progressing well" | "Lighter Platform Integration: 80% done, on track for the Nov 20 release" |
+| "Có vấn đề performance" | "HIGH: Withdraw from Lighter back to Koto doesn't work yet. Impact: users can move funds in but not out" |
+| "Chưa có risk" | Mở board xem dòng bôi đỏ, task `Pending`, task sắp tới hạn mà Progress còn thấp |
+| Chỉ có một giải pháp | Ít nhất 2 giải pháp, mỗi cái kèm cái giá — "Chờ" cũng là một giải pháp |
+| "We will handle it" | "B. Dennis starts today, Kate tests it tomorrow" |
+| Bỏ qua vấn đề hôm trước | Nêu lại nếu chưa giải quyết, ghi ngày thứ mấy |
+| "Users tăng", "Doanh thu tốt" | "1,250 active / 5,000 total / +45 new (source: Firebase)" |
+| Có mục Next steps | Không cần — kế hoạch nằm ở cột Expected done date ngay bên dưới |
+
+---
+
 ## Links
 
 - [Quy trình Internal Daily](./internal-daily-process.md)
-- [Cẩm nang Internal Daily](./internal-daily-handbook.md)
+- [Cẩm nang Internal Daily](./internal-daily-handbook.md) — Cách viết từng câu của Daily Report
+- [AI Instruction Daily Report](./daily-report-ai-instruction/daily-report-instruction.md)
 - [Tạo Milestone — Mẫu](../po-milestone-create/milestone-create-example.md) — Mẫu Milestone và Task

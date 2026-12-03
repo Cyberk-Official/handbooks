@@ -27,6 +27,7 @@ Quy trình này cho Dev quyền **tự thêm task phát sinh** vào board, trong
 - **User flow PO bỏ sót** — một nhánh nhỏ của tính năng đang làm mà task hiện có chưa bao gồm *(VD: trạng thái rỗng, trường hợp lỗi, một bước xác nhận)*.
 - **Code Refactor** — đoạn code cũ phải viết lại thì mới làm tiếp được, hoặc nợ kỹ thuật sẽ gây lỗi nếu để lâu.
 - **Research** — chưa biết cách làm *(bên thứ ba chưa rõ tài liệu, công nghệ team chưa dùng)*, cần tìm hiểu trước khi làm hoặc trước khi estimate.
+- **Tách task quá 4 tiếng** — task được giao hoá ra lớn hơn 4 tiếng, không xong kịp để demo ở buổi họp hôm sau. Dev tự tách thành các task nhỏ cùng Milestone, rồi báo PO.
 
 *Không áp dụng cho: bug (theo [Internal Daily](../../05-product-owner/po-internal-daily/internal-daily-process.md) — đưa lên GitHub Issue, PO tạo task sửa), tính năng mới khách yêu cầu (theo [Feature Request](../../05-product-owner/po-feature-request/feature-request-process.md)).*
 
@@ -60,8 +61,8 @@ flowchart LR
 
 | # | Việc làm | Ai làm | Đầu ra | Timeline |
 |---|----------|--------|--------|----------|
-| 1 | **CHECK — Việc này thuộc Milestone nào?** Mở tab sprint hiện tại, tìm Milestone mà việc phát sinh phục vụ.<br>• **Thuộc một Milestone đang có** → sang ADD.<br>• **Không thuộc Milestone nào**, hoặc là một tính năng mới khách chưa yêu cầu, hoặc ước chừng **từ 8 giờ trở lên** → **dừng, báo PO**. PO xử lý theo [Tạo Milestone](../../05-product-owner/po-milestone-create/milestone-create-process.md) hoặc [Feature Request](../../05-product-owner/po-feature-request/feature-request-process.md) | Dev | Biết task thuộc Milestone nào, hoặc đã báo PO | Ngay khi phát hiện |
-| 2 | **ADD — Thêm task vào tab sprint, đủ 8 cột:** Thêm dòng ngay dưới Milestone đó:<br>• **Tasks:** hành động + đối tượng, khách đọc là hiểu. Task refactor bắt đầu bằng `Code Refactor:`, task research bắt đầu bằng `Research:`<br>• **Assignee:** chính bạn *(1 người)*<br>• **Status / Progress:** `Todo` / `0%`<br>• **Estimate (h):** số giờ thật, không quá 4 tiếng — lớn hơn thì tách<br>• **Expected done date:** ngày cụ thể<br>• **Notes:** việc phát sinh vì sao *(VD `Found while building withdraw form`)*. Task research khi xong thì gắn link báo cáo | Dev | Task mới trên board, đủ 8 cột | Ngay sau CHECK, trước khi bắt tay làm |
+| 1 | **CHECK — Việc này thuộc Milestone nào?** Mở tab sprint hiện tại, tìm Milestone mà việc phát sinh phục vụ.<br>• **Thuộc một Milestone đang có** → sang ADD.<br>• **Không thuộc Milestone nào**, hoặc là một tính năng mới khách chưa yêu cầu, hoặc là việc mới ước chừng **từ 8 giờ trở lên** → **dừng, báo PO**. *(Tách một task đã được giao thì không tính — đó không phải việc mới.)* PO xử lý theo [Tạo Milestone](../../05-product-owner/po-milestone-create/milestone-create-process.md) hoặc [Feature Request](../../05-product-owner/po-feature-request/feature-request-process.md) | Dev | Biết task thuộc Milestone nào, hoặc đã báo PO | Ngay khi phát hiện |
+| 2 | **ADD — Thêm task vào tab sprint, đủ 8 cột:** Thêm dòng ngay dưới Milestone đó:<br>• **Tasks:** hành động + đối tượng, khách đọc là hiểu. Task refactor bắt đầu bằng `Code Refactor:`, task research bắt đầu bằng `Research:`. Task tách ra từ task lớn thì mỗi task demo được riêng, và **xoá task gốc hoặc đổi task gốc thành một trong các task con** — không để trùng giờ<br>• **Assignee:** chính bạn *(1 người)*<br>• **Status / Progress:** `Todo` / `0%`<br>• **Estimate (h):** số giờ thật, không quá 4 tiếng — lớn hơn thì tách<br>• **Expected done date:** ngày cụ thể<br>• **Notes:** việc phát sinh vì sao *(VD `Found while building withdraw form`, `Split from User profile page (10h)`)*. Task research khi xong thì gắn link báo cáo | Dev | Task mới trên board, đủ 8 cột | Ngay sau CHECK, trước khi bắt tay làm |
 | 3 | **NOTIFY — Báo PO:** Nêu task vừa thêm trong buổi [Internal Daily](../../05-product-owner/po-internal-daily/internal-daily-process.md) gần nhất. Nếu task phát sinh **làm trễ Expected done date** của task khác hoặc của Milestone → nhắn PO ngay trên group Internal, không chờ buổi họp | Dev | PO đã biết; PO xác nhận ở bước CHANGE | Internal Daily gần nhất, hoặc ngay nếu ảnh hưởng tiến độ |
 
 ---
@@ -85,7 +86,7 @@ flowchart LR
 
 | Tình huống | Hành động |
 |-----------|----------|
-| Việc phát sinh **ước chừng từ 8 giờ trở lên**, hoặc cần thêm nhiều task cho cùng một nhánh | Không tự thêm. Báo PO — đây có thể là một Milestone bị thiếu, PO chạy [Tạo Milestone](../../05-product-owner/po-milestone-create/milestone-create-process.md) |
+| Việc **mới** phát sinh ước chừng **từ 8 giờ trở lên**, hoặc cần thêm nhiều task cho cùng một nhánh mới | Không tự thêm. Báo PO — đây có thể là một Milestone bị thiếu, PO chạy [Tạo Milestone](../../05-product-owner/po-milestone-create/milestone-create-process.md) |
 | Khách **nhắn thẳng cho Dev** một yêu cầu mới | Không tự thêm task. Chuyển cho PO, PO xử lý theo [Feature Request](../../05-product-owner/po-feature-request/feature-request-process.md) |
 | Phát hiện **bug** | Không đi theo quy trình này. Chụp ảnh, đưa lên GitHub Issue, báo PO — PO tạo task sửa bug theo [Internal Daily](../../05-product-owner/po-internal-daily/internal-daily-process.md) |
 | Task refactor / research **chưa chắc có cần không** | Hỏi Tech Lead trước khi thêm |
@@ -104,7 +105,7 @@ flowchart LR
 
 ## Links
 
-- [Cẩm nang thêm task phát sinh](./dev-tasks-logs-handbook.md) — 3 loại task phát sinh, cách đặt tên, khi nào phải dừng báo PO
+- [Cẩm nang thêm task phát sinh](./dev-tasks-logs-handbook.md) — 4 loại task phát sinh, cách đặt tên, khi nào phải dừng báo PO
 - [Mẫu task phát sinh](./dev-tasks-logs-example.md) — Mẫu tốt/chưa tốt cho từng loại
 - [Tạo Milestone (PO)](../../05-product-owner/po-milestone-create/milestone-create-process.md) — Milestone và task gốc do PO tạo
 - [Cẩm nang Board — 8 cột, Status](../../05-product-owner/po-board-create/board-create-handbook.md)

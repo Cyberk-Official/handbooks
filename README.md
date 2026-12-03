@@ -36,7 +36,7 @@ Mỗi quy trình trong đây tồn tại vì đã có người làm sai trước
   - `*-role.md` — Vai trò, trách nhiệm
   - `*-ai-instruction/` — Hướng dẫn cho AI sinh nội dung
 - **Người mới:** đọc [01-cyberk-way/](./01-cyberk-way/) + [Giao tiếp](./03-team/team-communicate/) + [Getting Started](./07-hr/newbie-getting-started/), rồi đọc theo vai trò
-- **Dev:** [Daily Report](./04-developer/dev-daily-report/) → [Board](05-product-owner/po-board-create/board-create-handbook.md) → [Bug Handling](./06-qa/qa-bugs-handling/)
+- **Dev:** [Dev Daily](./04-developer/dev-daily/) → [Board](05-product-owner/po-board-create/board-create-handbook.md) → [Bug Handling](./06-qa/qa-bugs-handling/)
 - **QA:** [Bug Handling](./06-qa/qa-bugs-handling/) → [Bug Logging](./06-qa/qa-bugs-logs/)
 - **PO:** [Planning](./05-product-owner/po-planning/) → [Kick-off](./05-product-owner/po-kick-off/) → [Bàn giao](./05-product-owner/po-handover/)
 - **HR:** [Đón newbie](./07-hr/admin-welcoming-newbie/) → [Getting Started](./07-hr/newbie-getting-started/)
@@ -59,7 +59,6 @@ handbook/
 │   ├── dev-daily/               #   Quản lý công việc cá nhân hàng ngày
 │   ├── dev-project-onboarding/  #   Tham gia dự án mới
 │   ├── dev-project-offboarding/ #   Bàn giao khi Developer rời dự án
-│   ├── dev-daily-report/        #   Viết Daily Report gửi khách hàng
 │   ├── dev-tasks-logs/          #   Thêm task phát sinh vào Milestone đã có
 │   └── dev-solana-contract/     #   Quy trình làm dự án Solana contract
 │

@@ -30,4 +30,4 @@ status: Đang dùng
 - [Member Leave — Quy trình bàn giao khi rời dự án](../../05-product-owner/po-member-leave/member-leave-process.md)
 - [Team Communicate — Cẩm nang giao tiếp](../../03-team/team-communicate/communicate-handbook.md)
 - [Cẩm nang Board — Cẩm nang quản lý board dự án](../../05-product-owner/po-board-create/board-create-handbook.md)
-- [Dev Daily Report — Quy trình báo cáo hàng ngày](../dev-daily-report/daily-report-process.md)
+- [Internal Daily & Daily Report (PO)](../../05-product-owner/po-internal-daily/internal-daily-process.md)

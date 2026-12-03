@@ -55,7 +55,7 @@ Board còn là **context cho AI**: AI đọc board để viết Daily Report, t�
 
 ---
 
-## 3 loại task bạn được tự thêm
+## 4 loại task bạn được tự thêm
 
 ### 1. User flow PO bỏ sót
 
@@ -84,6 +84,15 @@ Task research cũng không quá 4 tiếng, và **phải kết thúc bằng một
 
 Link báo cáo ở cột Notes. Nếu cách được chọn sinh ra thêm việc lớn → báo PO để estimate cùng Tech Lead. Xem [mẫu báo cáo research](../../05-product-owner/po-milestone-create/milestone-create-example.md#3-task-research).
 
+### 4. Tách task quá 4 tiếng
+
+Nhịp của bạn là **24 giờ**: task nhận ở buổi họp hôm nay, buổi họp hôm sau demo được kết quả *(xem [Dev Daily](../dev-daily/dev-daily-process.md))*. Task được giao mà bạn thấy không thể xong kịp — Estimate quá 4 tiếng, hoặc làm tới nơi mới thấy lớn hơn nhiều — thì **tự tách**, đừng ôm nguyên cục rồi 3 ngày liền đi họp "vẫn đang làm".
+
+- Tách thành các task cùng Milestone, mỗi task không quá 4 tiếng và **demo được riêng**: `Profile page: layout and navigation`, `Profile page: avatar upload with preview`.
+- Xoá task gốc, hoặc đổi task gốc thành một trong các task con — để tổng Estimate không bị đếm hai lần.
+- Notes ghi `Split from [tên task gốc] ([X]h)`.
+- **Báo PO** trên Telegram hoặc trong buổi họp gần nhất: tổng giờ sau khi tách có làm trễ Expected done date của Milestone không.
+
 ---
 
 ## Lúc nào phải dừng lại báo PO thay vì tự thêm?
@@ -93,7 +102,7 @@ Bạn **chỉ thêm task vào Milestone đã có**. Không tạo Milestone mới
 | Dấu hiệu | Vì sao |
 |---|---|
 | Việc phát sinh **không thuộc Milestone nào** đang có | Có thể là một Milestone bị thiếu — PO chạy [Tạo Milestone](../../05-product-owner/po-milestone-create/milestone-create-process.md) |
-| Ước chừng **từ 8 giờ trở lên**, hoặc phải thêm nhiều task cho cùng một nhánh | Đủ lớn để ảnh hưởng timeline và chi phí — cần PO và AM quyết |
+| Việc **mới** ước chừng **từ 8 giờ trở lên**, hoặc phải thêm nhiều task cho cùng một nhánh mới *(tách task đã được giao thì không tính)* | Đủ lớn để ảnh hưởng timeline và chi phí — cần PO và AM quyết |
 | Là **tính năng mới** khách chưa yêu cầu, hoặc **khách nhắn thẳng** cho bạn | Đi theo [Feature Request](../../05-product-owner/po-feature-request/feature-request-process.md) |
 | Là **bug** | Đưa lên GitHub Issue, báo PO — PO tạo task sửa theo [Internal Daily](../../05-product-owner/po-internal-daily/internal-daily-process.md) |
 
@@ -122,7 +131,7 @@ Nếu task phát sinh **làm trễ ngày xong** của task khác hoặc của Mi
 
 | Câu hỏi | Trả lời |
 |---------|---------|
-| Được tự thêm gì? | Task phát sinh: user flow bị sót, Code Refactor, Research — vào Milestone đã có |
+| Được tự thêm gì? | Task phát sinh: user flow bị sót, Code Refactor, Research, tách task quá 4 tiếng — vào Milestone đã có |
 | Không được làm gì? | Tạo Milestone mới, thêm tính năng khách chưa yêu cầu, sửa/xoá task của người khác |
 | Thêm lúc nào? | Trước khi bắt tay làm |
 | Vì sao phải log đủ? | Khi PO / khách hỏi *"hôm nay bạn đã làm gì?"*, board trả lời thay bạn. Việc không có tên trên board là việc vô hình |

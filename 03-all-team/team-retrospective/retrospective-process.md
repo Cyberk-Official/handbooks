@@ -2,7 +2,7 @@
 type: process
 tags: [retrospective, sprint, team, process]
 created-date: 2026-12-01
-updated-date: 2026-12-01
+updated-date: 2026-12-03
 author: anderson
 status: Nháp
 ---
@@ -57,7 +57,7 @@ flowchart LR
 |---|----------|--------|--------|----------|
 | 0 | Chèn cột ngày retro mới vào tab `Retrospective` trong file Management, **ngay bên phải cột tên member** (ngoài cùng bên trái). Các cột cũ và cột Template/Example tự lùi dần sang phải | PO | Cột mới nhất luôn hiển thị đầu tiên, mỗi member một cell trống | Trước giờ họp |
 | 1 | **REVIEW**: Cập nhật trạng thái action của tuần trước ngay trong cell Action của cột tuần trước (ngay bên phải cột mới): Xong / Đang làm / Bỏ (ghi lý do) | PO | Cell Action tuần trước có trạng thái mới | Đầu buổi, PO làm trong lúc team bắt đầu WRITE |
-| 2 | **WRITE**: Mỗi member copy khung từ cột **Template** vào cell của mình, viết và trả lời các câu hỏi. Bí thì xem cột **Example** ([xem mẫu](https://docs.google.com/spreadsheets/d/1PA2c5UgSfVdYbqnafB0_hLelpRm8gluAt0MIA2W8vlg/edit?gid=502516729#gid=502516729)) | Member | Mỗi member một cell đã điền đủ | 5 phút đầu buổi |
+| 2 | **WRITE**: Mỗi member copy khung từ cột **Template** vào cell của mình, viết và trả lời các câu hỏi. Trước khi viết phần vấn đề, đọc lướt [các dấu hiệu quản lý dự án chưa tốt](./retrospective-handbook.md#tự-soi-mình-bằng-các-dấu-hiệu-quản-lý-dự-án-chưa-tốt) — dấu hiệu nào đúng với mình tuần này thì viết vào. Bí thì xem cột **Example** ([xem mẫu](https://docs.google.com/spreadsheets/d/1PA2c5UgSfVdYbqnafB0_hLelpRm8gluAt0MIA2W8vlg/edit?gid=502516729#gid=502516729)) | Member | Mỗi member một cell đã điền đủ | 5 phút đầu buổi |
 | 3 | **SHARE**: PO đọc nhanh kết quả REVIEW, sau đó lần lượt từng member đọc cell của mình, mở đầu bằng phần ghi nhận đồng đội. Cả team nghe, hỏi lại nếu chưa rõ, không tranh luận ai đúng ai sai | Member, PO dẫn | Cả team nghe đủ ý của từng người | ~3 phút/người |
 | 4 | **ACTIONS**: Từ các đề xuất trong SHARE, team chọn tối đa 3 action. Mỗi action ghi: **Ai, làm gì, trước ngày nào, đo bằng gì**, điền vào cell **Action** của cột tuần này | PO | Cell Action có 1–3 action đã giao người | 10 phút |
 | 5 | Gửi tin chốt lên group Telegram của team: ghi nhận nổi bật, action tuần tới, link tab Retrospective | PO | Tin nhắn Telegram | Ngay sau buổi họp |

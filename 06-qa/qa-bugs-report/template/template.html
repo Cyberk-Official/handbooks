@@ -1,0 +1,550 @@
+<!doctype html>
+<!--
+  CYBERK QA REPORT · TEMPLATE (A4 landscape) · self-contained, one file
+  Rules: template/theme.md. Workflow: qa-bugs-report-handbook.md.
+
+  1. Copy this file to the run folder: qa-bugs-report/<client>-<yyyy-mm-dd>/<Client> QA Report <YYYY-MM-DD>.html
+  2. DO NOT read or edit the <style> block or the <svg> symbol block: they are the fixed theme.
+     Start reading at "CONTENT START".
+  3. Replace every {{…}}. Repeat blocks marked REPEAT, delete blocks marked OPTIONAL.
+  4. No new <style>, no style="…" except: bar widths (width:NN%) and the page total on <body>.
+  5. Screenshots: while drafting write the real file path, e.g. src="shots/SC-124-01.jpg".
+     When done, run the embed command in qa-bugs-report-handbook.md (Bước 5) once: every image
+     becomes a data URI inside this file, so the .html can be sent on its own.
+  6. Set the page total: <body style="--pages:'NN'"> where NN = number of <section class="page">.
+-->
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{Client}} – QA Report {{Run dates}}</title>
+<style>
+/* ===== FIXED THEME: do not edit per report (Cyberk Report Kit v3) ===== */
+@import url('https://api.fontshare.com/v2/css?f[]=satoshi@300,400,500,700,900&display=swap');
+
+
+:root{
+  --ink:#0A071B; --paper:#FFFFFF; --grey:#717070; --red:#D9212E;
+  --grey-2:#A1A1AA; --line:#E4E4E7; --line-2:#D4D4D8; --tint:#F4F4F5;
+  --font:'Satoshi',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --mono:ui-monospace,Menlo,Consolas,monospace;
+  --page-w:1123px; --page-h:794px;               /* A4 landscape at 96 dpi */
+  --pad-t:40px; --pad-x:56px; --pad-b:30px;
+  /* Semantic status colours (Material / MUI palette) */
+  --ok:#2E7D32; --ok-bg:#EDF7ED; --ok-line:#A5D6A7;
+  --err:#D32F2F; --err-bg:#FDEDED; --err-line:#EF9A9A;
+  --warn:#ED6C02; --warn-bg:#FFF4E5; --warn-line:#FFCC80;
+  --info:#0288D1; --info-bg:#E5F6FD; --info-line:#81D4FA;
+  --neutral:#616161; --neutral-bg:#F5F5F5;
+  --crit:#B71C1C;
+  color-scheme:light only;
+}
+
+/* ---------- Page system ---------- */
+@page{size:A4 landscape;margin:0}
+*{box-sizing:border-box}
+html,body{margin:0;background:#EDEDEF;color:var(--ink);font-family:var(--font);-webkit-font-smoothing:antialiased}
+.page{width:var(--page-w);height:var(--page-h);margin:32px auto;background:var(--paper);box-shadow:0 1px 4px rgba(0,0,0,.08);overflow:hidden;position:relative}
+.pg{position:relative;width:100%;height:100%;padding:var(--pad-t) var(--pad-x) var(--pad-b);display:flex;flex-direction:column;overflow:hidden}
+.body{flex:1;min-height:0;overflow:hidden;padding:24px 0 16px;display:flex;flex-direction:column}
+.body.center{justify-content:center}
+.body.flow{gap:0}
+@media print{
+  html,body{background:#fff}
+  .page{margin:0;box-shadow:none;break-after:page}
+  .page:last-child{break-after:auto}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  a{color:inherit;text-decoration:none}
+}
+
+/* ---------- Header / footer ---------- */
+.hdr{display:flex;justify-content:space-between;align-items:center;padding-bottom:14px;border-bottom:1px solid var(--ink)}
+.hdr .logo{display:block;width:82px;height:15px}
+.hdr .logo,.cover .logo-lg{object-fit:contain}
+.hdr p{margin:0;font-size:10px;font-weight:500;letter-spacing:.32em;text-transform:uppercase;color:var(--grey)}
+.ftr{display:flex;justify-content:space-between;align-items:center;padding-top:12px;border-top:1px solid var(--ink)}
+.ftr p{margin:0;font-size:10px;font-weight:500;letter-spacing:.32em;text-transform:uppercase}
+.ftr span{font-size:10px;font-weight:500;letter-spacing:.2em;color:var(--grey)}
+.ftr .conf{color:var(--grey);letter-spacing:.2em}
+
+/* ---------- Type ---------- */
+.display{font-weight:900;letter-spacing:-.035em}
+.eyebrow{margin:0;font-size:11px;font-weight:500;letter-spacing:.32em;text-transform:uppercase;color:var(--ink)}
+.eyebrow.red{color:var(--red)}
+.eyebrow.grey{color:var(--grey)}
+.h2{margin:0;font-size:36px;font-weight:900;line-height:1.05;letter-spacing:-.02em;text-transform:uppercase}
+.h3{margin:0;font-size:20px;font-weight:700;letter-spacing:-.01em;line-height:1.25}
+.lead{margin:0;max-width:520px;font-size:15px;line-height:1.65;color:var(--grey)}
+.small{font-size:12px;line-height:1.55;color:var(--grey)}
+.mono{font-family:var(--mono)}
+.num{font-variant-numeric:tabular-nums}
+.title-block{display:flex;flex-direction:column;gap:12px;margin-bottom:24px}
+.sp-s{height:14px}.sp-m{height:28px}.sp-l{height:44px}
+
+/* ---------- Cover ---------- */
+.cover .field{position:absolute;left:auto;right:-60px;top:100px;display:block}
+.cover .logo-lg{display:block;width:142px;height:26px;position:relative}
+.cover .c-main{position:relative;flex:1;display:flex;flex-direction:column;justify-content:center;gap:20px;max-width:560px}
+.cover h1{margin:0;font-size:68px;line-height:1.02;white-space:nowrap}
+.cover .kind{margin:0;font-size:28px;line-height:1.15;font-weight:500;letter-spacing:-.01em}
+.cover .sub{margin:0;max-width:500px;font-size:15px;line-height:1.55;font-weight:400;color:var(--grey)}
+.cover-ref{margin:6px 0 0;display:grid;grid-template-columns:auto 1fr;gap:0;max-width:520px;border-top:1px solid var(--line)}
+.cover-ref>div{display:contents}
+.cover-ref dt,.cover-ref dd{padding:7px 0;border-bottom:1px solid var(--line);font-size:12px;line-height:1.4}
+.cover-ref dt{padding-right:24px;font-size:9px;font-weight:500;letter-spacing:.28em;text-transform:uppercase;color:var(--grey);align-self:stretch;display:flex;align-items:center}
+.cover-ref dd{margin:0;font-weight:500}
+.cover-meta{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding:18px 0 22px;border-top:1px solid var(--ink);background:var(--paper)}
+.k{margin:0 0 8px;font-size:9px;font-weight:500;letter-spacing:.3em;text-transform:uppercase;color:var(--grey)}
+.v{margin:0;font-size:13px;line-height:1.5;font-weight:500}
+
+/* ---------- Verdict + KPIs ---------- */
+.verdict{display:flex;align-items:center;gap:28px;padding:26px 30px;background:var(--ink);color:#fff;border-radius:4px}
+.verdict .big{flex:none;font-size:52px;font-weight:700;letter-spacing:-.03em;line-height:1;font-variant-numeric:tabular-nums}
+.verdict .big small{font-size:26px;font-weight:400;color:var(--grey-2)}
+.verdict p{margin:0;font-size:15px;line-height:1.55;color:#D4D4D8}
+.verdict p b{color:#fff;font-weight:700}
+.verdict .k{color:var(--grey-2);margin-bottom:6px}
+.kpis{display:grid;grid-template-columns:repeat(5,1fr);gap:0;border-top:1px solid var(--ink);border-bottom:1px solid var(--line)}
+.kpi{padding:18px 16px 18px 0}
+.kpi+.kpi{padding-left:16px;border-left:1px solid var(--line)}
+.kpi b{display:block;font-weight:700;font-size:34px;letter-spacing:-.03em;line-height:1;font-variant-numeric:tabular-nums}
+.kpi span{display:block;margin-top:10px;font-size:9px;font-weight:500;letter-spacing:.26em;text-transform:uppercase;color:var(--grey)}
+.kpi.ok b{color:var(--ok)}.kpi.err b{color:var(--err)}.kpi.warn b{color:var(--warn)}.kpi.info b{color:var(--info)}
+.kpi.red b{color:var(--err)}
+
+/* ---------- Numbered rows (TechLab .row) ---------- */
+.rows .row{display:grid;grid-template-columns:52px 1fr 1.25fr;gap:22px;padding:20px 0;border-top:1px solid var(--line)}
+.rows .row:first-child{border-top:1px solid var(--ink)}
+.rows .row .n{font-size:12px;font-weight:600;letter-spacing:.1em;padding-top:5px;color:var(--grey);font-variant-numeric:tabular-nums}
+.rows .row h3{margin:0;font-size:20px;font-weight:700;line-height:1.25;letter-spacing:-.015em}
+.rows .row p{margin:0;font-size:13.5px;line-height:1.6;color:var(--grey)}
+.rows .row.hl .n{color:var(--err)}
+.rows.stack .row{grid-template-columns:40px 1fr;gap:16px;padding:18px 0}
+.rows.stack .row h3{margin-bottom:6px}
+.rows .row{grid-template-columns:52px 1fr 1.4fr}
+
+/* ---------- Status & severity ---------- */
+.st{display:inline-flex;align-items:center;gap:6px;padding:3px 9px 3px 7px;border-radius:12px;font-size:10px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap;line-height:1.3}
+.st:before{content:'';flex:none;width:7px;height:7px;border-radius:50%;background:currentColor}
+.st-pass{color:var(--ok);background:var(--ok-bg)}
+.st-fail{color:var(--err);background:var(--err-bg)}
+.st-obs{color:var(--warn);background:var(--warn-bg)}
+.st-pend{color:var(--info);background:var(--info-bg)}
+.st-block{color:var(--neutral);background:var(--neutral-bg)}
+.st.lg{font-size:11.5px;padding:7px 14px 7px 11px;border-radius:16px}
+.st.lg.st-fail{background:var(--err);color:#fff}
+.st.lg.st-pass{background:var(--ok);color:#fff}
+
+.sev{display:inline-block;line-height:1.45;min-width:74px;padding:3px 7px;border-radius:3px;font-size:9px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;text-align:center;white-space:nowrap;border:1px solid transparent}
+.sev-crit{background:var(--crit);color:#fff}
+.sev-high{background:var(--err);color:#fff}
+.sev-med{background:var(--warn);color:#fff}
+.sev-low{background:var(--info-bg);color:var(--info);border-color:var(--info-line)}
+.sev-info{background:var(--neutral-bg);color:var(--neutral)}
+
+/* ---------- Tables ---------- */
+.tbl{width:100%;border-collapse:collapse;font-size:12px;line-height:1.45}
+.tbl th{padding:0 10px 10px 0;text-align:left;font-size:9px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:var(--grey);border-bottom:1px solid var(--ink);white-space:nowrap}
+.tbl td{padding:10px 10px 10px 0;border-bottom:1px solid var(--line);vertical-align:middle}
+.tbl th{vertical-align:bottom}
+.tbl .sev,.tbl .st{vertical-align:middle}
+.tbl td:last-child,.tbl th:last-child{padding-right:0}
+.tbl .r{text-align:right}
+.tbl .id{font-size:11px;font-weight:600;letter-spacing:.02em;white-space:nowrap;font-variant-numeric:tabular-nums}
+.tbl .t{font-weight:700}
+.tbl .t small{display:block;font-weight:400;color:var(--grey);margin-top:2px}
+.tbl.compact td{padding:7px 10px 7px 0}
+.tbl.dense td{padding:4.5px 10px 4.5px 0}
+.tbl.dense th{padding-bottom:6px}
+.tbl tr.total td{border-top:1px solid var(--ink);border-bottom:none;font-weight:700}
+.bar{display:block;height:4px;background:var(--line);border-radius:2px;overflow:hidden;margin-top:6px}
+.bar i{display:block;height:100%;background:var(--ok)}
+.bar i.red{background:var(--err)}
+
+/* ---------- Callouts / boxes ---------- */
+.callout{background:var(--tint);border-radius:6px;padding:18px 22px}
+.callout .k{margin:0 0 8px;font-size:13px;font-weight:700;letter-spacing:0;text-transform:none;color:var(--ink)}
+.callout p{margin:0;font-size:13px;line-height:1.6}
+.callout ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px}
+.callout li{position:relative;padding-left:22px;font-size:12.5px;line-height:1.5}
+.callout li:before{content:'';position:absolute;left:0;top:9px;width:10px;height:1px;background:var(--ink)}
+.split{display:grid;grid-template-columns:3fr 2fr;gap:40px}
+.split.even{grid-template-columns:1fr 1fr}
+.ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px}
+.ul li{position:relative;padding-left:26px;font-size:13.5px;line-height:1.55}
+.ul li:before{content:'';position:absolute;left:0;top:10px;width:12px;height:1px;background:var(--ink)}
+.ch{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.ch p{margin:0;font-size:11px;font-weight:600;letter-spacing:.3em;text-transform:uppercase}
+.ch svg{display:block;flex:none;width:11px;height:13px}
+.foot2{display:grid;grid-template-columns:3fr 2fr;gap:40px;padding-top:20px;border-top:1px solid var(--ink)}
+.foot2 .s{margin:0;display:flex;align-items:center;gap:10px;font-size:15px;font-weight:700;line-height:1.4}
+.foot2 .s i{flex:none;width:8px;height:8px;border-radius:50%;background:var(--ink)}
+.foot2 .s.red i{background:var(--red)}
+
+/* ---------- Defect detail ---------- */
+.shead{display:flex;align-items:flex-end;gap:24px;margin-bottom:28px}
+.snum{flex:none;font-size:68px;font-weight:300;letter-spacing:-.04em;line-height:.8;font-variant-numeric:tabular-nums}
+.snum.red{color:var(--err)}
+.stitle{flex:1;display:flex;flex-direction:column;gap:10px}
+.stitle h2{margin:0;font-size:26px;font-weight:900;line-height:1.15;letter-spacing:-.01em;text-transform:uppercase}
+.stitle p{margin:0;font-size:10px;font-weight:500;letter-spacing:.3em;text-transform:uppercase;color:var(--grey)}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--ink);border-bottom:1px solid var(--line);margin-bottom:26px}
+.facts>div{padding:14px 14px 14px 0}
+.facts>div+div{padding-left:14px;border-left:1px solid var(--line)}
+.ea{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--ink);border-radius:4px;overflow:hidden}
+.ea>div{padding:18px 20px}
+.ea>div+div{border-left:1px solid var(--ink)}
+.ea .v{font-size:13.5px;font-weight:400;line-height:1.6}
+.ea .bad{background:var(--err-bg);color:var(--ink);box-shadow:inset 3px 0 0 var(--err)}.ea .bad .k{color:var(--err)}
+.steps{margin:0;padding:0;list-style:none;counter-reset:s;display:flex;flex-direction:column;gap:9px}
+.steps li{counter-increment:s;display:flex;gap:14px;font-size:13px;line-height:1.5}
+.steps li:before{content:counter(s,decimal-leading-zero);flex:none;width:22px;font-size:11px;font-weight:600;color:var(--grey);padding-top:2px}
+
+/* ---------- Evidence ----------
+   Every frame is the same 4:5 box, whatever the screenshot size: portrait app
+   shots fill it, wide crops sit centred on the tint. The Actual / Error label
+   sits BELOW the frame, never on the evidence.
+   Size is set by the column (.ev-col n1…n4), not by the image:
+     1–2 shots → 2 columns, ~290 px wide   ·   3–4 shots → 2×2 grid, 216 px wide */
+.ev{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.ev figure{margin:0;display:flex;flex-direction:column;gap:7px;min-width:0}
+.ev .fr{aspect-ratio:4/5;width:100%;background:var(--neutral-bg);border:1px solid var(--line);border-radius:6px;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.ev img{display:block;width:100%;height:100%;object-fit:contain}
+.ev figcaption{display:flex;gap:8px;align-items:flex-start;font-size:11px;line-height:1.35;color:var(--grey)}
+.ev .tag{flex:none;padding:1px 6px;border-radius:3px;font-size:8.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;line-height:1.5;color:var(--ok);background:var(--ok-bg)}
+.ev .err .fr{border:1.5px solid var(--err)}
+.ev .err .tag{color:#fff;background:var(--err)}
+.ev figcaption b{color:var(--ink);font-weight:700;margin-right:3px}
+.ev-col{min-width:0}
+.ev-col.n3 .ev,.ev-col.n4 .ev{grid-template-columns:repeat(2,196px);gap:10px 24px;justify-content:center}
+.ev-col.none{align-self:start;width:100%;display:flex;align-items:center;justify-content:center;height:180px;background:var(--neutral-bg);border:1px dashed var(--line-2);border-radius:6px}
+.ev-col.none p{margin:0;text-align:center;font-size:12px;line-height:1.6;color:var(--grey)}
+
+/* ---------- Landscape layouts ---------- */
+.cols2{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.cols2.wide-l{grid-template-columns:1.35fr 1fr}
+.cols2.defect{grid-template-columns:520px 1fr;gap:36px}
+.cols2.defect .snum{font-size:56px}
+.cols2.defect .stitle h2{font-size:24px;white-space:nowrap}
+.cols2.defect .stitle p{letter-spacing:.2em}
+.cols2 .pt{padding-top:8px}
+.stack-gap{display:flex;flex-direction:column;gap:14px}
+.head-row{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;margin-bottom:14px}
+.divider{display:flex;flex-direction:column;gap:16px;max-width:620px}
+.divider .h2{font-size:52px}
+
+/* Scenario page: text left, evidence right, one scenario per page */
+.ls{display:grid;grid-template-columns:380px 1fr;grid-template-rows:auto 1fr;column-gap:36px;row-gap:18px;height:100%;min-height:0}
+.ls-h{grid-column:1/-1;display:flex;align-items:flex-end;justify-content:space-between;gap:16px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.ls-h .eyebrow{font-size:10px;letter-spacing:.24em}
+.ls-l{display:flex;flex-direction:column;gap:14px;min-width:0}
+.ls-id{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.ls-id .eyebrow{font-size:10px;letter-spacing:.24em}
+.ls h3{margin:6px 0 0;font-size:26px;font-weight:700;letter-spacing:-.015em;line-height:1.15}
+.ls .desc{margin:0;font-size:12.5px;line-height:1.55;color:var(--grey)}
+.ls .checks{grid-template-columns:1fr;gap:6px}
+.ls .obs-note{margin:0}
+.ls.fail .obs-note{border-left-color:var(--err);background:var(--err-bg)}
+
+/* Expected / Actual box: stacked, contained, Actual tinted by result */
+.eab{border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.eab>div{padding:12px 14px}
+.eab>div+div{border-top:1px solid var(--line)}
+.eab .k{margin-bottom:5px}
+.eab p.t{margin:0;font-size:12.5px;line-height:1.55;overflow-wrap:anywhere}
+.eab .act{background:var(--ok-bg)}.eab .act .k{color:var(--ok)}
+.fail .eab .act,.eab.fail .act{background:var(--err-bg)}
+.fail .eab .act .k,.eab.fail .act .k{color:var(--err)}
+
+/* checks list (used on scenario pages) */
+.checks{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.checks li{display:flex;gap:9px;align-items:flex-start;font-size:12px;line-height:1.45}
+.checks li:before{content:'';flex:none;width:7px;height:7px;margin-top:4px;border-radius:50%;box-sizing:border-box;background:var(--ok)}
+.checks li.fail{color:var(--err);font-weight:600}.checks li.fail:before{background:var(--err)}
+.checks li.obs:before{background:var(--warn)}
+.checks li.pend{color:var(--info)}.checks li.pend:before{background:none;border:1.5px dashed var(--info)}
+.obs-note{padding:9px 12px;border-left:3px solid var(--warn);background:var(--warn-bg);font-size:12px;line-height:1.5}
+.obs-note b{font-weight:700}
+
+/* ---------- Section opener inside a flow ---------- */
+.sec-open{padding-bottom:24px}
+.sec-open .h2{font-size:34px}
+.legend{display:flex;flex-wrap:wrap;gap:8px 22px;padding:12px 0 0}
+
+/* ---------- Dark page (back cover) ---------- */
+.pg.dk{background:var(--ink);color:#fff}
+.pg.dk .hdr{border-bottom-color:#333}.pg.dk .hdr p{color:var(--grey-2)}
+.pg.dk .ftr{border-top-color:#333}.pg.dk .ftr span{color:var(--grey-2)}
+.pg.dk .logo{filter:invert(1)}
+.pg.dk .lead{color:var(--grey-2)}
+.contact{display:flex;gap:56px;padding-top:22px;border-top:1px solid #333}
+.contact .k{color:var(--grey-2)}
+.contact span{font-size:15px;font-weight:600}
+
+/* Executive summary extras */
+.areas{display:flex;flex-direction:column;gap:9px}
+.area{display:grid;grid-template-columns:110px 1fr 44px;gap:14px;align-items:center;font-size:12px}
+.area .t{font-weight:600}
+.area .bar{margin:0;height:6px;border-radius:3px}
+.area .num{text-align:right;color:var(--grey);font-variant-numeric:tabular-nums}
+.next-box{margin-top:22px;padding:16px 18px;border:1px solid var(--ink);border-radius:6px}
+.next-box .k{margin-bottom:6px}
+.next-box p:last-child{margin:0;font-size:13px;line-height:1.55}
+
+/* Named helpers (use these instead of inline style="…") */
+.label{margin:0 0 12px;font-size:11px;font-weight:500;letter-spacing:.32em;text-transform:uppercase;color:var(--grey)}
+.label.mt{margin-top:20px;margin-bottom:10px}
+.small b{color:var(--ink);font-weight:700}
+.small.note{margin-top:10px}
+.head-row .title-block{margin:0}
+.head-row .small{max-width:420px;text-align:right}
+.tbl .nw{white-space:nowrap}
+.tbl .t.m{font-weight:500}
+.tbl.issues th:nth-child(1){width:80px}.tbl.issues th:nth-child(3){width:140px}.tbl.issues th:nth-child(4){width:120px}
+.tbl.issues th:nth-child(5),.tbl.issues th:nth-child(6){width:90px}
+.tbl.kv td.t{width:130px}
+.foot2 .v{font-weight:400}
+.cover header{position:relative}
+.body.back{justify-content:flex-end;gap:30px;padding-bottom:40px}
+.back-h{margin:0;font-size:64px;line-height:1.05;letter-spacing:-.035em;font-weight:300}
+.back-h b{font-weight:900}
+
+/* Page numbers: pure CSS. Set the total once on the body tag: style="--pages:'38'" */
+body{counter-reset:pg}
+.page{counter-increment:pg}
+.pno:before{content:counter(pg,decimal-leading-zero) " / " var(--pages,'')}
+
+</style>
+</head><body style="--pages:'14'">
+<!-- FIXED: brand symbols (logo, cube). Do not edit. -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="cyberk-logo" viewBox="0 0 1050 192"><path fill="#000" fill-rule="evenodd" d="M41.5 168.1L0.5 144.3L0.5 96.0L0.5 47.7L41.8 23.8L83.2 -0.0L124.5 23.7L165.9 47.5L165.9 96.0L165.9 144.5L125.0 168.0C102.5 180.9 83.7 191.6 83.3 191.7C82.9 191.8 64.1 181.1 41.5 168.1ZM63.5 156.2C57.2 145.4 42.7 120.2 31.3 100.3C19.8 80.4 10.2 64.1 9.8 64.0C9.3 64.0 9.0 80.8 9.0 101.2L9.0 138.5L41.3 157.2C59.0 167.5 73.8 175.9 74.2 175.9C74.6 176.0 69.7 167.1 63.5 156.2ZM127.8 155.5L157.0 138.7L157.0 100.6C156.9 71.6 156.7 63.0 155.8 64.5C155.2 65.6 140.6 90.9 123.3 120.8C106.1 150.6 92.0 175.3 92.0 175.6C92.0 175.9 93.5 175.3 95.2 174.3C97.0 173.3 111.7 164.8 127.8 155.5ZM78.3 98.9C77.0 97.6 23.7 67.0 23.4 67.3C23.1 67.6 65.2 141.1 75.8 159.0L78.5 163.5L78.8 131.6C78.9 114.0 78.7 99.3 78.3 98.9ZM142.8 67.5C142.6 67.3 130.2 74.2 115.2 82.8L88.0 98.5L88.0 131.0L88.0 163.4L115.6 115.6C130.8 89.3 143.0 67.7 142.8 67.5ZM246.7 143.0C237.4 141.4 230.5 135.6 226.1 126.0C223.1 119.5 223.0 71.9 225.9 65.4C228.4 59.9 233.4 54.5 238.9 51.2L243.5 48.5L275.8 48.2C303.2 47.9 308.9 48.1 312.9 49.5C320.5 52.0 328.3 59.7 330.5 66.8C331.1 68.9 330.9 69.0 326.3 69.0C321.9 69.0 321.3 68.7 319.3 65.5C314.5 58.1 313.0 57.9 276.6 58.2L244.3 58.5L240.6 61.4C233.6 66.7 233.0 69.4 233.0 95.7C233.0 120.8 233.3 122.6 238.3 127.9C244.0 133.9 244.9 134.0 277.7 134.0C311.2 134.0 313.0 133.6 318.6 126.6C321.2 123.4 322.0 123.0 326.2 123.0C331.7 123.0 331.6 122.8 329.0 128.0C326.3 133.4 321.2 138.2 315.4 141.1C310.6 143.5 309.9 143.5 281.0 143.7C264.8 143.8 249.4 143.5 246.7 143.0ZM502.7 143.3C502.3 143.0 502.0 131.0 502.0 116.8L502.0 91.0L544.5 91.0C591.1 91.0 591.3 91.0 596.3 85.1C604.2 75.7 600.1 61.3 588.5 58.1C585.9 57.4 570.1 57.0 543.2 57.0L502.0 57.0L502.0 52.5L502.0 48.0L545.8 48.0L589.5 48.0L594.6 50.4C604.6 55.1 611.0 66.5 609.5 77.4C608.8 82.7 605.0 90.8 601.9 93.6C600.1 95.2 600.2 95.5 604.0 100.7C616.1 117.6 607.9 139.2 588.1 143.0C582.2 144.1 503.8 144.4 502.7 143.3ZM412.8 121.8L413.1 100.5L387.2 74.7L361.4 49.0L368.0 49.0L374.5 49.1L398.2 72.6L422.0 96.0L422.0 119.5L422.0 143.0L417.2 143.0L412.5 143.0L412.8 121.8ZM653.0 116.5L653.0 90.0L687.5 90.0L722.0 90.0L722.0 95.0L722.0 100.0L692.0 100.0L662.0 100.0L662.2 116.8L662.5 133.5L709.8 133.8L757.0 134.0L757.0 138.5L757.0 143.0L705.0 143.0L653.0 143.0L653.0 116.5ZM799.0 124.1L799.0 105.1L839.8 104.8C879.3 104.5 880.6 104.4 884.5 102.3C901.2 93.3 902.1 70.6 886.3 61.3L881.5 58.5L840.5 58.0L799.5 57.5L799.2 52.7L798.9 47.9L840.7 48.2L882.5 48.5L888.2 51.3C908.8 61.4 913.3 88.4 897.2 104.6C893.7 108.1 889.2 110.6 881.2 113.6C879.1 114.5 879.4 115.1 889.0 128.2C894.5 135.8 899.0 142.2 899.0 142.5C899.0 142.8 896.4 143.0 893.3 142.8L887.6 142.5L877.2 128.2L866.8 114.0L837.9 114.0L809.0 114.0L809.0 128.5L809.0 143.0L804.0 143.0L799.0 143.0L799.0 124.1ZM951.0 95.5L951.0 48.0L956.0 48.0L961.0 48.0L961.2 73.6L961.5 99.3L992.5 73.6L1023.5 48.0L1031.0 48.0C1038.3 48.0 1038.4 48.1 1036.3 49.8C1023.6 60.0 1003.0 77.5 1003.0 78.2C1003.0 78.7 1013.4 93.2 1026.0 110.6C1038.7 127.9 1049.0 142.3 1049.0 142.5C1049.0 142.8 1046.4 143.0 1043.2 142.9L1037.5 142.9L1016.2 113.5L994.9 84.1L977.9 98.1L961.0 112.1L961.0 127.6L961.0 143.0L956.0 143.0L951.0 143.0L951.0 95.5ZM590.3 132.6C600.2 128.5 603.6 115.1 596.9 106.6C592.1 100.6 592.0 100.5 551.1 100.2C530.6 100.0 513.2 100.1 512.6 100.3C511.8 100.6 511.6 105.8 511.8 117.4L512.1 134.0L549.6 134.0C579.0 134.0 587.8 133.7 590.3 132.6ZM427.1 87.6L423.9 84.3L442.2 66.7L460.5 49.0L467.0 49.0L473.4 49.0L469.5 53.1C467.3 55.3 457.6 64.8 447.9 74.0L430.3 90.9L427.1 87.6ZM112.4 73.8L140.5 57.5L111.8 57.2C95.9 57.1 70.1 57.1 54.3 57.2L25.7 57.5L53.6 73.7C68.9 82.6 82.1 89.9 82.9 89.9C83.7 90.0 96.9 82.7 112.4 73.8ZM653.0 53.5L653.0 49.0L704.8 49.0L756.5 49.0L756.2 53.5L755.8 58.0L704.4 58.0L653.0 58.0L653.0 53.5ZM146.9 47.6C146.7 47.4 133.0 39.5 116.5 30.0C100.0 20.5 85.8 12.2 84.9 11.7C83.6 10.9 76.5 14.6 51.6 28.9C34.2 39.0 20.0 47.4 20.0 47.6C20.0 47.8 48.6 48.0 83.7 48.0C118.7 48.0 147.1 47.8 146.9 47.6Z"/></symbol><symbol id="cube" viewBox="-1 -1 102 117.5" fill="none"><g stroke="#000" stroke-width="1.2" stroke-linejoin="round"><polygon points="50,0 100,28.87 100,86.6 50,115.47 0,86.6 0,28.87" vector-effect="non-scaling-stroke"/><line x1="0" y1="28.87" x2="100" y2="28.87" vector-effect="non-scaling-stroke"/><line x1="0" y1="28.87" x2="50" y2="115.47" vector-effect="non-scaling-stroke"/><line x1="100" y1="28.87" x2="50" y2="115.47" vector-effect="non-scaling-stroke"/><line x1="0" y1="28.87" x2="50" y2="57.7" vector-effect="non-scaling-stroke"/><line x1="100" y1="28.87" x2="50" y2="57.7" vector-effect="non-scaling-stroke"/><line x1="50" y1="57.7" x2="50" y2="115.47" vector-effect="non-scaling-stroke"/></g></symbol></defs></svg>
+
+<!-- ===================== CONTENT START ===================== -->
+
+<!-- ===== 01 COVER ===== -->
+<section class="page"><div class="pg cover">
+<!-- FIXED: cover pattern -->
+<svg class="field" width="794" height="560" viewBox="0 0 794 560" aria-hidden="true">
+<defs>
+<pattern id="hex" width="45" height="78" patternUnits="userSpaceOnUse" x="-22.5" y="-65"><g fill="none" stroke="#C9C9CF" stroke-width=".6" stroke-linejoin="round"><path d="M22.5,0 L45.0,13 L45.0,39 L22.5,52 L0.0,39 L0.0,13 Z M0.0,13 L22.5,26 L45.0,13 M22.5,26 L22.5,52"/><path d="M0,39 L22.5,52 L22.5,78 L0,91 L-22.5,78 L-22.5,52 Z M-22.5,52 L0,65 L22.5,52 M0,65 L0,91"/><path d="M45,39 L67.5,52 L67.5,78 L45,91 L22.5,78 L22.5,52 Z M22.5,52 L45,65 L67.5,52 M45,65 L45,91"/><path d="M0,-39 L22.5,-26 L22.5,0 L0,13 L-22.5,0 L-22.5,-26 Z M-22.5,-26 L0,-13 L22.5,-26 M0,-13 L0,13"/><path d="M45,-39 L67.5,-26 L67.5,0 L45,13 L22.5,0 L22.5,-26 Z M22.5,-26 L45,-13 L67.5,-26 M45,-13 L45,13"/></g></pattern>
+<radialGradient id="fd" cx="78%" cy="58%" r="62%"><stop offset="0" stop-color="#fff"/><stop offset=".55" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<linearGradient id="fl"><stop offset=".22" stop-color="#000"/><stop offset=".5" stop-color="#fff"/></linearGradient>
+<linearGradient id="ft" x2="0" y2="1"><stop offset="0" stop-color="#000"/><stop offset=".14" stop-color="#fff"/></linearGradient>
+<mask id="mf"><rect width="794" height="560" fill="url(#fd)"/></mask><mask id="ml"><rect width="794" height="560" fill="url(#fl)"/></mask><mask id="mt"><rect width="794" height="560" fill="url(#ft)"/></mask>
+</defs>
+<g mask="url(#ml)"><g mask="url(#mt)"><rect width="794" height="560" fill="url(#hex)" mask="url(#mf)"/>
+<path d="M607.9,247 L630.5,260 L630.5,286 L607.9,299 L585.4,286 L585.4,260 Z" fill="#000"/><path d="M585.4,260 L607.9,273 L630.5,260 M607.9,273 L607.9,299" fill="none" stroke="#fff" stroke-width="1.1" stroke-linejoin="round"/></g></g>
+</svg>
+<header><svg class="logo-lg" viewBox="0 0 1050 192" role="img" aria-label="Cyberk"><use href="#cyberk-logo"/></svg></header>
+<div class="c-main">
+<p class="eyebrow">Prepared for {{Client}}</p>
+<!-- Title = the REPORT name, not the client. Two lines, set by <br>, each ≤ 14 characters
+     e.g. "Regression<br>Test Report", "Release<br>QA Report", "Smoke Test<br>Report" -->
+<h1 class="display">{{Line 1}}<br>{{Line 2}}</h1>
+<p class="sub">Independent quality assurance by Cyberk. Every scenario in this report was executed, verified and documented by the Cyberk QA team.</p>
+<dl class="cover-ref">
+<div><dt>App</dt><dd>{{App name + version}}</dd></div>
+<div><dt>Environment</dt><dd>{{URLs}}</dd></div>
+<div><dt>Test run</dt><dd>{{Run dates}}</dd></div>
+<div><dt>QA engineer</dt><dd>{{Name(s)}}</dd></div>
+</dl>
+</div>
+<div class="cover-meta">
+<div><p class="k">Report ID</p><p class="v">{{Report ID}}</p></div>
+<div><p class="k">Version</p><p class="v">v{{Version}}</p></div>
+<div><p class="k">Issued</p><p class="v">{{Date}}</p></div>
+<div><p class="k">Classification</p><p class="v">Confidential</p></div>
+</div>
+<footer class="ftr"><p>{{Client}} · QA Report</p><span class="pno"></span></footer>
+</div></section>
+
+<!-- ===== 02 EXECUTIVE SUMMARY ===== (numbers only; findings go on the next page) -->
+<section class="page"><div class="pg"><header class="hdr"><svg class="logo" viewBox="0 0 1050 192" role="img" aria-label="Cyberk"><use href="#cyberk-logo"/></svg><p>Executive summary</p></header><div class="body">
+<div class="cols2 summary">
+<div>
+<div class="title-block"><p class="eyebrow">At a glance</p><h2 class="h2">Executive summary</h2>
+<p class="lead">{{What was tested and the headline result. Max 35 words.}}</p></div>
+<div class="verdict"><span class="big">{{Pass}}<small>/{{Run}}</small></span>
+<div><p class="k">Result</p><p><b>{{Pass}} of {{Run}} scenarios passed.</b> {{Name the blocking issues by ID. Max 25 words.}}</p></div></div>
+</div>
+<div class="pt">
+<div class="kpis">
+<div class="kpi"><b>{{Run}}</b><span>Run</span></div>
+<div class="kpi ok"><b>{{Pass}}</b><span>Passed</span></div>
+<div class="kpi err"><b>{{Fail}}</b><span>Failed</span></div>
+<div class="kpi warn"><b>{{Observations}}</b><span>Observations</span></div>
+<div class="kpi info"><b>{{Pending checks}}</b><span>Pending</span></div>
+</div>
+<p class="label mt">Pass rate by area</p>
+<div class="areas">
+  <!-- REPEAT per area. width = pass/run as %. Add class="red" on <i> if the area has any Fail. -->
+  <div class="area"><span class="t">{{Area}}</span><span class="bar"><i style="width:{{NN}}%"></i></span><span class="num">{{pass}}/{{run}}</span></div>
+  <div class="area"><span class="t">{{Area with a fail}}</span><span class="bar"><i class="red" style="width:{{NN}}%"></i></span><span class="num">{{pass}}/{{run}}</span></div>
+</div>
+</div>
+</div></div><footer class="ftr"><p>{{Client}} · QA Report</p><span class="pno"></span></footer></div></section>
+
+<!-- ===== 03 KEY FINDINGS ===== -->
+<section class="page"><div class="pg"><header class="hdr"><svg class="logo" viewBox="0 0 1050 192" role="img" aria-label="Cyberk"><use href="#cyberk-logo"/></svg><p>Key findings</p></header><div class="body">
+<div class="title-block"><p class="eyebrow">Executive summary</p><h2 class="h2">Key findings</h2></div>
+<div class="cols2 findings">
+<div class="rows stack">
+  <!-- EXACTLY 3 findings. Add class "hl" (red number) to findings that are P0/P1 defects. -->
+  <div class="row hl"><span class="n">01</span><div><h3>{{Finding headline.}}</h3><p>{{One or two sentences.}}</p></div></div>
+  <div class="row"><span class="n">02</span><div><h3>{{…}}</h3><p>{{…}}</p></div></div>
+  <div class="row"><span class="n">03</span><div><h3>{{…}}</h3><p>{{…}}</p></div></div>
+</div>
+<div class="next-box"><p class="k">Recommended next step</p><p>Fix <b>{{GLD-01}}</b> {{… one sentence, ends with the Next steps page number.}}</p></div>
+</div>
+</div><footer class="ftr"><p>{{Client}} · QA Report</p><span class="pno"></span></footer></div></section>
+
+<!-- ===== 04 ISSUES REGISTER ===== (max 12 rows per page; sorted P0 → P3) -->
+<section class="page"><div class="pg"><header class="hdr"><svg class="logo" viewBox="0 0 1050 192" role="img" aria-label="Cyberk"><use href="#cyberk-logo"/></svg><p>Issues register</p></header><div class="body">
+<div class="head-row"><div class="title-block"><p class="eyebrow">What needs attention</p><h2 class="h2">Issues register</h2></div>
+<p class="small"><b>{{N}} issues</b> · {{n}} P0 · {{n}} P1 · {{n}} P2 · {{n}} P3. Severity as defined in the Cyberk QA handbook.</p></div>
+<table class="tbl dense issues"><thead><tr><th>ID</th><th>Issue</th><th>Area</th><th>Severity</th><th>Found in</th><th>Status</th></tr></thead><tbody>
+  <!-- REPEAT per issue. sev class: sev-crit (P0) · sev-high (P1) · sev-med (P2) · sev-low (P3) -->
+  <tr><td class="id">{{GLD-01}}</td><td class="t">{{Issue title, max ~10 words}}<small>{{One-line detail}}</small></td><td>{{Area}}</td><td><span class="sev sev-high">P1 · High</span></td><td><a href="#{{SC-ID}}" class="id">{{SC-ID}}</a></td><td class="nw">{{Open | To confirm | Fixed}}</td></tr>
+</tbody></table>
+<p class="small note"><b>Verified this run:</b> {{issues from earlier runs that no longer reproduce, or delete this line}}</p>
+</div><footer class="ftr"><p>{{Client}} · QA Report</p><span class="pno"></span></footer></div></section>
+
+<!-- ===== 05 DEFECT DETAIL ===== REPEAT one page per FAIL scenario (number 01, 02…) -->
+<section class="page"><div class="pg"><header class="hdr"><svg class="logo" viewBox="0 0 1050 192" role="img" aria-label="Cyberk"><use href="#cyberk-logo"/></svg><p>Defect detail · {{GLD-01}}</p></header><div class="body">
+<div class="cols2 defect">
+<div>
+<div class="shead"><span class="snum red">{{01}}</span>
+<div class="stitle"><h2>{{Short title, max 4 words}}</h2><p>{{GLD-01}} · {{Area}} · Found in {{SC-ID}}</p></div><span class="st st-fail lg">Fail</span></div>
+<div class="facts">
+<div><p class="k">Severity</p><p class="v"><span class="sev sev-high">P1 · High</span></p></div>
+<div><p class="k">Status</p><p class="v">{{Open}}</p></div>
+<div><p class="k">First seen</p><p class="v">{{26 Nov 2026}}</p></div>
+<div><p class="k">Affects</p><p class="v">{{Screen / module}}</p></div>
+</div>
+<div class="eab fail"><div><p class="k">Expected</p><p class="t">{{Expected}}</p></div>
+<div class="act"><p class="k">Actual</p><p class="t">{{Actual, with the exact wrong values}}</p></div></div>
+<div class="sp-m"></div>
+<div class="split even">
+<div><div class="ch"><svg viewBox="-1 -1 102 117.5" aria-hidden="true"><use href="#cube"/></svg><p>Steps to reproduce</p></div><ol class="steps">
+<li>{{Step}}</li><li>{{Step}}</li><li>{{Step}}</li></ol></div>
+<div><div class="ch"><svg viewBox="-1 -1 102 117.5" aria-hidden="true"><use href="#cube"/></svg><p>Impact</p></div><ul class="ul"><li>{{Impact}}</li><li>{{Impact}}</li></ul></div>
+</div>
+</div>
+<div class="ev-col n2"><div class="ev">
+  <figure class="err"><div class="fr"><img src="shots/{{SC-ID}}-01.jpg" alt="{{caption}}"></div><figcaption><span class="tag">Error</span><span><b>01</b>{{caption}}</span></figcaption></figure>
+  <figure class="ok"><div class="fr"><img src="shots/{{SC-ID}}-02.jpg" alt="{{caption}}"></div><figcaption><span class="tag">Actual</span><span><b>02</b>{{caption}}</span></figcaption></figure>
+</div></div>
+</div></div><footer class="ftr"><p>{{Client}} · QA Report</p><span class="pno"></span></footer></div></section>
+
+<!-- ===== 06 NEXT STEPS ===== (3–6 rows; "hl" on rows that fix P0/P1) -->
+<section class="page"><div class="pg"><header class="hdr"><svg class="logo" viewBox="0 0 1050 192" role="img" aria-label="Cyberk"><use href="#cyberk-logo"/></svg><p>Next steps</p></header><div class="body">
+<div class="title-block"><p class="eyebrow">Recommendations</p><h2 class="h2">Next steps</h2><p class="lead">What we suggest before the next release, and the decisions we need from you.</p></div>
+<div class="rows">
+  <div class="row hl"><span class="n">01</span><h3>{{Action, imperative, ends with a full stop.}}</h3><p>{{GLD-xx. What to do and who re-tests.}}</p></div>
+  <div class="row"><span class="n">02</span><h3>{{…}}</h3><p>{{…}}</p></div>
+</div>
+<div class="sp-m"></div>
+<div class="foot2"><div><p class="k">What we need from you</p><p class="v">{{Decisions the client must make}}</p></div>
+<div><p class="k">Next run</p><p class="s"><i></i>{{When the next run happens}}</p></div></div>
+</div><footer class="ftr"><p>{{Client}} · QA Report</p><span class="pno"></span></footer></div></section>
+
+<!-- ===== 07 SCENARIO INDEX ===== split the list in two tables of equal length (max 15 rows each) -->
+<section class="page"><div class="pg"><header class="hdr"><svg class="logo" viewBox="0 0 1050 192" role="img" aria-label="Cyberk"><use href="#cyberk-logo"/></svg><p>Scenario index</p></header><div class="body">
+<div class="title-block"><p class="eyebrow">All scenarios</p><h2 class="h2">Scenario index</h2></div>
+<div class="cols2">
+<table class="tbl dense"><thead><tr><th>ID</th><th>Scenario</th><th>Area</th><th>Result</th></tr></thead><tbody>
+  <tr><td><a href="#{{SC-ID}}" class="id">{{SC-ID}}</a></td><td class="t m">{{Short name}}</td><td>{{Area}}</td><td><span class="st st-pass">Pass</span></td></tr>
+</tbody></table>
+<table class="tbl dense"><thead><tr><th>ID</th><th>Scenario</th><th>Area</th><th>Result</th></tr></thead><tbody>
+  <tr><td><a href="#{{SC-ID}}" class="id">{{SC-ID}}</a></td><td class="t m">{{Short name}}</td><td>{{Area}}</td><td><span class="st st-fail">Fail</span></td></tr>
+</tbody></table>
+</div>
+</div><footer class="ftr"><p>{{Client}} · QA Report</p><span class="pno"></span></footer></div></section>
+
+<!-- ===== 08 APPENDIX A DIVIDER ===== -->
+<section class="page"><div class="pg"><header class="hdr"><svg class="logo" viewBox="0 0 1050 192" role="img" aria-label="Cyberk"><use href="#cyberk-logo"/></svg><p>Scenario details</p></header><div class="body center"><div class="divider">
+<p class="eyebrow">Appendix A</p><h2 class="h2">Scenario details</h2>
+<p class="lead">One page per scenario: what was expected, what happened, the checks made and the screenshot evidence.</p>
+<p class="small">{{N}} scenarios · {{N}} screenshots · {{Areas}}</p>
+<div class="legend"><span class="st st-pass">Pass</span><span class="st st-fail">Fail</span><span class="st st-obs">Observation</span><span class="st st-pend">Pending</span></div></div></div><footer class="ftr"><p>{{Client}} · QA Report</p><span class="pno"></span></footer></div></section>
+
+<!-- ===== 09 SCENARIO PAGE · PASS, 1–2 screenshots ===== REPEAT one page per scenario, ordered by area then ID -->
+<section class="page"><div class="pg"><header class="hdr"><svg class="logo" viewBox="0 0 1050 192" role="img" aria-label="Cyberk"><use href="#cyberk-logo"/></svg><p>Scenario details</p></header><div class="body">
+<article class="ls" id="{{SC-ID}}">
+<!-- header spans both columns; screenshots start below it -->
+<header class="ls-h"><div><p class="eyebrow grey">{{SC-ID}} · {{Area}} · {{User app | Admin portal | User app + Admin portal}}</p><h3>{{Short name}}</h3></div><span class="st st-pass lg">Pass</span></header>
+<div class="ls-l">
+<p class="desc">{{Goal, one sentence}}</p>
+<div class="eab"><div><p class="k">Expected</p><p class="t">{{Expected}}</p></div><div class="act"><p class="k">Actual</p><p class="t">{{Actual, client wording}}</p></div></div>
+<div><p class="k">Checks</p><ul class="checks">
+  <!-- li class: pass · fail · obs · pend (max 6 checks) -->
+  <li class="pass">{{Check}}</li>
+  <li class="obs">{{Observation}}</li>
+  <li class="pend">{{Pending check}}</li>
+</ul></div>
+<!-- OPTIONAL: only when the scenario has an issue in the register -->
+<p class="obs-note"><b>{{GLD-xx}} ·</b> {{One sentence}}</p>
+</div>
+<div class="ev-col n2"><div class="ev">   <!-- n1 or n2 -->
+  <figure class="ok"><div class="fr"><img src="shots/{{SC-ID}}-01.jpg" alt="{{caption}}"></div><figcaption><span class="tag">Actual</span><span><b>01</b>{{caption}}</span></figcaption></figure>
+  <figure class="ok"><div class="fr"><img src="shots/{{SC-ID}}-02.jpg" alt="{{caption}}"></div><figcaption><span class="tag">Actual</span><span><b>02</b>{{caption}}</span></figcaption></figure>
+</div></div>
+</article></div><footer class="ftr"><p>{{Client}} · QA Report</p><span class="pno"></span></footer></div></section>
+
+<!-- ===== 10 SCENARIO PAGE · FAIL, 3–4 screenshots ===== -->
+<section class="page"><div class="pg"><header class="hdr"><svg class="logo" viewBox="0 0 1050 192" role="img" aria-label="Cyberk"><use href="#cyberk-logo"/></svg><p>Scenario details</p></header><div class="body">
+<article class="ls fail" id="{{SC-ID}}">
+<header class="ls-h"><div><p class="eyebrow grey">{{SC-ID}} · {{Area}} · {{Portal}}</p><h3>{{Short name}}</h3></div><span class="st st-fail lg">Fail</span></header>
+<div class="ls-l">
+<p class="desc">{{Goal}}</p>
+<div class="eab"><div><p class="k">Expected</p><p class="t">{{Expected}}</p></div><div class="act"><p class="k">Actual</p><p class="t">{{Actual}}</p></div></div>
+<div><p class="k">Checks</p><ul class="checks"><li class="fail">{{Failed check: expected X, got Y}}</li><li class="pass">{{Check}}</li></ul></div>
+<p class="obs-note"><b>{{GLD-01}} ·</b> {{One sentence}}</p>
+</div>
+<div class="ev-col n4"><div class="ev">   <!-- n3 or n4 → 2×2 grid -->
+  <figure class="err"><div class="fr"><img src="shots/{{SC-ID}}-01.jpg" alt=""></div><figcaption><span class="tag">Error</span><span><b>01</b>{{caption}}</span></figcaption></figure>
+  <figure class="ok"><div class="fr"><img src="shots/{{SC-ID}}-02.jpg" alt=""></div><figcaption><span class="tag">Actual</span><span><b>02</b>{{caption}}</span></figcaption></figure>
+  <figure class="ok"><div class="fr"><img src="shots/{{SC-ID}}-03.jpg" alt=""></div><figcaption><span class="tag">Actual</span><span><b>03</b>{{caption}}</span></figcaption></figure>
+  <figure class="ok"><div class="fr"><img src="shots/{{SC-ID}}-04.jpg" alt=""></div><figcaption><span class="tag">Actual</span><span><b>04</b>{{caption}}</span></figcaption></figure>
+</div></div>
+</article></div><footer class="ftr"><p>{{Client}} · QA Report</p><span class="pno"></span></footer></div></section>
+
+<!-- ===== 11 SCENARIO PAGE · no screenshot ===== (replace only the right column) -->
+<section class="page"><div class="pg"><header class="hdr"><svg class="logo" viewBox="0 0 1050 192" role="img" aria-label="Cyberk"><use href="#cyberk-logo"/></svg><p>Scenario details</p></header><div class="body">
+<article class="ls" id="{{SC-ID}}">
+<header class="ls-h"><!-- same header as page 09 --></header>
+<div class="ls-l"><!-- same left column as page 09 --></div>
+<div class="ev-col none"><p>No screenshot for this scenario.<br>The result was verified on screen.</p></div>
+</article></div><footer class="ftr"><p>{{Client}} · QA Report</p><span class="pno"></span></footer></div></section>
+
+<!-- ===== 12 APPENDIX B · TEST APPROACH (1/2) ===== -->
+<section class="page"><div class="pg"><header class="hdr"><svg class="logo" viewBox="0 0 1050 192" role="img" aria-label="Cyberk"><use href="#cyberk-logo"/></svg><p>Test approach</p></header><div class="body">
+<div class="title-block"><p class="eyebrow">Appendix B</p><h2 class="h2">Test approach</h2><p class="lead">How this run was carried out and on what environment.</p></div>
+<table class="tbl kv wide"><tbody>
+<tr><td class="t">Environment</td><td>{{URLs}}</td></tr>
+<tr><td class="t">Test account</td><td>{{Account · plan}}</td></tr>
+<tr><td class="t">Scope</td><td>{{N confirmed scenarios of M in the catalogue}}</td></tr>
+<tr><td class="t">Method</td><td>AI-assisted execution in a real browser, supervised by a Cyberk QA engineer. Every money movement, admin approval or rejection, bank number entry and login code was performed by the QA engineer.</td></tr>
+<tr><td class="t">Evidence</td><td>{{N}} screenshots; the checked element is highlighted where possible.</td></tr>
+<tr><td class="t">Privacy</td><td>{{What was excluded and why}}</td></tr>
+<tr><td class="t">Duration</td><td>{{h min}}, run on {{dates}}.</td></tr>
+</tbody></table>
+</div><footer class="ftr"><p>{{Client}} · QA Report</p><span class="pno"></span></footer></div></section>
+
+<!-- ===== 13 APPENDIX B · DATA & COVERAGE (2/2) ===== -->
+<section class="page"><div class="pg"><header class="hdr"><svg class="logo" viewBox="0 0 1050 192" role="img" aria-label="Cyberk"><use href="#cyberk-logo"/></svg><p>Test approach</p></header><div class="body">
+<div class="title-block"><p class="eyebrow">Appendix B</p><h2 class="h2">Data &amp; coverage</h2><p class="lead">What the run changed in the test account, and what it did not cover.</p></div>
+<div class="cols2">
+<div class="callout lg"><p class="k">Data changed during the run</p><ul><li>{{…}}</li></ul></div>
+<div class="callout lg"><p class="k">Not covered in this run</p><ul><li>{{…}}</li></ul></div>
+</div>
+</div><footer class="ftr"><p>{{Client}} · QA Report</p><span class="pno"></span></footer></div></section>
+
+<!-- ===== 14 BACK COVER ===== -->
+<section class="page"><div class="pg dk"><header class="hdr"><svg class="logo" viewBox="0 0 1050 192" role="img" aria-label="Cyberk"><use href="#cyberk-logo"/></svg><p>Contact</p></header>
+<div class="body back">
+<p class="eyebrow red">Questions about this report</p>
+<h2 class="back-h">Talk to your<br><b>QA team.</b></h2>
+<p class="lead">Reply in your team chat or write to us. We re-test every fix and send an updated report after the next run.</p>
+<div class="contact"><div><p class="k">Email</p><span>{{contact email}}</span></div><div><p class="k">Website</p><span>cyberk.io</span></div></div>
+</div>
+<footer class="ftr"><p>{{Client}} · QA Report</p><span class="pno"></span></footer></div></section>
+
+</body></html>

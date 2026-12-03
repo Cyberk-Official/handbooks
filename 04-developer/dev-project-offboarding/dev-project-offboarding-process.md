@@ -130,5 +130,5 @@ Luồng trên dành cho bàn giao theo kế hoạch. Khi phải khóa quyền kh
 - [Project Onboarding — Người nhận setup và kiểm chứng](../dev-project-onboarding/dev-project-onboarding-process.md)
 - [Dev Daily — Board phản ánh thực tế](../dev-daily/dev-daily-process.md)
 - [Dev Tasks Logs — Thêm task phát sinh lên board](../dev-tasks-logs/dev-tasks-logs-process.md)
-- [Daily Report — Vấn đề, giải pháp và lựa chọn](../dev-daily-report/daily-report-process.md)
+- [Daily Report — Vấn đề, giải pháp và lựa chọn](../../05-product-owner/po-internal-daily/internal-daily-process.md)
 - [Tạo Repository — Git workflow và cấu hình môi trường](../dev-new-repo/dev-new-repo-process.md)
