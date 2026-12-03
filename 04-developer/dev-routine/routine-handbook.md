@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# Quản lý công việc cá nhân — Cẩm nang cho Developer
+# Nhịp làm việc 24 giờ — Cẩm nang cho Developer
 
 **Người chịu trách nhiệm:** Anderson
 **Cập nhật lần cuối:** 2026-12-03
@@ -77,13 +77,13 @@ Nhìn vào phần task của một developer trên board 5 giây là biết deve
 
 **✅ Board khỏe:** Mỗi ngày có ít nhất **1 task nhỏ Done**. Board có nhịp chuyển động, cả team thấy progress rõ ràng.
 
-> **Ngưỡng:** 2 ngày không có Done → task của bạn quá to, tách thành task làm xong được trong ngày *(theo [Dev Tasks Logs](../dev-tasks-logs/dev-tasks-logs-process.md))*.
+> **Ngưỡng:** 2 ngày không có Done → task của bạn quá to, tách thành task làm xong được trong ngày *(theo [Dev Task Add](../dev-task-add/task-add-process.md))*.
 
 ### 5. Làm việc "ngoài board"
 
 **❌ Board bệnh:** Đang làm withdraw, bạn phát hiện phải sửa lại hàm làm tròn số, rồi phải tìm hiểu thêm về bridge — mất cả ngày. Board vẫn chỉ có đúng một dòng withdraw ở `Doing`. PO hỏi *"hôm nay làm gì?"* — bạn kể một đống việc không có trên board. Board nói dối.
 
-**✅ Board khỏe:** Phát hiện việc mới → **thêm task trên board TRƯỚC** (chỉ mất 2 phút) theo [Dev Tasks Logs](../dev-tasks-logs/dev-tasks-logs-process.md), rồi mới làm. Xong → chuyển `Done`. Board luôn phản ánh đúng thực tế — 100% thời gian.
+**✅ Board khỏe:** Phát hiện việc mới → **thêm task trên board TRƯỚC** (chỉ mất 2 phút) theo [Dev Task Add](../dev-task-add/task-add-process.md), rồi mới làm. Xong → chuyển `Done`. Board luôn phản ánh đúng thực tế — 100% thời gian.
 
 > **Nguyên tắc:** Nếu một việc không có trên board, team không biết, PO không biết — khi có vấn đề, không ai giúp bạn được.
 
@@ -96,6 +96,18 @@ Nhìn vào phần task của một developer trên board 5 giây là biết deve
 Mở board ra là nhìn toàn cảnh — không phải để "biết mình có việc gì" (cái đó bạn biết rồi), mà để **chọn đúng việc quan trọng nhất** cho hôm nay. Não bạn sáng sớm còn tỉnh, đừng phí nó vào việc nhỏ.
 
 Cách đọc board: quét nhanh cột Status (`Todo` → `Doing` → `Done`, cộng `Pending`) trên tab sprint hiện tại. Tập trung vào `Todo` và `Doing` — đó là chiến trường hôm nay.
+
+**❌ Cách tồi:**
+
+```
+Mở IDE → thấy branch hôm qua đang dở → code tiếp luôn
+(Không mở board, không check task nào ưu tiên hơn)
+→ Code 3 tiếng cho một task nice-to-have
+→ Cuối ngày mới nhận ra task payment API deadline ngày mai chưa đụng
+→ Buổi họp hôm sau không có gì để demo
+```
+
+Tại sao tồi: Làm theo quán tính, không theo ưu tiên. Task quan trọng bị bỏ qua vì "cái đang làm dở thì làm nốt cho xong". Sprint trễ vì sai thứ tự.
 
 **✅ Cách tốt:**
 
@@ -110,25 +122,25 @@ Tự hỏi: "Cái nào quan trọng nhất? Cái nào có deadline gần nhất?
 
 Tại sao tốt: Chọn theo ưu tiên, không theo sở thích. Task quan trọng + gấp được làm trước. Biết trước ngày mai sẽ demo gì, nên cả ngày làm có đích. Board cập nhật trước khi code — team nhìn vào biết bạn đang làm gì.
 
-**❌ Cách tồi:**
-
-```
-Mở IDE → thấy branch hôm qua đang dở → code tiếp luôn
-(Không mở board, không check task nào ưu tiên hơn)
-→ Code 3 tiếng cho một task nice-to-have
-→ Cuối ngày mới nhận ra task payment API deadline ngày mai chưa đụng
-→ Buổi họp hôm sau không có gì để demo
-```
-
-Tại sao tồi: Làm theo quán tính, không theo ưu tiên. Task quan trọng bị bỏ qua vì "cái đang làm dở thì làm nốt cho xong". Sprint trễ vì sai thứ tự.
-
 ---
 
 ## Tình huống 2 — Task quá lớn hoặc không rõ ràng thì xử lý thế nào?
 
 Nếu bạn nhìn vào một task mà cảm giác "không biết bắt đầu từ đâu" hoặc "cái này chắc mất 2–3 ngày" — đó là dấu hiệu task cần breakdown. Đừng cố ôm nguyên cục — chia nhỏ rồi chiến từng phần.
 
-Quy tắc: **task tốt không quá 4 giờ** — đủ nhỏ để xong trong ngày và demo được ở buổi họp hôm sau. Nếu lớn hơn → tự tách theo [Dev Tasks Logs](../dev-tasks-logs/dev-tasks-logs-process.md), rồi báo PO. Nếu mô tả mơ hồ → hỏi ngay, đừng đoán.
+Quy tắc: **task tốt không quá 4 giờ** — đủ nhỏ để xong trong ngày và demo được ở buổi họp hôm sau. Nếu lớn hơn → tự tách theo [Dev Task Add](../dev-task-add/task-add-process.md), rồi báo PO. Nếu mô tả mơ hồ → hỏi ngay, đừng đoán.
+
+**❌ Cách tồi:**
+
+```
+Task: "User profile page" (Estimate 10h)
+→ Nghĩ: "OK để làm xem sao"
+→ Code 3 ngày, task vẫn Doing
+→ Internal Daily 3 ngày liên tiếp không có gì để demo: "Vẫn đang làm profile page"
+→ PO hỏi "còn bao lâu?" — trả lời: "Chắc sắp xong"
+```
+
+Tại sao tồi: Không ai biết bạn đang ở đâu trong task. "Sắp xong" là câu trả lời vô nghĩa. Task to khiến bạn khó estimate, PO khó lập kế hoạch, sprint dễ trễ.
 
 **✅ Cách tốt:**
 
@@ -146,18 +158,6 @@ Task: "User profile page" (Estimate 10h)
 
 Tại sao tốt: Mỗi task đủ nhỏ để Done trong ngày, nên buổi họp nào cũng có thứ để demo thay vì "vẫn đang làm cái profile page". Estimate chính xác hơn. PO biết ngay task đã được tách, không phải tự phát hiện trên board.
 
-**❌ Cách tồi:**
-
-```
-Task: "User profile page" (Estimate 10h)
-→ Nghĩ: "OK để làm xem sao"
-→ Code 3 ngày, task vẫn Doing
-→ Internal Daily 3 ngày liên tiếp không có gì để demo: "Vẫn đang làm profile page"
-→ PO hỏi "còn bao lâu?" — trả lời: "Chắc sắp xong"
-```
-
-Tại sao tồi: Không ai biết bạn đang ở đâu trong task. "Sắp xong" là câu trả lời vô nghĩa. Task to khiến bạn khó estimate, PO khó lập kế hoạch, sprint dễ trễ.
-
 ---
 
 ## Tình huống 3 — Bị block, không làm tiếp được thì sao?
@@ -165,6 +165,18 @@ Tại sao tồi: Không ai biết bạn đang ở đâu trong task. "Sắp xong"
 Blocker là bình thường — chờ API từ team khác, chờ design, chờ approval. Vấn đề không phải là bị block, mà là **bị block mà im lặng**. Một blocker 5 phút có thể trở thành bottleneck 2 ngày nếu không ai biết.
 
 Nguyên tắc: **báo ngay trên Telegram** + **ghi vào cột Notes của task** + **pick task khác làm trong lúc chờ**.
+
+**❌ Cách tồi:**
+
+```
+Đang làm task "Integrate payment provider API"
+→ Cần API key, chưa có
+→ Lướt web chờ... rồi fix mấy cái CSS nhỏ nhỏ... rồi xem tutorial
+→ Buổi họp hôm sau không có gì để demo: "Ờ hôm qua mình bị block vì chờ API key"
+→ PO: "Sao không nói sớm? Mình có thể gọi provider ngay hôm qua mà"
+```
+
+Tại sao tồi: Mất nguyên 1 ngày vì không báo. PO không biết nên không giúp được. Board vẫn hiện "Doing" nhưng thực tế bạn không progress gì cả. Cả team mất ít nhất 1 ngày vì một tin nhắn 30 giây không được gửi.
 
 **✅ Cách tốt:**
 
@@ -180,23 +192,23 @@ Nguyên tắc: **báo ngay trên Telegram** + **ghi vào cột Notes của task*
 
 Tại sao tốt: Team biết blocker ngay lập tức. PO có thể escalate nếu cần. Bạn không ngồi chờ — vẫn productive với task khác. Board phản ánh đúng thực tế.
 
-**❌ Cách tồi:**
-
-```
-Đang làm task "Integrate payment provider API"
-→ Cần API key, chưa có
-→ Lướt web chờ... rồi fix mấy cái CSS nhỏ nhỏ... rồi xem tutorial
-→ Buổi họp hôm sau không có gì để demo: "Ờ hôm qua mình bị block vì chờ API key"
-→ PO: "Sao không nói sớm? Mình có thể gọi provider ngay hôm qua mà"
-```
-
-Tại sao tồi: Mất nguyên 1 ngày vì không báo. PO không biết nên không giúp được. Board vẫn hiện "Doing" nhưng thực tế bạn không progress gì cả. Cả team mất ít nhất 1 ngày vì một tin nhắn 30 giây không được gửi.
-
 ---
 
 ## Tình huống 4 — Xong task trước deadline, còn thời gian rảnh?
 
 Xong sớm là tốt — nhưng "rảnh" không có nghĩa là "chờ". Developer chuyên nghiệp không bao giờ chờ ai giao việc. Board luôn có task ở `Todo` của sprint này hoặc ở tab sprint tuần sau — tự pick.
+
+**❌ Cách tồi:**
+
+```
+Xong "Withdraw history screen" lúc 3h chiều
+→ "Hôm nay xong việc rồi"
+→ Lướt YouTube, đọc blog, chờ buổi họp ngày mai
+→ Hoặc: ngồi refactor code cũ không ai yêu cầu, 
+   không tạo task, không báo ai
+```
+
+Tại sao tồi: 2 tiếng lãng phí. Hoặc tệ hơn — refactor không có trên board, team không biết, PO không biết. Nếu refactor gây bug → không ai trace được vì "việc này không tồn tại" trên board.
 
 **✅ Cách tốt:**
 
@@ -211,23 +223,24 @@ Xong "Withdraw history screen" lúc 3h chiều, còn 2 tiếng
 
 Tại sao tốt: Chủ động, không chờ. Mỗi phút đều productive. PO và Tech Lead thấy bạn tự quản lý được — tin tưởng giao Milestone lớn hơn. Sprint nhanh hơn kế hoạch.
 
-**❌ Cách tồi:**
-
-```
-Xong "Withdraw history screen" lúc 3h chiều
-→ "Hôm nay xong việc rồi"
-→ Lướt YouTube, đọc blog, chờ buổi họp ngày mai
-→ Hoặc: ngồi refactor code cũ không ai yêu cầu, 
-   không tạo task, không báo ai
-```
-
-Tại sao tồi: 2 tiếng lãng phí. Hoặc tệ hơn — refactor không có trên board, team không biết, PO không biết. Nếu refactor gây bug → không ai trace được vì "việc này không tồn tại" trên board.
-
 ---
 
 ## Tình huống 5 — Cuối ngày, cần cập nhật gì trên board?
 
 Cuối ngày là lúc "dọn dẹp" board — đảm bảo mọi thứ phản ánh đúng thực tế, và biết sáng mai mình sẽ demo gì. Board cũng là dữ liệu PO dùng để viết Daily Report gửi khách — board sai thì report sai. Mất 5 phút, nhưng tiết kiệm 30 phút sáng hôm sau khi phải nhớ lại "hôm qua mình làm gì nhỉ?".
+
+**❌ Cách tồi:**
+
+```
+17:00 — tắt máy luôn:
+→ Task đã xong nhưng vẫn Doing trên board
+→ Task mới nhận trong ngày chưa tạo trên board
+→ Sáng hôm sau mở board ra: "Ủa cái này mình xong rồi mà?
+   Cái kia mình đang làm dở ở đâu nhỉ?"
+→ Buổi họp: không biết demo gì, "Ờ hôm qua mình làm mấy cái... quên rồi"
+```
+
+Tại sao tồi: Board nói dối — task xong vẫn hiện đang làm, task mới không có. PO nhìn board thấy sai. Buổi họp không có gì để demo vì không nhớ đã làm gì. Mọi dữ liệu trong sprint đều bị nhiễu.
 
 **✅ Cách tốt:**
 
@@ -243,19 +256,6 @@ Cuối ngày là lúc "dọn dẹp" board — đảm bảo mọi thứ phản á
 ```
 
 Tại sao tốt: Board luôn đúng, nên Daily Report PO gửi khách cũng đúng. Demo sáng mai đã sẵn sàng. Sáng hôm sau mở board ra — tiếp tục ngay, không mất thời gian "ờ hôm qua mình đang ở đâu nhỉ".
-
-**❌ Cách tồi:**
-
-```
-17:00 — tắt máy luôn:
-→ Task đã xong nhưng vẫn Doing trên board
-→ Task mới nhận trong ngày chưa tạo trên board
-→ Sáng hôm sau mở board ra: "Ủa cái này mình xong rồi mà?
-   Cái kia mình đang làm dở ở đâu nhỉ?"
-→ Buổi họp: không biết demo gì, "Ờ hôm qua mình làm mấy cái... quên rồi"
-```
-
-Tại sao tồi: Board nói dối — task xong vẫn hiện đang làm, task mới không có. PO nhìn board thấy sai. Buổi họp không có gì để demo vì không nhớ đã làm gì. Mọi dữ liệu trong sprint đều bị nhiễu.
 
 ---
 
@@ -277,8 +277,8 @@ Tại sao tồi: Board nói dối — task xong vẫn hiện đang làm, task m�
 
 ## Links
 
-- [Dev Daily Process — Quy trình từng bước](dev-daily-process.md)
+- [Dev Routine Process — Quy trình từng bước](routine-process.md)
 - [Cẩm nang Board — Tổng quan quản lý dự án](../../05-product-owner/po-board-create/board-create-handbook.md)
 - [Daily Report — Quy trình báo cáo (PO)](../../05-product-owner/po-internal-daily/internal-daily-process.md)
-- [Dev Tasks Logs — Thêm task phát sinh, tách task quá 4 tiếng](../dev-tasks-logs/dev-tasks-logs-process.md)
+- [Dev Task Add — Thêm task phát sinh, tách task quá 4 tiếng](../dev-task-add/task-add-process.md)
 - [Retrospective — Dấu hiệu theo tuần](../../03-all-team/team-retrospective/retrospective-handbook.md)

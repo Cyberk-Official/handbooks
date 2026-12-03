@@ -149,6 +149,6 @@ PO quyết: đây là phần thiếu của scope đã ký → chạy [Tạo Mile
 
 ## Links
 
-- [Quy trình thêm task phát sinh](./dev-tasks-logs-process.md)
-- [Cẩm nang thêm task phát sinh](./dev-tasks-logs-handbook.md)
+- [Quy trình thêm task phát sinh](./task-add-process.md)
+- [Cẩm nang thêm task phát sinh](./task-add-handbook.md)
 - [Mẫu Milestone & Task (PO)](../../05-product-owner/po-milestone-create/milestone-create-example.md)

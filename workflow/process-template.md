@@ -1,8 +1,8 @@
 ---
 type: template
 tags: [handbook, template, process]
-created: 2026-08-25
-updated: 2026-11-30
+created-date: 2026-08-25
+updated-date: 2026-12-03
 author: anderson
 ---
 
@@ -24,11 +24,19 @@ author: anderson
 
 ## Flow
 
+<!-- Tối đa 4 bước. Mỗi bước là MỘT từ tiếng Anh viết IN HOA (VD: DEMO → CHANGE → REPORT).
+     Không icon, không xuống dòng, không chú thích trong ô. Giải thích để ở Steps. -->
+
 ```mermaid
 flowchart LR
-    A["Bước 1"] --> B["Bước 2"]
-    B --> C["Bước 3"]
-    C --> D["Hoàn tất"]
+    A["STEP1"] --> B["STEP2"]
+    B --> C["STEP3"]
+    C --> D["STEP4"]
+
+    style A fill:#4dabf7,stroke:#333,color:#fff
+    style B fill:#ffa94d,stroke:#333,color:#fff
+    style C fill:#69db7c,stroke:#333,color:#000
+    style D fill:#9775fa,stroke:#333,color:#fff
 ```
 
 ---
@@ -43,9 +51,11 @@ flowchart LR
 
 ## Steps
 
+<!-- Mỗi bước trong Flow là đúng MỘT dòng ở đây, mở đầu bằng tên bước: **STEP1 — [mô tả ngắn]:** ... -->
+
 | # | Việc làm | Ai làm | Đầu ra | Timeline |
 |---|----------|--------|--------|----------|
-| 1 | ... | ... | ... | ... |
+| 1 | **STEP1 — [mô tả ngắn]:** ... | ... | ... | ... |
 
 ---
 
@@ -67,7 +77,8 @@ flowchart LR
 
 ## Checklist
 
-- [ ] ...
+<!-- Mỗi bước trong Flow một dòng: - [ ] **Step1:** ... -->
+- [ ] **Step1:** ...
 
 ---
 

@@ -86,7 +86,7 @@ Link báo cáo ở cột Notes. Nếu cách được chọn sinh ra thêm việc
 
 ### 4. Tách task quá 4 tiếng
 
-Nhịp của bạn là **24 giờ**: task nhận ở buổi họp hôm nay, buổi họp hôm sau demo được kết quả *(xem [Dev Daily](../dev-daily/dev-daily-process.md))*. Task được giao mà bạn thấy không thể xong kịp — Estimate quá 4 tiếng, hoặc làm tới nơi mới thấy lớn hơn nhiều — thì **tự tách**, đừng ôm nguyên cục rồi 3 ngày liền đi họp "vẫn đang làm".
+Nhịp của bạn là **24 giờ**: task nhận ở buổi họp hôm nay, buổi họp hôm sau demo được kết quả *(xem [Dev Routine](../dev-routine/routine-process.md))*. Task được giao mà bạn thấy không thể xong kịp — Estimate quá 4 tiếng, hoặc làm tới nơi mới thấy lớn hơn nhiều — thì **tự tách**, đừng ôm nguyên cục rồi 3 ngày liền đi họp "vẫn đang làm".
 
 - Tách thành các task cùng Milestone, mỗi task không quá 4 tiếng và **demo được riêng**: `Profile page: layout and navigation`, `Profile page: avatar upload with preview`.
 - Xoá task gốc, hoặc đổi task gốc thành một trong các task con — để tổng Estimate không bị đếm hai lần.
@@ -143,8 +143,8 @@ Nếu task phát sinh **làm trễ ngày xong** của task khác hoặc của Mi
 
 ## Links
 
-- [Quy trình thêm task phát sinh](./dev-tasks-logs-process.md) — `CHECK → ADD → NOTIFY`
-- [Mẫu task phát sinh](./dev-tasks-logs-example.md)
+- [Quy trình thêm task phát sinh](./task-add-process.md) — `CHECK → ADD → NOTIFY`
+- [Mẫu task phát sinh](./task-add-example.md)
 - [Tạo Milestone (PO)](../../05-product-owner/po-milestone-create/milestone-create-handbook.md) — Cách PO tách task gốc
 - [Cẩm nang Board](../../05-product-owner/po-board-create/board-create-handbook.md) — 8 cột, Status, Notes
-- [Dev Daily](../dev-daily/dev-daily-process.md)
+- [Dev Routine](../dev-routine/routine-process.md)

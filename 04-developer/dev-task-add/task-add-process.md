@@ -105,9 +105,9 @@ flowchart LR
 
 ## Links
 
-- [Cẩm nang thêm task phát sinh](./dev-tasks-logs-handbook.md) — 4 loại task phát sinh, cách đặt tên, khi nào phải dừng báo PO
-- [Mẫu task phát sinh](./dev-tasks-logs-example.md) — Mẫu tốt/chưa tốt cho từng loại
+- [Cẩm nang thêm task phát sinh](./task-add-handbook.md) — 4 loại task phát sinh, cách đặt tên, khi nào phải dừng báo PO
+- [Mẫu task phát sinh](./task-add-example.md) — Mẫu tốt/chưa tốt cho từng loại
 - [Tạo Milestone (PO)](../../05-product-owner/po-milestone-create/milestone-create-process.md) — Milestone và task gốc do PO tạo
 - [Cẩm nang Board — 8 cột, Status](../../05-product-owner/po-board-create/board-create-handbook.md)
 - [Internal Daily](../../05-product-owner/po-internal-daily/internal-daily-process.md) — Nơi PO xác nhận task phát sinh
-- [Dev Daily](../dev-daily/dev-daily-process.md) — Quản lý task của mình mỗi ngày
+- [Dev Routine](../dev-routine/routine-process.md) — Quản lý task của mình mỗi ngày

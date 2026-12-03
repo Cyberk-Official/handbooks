@@ -2,12 +2,12 @@
 type: handbook
 tags: [playbook, handbook, process]
 created-date: 2026-08-25
-updated-date: 2026-11-30
+updated-date: 2026-12-03
 author: anderson
 status: Nháp
 ---
 
-# CyberK Handbook Playbook v2.1
+# CyberK Handbook Playbook v2.2
 ### Bộ hướng dẫn để viết Handbook cho CyberK
 
 > **Playbook này là gì:** hướng dẫn *CÁCH* viết một handbook tốt cho CyberK — nguyên tắc, template, và cách duy trì.
@@ -89,6 +89,39 @@ Khi viết handbook, **luôn dùng đúng tên công cụ** mà CyberK thực t�
 | Email | **Email** (khi cần formal với client) | |
 
 > **Quy tắc:** Khi viết mẫu tin nhắn, mẫu quy trình, hoặc ví dụ — phải dùng đúng tên công cụ trên. VD: viết "gửi qua Telegram" chứ không viết "gửi qua Slack". Viết "đưa task lên board" chứ không viết "tạo ticket trên Jira".
+
+### Quy trình tối giản: tối đa 4 bước, mỗi bước một từ
+
+Mọi trang Process có một **Flow** — và Flow phải đọc được trong 3 giây.
+
+- **Tối đa 4 bước.** Quy trình cần hơn 4 bước là đang ôm quá nhiều: gộp các bước cùng một mục đích, hoặc tách thành 2 quy trình và link sang nhau.
+- **Mỗi bước là MỘT từ tiếng Anh, viết IN HOA:** `DEMO → CHANGE → REPORT`, `DEFINE → BREAKDOWN → ESTIMATE`, `UNDERSTAND → ESTIMATE → APPROVAL → PROPOSAL`. Không icon, không xuống dòng, không chú thích trong ô sơ đồ.
+- **Flow chỉ có tên bước, giải thích nằm ở Steps.** Mỗi bước trong Flow là đúng một dòng trong bảng Steps, mở đầu bằng chính tên bước: `**DEMO — Show sản phẩm hôm qua:** ...`. Checklist cũng chia theo đúng các bước đó.
+
+Lý do: một từ in hoa thì cả team gọi tên bước giống nhau trong buổi họp (*"mình đang ở bước CHANGE"*). 4 bước thì ai cũng nhớ được mà không cần mở tài liệu.
+
+❌ Tồi:
+
+```
+📊 Daily Meeting\n(Báo cáo + Capture task) → 📋 Update Board\n(Cập nhật trạng thái)
+→ 💻 Coding → 📋 Update Board → ✅ Review → 🚀 Deploy
+```
+
+Tại sao tồi: 6 bước, có icon và chú thích trong ô, hai bước trùng tên "Update Board" — không ai nhớ nổi, cũng không gọi tên được.
+
+✅ Tốt:
+
+```
+DEMO → PICK → CODE → UPDATE
+```
+
+Tại sao tốt: 4 từ, đọc một lần là nhớ. Chi tiết từng bước nằm ở bảng Steps ngay bên dưới.
+
+### Ví dụ tồi đặt trước, ví dụ tốt đặt sau
+
+Mọi cặp ví dụ — trong Handbook, Example hay ngay trong Playbook này — luôn theo thứ tự **❌ Tồi → Tại sao tồi → ✅ Tốt → Tại sao tốt**.
+
+Lý do: người đọc thường nhận ra mình trong ví dụ tồi trước — *"à, mình đang làm thế này"*. Thấy cái sai trước rồi mới thấy cách sửa thì ví dụ tốt mới có tác dụng. Đặt ví dụ tốt trước thì người đọc gật gù rồi lướt qua, không kịp nhận ra mình đang mắc lỗi.
 
 ### Tiêu đề khung trang dùng tiếng Anh
 
@@ -178,6 +211,9 @@ Bảy template tương ứng 7 loại tài liệu. Copy nguyên khối khi tạo
 ## Trigger
 [Điều gì kích hoạt quy trình này]
 
+## Flow
+[Sơ đồ mermaid tối đa 4 bước, mỗi bước MỘT từ in hoa: STEP1 → STEP2 → STEP3 → STEP4]
+
 ## Roles
 | Vai trò | Chịu trách nhiệm gì |
 |---------|---------------------|
@@ -187,7 +223,8 @@ Bảy template tương ứng 7 loại tài liệu. Copy nguyên khối khi tạo
 ## Steps
 | # | Việc làm | Ai làm | Đầu ra/Ghi chú |
 |---|----------|--------|-----------------|
-| 1 | ...      | ...    | ...             |
+| 1 | **STEP1 — ...:** ... | ... | ... |
+[Mỗi bước trong Flow đúng một dòng, mở đầu bằng tên bước]
 
 ## Rules
 [Các quy tắc bất di bất dịch, mỗi cái KÈM lý do. VD: "người viết không tự duyệt việc của mình — để đảm bảo khách quan"]
@@ -253,13 +290,13 @@ Dùng khi cần giải thích *cách nghĩ* và *cách làm* — không phải l
 ## [Tình huống 1 — viết dạng câu hỏi]
 [Giải thích cách nghĩ + hành động cụ thể]
 
-✅ Cách tốt:
-[Mẫu / ví dụ tốt]
-Tại sao tốt: [...]
-
 ❌ Cách tồi:
 [Mẫu / ví dụ tồi]
 Tại sao tồi: [...]
+
+✅ Cách tốt:
+[Mẫu / ví dụ tốt]
+Tại sao tốt: [...]
 
 ## [Tình huống 2...]
 
@@ -282,19 +319,17 @@ Tập hợp mẫu sẵn để copy-paste. Mỗi mẫu có cặp tốt/tồi kèm
 
 > Quy tắc: [nguyên tắc chung khi dùng mẫu — VD "viết kiểu chat, không kiểu email"]
 
-## ✅ Mẫu TỐT
+## 1. [Tình huống]
 
-### 1. [Tình huống]
+### Mẫu chưa tốt
+[Mẫu tồi]
+Tại sao chưa tốt: [...]
+
+### Mẫu tốt
 [Mẫu]
 Tốt vì: [...]
 
-### 2. [Tình huống...]
-
-## ❌ Mẫu KHÔNG TỐT
-
-### 1. [Anti-pattern]
-[Mẫu tồi]
-Tại sao tồi: [...]
+## 2. [Tình huống...]
 
 ## Nguyên tắc chung
 [Bảng tóm tắt: Không nên → Nên]
@@ -365,7 +400,9 @@ Các quy tắc cần tuân thủ:
 - [ ] Đã đặt link tới các trang liên quan
 - [ ] Mẫu tin nhắn/template viết đúng tone kênh giao tiếp (chat ≠ email)
 - [ ] Công cụ đúng tên: **Telegram** (không Slack), **Google Sheet** cho board dự án (không Jira)
-- [ ] Mỗi hướng dẫn quan trọng có cặp **tốt + tồi** kèm giải thích
+- [ ] Mỗi hướng dẫn quan trọng có cặp **tồi + tốt** kèm giải thích — **ví dụ tồi đặt trước**
+- [ ] (Process) Flow **tối đa 4 bước**, mỗi bước **một từ in hoa**, không icon, không chú thích trong ô
+- [ ] (Process) Mỗi bước trong Flow là đúng một dòng ở Steps và một dòng ở Checklist, mở đầu bằng tên bước
 - [ ] Tên file đúng quy ước `[chủ-đề]-[loại].md`
 - [ ] **Giữ hồn** — migrate tài liệu cũ không mất triết lý, câu chuyện, lý do
 - [ ] **Audience rõ** — trang này ai đọc? Nếu ≥ 2 đối tượng → đã tách chưa?
@@ -380,7 +417,7 @@ Ba thể loại trang, mỗi loại có công thức riêng đã được kiểm
 ### 4B.1. Trang QUY TRÌNH
 1. **Mở bằng mục đích, nêu tiêu chí chất lượng:** ngay đầu trang cho biết quy trình này hướng tới cái gì (VD: "để code hiệu quả, dễ hiểu, dễ bảo trì, an toàn"). Người đọc biết ngay *đích đến*.
 2. **Phân vai rạch ròi TRƯỚC khi liệt kê bước:** một quy trình tốt định nghĩa vai trò, không chỉ liệt kê bước. VD với code review: Author (người viết) → Reviewer (soát domain) → người duyệt cuối (lo kiến trúc tổng thể, tính nhất quán). Mỗi vai một trách nhiệm khác nhau.
-3. **Luồng tuần tự rõ:** ai làm gì ở mỗi chặng đều rõ.
+3. **Luồng tuần tự rõ, tối giản:** tối đa 4 bước, mỗi bước một từ in hoa. Ai làm gì ở mỗi chặng đều rõ trong bảng Steps.
 4. **Quy tắc cứng tách khỏi hướng dẫn mềm, luôn kèm lý do:** VD "người viết code không được tự duyệt việc của mình" — và ghi rõ vì sao (đảm bảo khách quan). Khi có quy tắc bất di bất dịch, tách riêng.
 5. **Nhúng checklist ngay trong trang:** để người thực hiện tự xác nhận đã cân nhắc các rủi ro. Đừng để checklist rời.
 6. **Nhất quán tinh thần "nói lý do":** VD hướng dẫn viết comment code nên "giải thích *vì sao*, không giải thích *cái gì*".
@@ -488,5 +525,6 @@ CyberK Handbook
 *Playbook v2.1 — dành riêng cho CyberK. Đây là tài liệu sống: chính playbook này cũng nên được cải tiến khi CyberK bắt đầu viết handbook thật và rút ra bài học.*
 
 *Changelog:*
+*- v2.2 (2026-12-03): Thêm 2 nguyên tắc: quy trình tối đa 4 bước, Flow mỗi bước một từ in hoa; ví dụ tồi đặt trước, ví dụ tốt đặt sau. Cập nhật template Process, Handbook, Example và checklist Phần 4.*
 *- v2.1 (2026-08-25): Thêm 3 nguyên tắc mới (1.5 Có hồn, 1.6 Audience split, 1.7 Template trống trước). Thêm loại tài liệu thứ 7: AI Instruction. Cập nhật folder structure, checklist, và ví dụ thực tế.*
 *- v2.0 (2026-08-25): Thêm hệ thống 6 loại tài liệu, quy ước đặt tên, 3 template mới (Handbook, Example, Reference).*

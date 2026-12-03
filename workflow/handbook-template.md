@@ -1,8 +1,8 @@
 ---
 type: template
 tags: [handbook, template]
-created: 2026-08-25
-updated: 2026-11-30
+created-date: 2026-08-25
+updated-date: 2026-12-03
 author: anderson
 ---
 
@@ -20,13 +20,7 @@ author: anderson
 
 [Giải thích cách nghĩ + hành động cụ thể]
 
-**✅ Cách tốt:**
-
-```
-[Mẫu / ví dụ tốt]
-```
-
-Tại sao tốt: [...]
+<!-- Luôn đặt ví dụ TỒI trước, ví dụ TỐT sau -->
 
 **❌ Cách tồi:**
 
@@ -35,6 +29,14 @@ Tại sao tốt: [...]
 ```
 
 Tại sao tồi: [...]
+
+**✅ Cách tốt:**
+
+```
+[Mẫu / ví dụ tốt]
+```
+
+Tại sao tốt: [...]
 
 ---
 

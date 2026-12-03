@@ -187,6 +187,6 @@ Tại sao tồi: Tạo tâm lý tiêu cực cho tập thể và bỏ lỡ cơ h�
 - [Quy trình Onboarding Dự Án (Process)](dev-project-onboarding-process.md)
 - [Quy trình Tạo Repository Mới](../dev-new-repo/dev-new-repo-process.md)
 - [Cẩm nang Giao tiếp trong Team (Horenso)](../../03-team/team-communicate/communicate-handbook.md)
-- [Quy trình Quản lý Công việc Hàng ngày (Dev Daily)](../dev-daily/dev-daily-process.md)
+- [Quy trình Quản lý Công việc Hàng ngày (Dev Routine)](../dev-routine/routine-process.md)
 - [Cẩm nang Quản lý Board Cá nhân & Dự Án](../../05-product-owner/po-board-create/board-create-handbook.md)
 - [Quy trình Rời Dự Án (Member Leave)](../../05-product-owner/po-member-leave/member-leave-process.md)

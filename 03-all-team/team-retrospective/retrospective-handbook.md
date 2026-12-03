@@ -78,7 +78,7 @@ Dấu hiệu nào đúng thì viết vào phần *"Vấn đề mới của dự 
 - **Không có task `Done` trong cả tuần** — Hoặc không cập nhật board, hoặc task quá lớn chưa xong. Cả hai đều là vấn đề.
 - **Board không được mở đầu ngày** — Developer code theo quán tính, không theo ưu tiên. Đây là dấu hiệu nghiêm trọng nhất.
 
-> 📖 Cách tự kiểm tra board cá nhân mỗi ngày: xem [Dev Daily — Quản lý công việc cá nhân](../../04-developer/dev-daily/dev-daily-process.md). Các dấu hiệu nhìn thấy ngay trên board trong ngày *(task `Doing` quá 2 ngày, task thiếu Estimate)* thì PO xử lý ở bước CHANGE của [Internal Daily](../../05-product-owner/po-internal-daily/internal-daily-handbook.md).
+> 📖 Cách tự kiểm tra board cá nhân mỗi ngày: xem [Dev Routine — Quản lý công việc cá nhân](../../04-developer/dev-routine/routine-process.md). Các dấu hiệu nhìn thấy ngay trên board trong ngày *(task `Doing` quá 2 ngày, task thiếu Estimate)* thì PO xử lý ở bước CHANGE của [Internal Daily](../../05-product-owner/po-internal-daily/internal-daily-handbook.md).
 
 ---
 

@@ -72,7 +72,7 @@ flowchart LR
 | PO estimate cùng Tech Lead hoặc Dev có kinh nghiệm | Người làm kỹ thuật thấy được những hạng mục PO không thấy |
 | Mỗi task truy ngược được về một yêu cầu trong đầu vào; không thêm task ngoài phạm vi đó | Task không truy ngược được là scope thừa — tốn giờ mà khách không yêu cầu, và làm sai số báo giá |
 | Bản nháp task do AI tách chỉ là điểm bắt đầu — số giờ luôn do PO chốt cùng Tech Lead | AI không biết code hiện tại và phần hệ thống đang mong manh của dự án |
-| Chỉ PO tạo Milestone mới. Dev chỉ được thêm task phát sinh vào Milestone đã có theo [Dev Tasks Logs](../../04-developer/dev-tasks-logs/dev-tasks-logs-process.md) | Milestone mới là scope mới, effort mới — cần PO (và AM nếu ảnh hưởng chi phí) quyết |
+| Chỉ PO tạo Milestone mới. Dev chỉ được thêm task phát sinh vào Milestone đã có theo [Dev Task Add](../../04-developer/dev-task-add/task-add-process.md) | Milestone mới là scope mới, effort mới — cần PO (và AM nếu ảnh hưởng chi phí) quyết |
 
 ---
 
@@ -103,4 +103,4 @@ flowchart LR
 - [Khởi tạo Board](../po-board-create/board-create-process.md) — Đưa Milestone lên board, Assign và Plan
 - [Feature Request](../po-feature-request/feature-request-process.md) — Khi Milestone mới đến từ yêu cầu của khách
 - [AI Instruction tách task](./template/milestone-create-ai-instruction.md) — Bản nháp danh sách task từ BRD/PRD
-- [Dev Tasks Logs](../../04-developer/dev-tasks-logs/dev-tasks-logs-process.md) — Dev thêm task phát sinh vào Milestone đã có
+- [Dev Task Add](../../04-developer/dev-task-add/task-add-process.md) — Dev thêm task phát sinh vào Milestone đã có

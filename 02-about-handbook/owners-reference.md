@@ -27,12 +27,12 @@ Bảng tra nhanh: ai là owner (người duyệt PR) cho mục nào trong handbo
 | **Kick-off** | `05-product-owner/po-kick-off/` | Anderson | Tech Lead |
 | **Board Create** (khởi tạo board) | `05-product-owner/po-board-create/` | Anderson | Tech Lead |
 | **Internal Daily & Daily Report** | `05-product-owner/po-internal-daily/` | Anderson | PO |
-| **Dev Tasks Logs** (thêm task phát sinh) | `04-developer/dev-tasks-logs/` | Anderson | Tech Lead |
+| **Dev Task Add** (thêm task phát sinh) | `04-developer/dev-task-add/` | Anderson | Tech Lead |
 | **Bug Handling** | `06-qa/qa-bugs-handling/` | Kate | Anderson |
 | **Bug Logging** | `06-qa/qa-bugs-logs/` | Kate | Anderson |
 | **Board Management** | `05-product-owner/po-board-create/`, `po-milestone-create/`, `po-internal-daily/` | Anderson | Tech Lead |
 | **PO Handover** | `05-product-owner/po-handover/` | Anderson | Tech Lead |
-| **Dev Daily** (quản lý công việc cá nhân) | `04-developer/dev-daily/` | Anderson | Tech Lead |
+| **Dev Routine** (nhịp làm việc 24 giờ) | `04-developer/dev-routine/` | Anderson | Tech Lead |
 | **Team Communicate** (Horenso) | `03-team/team-communicate/` | Anderson | — |
 | **Project Onboarding** (tham gia dự án) | `04-developer/dev-project-onboarding/` | Anderson | Tech Lead |
 | **Member Leave** (rời dự án) | `05-product-owner/po-member-leave/` | Anderson | Tech Lead |

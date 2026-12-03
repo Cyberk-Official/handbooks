@@ -162,7 +162,7 @@ Lighter Platform Integration: 80% done, on track for the Nov 20 release
 
 *"Worked on frontend"* — frontend có 50 component, làm cái nào? *"Fixed some bugs"* — bug nào? *"Progressing well"* — so với cái gì? Khách đọc xong vẫn phải nhắn hỏi PO.
 
-> Câu 1 chỉ đúng khi member log đủ việc trên board — mỗi việc làm trong ngày là một task có tên, kể cả task phát sinh *(xem [Dev Tasks Logs](../../04-developer/dev-tasks-logs/dev-tasks-logs-handbook.md))*. Board thiếu việc thì Daily Report cũng thiếu.
+> Câu 1 chỉ đúng khi member log đủ việc trên board — mỗi việc làm trong ngày là một task có tên, kể cả task phát sinh *(xem [Dev Task Add](../../04-developer/dev-task-add/task-add-handbook.md))*. Board thiếu việc thì Daily Report cũng thiếu.
 
 ### Production Metrics — Khi dự án đã launch
 

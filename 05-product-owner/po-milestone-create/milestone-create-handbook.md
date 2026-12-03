@@ -126,7 +126,7 @@ Tại sao tốt: Dev chỉ ra phần PO không thấy. Task được tách nhỏ
 
 Khi khách hỏi effort của tuần này, PO không có số để trả lời. Khó thấy hơn là chuyện Estimate còn là dữ liệu để đánh giá team và để báo giá dự án sau. Cột Estimate bỏ trống hoặc điền đại thì số liệu đánh giá và thực tế không khớp nhau, và lần báo giá tới lại phải đoán.
 
-Vì vậy task mới lên board lúc nào cũng có số giờ, ước lượng cùng người sẽ làm — kể cả task phát sinh giữa sprint trong buổi [Internal Daily](../po-internal-daily/internal-daily-process.md), và task Dev tự thêm khi phát hiện việc trong lúc làm *(user flow bị sót, Code Refactor, Research, tách task quá 4 tiếng — xem [Dev Tasks Logs](../../04-developer/dev-tasks-logs/dev-tasks-logs-process.md))*. Dev chỉ được thêm task vào Milestone đã có; Milestone mới luôn đi qua quy trình này.
+Vì vậy task mới lên board lúc nào cũng có số giờ, ước lượng cùng người sẽ làm — kể cả task phát sinh giữa sprint trong buổi [Internal Daily](../po-internal-daily/internal-daily-process.md), và task Dev tự thêm khi phát hiện việc trong lúc làm *(user flow bị sót, Code Refactor, Research, tách task quá 4 tiếng — xem [Dev Task Add](../../04-developer/dev-task-add/task-add-process.md))*. Dev chỉ được thêm task vào Milestone đã có; Milestone mới luôn đi qua quy trình này.
 
 ---
 
@@ -150,6 +150,6 @@ Vì vậy task mới lên board lúc nào cũng có số giờ, ước lượng 
 - [Quy trình Tạo Milestone](./milestone-create-process.md) — `DEFINE → BREAKDOWN → ESTIMATE`
 - [Mẫu Milestone & Task](./milestone-create-example.md)
 - [AI Instruction tách task](./template/milestone-create-ai-instruction.md) — Đưa cho AI cùng BRD/PRD để có bản nháp danh sách task
-- [Dev Tasks Logs](../../04-developer/dev-tasks-logs/dev-tasks-logs-process.md) — Dev thêm task phát sinh vào Milestone đã có
+- [Dev Task Add](../../04-developer/dev-task-add/task-add-process.md) — Dev thêm task phát sinh vào Milestone đã có
 - [Khởi tạo Board](../po-board-create/board-create-process.md) — Board Rule, 8 cột
 - [Feature Request](../po-feature-request/feature-request-process.md) — Khi khách thêm Milestone mới

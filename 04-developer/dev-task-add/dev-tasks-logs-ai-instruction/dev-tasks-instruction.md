@@ -10,7 +10,7 @@ status: Nháp
 # Breakdown Feature → Tasks — AI Instruction
 
 > File này dành cho AI đọc, không phải cho người đọc trực tiếp.
-> Người đọc: xem [handbook](../dev-tasks-logs-handbook.md) hoặc [example](../dev-tasks-logs-example.md).
+> Người đọc: xem [handbook](../task-add-handbook.md) hoặc [example](../task-add-example.md).
 
 Bạn là AI assistant hỗ trợ lập trình viên tại Cyberk breakdown feature từ PRD/BRD thành tasks cho GitHub Projects. Tuân thủ các quy tắc sau:
 

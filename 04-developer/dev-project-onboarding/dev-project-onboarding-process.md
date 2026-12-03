@@ -113,7 +113,7 @@ flowchart TD
 - [ ] **Day 1 (Chiều):** Đã tạo `.env` từ `.env.example`, điền đủ cấu hình development và chạy thành công ứng dụng trên máy cá nhân.
 - [ ] **Day 1 (Chiều):** Đã chạy thử bộ test tự động trên máy cá nhân và toàn bộ bài test đều pass.
 - [ ] **Day 1 (Chiều):** Đã mở PR cập nhật lại các bước chưa rõ trong `README.md` (nếu phát hiện sai sót).
-- [ ] **Day 2 (Sáng):** Đã tham gia Daily meeting, cập nhật task của mình trên Board dự án theo [Quy trình Dev Daily](../dev-daily/dev-daily-process.md).
+- [ ] **Day 2 (Sáng):** Đã tham gia Daily meeting, cập nhật task của mình trên Board dự án theo [Quy trình Dev Routine](../dev-routine/routine-process.md).
 - [ ] **Day 2 (Sáng):** Đã tạo branch đúng quy chuẩn, thực hiện task kết hợp AI và tự kiểm thử cẩn thận.
 - [ ] **Day 2 (Chiều):** Đã mở Pull Request đầu tiên kèm mô tả rõ ràng, tag Product Owner review và xử lý feedback.
 - [ ] **Day 2 (Chiều):** Pull Request đầu tiên đã được merge vào nhánh chính của dự án.
@@ -127,6 +127,6 @@ flowchart TD
 - [Quy trình Tạo Repository Mới](../dev-new-repo/dev-new-repo-process.md)
 - [Quy trình Rời Dự Án (Member Leave)](../../05-product-owner/po-member-leave/member-leave-process.md)
 - [Cẩm nang Giao tiếp trong Team (Horenso)](../../03-team/team-communicate/communicate-handbook.md)
-- [Quy trình Quản lý Công việc Hàng ngày (Dev Daily)](../dev-daily/dev-daily-process.md)
+- [Quy trình Quản lý Công việc Hàng ngày (Dev Routine)](../dev-routine/routine-process.md)
 - [Cẩm nang Quản lý Board Dự Án](../../05-product-owner/po-board-create/board-create-handbook.md)
 - [Internal Daily & Daily Report (PO)](../../05-product-owner/po-internal-daily/internal-daily-process.md)
