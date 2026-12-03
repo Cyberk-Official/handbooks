@@ -8,7 +8,7 @@ status: Nháp
 voice-check: pending
 ---
 
-# Buổi call đầu tiên với đối tác — Cẩm nang cho người bán hàng
+# Sổ tay buổi call đầu tiên với đối tác
 
 **Người chịu trách nhiệm:** Anderson
 **Cập nhật lần cuối:** 2026-10-26

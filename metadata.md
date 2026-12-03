@@ -44,7 +44,7 @@ Quy ước chung xem metadata-rule.
 | `personal-management` | Quản lý công việc cá nhân |
 | `policy` | Chính sách của Cyberk |
 | `media` | Tài liệu của team Media (kịch bản, quay dựng, review, đăng & ads) |
-| `dev-routine` | Nhịp làm việc 24 giờ của Developer |
+| `dev-routine` | Daily Routine của Developer |
 | `setup` | Khởi tạo, cài đặt |
 | `workflow` | Luồng công việc |
 

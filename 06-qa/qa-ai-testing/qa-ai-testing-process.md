@@ -6,7 +6,7 @@ author: anderson
 status: Nháp
 ---
 
-# Quy trình AI Testing: Scenario → Run → Report
+# Quy trình kiểm thử bằng AI
 
 **Owner (DRI):** QA Lead
 **Trạng thái:** Nháp
@@ -113,7 +113,7 @@ flowchart LR
 | 3.6 | **Gửi khách** qua team chat chung, kèm tin nhắn tóm tắt | QA | Khách nhận báo cáo | ≤ 1 ngày làm việc sau lần RUN |
 | 3.7 | **Đóng vòng:** đưa "flow cần cập nhật" về giai đoạn SCENARIO; lên lịch re-test các fix | QA | Scenario được cập nhật; lịch re-test | Trong tuần |
 
-Chi tiết cách viết và trình bày báo cáo: [qa-bugs-report/](../qa-bugs-report/).
+Chi tiết cách viết và trình bày báo cáo: [qa-bugs-report/](../qa-bugs-report/qa-bugs-report-handbook.md).
 
 ---
 
@@ -202,7 +202,7 @@ Một scenario tốt là scenario **AI chạy được mà không phải hỏi l
 
 ## Links
 
-- [Báo cáo QA cho khách](../qa-bugs-report/): handbook, template, ví dụ
+- [Báo cáo QA cho khách](../qa-bugs-report/qa-bugs-report-handbook.md): handbook, template, ví dụ
 - [Phân loại Severity & SLA](../qa-bugs-handling/bug-severity-sla-handbook.md): P0 → P3
 - [Quy trình xử lý bug](../qa-bugs-handling/bug-handling-process.md): alert, assign, verify
 - [Quy trình log bug trên GitHub](../qa-bugs-logs/qa-bugs-logs-process.md): format ticket

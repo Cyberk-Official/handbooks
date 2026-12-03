@@ -6,7 +6,7 @@ updated-date: 2026-11-30
 author: anderson
 ---
 
-# Ban hành Quyết định / Policy
+# Quy trình ban hành quyết định và policy
 
 **Người chịu trách nhiệm:** CEO
 **Cập nhật lần cuối:** 2026-08-29

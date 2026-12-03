@@ -6,7 +6,7 @@ updated-date: 2026-12-02
 author: anderson
 ---
 
-# QA Report Theme: chuẩn trình bày báo cáo QA cho khách
+# Cách trình bày QA Report
 
 File này là **bộ quy tắc trình bày**: cách biến **báo cáo nội bộ dạng Markdown** thành **báo cáo HTML cho khách** đúng chuẩn Cyberk. Quy trình làm báo cáo từ đầu đến cuối nằm ở [sổ tay viết QA report](../qa-bugs-report-handbook.md).
 
@@ -272,7 +272,7 @@ Toàn bộ báo cáo chỉ dùng **Satoshi** (đã có sẵn trong CSS). Không 
 - [ ] `--pages` trên `<body>` bằng đúng số `<section class="page">`. Footer đánh số đủ từ `01 / NN` đến `NN / NN`.
 - [ ] Pass + Fail + Blocked = Run. Các số KPI khớp với scenario index.
 - [ ] Mọi issue có P0–P3, có mã, có link `#SC-xxx` tới trang scenario. Mỗi Fail có một trang Defect detail.
-- [ ] P0/P1 đã có ticket GitHub (xem [qa-bugs-logs](../../qa-bugs-logs/)).
+- [ ] P0/P1 đã có ticket GitHub (xem [qa-bugs-logs](../../qa-bugs-logs/qa-bugs-logs-process.md)).
 - [ ] Mọi ảnh hiển thị được, không ảnh nào lộ dữ liệu nhạy cảm.
 - [ ] Xem PDF từng trang: không có chữ hay ảnh nào bị cắt ở chân trang.
 - [ ] Trang Next steps đã được PO duyệt.

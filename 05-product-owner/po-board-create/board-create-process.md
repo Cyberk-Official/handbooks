@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# Khởi tạo Board dự án trên Google Sheet
+# Quy trình tạo board dự án trên Google Sheet
 
 **Người chịu trách nhiệm:** PO dự án
 **Cập nhật lần cuối:** 2026-11-26

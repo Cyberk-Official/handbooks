@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# Săn video viral — Cẩm nang cho Content Writer
+# Sổ tay tìm video viral
 
 **Người chịu trách nhiệm:** Content Writer
 **Cập nhật lần cuối:** 2026-11-28

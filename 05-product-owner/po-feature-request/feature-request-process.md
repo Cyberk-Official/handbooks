@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# Tiếp nhận và Xử lý Yêu cầu Tính năng Mới (Feature Request)
+# Quy trình xử lý Feature Request
 
 **Người chịu trách nhiệm:** PO dự án
 **Cập nhật lần cuối:** 2026-11-19
@@ -26,7 +26,7 @@ Quy trình này đảm bảo mọi **Feature Request** đều được tiếp nh
 - **Chưa được mô tả** trong Scope of Work (SoW) của Proposal hoặc trong Hợp đồng.
 - Tốn công sức đáng kể của team: **lớn hơn 20 giờ làm việc (`> 20h`)**.
 
-*(Xem giải thích chi tiết tại [Cẩm nang cho PO](./feature-request-handbook.md#thế-nào-là-một-yêu-cầu-tính-năng-feature-request))*
+*(Xem giải thích chi tiết tại [Sổ tay xử lý Feature Request](./feature-request-handbook.md#thế-nào-là-một-yêu-cầu-tính-năng-feature-request))*
 
 ---
 
@@ -114,7 +114,7 @@ flowchart LR
 ## Links
 
 - [Tạo Milestone](../po-milestone-create/milestone-create-process.md) — Mỗi Feature Request là một Milestone mới: đặt tên, tách task, estimate
-- [Xử lý Feature Request — Cẩm nang cho PO](./feature-request-handbook.md) — Định nghĩa, hướng dẫn cách nghĩ, mẫu tốt/tồi
+- [Sổ tay xử lý Feature Request](./feature-request-handbook.md) — Định nghĩa, hướng dẫn cách nghĩ, mẫu tốt/tồi
 - [Mẫu BRD & Báo giá mở rộng](./template/feature-request-brd-template.md) — File mẫu chuẩn PO và Tech Lead điền xuyên suốt 4 bước
 - [AI Instruction viết BRD](./template/feature-request-brd-ai-instruction.md) — Đưa cho AI cùng ghi chú buổi họp để có bản nháp BRD
 - [Mẫu tin nhắn & phản hồi](./feature-request-example.md) — Tất cả mẫu tin nhắn cho mọi tình huống

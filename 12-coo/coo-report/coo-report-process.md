@@ -7,7 +7,7 @@ author: neo
 status: Nháp
 ---
 
-# REPORT — Process
+# Quy trình báo cáo vận hành cuối ngày
 
 **Người chịu trách nhiệm:** COO
 **Cập nhật lần cuối:** 2026-11-30

@@ -5,7 +5,7 @@ created-date: 2026-09-11
 author: Kate
 ---
 
-# Quy trình Log Bug trên GitHub
+# Quy trình log bug trên GitHub
 
 **Owner (DRI):** QA Lead
 **Trạng thái:** Nháp
@@ -121,6 +121,6 @@ flowchart LR
 ## Links
 
 - [Cẩm nang tạo Bug trên GitHub](qa-bugs-logs-handbook.md) — Hướng dẫn chi tiết cách viết từng mục, mẫu report và ví dụ tốt/tồi
-- [Quy trình Xử lý Bugs](../qa-bugs-handling/bug-handling-process.md) — Quy trình end-to-end xử lý bug từ tiếp nhận đến đóng
+- [Quy trình xử lý bug](../qa-bugs-handling/bug-handling-process.md) — Quy trình end-to-end xử lý bug từ tiếp nhận đến đóng
 - [Phân loại Severity & SLA](../qa-bugs-handling/bug-severity-sla-handbook.md) — Bảng phân loại P0→P3, chart và deadline phản hồi
 - [Mẫu tin nhắn tiếp nhận](../qa-bugs-handling/acknowledgment-messages-example.md) — Bộ mẫu tin nhắn chuẩn khi trao đổi với khách

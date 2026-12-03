@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# Member Retraining — Đào tạo lại
+# Quy trình đào tạo lại
 
 **Người chịu trách nhiệm:** Anderson (CEO) + CTO (kỹ thuật)
 **Cập nhật lần cuối:** 2026-09-06
@@ -89,10 +89,10 @@ Quy trình này **không phải kỷ luật** — đây là cơ hội cuối cù
 |---------|-----------|
 | ✅ Đạt toàn bộ mục tiêu | Tiếp tục làm việc. Ghi nhận tiến bộ. Theo dõi thêm 60 ngày |
 | ⚠️ Đạt một phần — còn tiềm năng | Anderson quyết định case-by-case: gia hạn 15 ngày hoặc chuyển sang vị trí phù hợp hơn |
-| ❌ Không đạt | Chuyển sang [hr-member-left](../hr-member-left/) |
+| ❌ Không đạt | Chuyển sang [hr-member-left](../hr-member-left/hr-member-left-process.md) |
 
 ## Links
 
 - [Có thể đến từ → Member Warning](../hr-member-warning/hr-member-warning-process.md)
 - [Nếu không đạt → Member Left](../hr-member-left/hr-member-left-process.md)
-- [Onboarding lại dự án (nếu cần)](../../04-developer/dev-project-onboarding/)
+- [Onboarding lại dự án (nếu cần)](../../04-developer/dev-project-onboarding/dev-project-onboarding-process.md)

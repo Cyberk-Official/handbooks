@@ -45,7 +45,7 @@ flowchart LR
 | Bước | Trạng thái |
 |---|---|
 | CLEAN | ✅ Xong |
-| BUILD | ⏳ Tiếp theo |
+| BUILD | ⏳ Đang làm — đã có cấu hình, build thử **thành công** (17 giây, 0 link chết) |
 | DEPLOY | Chờ BUILD |
 | DOMAIN | Làm sau |
 
@@ -57,10 +57,12 @@ flowchart LR
 |---|---|
 | Bỏ mẹo làm tròn 10–15% và giảm giá 50% ở Feature Request | Mọi số giờ tính đúng đơn giá chuẩn `$25/giờ` |
 | Đổi tên khách & dự án thật | Jon → **David**, Koto/Gauld → **Helios**, RIZ → Orion, Precept → Vega, Blockwrap → Lyra, … URL staging thật → `*.helios.example` |
-| Sửa link hỏng | 45 → **0** |
+| Sửa link hỏng | 70 → **0**, kiểm theo đúng luật của VitePress: không link ra ngoài repo, không link tới folder thiếu README, không link tới `.html`/`.pdf` (chuyển sang bản trên GitHub) |
 | Đổi link wiki `[[ ]]` | 6 → **0** |
 | Chuẩn hoá metadata | `created:`/`updated:` → `created-date:`/`updated-date:` (32 file) |
 | Bỏ thông tin cụ thể dễ lệch | Bảng "Đặt tên Board" có tên dự án mẫu |
+| Bỏ README con ít thông tin | 40 README ở folder chủ đề → bỏ. Chỉ giữ README tổng của mỗi mảng; link cũ chuyển sang trang Process của chủ đề. Playbook đã ghi lại quy tắc này |
+| Cây thư mục trong README gốc | Viết lại cho khớp thực tế (thêm 00, 09, 10, 11, 13, 14 và các folder con còn thiếu) |
 | Rác | `.DS_Store` gỡ khỏi Git, thêm vào `.gitignore` |
 
 **Còn chờ quyết:**
@@ -92,8 +94,8 @@ handbook/
 
 | Tính năng | Cách làm |
 |---|---|
-| **Trang chủ** | `README.md` gốc. Mỗi `README.md` trong folder thành trang đầu của folder đó (rewrite `README.md` → `index.md` khi build, không đổi tên file thật) |
-| **Menu trái** | Tự sinh: mỗi folder số (`00-account` → `14-contract-dev`) là một nhóm, xếp theo số. Tên mục lấy từ tiêu đề `#` của từng trang. Thêm trang mới không phải sửa cấu hình |
+| **Trang chủ** | `README.md` gốc. README tổng của mỗi mảng thành trang đầu của mảng đó (rewrite `README.md` → `index.md` khi build, không đổi tên file thật). Folder chủ đề không có README |
+| **Menu trái** | Tự sinh: mỗi folder số (`00-account` → `14-contract-dev`) là một nhóm, xếp theo số. Tên mục lấy từ tiêu đề `#` của từng trang; tên folder chủ đề lấy từ tiêu đề trang Process (bỏ phần sau "—"). Thêm trang mới không phải sửa cấu hình |
 | **Menu trên** | Vài lối tắt theo vai trò: Cyberk Way · Developer · PO · QA · HR |
 | **Mục lục bên phải** | Tự sinh từ các tiêu đề `##`, `###` trong trang |
 | **Sơ đồ** | `vitepress-plugin-mermaid` → 38 Flow hiển thị đúng, có cả dark mode |
@@ -101,7 +103,7 @@ handbook/
 | **Đề xuất sửa** | Nút *"Đề xuất sửa trang này"* → mở file trên GitHub → Pull Request. Đúng [quy trình đóng góp](./02-about-handbook/contributing-process.md) |
 | **Cập nhật lần cuối** | Lấy tự động từ Git, không phải ghi tay |
 | **Giao diện tiếng Việt** | "Trên trang này", "Trang trước / Trang sau", "Tìm kiếm"… |
-| **Loại khỏi web** | `node_modules/`, `solution.md`, các folder `*-ai-instruction/`, file PDF/HTML |
+| **Loại khỏi web** | `node_modules/`, `solution.md`, `metadata.md`, `workflow/`. File PDF/HTML không lên web, link tới chúng mở bản trên GitHub. Các folder `*-ai-instruction/` **vẫn lên web** (vì có trang link tới) nhưng không hiện trên menu |
 
 ### 2.3. Phác thảo cấu hình
 
@@ -119,7 +121,7 @@ export default withMermaid(defineConfig({
   description: 'Cách Cyberk làm việc',
   cleanUrls: true,
   lastUpdated: true,
-  srcExclude: ['**/node_modules/**', 'solution.md', '**/*-ai-instruction/**'],
+  srcExclude: ['**/node_modules/**', 'solution.md', 'metadata.md', 'workflow/**'],
   rewrites: { /* README.md → index.md cho mọi folder */ },
   themeConfig: {
     sidebar,
@@ -155,7 +157,9 @@ export default withMermaid(defineConfig({
 | 5 | **Duyệt giao diện** | Anderson |
 
 Kiểm tra trước khi sang DEPLOY:
-- [ ] `npm run docs:build` chạy không lỗi
+- [x] `npm run docs:build` chạy không lỗi — VitePress dừng build nếu có link chết, nên build qua = 0 link chết
+- [ ] Các trang `01-cyberk-way` có tiêu đề `#` (hiện menu đang hiện tên file không dấu, VD "0.1 Loi Noi Dau")
+- [ ] Xoá folder lỗi thời `04-developer/dev-task-add/dev-tasks-logs-ai-instruction/`
 - [ ] Menu đủ 15 nhóm, đúng thứ tự
 - [ ] Mermaid hiện đúng ở mọi trang Process
 - [ ] Tìm "Daily Report" ra đúng trang Internal Daily

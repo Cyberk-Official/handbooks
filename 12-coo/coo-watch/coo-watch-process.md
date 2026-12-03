@@ -7,7 +7,7 @@ author: neo
 status: Nháp
 ---
 
-# WATCH — Process
+# Quy trình dự Retrospective cùng team
 
 **Người chịu trách nhiệm:** COO
 **Cập nhật lần cuối:** 2026-11-30

@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# Duyệt, Đăng & Chạy ads — Cẩm nang cho Content Writer
+# Sổ tay duyệt và đăng video
 
 **Người chịu trách nhiệm:** Content Writer
 **Cập nhật lần cuối:** 2026-11-28

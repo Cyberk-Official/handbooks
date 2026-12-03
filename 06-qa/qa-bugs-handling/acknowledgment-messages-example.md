@@ -6,14 +6,14 @@ updated-date: 2026-08-25
 author: anderson
 ---
 
-# 💬 Mẫu Tin Nhắn — Tốt vs Không Tốt
+# Mẫu tin nhắn phản hồi bug
 
 > QA giao tiếp với khách qua **tin nhắn** (Telegram), không phải email.
 > Viết ngắn, thân thiện, đi thẳng vào vấn đề. Không cần "Dear", "Best regards".
 
 ---
 
-## ✅ Mẫu TỐT
+## ✅ Mẫu tốt
 
 ### 1. Tiếp nhận nhanh
 
@@ -111,7 +111,7 @@ Tốt vì: Không đổ lỗi, không nói "works on our end", hỏi cụ thể,
 
 ---
 
-## ❌ Mẫu KHÔNG TỐT
+## ❌ Mẫu chưa tốt
 
 ### 1. ❌ Quá ngắn, thiếu info
 

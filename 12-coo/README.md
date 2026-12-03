@@ -2,12 +2,12 @@
 type: delivery
 tags: [handbook, process, project-management, workflow]
 created-date: 2026-11-30
-updated-date: 2026-11-30
+updated-date: 2026-12-03
 author: neo
 status: Nháp
 ---
 
-# COO Handbook
+# COO
 
 Tại Cyberk, **PO** cầm lái từng dự án, còn **COO** cầm lái **cách tất cả các dự án được làm**. COO không làm thay PO, không giao task thay Tech Lead. Việc của COO là đảm bảo quy trình **DEV + PO** chạy đúng mỗi ngày, và khi quy trình chạy chưa tốt thì sửa quy trình, không đi chữa cháy từng dự án.
 
@@ -55,7 +55,7 @@ flowchart LR
 | **FIX là sửa quy trình, không phải sửa người** | Sửa một người thì chỉ sửa được một lần. Sửa quy trình thì cả công ty không lặp lại lỗi đó |
 | **Sửa quy trình theo Poka-yoke — làm sao để không thể sai, thay vì nhắc đừng sai** | Con người luôn quên, nhất là khi bận. Xem [Poka-yoke](./coo-fix/coo-fix-handbook.md#fix--sửa-thế-nào-để-lỗi-không-lặp-lại-poka-yoke) |
 | **Mọi thay đổi quy trình được Anderson duyệt ở bước DISCUSS trước khi triển khai** | Handbook là nguồn sự thật duy nhất của cả công ty. Một thay đổi chưa duyệt mà đã áp dụng sẽ tạo ra hai phiên bản quy trình |
-| **Viết vào handbook trước, thông báo sau** | Theo [Playbook](../workflow/playbook.md) 1.1: quyết định chỉ nằm trên Telegram sẽ trôi mất |
+| **Viết vào handbook trước, thông báo sau** | Theo [Playbook](https://github.com/cyberk-io/gitbook/blob/main/workflow/playbook.md) 1.1: quyết định chỉ nằm trên Telegram sẽ trôi mất |
 | **Ngày nào cũng REPORT lúc 16:30, kể cả ngày không có vấn đề** | "Không có vấn đề" cũng là thông tin. Báo cáo đều đặn tạo thói quen, theo đúng tinh thần [Horenso](../03-all-team/team-communicate/communicate-handbook.md) |
 
 ---
@@ -64,10 +64,10 @@ flowchart LR
 
 | Thứ tự | Folder | Bước | Nội dung cốt lõi | Trạng thái |
 |:------:|--------|------|------------------|------------|
-| **1** | [`coo-check/`](./coo-check/) | CHECK | `LISTEN → TRACK → SCAN`: tin nhắn khách, tiến độ file Management, delta report source code | 🟢 Đã có bản nháp |
-| **2** | [`coo-watch/`](./coo-watch/) | WATCH | `ANNOUNCE → WATCH → CORRECT` trong buổi Retrospective của các team | 🟢 Đã có bản nháp |
-| **3** | [`coo-fix/`](./coo-fix/) | FIX | `FIX → DISCUSS → DEPLOY`: sửa handbook, thảo luận & duyệt, triển khai xuống team | 🟢 Đã có bản nháp |
-| **4** | [`coo-report/`](./coo-report/) | REPORT | Báo cáo cuối ngày 3 phần: Tiến độ → Hiện tượng → Giải pháp | 🟢 Đã có bản nháp |
+| **1** | [`coo-check/`](./coo-check/coo-check-process.md) | CHECK | `LISTEN → TRACK → SCAN`: tin nhắn khách, tiến độ file Management, delta report source code | 🟢 Đã có bản nháp |
+| **2** | [`coo-watch/`](./coo-watch/coo-watch-process.md) | WATCH | `ANNOUNCE → WATCH → CORRECT` trong buổi Retrospective của các team | 🟢 Đã có bản nháp |
+| **3** | [`coo-fix/`](./coo-fix/coo-fix-process.md) | FIX | `FIX → DISCUSS → DEPLOY`: sửa handbook, thảo luận & duyệt, triển khai xuống team | 🟢 Đã có bản nháp |
+| **4** | [`coo-report/`](./coo-report/coo-report-process.md) | REPORT | Báo cáo cuối ngày 3 phần: Tiến độ → Hiện tượng → Giải pháp | 🟢 Đã có bản nháp |
 
 
 ---
@@ -85,4 +85,4 @@ flowchart LR
 - [Cẩm nang Developer](../04-developer/README.md) — Quy trình DEV mà COO kiểm tra
 - [Giao tiếp trong team — Horenso](../03-all-team/team-communicate/communicate-handbook.md) — Gốc của cách báo cáo
 - [Quy trình đề xuất & duyệt handbook](../02-about-handbook/contributing-process.md) — Đường đi của một đề xuất FIX
-- [Lập 4 group chat](../00-account/team-chat-groups/chat-groups-handbook.md) — COO là admin group `Devs` và `Internal` của mọi dự án
+- [Lập 4 group chat](../13-bootstrap/create-chat-groups/chat-groups-handbook.md) — COO là admin group `Devs` và `Internal` của mọi dự án

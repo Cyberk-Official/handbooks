@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# Chạy buổi Retrospective cuối sprint
+# Quy trình Retrospective cuối sprint
 
 **Người chịu trách nhiệm:** PO
 **Cập nhật lần cuối:** 2026-12-01

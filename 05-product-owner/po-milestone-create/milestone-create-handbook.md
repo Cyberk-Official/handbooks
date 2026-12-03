@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# Tạo Milestone — Cẩm nang cho PO
+# Sổ tay tạo Milestone
 
 **Người chịu trách nhiệm:** PO dự án
 **Cập nhật lần cuối:** 2026-11-26
@@ -36,7 +36,7 @@ Xem [mẫu đặt tên Milestone](./milestone-create-example.md#1-milestone).
 
 ---
 
-## Tách Milestone thành task: vì sao phải có UX/UI, QA, Code Refactor và xử lý lỗi?
+## Bốn task Milestone nào cũng phải có
 
 Đây là 3 luật đầu tiên trong Board Rule *(nằm ở tab `README` của mọi board, xem đủ ở phần quy tắc cứng của [quy trình Khởi tạo Board](../po-board-create/board-create-process.md))*. Ba luật này là ba việc **dễ bị quên nhất** — không có dòng trên board thì không ai làm:
 

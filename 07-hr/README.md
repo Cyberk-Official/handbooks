@@ -1,4 +1,4 @@
-# 👥 HR — Con người
+# HR
 
 > **Đối tượng:** HR, Admin, Team Leader
 > **Mục đích:** Chuẩn hóa quy trình đón nhân viên mới, hướng dẫn ngày đầu, và ban hành chính sách.
@@ -9,6 +9,6 @@
 
 | Folder | Chủ đề | Đối tượng chính |
 |--------|--------|----------------|
-| [newbie-getting-started/](./newbie-getting-started/) | Ngày đầu tiên cho newbie | Nhân viên mới |
-| [admin-welcoming-newbie/](./admin-welcoming-newbie/) | Chuẩn bị đón người mới | HR / Admin |
-| [leader-policy-issuance/](./leader-policy-issuance/) | Ban hành chính sách | Team Leader |
+| [newbie-getting-started/](./newbie-getting-started/getting-started-process.md) | Ngày đầu tiên cho newbie | Nhân viên mới |
+| [admin-welcoming-newbie/](./admin-welcoming-newbie/welcoming-newbie-process.md) | Chuẩn bị đón người mới | HR / Admin |
+| [leader-policy-issuance/](./leader-policy-issuance/policy-issuance-process.md) | Ban hành chính sách | Team Leader |

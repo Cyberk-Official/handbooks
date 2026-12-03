@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# Giới hạn runtime Solana — Sổ tay cho Lead và Dev
+# Giới hạn runtime Solana
 
 **Người chịu trách nhiệm:** Anderson (mặc định theo [owners-reference](../../02-about-handbook/owners-reference.md), chưa gán owner riêng)
 **Cập nhật lần cuối:** 2026-11-19

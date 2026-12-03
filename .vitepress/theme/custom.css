@@ -1,0 +1,189 @@
+/* ==========================================================================
+   Cyberk Handbook Theme — theo ngôn ngữ thiết kế của Cyberk Tech Labs
+   - Đen trắng là chính. Đỏ #D9212E chỉ là điểm nhấn hiếm hoi.
+   - Đường kẻ mảnh 1px, góc bo nhỏ, nhãn viết hoa giãn chữ rộng.
+   - Chữ: Be Vietnam Pro (đủ dấu tiếng Việt, gần Satoshi).
+          Fauna — đã khai báo nhưng KHÔNG dùng mặc định. Chỉ dùng khi thật sự cần
+          điểm nhấn, và chỉ cho chữ Latin không dấu (Fauna không có dấu tiếng Việt).
+   ========================================================================== */
+
+@font-face {
+  font-family: 'Fauna';
+  src: url('/fonts/fauna.otf') format('opentype');
+  font-weight: 400;
+  font-display: swap;
+}
+
+:root {
+  --ck-ink: #000000;
+  --ck-grey: #717070;
+  --ck-grey-2: #a1a1aa;
+  --ck-line: #e4e4e7;
+  --ck-soft: #f4f4f5;
+  --ck-red: #d9212e;
+
+  --vp-font-family-base: 'Be Vietnam Pro', system-ui, -apple-system, sans-serif;
+  --vp-font-family-mono: 'JetBrains Mono', ui-monospace, Menlo, monospace;
+
+  /* "Brand" = mực đen — link, mục đang chọn, nút */
+  --vp-c-brand-1: #000000;
+  --vp-c-brand-2: #27272a;
+  --vp-c-brand-3: #3f3f46;
+  --vp-c-brand-soft: rgba(0, 0, 0, 0.05);
+
+  --vp-c-bg: #ffffff;
+  --vp-c-bg-alt: #ffffff;
+  --vp-c-bg-elv: #ffffff;
+  --vp-c-bg-soft: var(--ck-soft);
+
+  --vp-c-text-1: #000000;
+  --vp-c-text-2: var(--ck-grey);
+  --vp-c-text-3: var(--ck-grey-2);
+
+  --vp-c-border: var(--ck-line);
+  --vp-c-divider: var(--ck-line);
+  --vp-c-gutter: var(--ck-line);
+
+  --vp-button-brand-bg: #000000;
+  --vp-button-brand-hover-bg: #27272a;
+  --vp-button-brand-active-bg: #3f3f46;
+  --vp-button-brand-text: #ffffff;
+  --vp-button-brand-border: #000000;
+
+  --vp-code-bg: var(--ck-soft);
+  --vp-code-color: #000000;
+  --vp-code-block-bg: var(--ck-soft);
+
+  --vp-custom-block-tip-bg: var(--ck-soft);
+  --vp-custom-block-tip-border: transparent;
+  --vp-custom-block-info-bg: var(--ck-soft);
+  --vp-custom-block-info-border: transparent;
+  --vp-custom-block-warning-bg: var(--ck-soft);
+  --vp-custom-block-warning-border: transparent;
+  --vp-custom-block-danger-bg: rgba(217, 33, 46, 0.06);
+  --vp-custom-block-danger-border: transparent;
+
+  --vp-layout-max-width: 1440px;
+}
+
+.dark {
+  --ck-ink: #ffffff;
+  --ck-grey: #a1a1aa;
+  --ck-grey-2: #71717a;
+  --ck-line: #27272a;
+  --ck-soft: #111113;
+
+  --vp-c-brand-1: #ffffff;
+  --vp-c-brand-2: #e4e4e7;
+  --vp-c-brand-3: #d4d4d8;
+  --vp-c-brand-soft: rgba(255, 255, 255, 0.08);
+
+  --vp-c-bg: #000000;
+  --vp-c-bg-alt: #000000;
+  --vp-c-bg-elv: #0a0a0b;
+  --vp-c-bg-soft: var(--ck-soft);
+
+  --vp-c-text-1: #ffffff;
+  --vp-c-text-2: var(--ck-grey);
+  --vp-c-text-3: var(--ck-grey-2);
+
+  --vp-button-brand-bg: #ffffff;
+  --vp-button-brand-hover-bg: #e4e4e7;
+  --vp-button-brand-active-bg: #d4d4d8;
+  --vp-button-brand-text: #000000;
+  --vp-button-brand-border: #ffffff;
+
+  --vp-code-color: #ffffff;
+}
+
+/* ---------- Thanh menu trên ---------- */
+/* Header: nền trắng liền, một đường kẻ mảnh chạy hết chiều ngang */
+.VPNav { border-bottom: 1px solid var(--ck-line); }
+.VPNavBar,
+.VPNavBar .content-body { background-color: var(--vp-c-bg) !important; border-bottom: none !important; }
+.VPNavBarTitle .title,
+.VPNavBarTitle.has-sidebar .title { border-bottom: none !important; }
+.VPNavBar .divider,
+.VPNavBar .divider-line { display: none !important; }
+/* Bỏ các vạch đứng ngăn menu · nút sáng tối · GitHub */
+.VPNavBar .content-body > *::before { display: none !important; }
+.VPNavBar .content-body .appearance,
+.VPNavBar .content-body .social-links { margin-left: 16px; }
+
+.VPNavBarTitle .logo { height: 22px; width: auto; margin-right: 10px; }
+.VPNavBarTitle .title { font-size: 16px; font-weight: 600; letter-spacing: -0.01em; }
+.VPNavBarMenuLink { font-size: 14px !important; font-weight: 500 !important; }
+.VPNavBarMenuLink.active { text-decoration: underline; text-underline-offset: 6px; }
+
+/* ---------- Sidebar (mẫu C: mục lục có mô tả) ---------- */
+.VPSidebar { border-right: 1px solid var(--ck-line); }
+.VPSidebar .group + .group { border-top: 1px solid var(--ck-line); padding-top: 6px; }
+.VPSidebarItem.level-0 { padding-bottom: 6px; }
+.VPSidebarItem .indicator { display: none; }
+
+/* Mảng: icon · tên · số chủ đề */
+.VPSidebarItem.level-0 > .item { padding: 2px 0; }
+.VPSidebarItem.level-0 > .item .caret { display: none; }
+.VPSidebarItem.level-0 > .item .text {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--vp-c-text-2);
+}
+.VPSidebarItem.level-0 > .item:hover .text,
+.VPSidebarItem.level-0.has-active > .item .text,
+.VPSidebarItem.level-0:not(.collapsed) > .item .text { color: var(--vp-c-text-1); font-weight: 500; }
+.ck-icon { flex: none; width: 17px; height: 17px; color: currentColor; }
+.ck-name { flex: 1; }
+.ck-count { font-size: 12px; font-weight: 400; color: var(--vp-c-text-3); font-variant-numeric: tabular-nums; }
+
+/* Chủ đề: thụt vào thẳng hàng với tên mảng */
+.VPSidebarItem.level-0 > .items { padding: 4px 0 6px 27px; }
+.VPSidebarItem.level-1 > .item { padding: 0; }
+.VPSidebarItem.level-1 > .item .link { padding: 5px 0; }
+.VPSidebarItem.level-1 .text { display: block; font-size: 13.5px; line-height: 1.45; color: var(--vp-c-text-2); }
+.VPSidebarItem.level-1 .link:hover .text { color: var(--vp-c-text-1); }
+.ck-desc { display: none; font-size: 12px; line-height: 1.4; font-weight: 400; color: var(--vp-c-text-3); margin-top: 2px; }
+
+/* Chủ đề đang đọc: nền xám nhạt + hiện mô tả */
+.VPSidebarItem.level-1.is-active > .item,
+.VPSidebarItem.level-1.has-active > .item {
+  background: var(--ck-soft);
+  border-radius: 6px;
+  margin: 2px 0 2px -8px;
+  padding: 0 8px;
+}
+.VPSidebarItem.level-1.is-active > .item .text,
+.VPSidebarItem.level-1.has-active > .item .text { color: var(--vp-c-text-1); }
+.VPSidebarItem.level-1.is-active .ck-name,
+.VPSidebarItem.level-1.has-active .ck-name { font-weight: 600; }
+.VPSidebarItem.level-1.is-active .ck-desc,
+.VPSidebarItem.level-1.has-active .ck-desc { display: block; }
+
+/* Trang con của chủ đề nằm ở thanh tab đầu trang, không hiện trên menu */
+.VPSidebarItem.level-1 > .items { display: none; }
+.VPSidebarItem.level-1 > .item .caret { display: none; }
+
+/* Thanh tab đầu trang */
+.ck-tabs {
+  display: flex;
+  gap: 24px;
+  border-bottom: 1px solid var(--ck-line);
+  margin-bottom: 32px;
+  overflow-x: auto;
+}
+.ck-tabs a {
+  padding: 0 0 10px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--vp-c-text-2);
+  text-decoration: none;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
+  white-space: nowrap;
+}
+.ck-tabs a:hover { color: var(--vp-c-text-1); }
+.ck-tabs a.active { color: var(--vp-c-text-1); font-weight: 600; border-bottom-color: var(--ck-ink); }

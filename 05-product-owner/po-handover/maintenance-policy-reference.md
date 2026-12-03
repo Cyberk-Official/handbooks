@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# Chính sách bảo trì sau bàn giao — Sổ tay cho Product Owner
+# Chính sách bảo trì sau bàn giao
 
 **Người chịu trách nhiệm:** PO dự án
 **Cập nhật lần cuối:** 2026-09-01
@@ -27,7 +27,7 @@ Bảng tra nhanh về phạm vi và thời hạn bảo trì sau khi bàn giao s�
 
 ## SLA phản hồi bug trong thời gian bảo trì
 
-> **Nguồn sự thật cho SLA:** [Phân loại Bug — Sổ tay cho QA](../../06-qa/qa-bugs-handling/bug-severity-sla-handbook.md). Mọi mốc phản hồi và xử lý bug tuân theo bảng P0–P3 tại đó. Không hard-code SLA ở nơi khác — luôn link tới nguồn duy nhất.
+> **Nguồn sự thật cho SLA:** [Sổ tay phân loại bug và SLA](../../06-qa/qa-bugs-handling/bug-severity-sla-handbook.md). Mọi mốc phản hồi và xử lý bug tuân theo bảng P0–P3 tại đó. Không hard-code SLA ở nơi khác — luôn link tới nguồn duy nhất.
 
 ## Links
 - [Quy trình bàn giao](./handover-process.md)

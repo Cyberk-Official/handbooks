@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# Điền bảng HUNT — Tốt vs Không Tốt
+# Mẫu điền bảng HUNT
 
 **Người chịu trách nhiệm:** Content Writer
 **Cập nhật lần cuối:** 2026-11-28
@@ -16,7 +16,7 @@ status: Nháp
 > Quy tắc: không có video nào ở `done` mà còn trống Hook, Why Viral, Text per Scence hoặc Ideas. Text gốc chỉ dùng nội bộ.
 > Cách nghĩ đằng sau: xem [Cẩm nang săn video viral](./hunt-handbook.md).
 
-## ✅ Mẫu TỐT
+## ✅ Mẫu tốt
 
 ### 1. Một hàng `done` *(ví dụ minh hoạ)*
 
@@ -60,7 +60,7 @@ Chữ: PHẦN 2 →
 
 Tốt vì: Đủ 7 cột. Có nguyên văn từng cảnh và vai trò từng cảnh, Content Writer viết lại từng cảnh bằng chuyện Cyberk được ngay. Cột Ideas đã gợi sẵn chuyện Cyberk hợp với khung. Không cần mở lại video vẫn hiểu.
 
-## ❌ Mẫu KHÔNG TỐT
+## ❌ Mẫu chưa tốt
 
 ### 1. Chỉ tóm tắt, không có text gốc
 

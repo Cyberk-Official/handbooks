@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# Tạo Milestone — Mẫu Milestone & Task
+# Mẫu Milestone và task
 
 **Người chịu trách nhiệm:** PO dự án
 **Cập nhật lần cuối:** 2026-11-26

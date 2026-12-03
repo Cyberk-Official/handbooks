@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# Member Issue — Cảnh báo Email
+# Quy trình gửi email cảnh báo
 
 **Người chịu trách nhiệm:** Brian / Hương (Leader trực tiếp)
 **Cập nhật lần cuối:** 2026-09-06
@@ -24,7 +24,7 @@ Quy trình này giải quyết giai đoạn đầu: **ghi nhận chính thức b
 - Hành vi vi phạm nhỏ lần đầu: đi muộn nhiều lần, không báo cáo đúng hạn, tắt camera trong meeting...
 - Thái độ chưa đến mức gây hậu quả nhưng Leader đã nhắc miệng mà không cải thiện
 - Hiệu suất chậm lại nhưng chưa ảnh hưởng đến deliverable của team/client
-- **Không áp dụng khi:** hành vi đã gây hậu quả với client/dự án → đó là [hr-member-warning](../hr-member-warning/)
+- **Không áp dụng khi:** hành vi đã gây hậu quả với client/dự án → đó là [hr-member-warning](../hr-member-warning/hr-member-warning-process.md)
 
 ## Roles
 
@@ -66,7 +66,7 @@ Quy trình này giải quyết giai đoạn đầu: **ghi nhận chính thức b
 | Kết quả | Hành động |
 |---------|-----------|
 | ✅ Hành vi cải thiện, không tái diễn | Kết thúc quy trình. Hồ sơ giữ lại. Ghi nhận tích cực với nhân viên |
-| ❌ Tái diễn hoặc leo thang (gây hậu quả) | Chuyển sang [hr-member-warning](../hr-member-warning/) — báo Anderson ngay |
+| ❌ Tái diễn hoặc leo thang (gây hậu quả) | Chuyển sang [hr-member-warning](../hr-member-warning/hr-member-warning-process.md) — báo Anderson ngay |
 
 ## Links
 

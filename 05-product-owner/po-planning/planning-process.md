@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# Lập kế hoạch dự án (Internal Planning)
+# Quy trình Internal Planning
 
 **Người chịu trách nhiệm:** PO dự án
 **Cập nhật lần cuối:** 2026-11-26

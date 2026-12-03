@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# Khởi tạo Board dự án — Cẩm nang cho PO / Tech Lead
+# Sổ tay tạo board dự án
 
 **Người chịu trách nhiệm:** PO dự án
 **Cập nhật lần cuối:** 2026-11-26

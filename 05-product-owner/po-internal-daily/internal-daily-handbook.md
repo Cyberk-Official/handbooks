@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# Internal Daily Meeting — Cẩm nang cho PO
+# Sổ tay Internal Daily
 
 **Người chịu trách nhiệm:** PO dự án
 **Cập nhật lần cuối:** 2026-11-26

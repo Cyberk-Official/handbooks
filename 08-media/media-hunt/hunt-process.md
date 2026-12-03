@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# Săn video viral trên TikTok
+# Quy trình tìm video viral trên TikTok
 
 **Người chịu trách nhiệm:** Content Writer
 **Cập nhật lần cuối:** 2026-11-28

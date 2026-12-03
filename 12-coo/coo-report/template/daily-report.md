@@ -7,7 +7,7 @@ author: neo
 status: Nháp
 ---
 
-# Báo cáo Vận hành & Tuân thủ Quy trình — [Thứ], [DD/MM/YYYY]
+# Báo cáo vận hành — [Thứ], [DD/MM/YYYY]
 
 **Người lập:** [Tên], COO · **Gửi:** Anderson · **Lúc:** 16:30
 

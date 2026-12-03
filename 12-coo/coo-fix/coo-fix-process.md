@@ -7,7 +7,7 @@ author: neo
 status: Nháp
 ---
 
-# FIX — Process
+# Quy trình sửa quy trình
 
 **Người chịu trách nhiệm:** COO
 **Cập nhật lần cuối:** 2026-11-30
@@ -26,7 +26,7 @@ Khi COO thấy một hiện tượng thuộc một trong hai loại:
 - **Quy trình còn hở** — quy trình chưa lường tới tình huống team đang gặp
 - **Team làm tốt hơn** — team tự làm khác quy trình và cách đó tốt hơn cho khách
 
-Nếu là **team chưa làm đúng** một quy trình đã rõ ràng thì không cần sửa handbook — COO nhắc và kèm cặp ở bước [WATCH](../coo-watch/).
+Nếu là **team chưa làm đúng** một quy trình đã rõ ràng thì không cần sửa handbook — COO nhắc và kèm cặp ở bước [WATCH](../coo-watch/coo-watch-process.md).
 
 ---
 

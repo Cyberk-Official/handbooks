@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# Đón Người Mới
+# Quy trình đón người mới
 
 **Người chịu trách nhiệm:** [HR / Line Manager]
 **Trạng thái:** Nháp
@@ -126,7 +126,7 @@ flowchart LR
 
 ## Links
 
-- [Getting Started — Cẩm nang cho Newbie](../newbie-getting-started/getting-started-handbook.md) — Gửi link này cho newbie đọc
+- [Sổ tay tuần đầu ở Cyberk](../newbie-getting-started/getting-started-handbook.md) — Gửi link này cho newbie đọc
 - [Nhận & Cài đặt máy](../newbie-getting-started/device-setup-handbook.md) — Hướng dẫn newbie kiểm tra thiết bị, bảo mật và cài đặt công cụ
 - [Trang phục](../newbie-getting-started/outfit-handbook.md)
 - [Cơm trưa](../newbie-getting-started/lunch-handbook.md)

@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# Duyệt, đăng video, chạy ads và rút bài học
+# Quy trình đăng video và chạy ads
 
 **Người chịu trách nhiệm:** Content Writer
 **Cập nhật lần cuối:** 2026-11-28

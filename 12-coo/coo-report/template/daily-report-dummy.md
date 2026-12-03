@@ -7,7 +7,7 @@ author: neo
 status: Nháp
 ---
 
-# Báo cáo Vận hành & Tuân thủ Quy trình — Thứ Hai, 30/11/2026
+# Báo cáo vận hành — Thứ Hai, 30/11/2026
 
 **Người lập:** Brian, COO · **Gửi:** Anderson · **Lúc:** 16:30
 

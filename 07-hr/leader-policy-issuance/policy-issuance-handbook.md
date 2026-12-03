@@ -2,11 +2,11 @@
 type: handbook
 tags: [policy, governance, decision-making, cyberk-way]
 created-date: 2026-09-01
-updated-date: 2026-11-30
+updated-date: 2026-12-03
 author: anderson
 ---
 
-# Ban hành Policy — Cẩm nang cho C-level & Leaders
+# Sổ tay ban hành policy
 
 **Người chịu trách nhiệm:** CEO
 **Cập nhật lần cuối:** 2026-08-29
@@ -207,4 +207,4 @@ Tại sao tồi: Admin không biết gửi kênh nào, viết subject gì, body 
 - [Quy trình ban hành Policy](./policy-issuance-process.md) — Flowchart, bảng bước, checklist
 - Skill soạn Policy — Pipeline MD → HTML → PDF
 - Template HTML quyết định
-- [Playbook viết Handbook](../../workflow/playbook.md) — Nguyên tắc viết tài liệu CyberK
+- [Playbook viết Handbook](https://github.com/cyberk-io/gitbook/blob/main/workflow/playbook.md) — Nguyên tắc viết tài liệu CyberK

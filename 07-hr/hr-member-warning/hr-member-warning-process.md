@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# Member Warning — Cảnh cáo Chính thức
+# Quy trình cảnh cáo chính thức
 
 **Người chịu trách nhiệm:** Anderson (CEO)
 **Cập nhật lần cuối:** 2026-09-06
@@ -70,8 +70,8 @@ Khác với email cảnh báo nhẹ (hr-member-issue), cảnh cáo chính thức
 | Kết quả | Hành động |
 |---------|-----------|
 | ✅ Cải thiện rõ ràng | Ghi nhận, kết thúc chu kỳ. Hồ sơ giữ lại |
-| ⚠️ Cải thiện một phần hoặc vấn đề skill/năng lực | Chuyển sang [hr-member-retraining](../hr-member-retraining/) |
-| ❌ Không cải thiện / gây hậu quả tiếp | Chuyển sang [hr-member-left](../hr-member-left/) — báo Anderson ngay |
+| ⚠️ Cải thiện một phần hoặc vấn đề skill/năng lực | Chuyển sang [hr-member-retraining](../hr-member-retraining/hr-member-retraining-process.md) |
+| ❌ Không cải thiện / gây hậu quả tiếp | Chuyển sang [hr-member-left](../hr-member-left/hr-member-left-process.md) — báo Anderson ngay |
 
 ## Links
 

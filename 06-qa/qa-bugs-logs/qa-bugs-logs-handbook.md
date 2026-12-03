@@ -6,7 +6,7 @@ author: kate
 status: Nháp
 ---
 
-# Tạo Bug trên GitHub — Cẩm nang cho QA
+# Sổ tay log bug trên GitHub
 
 Một bug report chuẩn giúp Developer tái hiện và sửa lỗi ngay trong 15 phút. Một bug report sơ sài khiến cả team tốn nửa ngày tranh luận và hỏi lại thông tin.
 

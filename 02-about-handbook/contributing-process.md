@@ -2,12 +2,12 @@
 type: handbook
 tags: [contributing, process]
 created-date: 2026-08-25
-updated-date: 2026-11-30
+updated-date: 2026-12-03
 author: anderson
 status: Nháp
 ---
 
-# Đề xuất & duyệt thay đổi handbook
+# Quy trình đề xuất và duyệt thay đổi handbook
 
 **Người chịu trách nhiệm:** Anderson (CEO)
 **Cập nhật lần cuối:** 2026-08-25
@@ -90,7 +90,7 @@ flowchart LR
 
 ## Checklist
 
-- [ ] Nội dung đúng format theo playbook (xem [playbook.md](../workflow/playbook.md))
+- [ ] Nội dung đúng format theo playbook (xem [playbook.md](https://github.com/cyberk-io/gitbook/blob/main/workflow/playbook.md))
 - [ ] Tên file đúng quy ước `[chủ-đề]-[loại].md`
 - [ ] Có mục **Why** hoặc context mở đầu
 - [ ] Không trùng lặp nội dung với trang khác (link thay vì copy)
@@ -103,4 +103,4 @@ flowchart LR
 
 - [Cách nghĩ khi viết handbook](./contributing-handbook.md)
 - [Bảng tra: ai chịu trách nhiệm mục nào](./owners-reference.md)
-- [Playbook — Bộ hướng dẫn viết handbook](../workflow/playbook.md)
+- [Playbook — Bộ hướng dẫn viết handbook](https://github.com/cyberk-io/gitbook/blob/main/workflow/playbook.md)

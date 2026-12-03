@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# Kick-off với Khách hàng — Mẫu Agenda, Tin nhắn & Email
+# Mẫu agenda, tin nhắn và email kick-off
 
 **Cập nhật lần cuối:** 2026-11-16
 **Trạng thái:** Nháp

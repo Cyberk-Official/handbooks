@@ -6,7 +6,7 @@ updated-date: 2026-08-25
 author: anderson
 ---
 
-# Phân loại Bug — Sổ tay cho QA
+# Sổ tay phân loại bug và SLA
 
 Khi bạn xác nhận một bug, việc đầu tiên là **đánh giá nó nghiêm trọng cỡ nào.** Mức severity quyết định bạn phải reply nhanh bao nhiêu, ai cần biết, và dev có bao lâu để fix.
 

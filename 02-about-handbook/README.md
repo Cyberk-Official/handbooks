@@ -1,4 +1,4 @@
-# Về Handbook Này
+# Về handbook
 
 > Folder này giải thích **cách handbook hoạt động** — ai sửa, sửa thế nào, quy ước viết ra sao. Đọc trước khi đóng góp.
 

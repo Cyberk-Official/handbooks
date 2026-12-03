@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# Kick-off với Khách hàng — Cẩm nang cho Product Owner
+# Sổ tay kick-off với khách
 
 **Người chịu trách nhiệm:** PO dự án
 **Cập nhật lần cuối:** 2026-11-16

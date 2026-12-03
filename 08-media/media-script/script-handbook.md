@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# Viết kịch bản — Cẩm nang cho Content Writer
+# Sổ tay viết kịch bản
 
 **Người chịu trách nhiệm:** Content Writer
 **Cập nhật lần cuối:** 2026-11-28

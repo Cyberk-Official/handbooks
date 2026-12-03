@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# Tạo Milestone mới từ yêu cầu
+# Quy trình tạo Milestone từ yêu cầu
 
 **Người chịu trách nhiệm:** PO dự án
 **Cập nhật lần cuối:** 2026-11-26

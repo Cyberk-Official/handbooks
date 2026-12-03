@@ -7,7 +7,7 @@ author: neo
 status: Nháp
 ---
 
-# REPORT — Handbook
+# Sổ tay báo cáo vận hành
 
 **Người chịu trách nhiệm:** COO
 **Cập nhật lần cuối:** 2026-11-30

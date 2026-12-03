@@ -7,7 +7,7 @@ author: Media Manager
 status: Đang dùng
 ---
 
-# CyberK Media Team: Quy trình Quản lý Nguồn Media & Chính sách Lưu trữ NAS
+# Chính sách lưu file media trên NAS
 *(Media Source Management & NAS Storage Policy)*
 
 > **Người chịu trách nhiệm:** Media Manager (Editor Lead)  
@@ -68,7 +68,7 @@ YYYY-MM-DD/ (Folder cha theo ngày)
 
 ### 3.3. Ví dụ Tốt (✅) vs Ví dụ Tồi (❌) về Đóng gói VJ
 
-#### ✅ Mẫu Đóng Gói TỐT
+#### ✅ Mẫu đóng gói tốt
 **Cấu trúc thư mục:**
 ```text
 2026-09-03/
@@ -148,7 +148,7 @@ Cyberk Media NAS Root/
 
 ### 4.3. Ví dụ Tốt (✅) vs Ví dụ Tồi (❌) về Lưu trữ NAS & Export Final
 
-#### ✅ Mẫu Đặt Tên File Final TỐT
+#### ✅ Mẫu đặt tên file final tốt
 `social/2026-09-03_vj-outfit_hung_outfit-cong-so.mp4`
 
 *Tại sao tốt:* Tên file ngắn gọn, chứa đầy đủ metadata (Ngày xuất bản, Dự án, VJ, Tên clip), phân tách bằng dấu `_`, hoàn toàn không có dấu cách hay ký tự đặc biệt. AI chỉ cần regex là tách được ngay thông tin.

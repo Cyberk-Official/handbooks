@@ -7,7 +7,7 @@ author: neo
 status: Nháp
 ---
 
-# WATCH — Handbook
+# Sổ tay dự Retrospective
 
 **Người chịu trách nhiệm:** COO
 **Cập nhật lần cuối:** 2026-11-30

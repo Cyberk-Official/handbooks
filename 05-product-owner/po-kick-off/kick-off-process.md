@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# Kick-off Meeting với Khách hàng
+# Quy trình kick-off với khách
 
 **Người chịu trách nhiệm:** PO dự án
 **Cập nhật lần cuối:** 2026-11-16

@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# Viết kịch bản viral từ công việc sản phẩm hằng ngày
+# Quy trình viết kịch bản từ việc làm hằng ngày
 
 **Người chịu trách nhiệm:** Content Writer
 **Cập nhật lần cuối:** 2026-11-28

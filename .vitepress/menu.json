@@ -1,0 +1,882 @@
+{
+  "$comment": "Menu trái: 2 tầng (mảng → trang), thứ tự theo README của từng mảng. 'icon' là tên icon trong .vitepress/icons.mts. Build DỪNG nếu link trỏ tới file không có; CẢNH BÁO nếu có trang .md chưa nằm trong menu hoặc 'hidden'.",
+  "hidden": [
+    "*/README.md",
+    "**/*-ai-instruction/**",
+    "**/*-ai-instruction.md"
+  ],
+  "sidebar": [
+    {
+      "text": "Cyberk Way",
+      "icon": "compass",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Introduction",
+          "link": "/01-cyberk-way/0.0.handbook-structure",
+          "tabs": [
+            {
+              "text": "Cấu trúc sách",
+              "link": "/01-cyberk-way/0.0.handbook-structure"
+            },
+            {
+              "text": "Lời nói đầu",
+              "link": "/01-cyberk-way/0.1-loi-noi-dau"
+            },
+            {
+              "text": "Về cuốn cẩm nang",
+              "link": "/01-cyberk-way/0.2-cach-su-dung-cam-nang"
+            },
+            {
+              "text": "Câu chuyện Cyberk",
+              "link": "/01-cyberk-way/0.3-lich-su-hinh-thanh"
+            }
+          ],
+          "desc": "Lời nói đầu và câu chuyện Cyberk"
+        },
+        {
+          "text": "Web3 builder",
+          "link": "/01-cyberk-way/1-web3-builder",
+          "desc": "Chân dung nhà khởi nghiệp"
+        },
+        {
+          "text": "About Cyberk",
+          "link": "/01-cyberk-way/2.1-su-menh",
+          "tabs": [
+            {
+              "text": "Sứ mệnh",
+              "link": "/01-cyberk-way/2.1-su-menh"
+            },
+            {
+              "text": "Giá trị cốt lõi",
+              "link": "/01-cyberk-way/2.2-gia-tri-cot-loi"
+            },
+            {
+              "text": "Tổng quan",
+              "link": "/01-cyberk-way/2.3-tong-quan-ve-cyberk"
+            },
+            {
+              "text": "Dịch vụ",
+              "link": "/01-cyberk-way/2.4-dich-vu-khoi-nghiep-cong-nghe"
+            },
+            {
+              "text": "Cơ cấu tổ chức",
+              "link": "/01-cyberk-way/2.5-co-cau-to-chuc"
+            }
+          ],
+          "desc": "Sứ mệnh, giá trị, cơ cấu"
+        },
+        {
+          "text": "Three secrets",
+          "link": "/01-cyberk-way/3.1-cham-hay-khong-bang-tay-quen",
+          "tabs": [
+            {
+              "text": "Bí quyết 1",
+              "link": "/01-cyberk-way/3.1-cham-hay-khong-bang-tay-quen"
+            },
+            {
+              "text": "Bí quyết 2",
+              "link": "/01-cyberk-way/3.2-di-bat-bien-ung-van-bien"
+            },
+            {
+              "text": "Bí quyết 3",
+              "link": "/01-cyberk-way/3.3-tram-nghe-khong-bang-mot-thay"
+            }
+          ],
+          "desc": "Ba bí quyết làm việc"
+        },
+        {
+          "text": "Our direction",
+          "link": "/01-cyberk-way/4.1-dat-van-de",
+          "tabs": [
+            {
+              "text": "Đặt vấn đề",
+              "link": "/01-cyberk-way/4.1-dat-van-de"
+            },
+            {
+              "text": "Hướng đi",
+              "link": "/01-cyberk-way/4.2-huong-di"
+            },
+            {
+              "text": "Lean startup du kích",
+              "link": "/01-cyberk-way/4.3-lean-startup-du-kich"
+            }
+          ],
+          "desc": "Tự do và trao quyền"
+        },
+        {
+          "text": "How we work",
+          "link": "/01-cyberk-way/5.1-sprint-mot-ngay",
+          "tabs": [
+            {
+              "text": "Sprint một tuần",
+              "link": "/01-cyberk-way/5.1-sprint-mot-ngay"
+            },
+            {
+              "text": "Planning Meeting",
+              "link": "/01-cyberk-way/5.2-important-meeting"
+            }
+          ],
+          "desc": "Sprint một tuần, các buổi họp"
+        },
+        {
+          "text": "A self-learning organization",
+          "link": "/01-cyberk-way/6-xay-dung-to-chuc-tu-co-gia-tri",
+          "desc": "Tổ chức tự học"
+        }
+      ]
+    },
+    {
+      "text": "About Handbook",
+      "icon": "book",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Contribute to the handbook",
+          "link": "/02-about-handbook/contributing-process",
+          "tabs": [
+            {
+              "text": "Quy trình",
+              "link": "/02-about-handbook/contributing-process"
+            },
+            {
+              "text": "Sổ tay",
+              "link": "/02-about-handbook/contributing-handbook"
+            },
+            {
+              "text": "Người phụ trách",
+              "link": "/02-about-handbook/owners-reference"
+            }
+          ],
+          "desc": "Đề xuất sửa, ai duyệt"
+        }
+      ]
+    },
+    {
+      "text": "All Team",
+      "icon": "users",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Communicate in the team",
+          "link": "/03-all-team/team-communicate/communicate-handbook",
+          "desc": "Báo cáo, liên lạc, thảo luận"
+        },
+        {
+          "text": "Run a retrospective",
+          "link": "/03-all-team/team-retrospective/retrospective-process",
+          "tabs": [
+            {
+              "text": "Quy trình",
+              "link": "/03-all-team/team-retrospective/retrospective-process"
+            },
+            {
+              "text": "Sổ tay",
+              "link": "/03-all-team/team-retrospective/retrospective-handbook"
+            }
+          ],
+          "desc": "Nhìn lại cuối sprint"
+        }
+      ]
+    },
+    {
+      "text": "Developer",
+      "icon": "code",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Join a project",
+          "link": "/04-developer/dev-project-onboarding/dev-project-onboarding-process",
+          "tabs": [
+            {
+              "text": "Quy trình",
+              "link": "/04-developer/dev-project-onboarding/dev-project-onboarding-process"
+            },
+            {
+              "text": "Sổ tay",
+              "link": "/04-developer/dev-project-onboarding/dev-project-onboarding-handbook"
+            }
+          ],
+          "desc": "Tuần đầu, first PR"
+        },
+        {
+          "text": "Manage source code and Git",
+          "link": "/04-developer/dev-source-code-git/dev-source-code-git-policy",
+          "desc": "Branch, commit, PR"
+        },
+        {
+          "text": "Daily routine",
+          "link": "/04-developer/dev-routine/routine-process",
+          "tabs": [
+            {
+              "text": "Quy trình",
+              "link": "/04-developer/dev-routine/routine-process"
+            },
+            {
+              "text": "Sổ tay",
+              "link": "/04-developer/dev-routine/routine-handbook"
+            }
+          ],
+          "desc": "Họp hôm trước, demo hôm sau"
+        },
+        {
+          "text": "Add tasks to the board",
+          "link": "/04-developer/dev-task-add/task-add-process",
+          "tabs": [
+            {
+              "text": "Quy trình",
+              "link": "/04-developer/dev-task-add/task-add-process"
+            },
+            {
+              "text": "Sổ tay",
+              "link": "/04-developer/dev-task-add/task-add-handbook"
+            },
+            {
+              "text": "Mẫu",
+              "link": "/04-developer/dev-task-add/task-add-example"
+            }
+          ],
+          "desc": "Task phát sinh trong Milestone"
+        },
+        {
+          "text": "Leave a project",
+          "link": "/04-developer/dev-project-offboarding/dev-project-offboarding-process",
+          "tabs": [
+            {
+              "text": "Quy trình",
+              "link": "/04-developer/dev-project-offboarding/dev-project-offboarding-process"
+            },
+            {
+              "text": "Sổ tay",
+              "link": "/04-developer/dev-project-offboarding/dev-project-offboarding-handbook"
+            }
+          ],
+          "desc": "Bàn giao trước khi đi"
+        }
+      ]
+    },
+    {
+      "text": "Product Owner",
+      "icon": "clipboard",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Set up the board",
+          "link": "/05-product-owner/po-board-create/board-create-process",
+          "tabs": [
+            {
+              "text": "Quy trình",
+              "link": "/05-product-owner/po-board-create/board-create-process"
+            },
+            {
+              "text": "Sổ tay",
+              "link": "/05-product-owner/po-board-create/board-create-handbook"
+            }
+          ],
+          "desc": "Google Sheet 8 cột"
+        },
+        {
+          "text": "Create milestones",
+          "link": "/05-product-owner/po-milestone-create/milestone-create-process",
+          "tabs": [
+            {
+              "text": "Quy trình",
+              "link": "/05-product-owner/po-milestone-create/milestone-create-process"
+            },
+            {
+              "text": "Sổ tay",
+              "link": "/05-product-owner/po-milestone-create/milestone-create-handbook"
+            },
+            {
+              "text": "Mẫu",
+              "link": "/05-product-owner/po-milestone-create/milestone-create-example"
+            }
+          ],
+          "desc": "Tách yêu cầu thành task, estimate"
+        },
+        {
+          "text": "Run internal planning",
+          "link": "/05-product-owner/po-planning/planning-process",
+          "tabs": [
+            {
+              "text": "Quy trình",
+              "link": "/05-product-owner/po-planning/planning-process"
+            },
+            {
+              "text": "Sổ tay",
+              "link": "/05-product-owner/po-planning/planning-handbook"
+            },
+            {
+              "text": "Mẫu",
+              "link": "/05-product-owner/po-planning/planning-example"
+            }
+          ],
+          "desc": "Soát kế hoạch, chia việc"
+        },
+        {
+          "text": "Run the kick-off",
+          "link": "/05-product-owner/po-kick-off/kick-off-process",
+          "tabs": [
+            {
+              "text": "Quy trình",
+              "link": "/05-product-owner/po-kick-off/kick-off-process"
+            },
+            {
+              "text": "Sổ tay",
+              "link": "/05-product-owner/po-kick-off/kick-off-handbook"
+            },
+            {
+              "text": "Mẫu",
+              "link": "/05-product-owner/po-kick-off/kick-off-example"
+            }
+          ],
+          "desc": "Buổi đầu tiên với khách"
+        },
+        {
+          "text": "Run internal daily",
+          "link": "/05-product-owner/po-internal-daily/internal-daily-process",
+          "tabs": [
+            {
+              "text": "Quy trình",
+              "link": "/05-product-owner/po-internal-daily/internal-daily-process"
+            },
+            {
+              "text": "Sổ tay",
+              "link": "/05-product-owner/po-internal-daily/internal-daily-handbook"
+            },
+            {
+              "text": "Mẫu",
+              "link": "/05-product-owner/po-internal-daily/internal-daily-example"
+            }
+          ],
+          "desc": "Họp sáng, gửi Daily Report"
+        },
+        {
+          "text": "Handle feature requests",
+          "link": "/05-product-owner/po-feature-request/feature-request-process",
+          "tabs": [
+            {
+              "text": "Quy trình",
+              "link": "/05-product-owner/po-feature-request/feature-request-process"
+            },
+            {
+              "text": "Sổ tay",
+              "link": "/05-product-owner/po-feature-request/feature-request-handbook"
+            },
+            {
+              "text": "Mẫu",
+              "link": "/05-product-owner/po-feature-request/feature-request-example"
+            },
+            {
+              "text": "Mẫu BRD",
+              "link": "/05-product-owner/po-feature-request/template/feature-request-brd-template"
+            }
+          ],
+          "desc": "Hiểu, estimate, báo giá"
+        },
+        {
+          "text": "Handle member leave",
+          "link": "/05-product-owner/po-member-leave/member-leave-process",
+          "tabs": [
+            {
+              "text": "Quy trình",
+              "link": "/05-product-owner/po-member-leave/member-leave-process"
+            },
+            {
+              "text": "Sổ tay cho PO",
+              "link": "/05-product-owner/po-member-leave/member-leave-lead-handbook"
+            },
+            {
+              "text": "Sổ tay cho thành viên",
+              "link": "/05-product-owner/po-member-leave/member-leave-member-handbook"
+            },
+            {
+              "text": "Mẫu ghi chú bảo trì",
+              "link": "/05-product-owner/po-member-leave/template/maintenance-notes-template"
+            }
+          ],
+          "desc": "Khi một người rời dự án"
+        },
+        {
+          "text": "Hand over the product",
+          "link": "/05-product-owner/po-handover/handover-process",
+          "tabs": [
+            {
+              "text": "Quy trình",
+              "link": "/05-product-owner/po-handover/handover-process"
+            },
+            {
+              "text": "Sổ tay",
+              "link": "/05-product-owner/po-handover/handover-handbook"
+            },
+            {
+              "text": "Mẫu",
+              "link": "/05-product-owner/po-handover/handover-example"
+            },
+            {
+              "text": "Chính sách bảo trì",
+              "link": "/05-product-owner/po-handover/maintenance-policy-reference"
+            }
+          ],
+          "desc": "Demo, tài liệu, bảo trì"
+        }
+      ]
+    },
+    {
+      "text": "QA",
+      "icon": "bug",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Test with AI",
+          "link": "/06-qa/qa-ai-testing/qa-ai-testing-process",
+          "desc": "Scenario, chạy, báo cáo"
+        },
+        {
+          "text": "Handle client bugs",
+          "link": "/06-qa/qa-bugs-handling/bug-handling-process",
+          "tabs": [
+            {
+              "text": "Quy trình",
+              "link": "/06-qa/qa-bugs-handling/bug-handling-process"
+            },
+            {
+              "text": "Sổ tay",
+              "link": "/06-qa/qa-bugs-handling/bug-handling-handbook"
+            },
+            {
+              "text": "Mức độ và SLA",
+              "link": "/06-qa/qa-bugs-handling/bug-severity-sla-handbook"
+            },
+            {
+              "text": "Mẫu tin nhắn",
+              "link": "/06-qa/qa-bugs-handling/acknowledgment-messages-example"
+            }
+          ],
+          "desc": "Phản hồi, phân loại, SLA"
+        },
+        {
+          "text": "Log bugs on GitHub",
+          "link": "/06-qa/qa-bugs-logs/qa-bugs-logs-process",
+          "tabs": [
+            {
+              "text": "Quy trình",
+              "link": "/06-qa/qa-bugs-logs/qa-bugs-logs-process"
+            },
+            {
+              "text": "Sổ tay",
+              "link": "/06-qa/qa-bugs-logs/qa-bugs-logs-handbook"
+            }
+          ],
+          "desc": "Viết một bug đủ để sửa"
+        },
+        {
+          "text": "Write QA reports",
+          "link": "/06-qa/qa-bugs-report/qa-bugs-report-handbook",
+          "tabs": [
+            {
+              "text": "Sổ tay",
+              "link": "/06-qa/qa-bugs-report/qa-bugs-report-handbook"
+            },
+            {
+              "text": "Cách trình bày",
+              "link": "/06-qa/qa-bugs-report/template/theme"
+            },
+            {
+              "text": "Báo cáo mẫu",
+              "link": "/06-qa/qa-bugs-report/example/helios-qa-report-2026-12-01"
+            }
+          ],
+          "desc": "Báo cáo kiểm thử cho khách"
+        },
+        {
+          "text": "Run a postmortem",
+          "link": "/06-qa/blameless-postmortem",
+          "desc": "Mổ lại sự cố, không đổ lỗi"
+        }
+      ]
+    },
+    {
+      "text": "HR",
+      "icon": "heart",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Start at Cyberk",
+          "link": "/07-hr/newbie-getting-started/getting-started-process",
+          "tabs": [
+            {
+              "text": "Quy trình",
+              "link": "/07-hr/newbie-getting-started/getting-started-process"
+            },
+            {
+              "text": "Sổ tay",
+              "link": "/07-hr/newbie-getting-started/getting-started-handbook"
+            },
+            {
+              "text": "Cài máy",
+              "link": "/07-hr/newbie-getting-started/device-setup-handbook"
+            },
+            {
+              "text": "Cơm trưa",
+              "link": "/07-hr/newbie-getting-started/lunch-handbook"
+            },
+            {
+              "text": "Trang phục",
+              "link": "/07-hr/newbie-getting-started/outfit-handbook"
+            }
+          ],
+          "desc": "Ngày đầu, máy, cơm trưa"
+        },
+        {
+          "text": "Welcome newbies",
+          "link": "/07-hr/admin-welcoming-newbie/welcoming-newbie-process",
+          "tabs": [
+            {
+              "text": "Quy trình",
+              "link": "/07-hr/admin-welcoming-newbie/welcoming-newbie-process"
+            },
+            {
+              "text": "Sổ tay",
+              "link": "/07-hr/admin-welcoming-newbie/welcoming-newbie-handbook"
+            }
+          ],
+          "desc": "Chuẩn bị trước khi người mới đến"
+        },
+        {
+          "text": "Issue policies",
+          "link": "/07-hr/leader-policy-issuance/policy-issuance-process",
+          "tabs": [
+            {
+              "text": "Quy trình",
+              "link": "/07-hr/leader-policy-issuance/policy-issuance-process"
+            },
+            {
+              "text": "Sổ tay",
+              "link": "/07-hr/leader-policy-issuance/policy-issuance-handbook"
+            }
+          ],
+          "desc": "Viết và ban hành quyết định"
+        },
+        {
+          "text": "Handle member issues",
+          "link": "/07-hr/hr-member-issue/hr-member-issue-process",
+          "tabs": [
+            {
+              "text": "Quy trình",
+              "link": "/07-hr/hr-member-issue/hr-member-issue-process"
+            },
+            {
+              "text": "Sổ tay",
+              "link": "/07-hr/hr-member-issue/hr-member-issue-handbook"
+            },
+            {
+              "text": "Đào tạo lại",
+              "link": "/07-hr/hr-member-retraining/hr-member-retraining-process"
+            },
+            {
+              "text": "Cảnh cáo",
+              "link": "/07-hr/hr-member-warning/hr-member-warning-process"
+            },
+            {
+              "text": "Chấm dứt hợp đồng",
+              "link": "/07-hr/hr-member-left/hr-member-left-process"
+            }
+          ],
+          "desc": "Nhắc, đào tạo lại, cảnh cáo"
+        }
+      ]
+    },
+    {
+      "text": "Media",
+      "icon": "video",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Team roles",
+          "link": "/08-media/media-team-role",
+          "desc": "Ai làm gì trong team Media"
+        },
+        {
+          "text": "A content writer's day",
+          "link": "/08-media/content-writer-daily-process",
+          "desc": "Một ngày làm việc mẫu"
+        },
+        {
+          "text": "Hunt viral videos",
+          "link": "/08-media/media-hunt/hunt-process",
+          "tabs": [
+            {
+              "text": "Quy trình",
+              "link": "/08-media/media-hunt/hunt-process"
+            },
+            {
+              "text": "Sổ tay",
+              "link": "/08-media/media-hunt/hunt-handbook"
+            },
+            {
+              "text": "Mẫu",
+              "link": "/08-media/media-hunt/hunt-example"
+            }
+          ],
+          "desc": "Tìm video đáng làm lại"
+        },
+        {
+          "text": "Write scripts",
+          "link": "/08-media/media-script/script-process",
+          "tabs": [
+            {
+              "text": "Quy trình",
+              "link": "/08-media/media-script/script-process"
+            },
+            {
+              "text": "Sổ tay",
+              "link": "/08-media/media-script/script-handbook"
+            },
+            {
+              "text": "Mẫu",
+              "link": "/08-media/media-script/script-example"
+            },
+            {
+              "text": "Khung A1–A4",
+              "link": "/08-media/media-script/script-frames-reference"
+            }
+          ],
+          "desc": "Khung A1–A4, hook"
+        },
+        {
+          "text": "Shoot and edit",
+          "link": "/08-media/media-produce/produce-process",
+          "tabs": [
+            {
+              "text": "Quy trình",
+              "link": "/08-media/media-produce/produce-process"
+            },
+            {
+              "text": "Sổ tay",
+              "link": "/08-media/media-produce/produce-handbook"
+            },
+            {
+              "text": "Lưu trữ NAS",
+              "link": "/08-media/media-produce/source-management-policy"
+            }
+          ],
+          "desc": "Quay, dựng, lưu NAS"
+        },
+        {
+          "text": "Publish and run ads",
+          "link": "/08-media/media-publish/publish-process",
+          "tabs": [
+            {
+              "text": "Quy trình",
+              "link": "/08-media/media-publish/publish-process"
+            },
+            {
+              "text": "Sổ tay",
+              "link": "/08-media/media-publish/publish-handbook"
+            }
+          ],
+          "desc": "Duyệt, đăng, rút bài học"
+        }
+      ]
+    },
+    {
+      "text": "Sales",
+      "icon": "briefcase",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Run the first call",
+          "link": "/09-sales/sales-first-call/client-first-call-handbook",
+          "desc": "Buổi call đầu với đối tác"
+        }
+      ]
+    },
+    {
+      "text": "Services",
+      "icon": "layers",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Run a project end to end",
+          "link": "/10-services/service-overview/service-overview-process",
+          "desc": "Từ ý tưởng tới Retainer"
+        }
+      ]
+    },
+    {
+      "text": "Design",
+      "icon": "pen",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Design a product",
+          "link": "/11-design/design-process/design-process-process",
+          "desc": "Quy trình của Designer"
+        }
+      ]
+    },
+    {
+      "text": "COO",
+      "icon": "activity",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Check projects",
+          "link": "/12-coo/coo-check/coo-check-process",
+          "tabs": [
+            {
+              "text": "Quy trình",
+              "link": "/12-coo/coo-check/coo-check-process"
+            },
+            {
+              "text": "Sổ tay",
+              "link": "/12-coo/coo-check/coo-check-handbook"
+            }
+          ],
+          "desc": "Soát board mỗi sáng"
+        },
+        {
+          "text": "Watch retrospectives",
+          "link": "/12-coo/coo-watch/coo-watch-process",
+          "tabs": [
+            {
+              "text": "Quy trình",
+              "link": "/12-coo/coo-watch/coo-watch-process"
+            },
+            {
+              "text": "Sổ tay",
+              "link": "/12-coo/coo-watch/coo-watch-handbook"
+            }
+          ],
+          "desc": "Nghe team nói gì"
+        },
+        {
+          "text": "Fix processes",
+          "link": "/12-coo/coo-fix/coo-fix-process",
+          "tabs": [
+            {
+              "text": "Quy trình",
+              "link": "/12-coo/coo-fix/coo-fix-process"
+            },
+            {
+              "text": "Sổ tay",
+              "link": "/12-coo/coo-fix/coo-fix-handbook"
+            }
+          ],
+          "desc": "Nhắc người hay sửa quy trình"
+        },
+        {
+          "text": "Report daily",
+          "link": "/12-coo/coo-report/coo-report-process",
+          "tabs": [
+            {
+              "text": "Quy trình",
+              "link": "/12-coo/coo-report/coo-report-process"
+            },
+            {
+              "text": "Sổ tay",
+              "link": "/12-coo/coo-report/coo-report-handbook"
+            },
+            {
+              "text": "Mẫu báo cáo",
+              "link": "/12-coo/coo-report/template/daily-report"
+            },
+            {
+              "text": "Báo cáo mẫu",
+              "link": "/12-coo/coo-report/template/daily-report-dummy"
+            }
+          ],
+          "desc": "Báo cáo vận hành 1 trang"
+        }
+      ]
+    },
+    {
+      "text": "Bootstrap",
+      "icon": "rocket",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Create chat groups",
+          "link": "/13-bootstrap/create-chat-groups/chat-groups-setup-process",
+          "tabs": [
+            {
+              "text": "Quy trình",
+              "link": "/13-bootstrap/create-chat-groups/chat-groups-setup-process"
+            },
+            {
+              "text": "Sổ tay",
+              "link": "/13-bootstrap/create-chat-groups/chat-groups-handbook"
+            },
+            {
+              "text": "Mẫu",
+              "link": "/13-bootstrap/create-chat-groups/chat-groups-example"
+            }
+          ],
+          "desc": "4 group cho khách mới"
+        },
+        {
+          "text": "Create a repository",
+          "link": "/13-bootstrap/dev-new-repo/dev-new-repo-process",
+          "tabs": [
+            {
+              "text": "Quy trình",
+              "link": "/13-bootstrap/dev-new-repo/dev-new-repo-process"
+            },
+            {
+              "text": "Sổ tay",
+              "link": "/13-bootstrap/dev-new-repo/dev-new-repo-handbook"
+            },
+            {
+              "text": "Mẫu",
+              "link": "/13-bootstrap/dev-new-repo/dev-new-repo-example"
+            }
+          ],
+          "desc": "Tên, cấu hình, bảo vệ branch"
+        },
+        {
+          "text": "Bootstrap a project",
+          "link": "/13-bootstrap/dev-bootstrap/dev-bootstrap-process",
+          "tabs": [
+            {
+              "text": "Quy trình",
+              "link": "/13-bootstrap/dev-bootstrap/dev-bootstrap-process"
+            },
+            {
+              "text": "Sổ tay",
+              "link": "/13-bootstrap/dev-bootstrap/dev-bootstrap-handbook"
+            }
+          ],
+          "desc": "ERD, auth, admin trong 3–5 ngày"
+        }
+      ]
+    },
+    {
+      "text": "Smart Contract",
+      "icon": "link",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Build Solana contracts",
+          "link": "/14-contract-dev/dev-solana-contract/dev-solana-contract-process",
+          "tabs": [
+            {
+              "text": "Quy trình",
+              "link": "/14-contract-dev/dev-solana-contract/dev-solana-contract-process"
+            },
+            {
+              "text": "Sổ tay",
+              "link": "/14-contract-dev/dev-solana-contract/dev-solana-contract-handbook"
+            },
+            {
+              "text": "Giới hạn runtime",
+              "link": "/14-contract-dev/dev-solana-contract/solana-runtime-limits-reference"
+            }
+          ],
+          "desc": "Quy trình, lỗi hay gặp"
+        }
+      ]
+    }
+  ],
+  "_comment": "Mỗi mục trong sidebar là một chủ đề. \"link\" = trang chính; \"desc\" = một dòng mô tả, hiện khi đang đọc chủ đề; \"tabs\" = các trang của chủ đề, hiện thành thanh tab đầu trang."
+}

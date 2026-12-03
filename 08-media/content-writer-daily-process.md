@@ -8,7 +8,7 @@ status: Nháp
 notes: improve
 ---
 
-# Làm việc một ngày của Content Writer
+# Quy trình một ngày của Content Writer
 
 **Người chịu trách nhiệm:** Anderson
 **Cập nhật lần cuối:** 2026-11-28

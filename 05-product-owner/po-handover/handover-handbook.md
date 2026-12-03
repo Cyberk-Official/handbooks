@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# Bàn giao sản phẩm — Cẩm nang cho Product Owner
+# Sổ tay bàn giao sản phẩm
 
 **Người chịu trách nhiệm:** PO dự án
 **Cập nhật lần cuối:** 2026-08-25
@@ -19,7 +19,7 @@ Trang này giúp bạn hiểu **cách nghĩ đúng** ở từng giai đoạn —
 
 ---
 
-## Thông báo client — kiểm soát narrative từ đầu
+## Báo khách trước buổi bàn giao
 
 Thông báo hoàn thành dự án không chỉ là "báo tin". Đây là cơ hội để bạn **kiểm soát narrative** — khách hàng biết trước agenda thì buổi họp sẽ mượt hơn, ít bị lạc đề hơn. Bạn đang đặt kỳ vọng rõ ràng về nội dung sẽ diễn ra, tạo tâm lý tốt trước buổi họp.
 
@@ -72,7 +72,7 @@ Tại sao tốt: Client nhận được bức tranh trung thực — không ch�
 
 ---
 
-## Project Overview — tại sao phải nhắc lại cái client "đã biết"?
+## Vì sao nhắc lại tổng quan dự án?
 
 Khách hàng thường **không nhớ hết** những gì đã thống nhất từ đầu dự án. Nếu bạn nhảy thẳng vào demo mà không nhắc lại goal và function list, client sẽ đánh giá sản phẩm theo **kỳ vọng phát sinh ngoài scope** — và bạn sẽ phải giải thích tại sao cái này không có, cái kia chưa làm.
 
@@ -99,7 +99,7 @@ Tại sao tốt: Client được "reset" về cùng điểm xuất phát. Khi de
 
 ---
 
-## Demo — sản phẩm phải tự nói
+## Demo trên sản phẩm thật
 
 Đây là **phần quan trọng nhất** của buổi bàn giao. Cho khách hàng thấy tận mắt sản phẩm hoạt động thật sự — không phải qua slide, không phải qua mô tả. Một buổi demo tốt sẽ tạo ra sự phấn khích, củng cố niềm tin và giảm thiểu tranh luận sau này về việc tính năng có hoạt động hay không.
 
@@ -128,7 +128,7 @@ Tại sao tốt: Client thấy sản phẩm sống — từ góc user lẫn admi
 
 ---
 
-## Bàn giao tài liệu — giao kiến thức, không chỉ giao file
+## Bàn giao tài liệu gồm những gì?
 
 Phần này không chỉ là "gửi file cho client". Mục đích thật sự là trao cho khách hàng đủ kiến thức để **tự vận hành hệ thống** sau khi Cyberk không còn can thiệp hàng ngày.
 
@@ -162,7 +162,7 @@ Tại sao tốt: Client không chỉ "nhận file" mà thực sự hiểu. Cho c
 
 ---
 
-## Maintenance policy — nói sớm, nói khéo, bảo vệ cả hai bên
+## Nói về chính sách bảo trì lúc nào?
 
 Đây là phần nhiều PO ngại nhất — phải nói với client rằng "từ giờ trở đi, làm thêm phải trả tiền". Nhưng suy nghĩ như vậy là sai góc nhìn.
 
@@ -191,7 +191,7 @@ Tại sao tốt: Giọng giải thích, không giọng thông báo. "Safety net"
 
 ---
 
-## Open Talk — kết thúc đẹp mở ra cơ hội tiếp theo
+## Hỏi khách về giai đoạn tiếp theo
 
 Đây là phần quan trọng cho **relationship** — không phải cho "buổi họp". Khách hàng được lắng nghe, team biết được kỳ vọng tiếp theo, và cả hai bên kết thúc buổi họp trong trạng thái tích cực.
 
@@ -221,7 +221,7 @@ Tại sao tốt: Client cảm thấy ý kiến được đón nhận, không b�
 
 ---
 
-## Sau buổi bàn giao — đừng để rơi rớt
+## Sau buổi bàn giao cần gửi gì?
 
 Buổi họp kết thúc không có nghĩa là xong. Có 3 việc cần làm ngay:
 

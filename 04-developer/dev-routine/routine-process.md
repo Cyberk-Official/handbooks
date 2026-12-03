@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# Nhịp làm việc 24 giờ — Quy trình cho Developer
+# Quy trình Daily Routine
 
 **Người chịu trách nhiệm:** Brian
 **Cập nhật lần cuối:** 2026-12-03
@@ -69,10 +69,10 @@ flowchart LR
 
 | # | Việc làm | Ai làm | Đầu ra | Timeline |
 |---|----------|--------|--------|----------|
-| **DEMO — Show kết quả hôm qua & ghi việc mới lên board:** Trong buổi [Internal Daily](../../05-product-owner/po-internal-daily/internal-daily-process.md), mở sản phẩm đang chạy và show phần mình làm xong từ buổi họp hôm qua — bằng sản phẩm thật, không bằng lời kể. Nêu blocker nếu có. Ngay trong buổi họp, ghi mọi việc mới lên board:<br>• Việc PO giao → xác nhận trên board<br>• Việc phát sinh của mình *(user flow bị sót, Code Refactor, Research, task quá 4 tiếng cần tách)* → thêm task theo [Dev Task Add](../dev-task-add/task-add-process.md)<br>• Bug → chụp ảnh, đưa lên GitHub Issue, PO tạo task sửa | Developer | Team thấy tận mắt kết quả 24 giờ qua; việc mới đã có trên board | Giờ họp cố định của team |
-| **PICK — Chọn task sẽ demo được ở buổi họp hôm sau:** Mở tab sprint, lọc cột Assignee theo tên mình. Dùng [ma trận Quan trọng – Khẩn cấp](./routine-handbook.md#ma-trận-ưu-tiên--cách-chọn-task-đầu-ngày) để chọn task, và tự hỏi: *"Đến buổi họp ngày mai, mình show được gì?"* Task không xong kịp trong 24 giờ → tách nhỏ trước khi làm. Chuyển task đã chọn sang `Doing` *(tối đa 3 task)* | Developer | Task của 24 giờ tới đã ở `Doing` | Ngay sau buổi họp, trước khi mở IDE |
-| **CODE — Làm task, board chạy cùng nhịp:** Tập trung vào task đang `Doing`:<br>• Xong task → chuyển `Done`, Progress `100%` ngay, pick task tiếp theo<br>• Phát hiện việc mới → thêm task **trước** khi bắt tay làm<br>• Gặp blocker → chuyển `Pending`, ghi ở Notes đang chờ gì, chờ ai, nhắn Telegram cho PO ngay. Pick task khác trong lúc chờ | Developer | Code / deliverable; board luôn đúng thực tế | Trong ngày |
-| **UPDATE — Dọn board trước khi tắt máy:** Status, Progress đúng thực tế; mọi việc làm hôm nay đều có một task mang đúng tên việc đó; chuẩn bị sẵn thứ sẽ demo ở buổi họp hôm sau. Board là dữ liệu PO dùng để viết Daily Report gửi khách | Developer | Board sạch, không có việc "không tên", sẵn sàng cho DEMO | Cuối ngày |
+| 1 | **DEMO — Show kết quả hôm qua & ghi việc mới lên board:** Trong buổi [Internal Daily](../../05-product-owner/po-internal-daily/internal-daily-process.md), mở sản phẩm đang chạy và show phần mình làm xong từ buổi họp hôm qua — bằng sản phẩm thật, không bằng lời kể. Nêu blocker nếu có. Ngay trong buổi họp, ghi mọi việc mới lên board:<br>• Việc PO giao → xác nhận trên board<br>• Việc phát sinh của mình *(user flow bị sót, Code Refactor, Research, task quá 4 tiếng cần tách)* → thêm task theo [Dev Task Add](../dev-task-add/task-add-process.md)<br>• Bug → chụp ảnh, đưa lên GitHub Issue, PO tạo task sửa | Developer | Team thấy tận mắt kết quả 24 giờ qua; việc mới đã có trên board | Giờ họp cố định của team |
+| 2 | **PICK — Chọn task sẽ demo được ở buổi họp hôm sau:** Mở tab sprint, lọc cột Assignee theo tên mình. Dùng [ma trận Quan trọng – Khẩn cấp](./routine-handbook.md#ma-trận-ưu-tiên--cách-chọn-task-đầu-ngày) để chọn task, và tự hỏi: *"Đến buổi họp ngày mai, mình show được gì?"* Task không xong kịp trong 24 giờ → tách nhỏ trước khi làm. Chuyển task đã chọn sang `Doing` *(tối đa 3 task)* | Developer | Task của 24 giờ tới đã ở `Doing` | Ngay sau buổi họp, trước khi mở IDE |
+| 3 | **CODE — Làm task, board chạy cùng nhịp:** Tập trung vào task đang `Doing`:<br>• Xong task → chuyển `Done`, Progress `100%` ngay, pick task tiếp theo<br>• Phát hiện việc mới → thêm task **trước** khi bắt tay làm<br>• Gặp blocker → chuyển `Pending`, ghi ở Notes đang chờ gì, chờ ai, nhắn Telegram cho PO ngay. Pick task khác trong lúc chờ | Developer | Code / deliverable; board luôn đúng thực tế | Trong ngày |
+| 4 | **UPDATE — Dọn board trước khi tắt máy:** Status, Progress đúng thực tế; mọi việc làm hôm nay đều có một task mang đúng tên việc đó; chuẩn bị sẵn thứ sẽ demo ở buổi họp hôm sau. Board là dữ liệu PO dùng để viết Daily Report gửi khách | Developer | Board sạch, không có việc "không tên", sẵn sàng cho DEMO | Cuối ngày |
 
 > **Tại sao là 24 giờ?**
 > Cyberk chạy sprint 1 tuần nhưng [phản hồi mỗi ngày](../../01-cyberk-way/5.1-sprint-mot-ngay.md). Task nhận hôm nay mà ba ngày sau mới show thì ba ngày đó team, PO và khách đều không biết bạn đang đi đúng hay sai hướng. Task xong trong 24 giờ thì sai hướng bị bắt ngay hôm sau — sửa mất vài giờ, không phải vài ngày. Đó cũng là lý do mỗi task không quá 4 tiếng.
@@ -136,4 +136,4 @@ flowchart LR
 - [Dev Task Add](../dev-task-add/task-add-process.md) — Thêm task phát sinh, tách task quá 4 tiếng
 - [Internal Daily (PO)](../../05-product-owner/po-internal-daily/internal-daily-process.md) — Buổi họp hằng ngày và Daily Report gửi khách
 - [Cẩm nang Board — 8 cột, Status](../../05-product-owner/po-board-create/board-create-handbook.md)
-- [Quy chuẩn Quản lý Source Code và Git](../dev-source-code-git/dev-source-code-git-policy.md) — tên branch, commit message, quy tắc PR và tag release
+- [Quy chuẩn quản lý source code và Git](../dev-source-code-git/dev-source-code-git-policy.md) — tên branch, commit message, quy tắc PR và tag release

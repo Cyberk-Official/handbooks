@@ -7,7 +7,7 @@ author: neo
 status: Nháp
 ---
 
-# FIX — Handbook
+# Sổ tay sửa quy trình
 
 **Người chịu trách nhiệm:** COO
 **Cập nhật lần cuối:** 2026-11-30

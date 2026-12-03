@@ -7,7 +7,7 @@ author: Brian
 status: Đang dùng
 ---
 
-# Rời Dự Án — Cẩm nang cho Thành viên (Member)
+# Sổ tay rời dự án cho thành viên
 
 **Người chịu trách nhiệm:** Product Owner  
 **Cập nhật lần cuối:** 2026-09-07
@@ -17,7 +17,7 @@ Sổ tay này cung cấp các hướng dẫn thực tế, giải thích cách t�
 
 ---
 
-## Tình huống 1 — Làm sao để chủ động xin rời dự án một cách chuyên nghiệp?
+## Muốn rời dự án thì xin thế nào?
 
 Khi bạn muốn rời dự án vì lý do cá nhân hoặc định hướng công việc, cách bạn giao tiếp quyết định sự chuyên nghiệp và uy tín cá nhân của bạn.
 
@@ -43,7 +43,7 @@ Tại sao tốt: Giúp Product Owner ở thế chủ động sắp xếp ngườ
 
 ---
 
-## Tình huống 2 — Được Ban Quản lý điều chuyển sang dự án khác thì cần làm gì?
+## Được điều sang dự án khác thì làm gì?
 
 Khi công ty yêu cầu bạn chuyển sang một dự án mới quan trọng hơn hoặc phù hợp hơn, bạn vẫn có trách nhiệm đóng gói và bàn giao dự án cũ một cách trọn vẹn.
 
@@ -69,7 +69,7 @@ Tại sao tốt: Đảm bảo dự án cũ không bị "gãy", bạn bước san
 
 ---
 
-## Tình huống 3 — Xử lý thế nào khi gặp trường hợp bất khả kháng / nghỉ đột xuất (sức khỏe, sự cố gia đình)?
+## Phải nghỉ đột xuất thì làm gì?
 
 Khi xảy ra biến cố bất khả kháng, ưu tiên hàng đầu là sự an toàn và sức khỏe của bạn. Tuy nhiên, hãy cố gắng cung cấp thông tin tối thiểu cần thiết để team có thể vận hành tiếp.
 
@@ -93,7 +93,7 @@ Tại sao tốt: Giúp team có ngay phương án ứng phó khẩn cấp, tiế
 
 ---
 
-## Tình huống 4 — Khi dự án chưa tìm được Receiver (Người nhận bàn giao) thay thế thì làm sao?
+## Chưa có người nhận bàn giao thì sao?
 
 Nếu thời điểm bạn rời đi mà công ty chưa tuyển hoặc chưa sắp xếp được nhân sự mới vào thay thế ngay, người nhận bàn giao mặc định là **Product Owner**.
 
@@ -121,7 +121,7 @@ Tại sao tốt: Giúp Product Owner dễ dàng lưu trữ và bàn giao lại c
 
 ---
 
-## Tình huống 5 — Viết tài liệu bàn giao (Handover Document) như thế nào là đạt chuẩn?
+## Viết Handover Document thế nào?
 
 Tài liệu bàn giao là di sản bạn để lại cho dự án. Một tài liệu tốt giúp người sau làm việc tiếp mà không phải liên tục nhắn tin làm phiền bạn sau khi bạn đã rời đi.
 

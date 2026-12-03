@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# Quay & Dựng video — Cẩm nang cho VJ & Editor
+# Sổ tay quay và dựng video
 
 **Người chịu trách nhiệm:** Media Manager (Editor Lead)
 **Cập nhật lần cuối:** 2026-11-28

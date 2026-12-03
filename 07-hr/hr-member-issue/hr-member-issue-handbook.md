@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# Xử Lý Nhân Sự Gặp Vấn Đề — Cẩm nang cho Manager & Anderson
+# Sổ tay xử lý thành viên gặp vấn đề
 
 **Người chịu trách nhiệm:** Anderson (CEO)
 **Cập nhật lần cuối:** 2026-09-06

@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# Kịch bản video — Tốt vs Không Tốt
+# Mẫu kịch bản video
 
 **Người chịu trách nhiệm:** Content Writer
 **Cập nhật lần cuối:** 2026-11-28
@@ -17,7 +17,7 @@ status: Nháp
 
 ---
 
-## ✅ Mẫu TỐT
+## ✅ Mẫu tốt
 
 ### 1. IDEAS — Một hàng mới trong tab SCRIPT
 
@@ -127,7 +127,7 @@ Tốt vì:
 
 ---
 
-## ❌ Mẫu KHÔNG TỐT
+## ❌ Mẫu chưa tốt
 
 ### 1. Kịch bản bài giảng
 

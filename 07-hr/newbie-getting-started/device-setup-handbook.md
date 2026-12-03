@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# Nhận & Cài Đặt Máy — Cẩm nang cho Newbie
+# Sổ tay nhận và cài máy
 
 **Người chịu trách nhiệm:** [HR / Line Manager]
 **Cập nhật lần cuối:** 2026-11-09
@@ -214,5 +214,5 @@ Khi đã hoàn thành các bước trên, máy của bạn đã sẵn sàng cho 
 ## Links
 
 - [Quy trình Getting Started](getting-started-process.md) — Luồng tổng thể và checklist ngày đầu tiên
-- [Bắt đầu tại Cyberk — Cẩm nang cho Newbie](getting-started-handbook.md) — Cách hoà nhập nhanh trong tuần đầu
+- [Sổ tay tuần đầu ở Cyberk](getting-started-handbook.md) — Cách hoà nhập nhanh trong tuần đầu
 - [Onboarding Dự Án (dành cho Developer)](../../04-developer/dev-project-onboarding/dev-project-onboarding-process.md) — Cài đặt môi trường code và chạy local trong 24h

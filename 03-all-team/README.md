@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# 🤝 03 — Team (Chung)
+# Cả team
 
 > **Đối tượng:** Mọi thành viên — Developer, PO, QA, Designer
 > **Mục đích:** Quy tắc giao tiếp và văn hoá chung của team Cyberk.
@@ -24,5 +24,5 @@ Tài liệu trong folder này áp dụng cho **tất cả mọi role**. Các tà
 | Chủ đề | File | Loại |
 |--------|------|------|
 | Giao tiếp team (Horenso) | [communicate-handbook](team-communicate/communicate-handbook.md) | Handbook |
-| 4 group chat cho mỗi khách hàng | [team-chat-groups/](../00-account/team-chat-groups/chat-groups-setup-process.md) | Process + Handbook + Example |
-| Retrospective cuối sprint | [team-retrospective/](team-retrospective/README.md) | Process + Handbook |
+| 4 group chat cho mỗi khách hàng | [create-chat-groups/](../13-bootstrap/create-chat-groups/chat-groups-setup-process.md) | Process + Handbook + Example |
+| Retrospective cuối sprint | [team-retrospective/](./team-retrospective/retrospective-process.md) | Process + Handbook |

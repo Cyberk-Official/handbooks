@@ -6,7 +6,7 @@ updated-date: 2026-11-30
 status: Nháp
 ---
 
-# Bàn giao khi rời dự án — Cẩm nang cho Developer
+# Sổ tay bàn giao khi rời dự án
 
 **Người chịu trách nhiệm:** Product Owner của dự án
 

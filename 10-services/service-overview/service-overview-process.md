@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# Vận hành một dự án từ ý tưởng tới Retainer
+# Quy trình vận hành dự án từ ý tưởng tới Retainer
 
 **Người chịu trách nhiệm:** Anderson
 **Cập nhật lần cuối:** 2026-11-02

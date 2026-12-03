@@ -7,7 +7,7 @@ author: Brian
 status: Đang dùng
 ---
 
-# Rời Dự Án — Cẩm nang cho Product Owner
+# Sổ tay rời dự án cho PO
 
 **Người chịu trách nhiệm:** Product Owner  
 **Cập nhật lần cuối:** 2026-09-07
@@ -19,7 +19,7 @@ Mục tiêu tối thượng của Product Owner là: **Đảm bảo tính liên 
 
 ---
 
-## Tình huống 1 — Tiếp nhận thông báo xin rời dự án: Product Owner cần phản hồi và đánh giá rủi ro ban đầu thế nào?
+## Nhận tin thành viên xin rời dự án
 
 Khi nhận được tin nhắn hoặc email xin rời dự án từ một thành viên, phản ứng ban đầu của Product Owner sẽ quyết định toàn bộ thái độ hợp tác và sự suôn sẻ của cả quá trình chuyển giao sau đó.
 
@@ -52,7 +52,7 @@ Tại sao tốt: Thể hiện sự tôn trọng, giữ tinh thần làm việc t
 
 ---
 
-## Tình huống 2 — Thiết lập Kế hoạch Chuyển giao (Handover Plan) & Điểm cắt công việc (Cutoff Date)
+## Lập Handover Plan và chốt Cutoff Date
 
 Một sai lầm phổ biến là để thành viên sắp rời đi tiếp tục ôm đồm tính năng mới cho đến tận ngày cuối cùng, dẫn đến việc không còn thời gian viết tài liệu và kiểm thử chuyển giao.
 
@@ -83,7 +83,7 @@ Tại sao tốt: Phân bổ thời gian khoa học, đảm bảo công việc kh
 
 ---
 
-## Tình huống 3 — Chỉ định và định hướng nhiệm vụ cho Người nhận bàn giao (Receiver)
+## Chọn và giao việc cho Receiver
 
 Nếu Product Owner chỉ định Receiver một cách hời hợt theo kiểu "ngồi nghe cho biết", buổi bàn giao sẽ trở thành hình thức và người ở lại vẫn không thể tiếp quản được hệ thống.
 
@@ -110,7 +110,7 @@ Tại sao tốt: Receiver có sự chuẩn bị chủ động, tiếp thu tri th
 
 ---
 
-## Tình huống 4 — Quản trị mã nguồn & Board: Dọn dẹp Git Branch và dứt điểm Pull Request
+## Dọn branch và đóng Pull Request
 
 Mã nguồn dở dang nằm trên máy cá nhân của người rời đi là một trong những rủi ro kỹ thuật lớn nhất khi nhân sự nghỉ việc.
 
@@ -134,7 +134,7 @@ Tại sao tốt: Không bị thất thoát bất kỳ dòng code nào, giữ cho
 
 ---
 
-## Tình huống 5 — Thẩm định & Phê duyệt Tài liệu Bàn giao (Handover Doc Review)
+## Duyệt Handover Document
 
 Product Owner là người chịu trách nhiệm cuối cùng về chất lượng tài liệu bàn giao. Không phê duyệt các tài liệu viết chung chung, sơ sài.
 
@@ -160,7 +160,7 @@ Tại sao tốt: Đảm bảo tài liệu có tính ứng dụng cao, bất kỳ
 
 ---
 
-## Tình huống 6 — Chủ trì Buổi họp Bàn giao (Handover Session & Live Verification)
+## Chủ trì buổi bàn giao
 
 Buổi họp bàn giao không phải là buổi thuyết trình một chiều, mà là phiên **nghiệm thu và kiểm chứng thực tế (Verification Session)** do Product Owner chủ trì.
 
@@ -179,7 +179,7 @@ Tại sao tốt: Xác thực 100% việc người mới đã cài đặt và hi�
 
 ---
 
-## Tình huống 7 — Thu hồi Quyền truy cập (Access Revocation) & Bảo mật Zero Trust
+## Thu hồi quyền truy cập
 
 Bảo mật thông tin dự án là trách nhiệm sống còn của Product Owner. Sau ngày làm việc cuối cùng, không được để sót bất kỳ quyền truy cập nào.
 
@@ -204,7 +204,7 @@ Tại sao tốt: Ngăn chặn triệt để rủi ro rò rỉ dữ liệu khách
 
 ---
 
-## Tình huống 8 — Xử lý tình huống Bất khả kháng / Nghỉ đột xuất / Thành viên Ghosting
+## Thành viên nghỉ đột xuất hoặc biến mất
 
 Trong trường hợp thành viên gặp sự cố sức khỏe nặng, biến cố gia đình đột xuất hoặc cố tình ngắt liên lạc (Ghosting) mà không bàn giao:
 
@@ -224,7 +224,7 @@ Tại sao tốt: Giữ cho dự án đứng vững trước khủng hoảng nhâ
 
 ---
 
-## Tình huống 9 — Khi dự án chưa có nhân sự thay thế: Product Owner đóng vai trò "Knowledge Vault"
+## Chưa có người thay: PO giữ kiến thức dự án
 
 Khi dự án neo người hoặc chưa kịp tuyển nhân sự mới thay thế ngay, Product Owner chính là "chiếc cầu nối tri thức" lưu trữ mọi thông tin.
 
@@ -242,7 +242,7 @@ Tại sao tốt: Dự án không bị phụ thuộc vào một cá nhân cụ th
 
 ---
 
-## Tình huống 10 — Đánh giá Hoàn tất (Sign-off), Phân bổ Thưởng dự án & Giữ gìn văn hóa
+## Sign-off và thưởng dự án
 
 Kết thúc quá trình rời dự án bằng một buổi nghiệm thu rõ ràng và lời cảm ơn chân thành khẳng định văn hóa chuyên nghiệp của Cyberk.
 

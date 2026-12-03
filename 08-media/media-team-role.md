@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# Vai trò Team Media
+# Vai trò trong team Media
 
 **Người chịu trách nhiệm:** Media Manager (Editor Lead)
 **Cập nhật lần cuối:** 2026-11-28

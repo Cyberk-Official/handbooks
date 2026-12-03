@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# Bắt đầu tại Cyberk
+# Quy trình ngày đầu ở Cyberk
 
 **Người chịu trách nhiệm:** [HR / Line Manager]
 **Trạng thái:** Nháp

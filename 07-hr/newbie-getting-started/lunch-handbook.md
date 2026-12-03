@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# Cơm Trưa — Cẩm nang cho Newbie
+# Sổ tay cơm trưa
 
 **Người chịu trách nhiệm:** Anderson
 **Cập nhật lần cuối:** [ngày]

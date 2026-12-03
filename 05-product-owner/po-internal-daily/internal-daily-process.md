@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# Họp Internal Daily & Gửi báo cáo cho khách hàng
+# Quy trình Internal Daily và báo cáo khách
 
 **Người chịu trách nhiệm:** PO dự án
 **Cập nhật lần cuối:** 2026-11-26
@@ -122,5 +122,5 @@ flowchart LR
 - [AI Instruction Daily Report](./daily-report-ai-instruction/daily-report-instruction.md) — Cho AI viết nháp Daily Report từ board
 - [Khởi tạo Board](../po-board-create/board-create-process.md) — Board Rule, 8 cột, các tab
 - [Feature Request](../po-feature-request/feature-request-process.md) — Khi khách thêm việc từ 8 giờ trở lên
-- [Lập 4 group chat](../../00-account/team-chat-groups/chat-groups-setup-process.md) — Group `[Project] - Cyberk devs` dùng để gửi báo cáo
+- [Lập 4 group chat](../../13-bootstrap/create-chat-groups/chat-groups-setup-process.md) — Group `[Project] - Cyberk devs` dùng để gửi báo cáo
 - [Trăm nghe không bằng một thấy](../../01-cyberk-way/3.3-tram-nghe-khong-bang-mot-thay.md) · [Sprint một tuần — Phản hồi mỗi ngày](../../01-cyberk-way/5.1-sprint-mot-ngay.md) — Gốc triết lý của quy trình này

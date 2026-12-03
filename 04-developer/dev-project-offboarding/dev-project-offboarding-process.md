@@ -6,7 +6,7 @@ updated-date: 2026-11-30
 status: Nháp
 ---
 
-# Bàn giao công việc khi rời dự án — Quy trình cho Developer
+# Quy trình bàn giao khi rời dự án
 
 **Người chịu trách nhiệm:** Product Owner của dự án
 

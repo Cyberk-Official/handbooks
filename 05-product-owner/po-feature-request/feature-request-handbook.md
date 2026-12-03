@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# Xử lý Feature Request — Cẩm nang cho Product Owner
+# Sổ tay xử lý Feature Request
 
 **Người chịu trách nhiệm:** PO dự án
 **Cập nhật lần cuối:** 2026-11-19
@@ -19,7 +19,7 @@ Cuốn cẩm nang này giúp bạn hiểu **cách nghĩ đúng** và **cách d�
 
 ---
 
-## Thế nào là một Yêu cầu tính năng (Feature Request)?
+## Thế nào là một Feature Request?
 
 Không phải mọi lời đề xuất của khách đều xử lý giống nhau. Một yêu cầu được xác định là **Yêu cầu tính năng mới (Feature Request)** khi hội tụ đủ **3 dấu hiệu**:
 
@@ -34,7 +34,7 @@ Không phải mọi lời đề xuất của khách đều xử lý giống nhau
 
 ---
 
-## Tư duy gốc: Khách xin thêm tính năng là tín hiệu TỐT
+## Khách xin thêm tính năng là chuyện tốt
 
 **Kết luận thẳng: Khách hàng muốn thêm yêu cầu mới luôn là một tín hiệu tốt.** Đây là chuyện hoàn toàn bình thường ở mọi dự án phần mềm, và nó **sẽ xảy ra thường xuyên** khi khách hàng nhìn thấy sản phẩm của họ dần thành hình mỗi ngày.
 
@@ -61,7 +61,7 @@ Hiểu rõ 3 điều này, bạn sẽ thấy quy trình 4 bước dưới đây 
 
 ---
 
-## Bước 1: `UNDERSTAND` — Khách nêu ý tưởng ngay trong buổi họp, bạn xử lý sao?
+## Bước 1: `UNDERSTAND` — Khách nêu ý tưởng ngay trong buổi họp
 
 Tại Cyberk, phần lớn tính năng mới không đến từ email trang trọng, mà bật ra ngay **giữa buổi họp Daily Demo** khi khách nhìn thấy sản phẩm đang chạy thật trên màn hình.
 
@@ -188,7 +188,7 @@ AI ra bản nháp → **bạn review và sửa cho đúng những gì khách đ�
 
 ---
 
-## Bước 2: `ESTIMATE` — Làm sao lấy được con số chuẩn từ Tech Lead trong 24 giờ?
+## Bước 2: `ESTIMATE` — Lấy số giờ từ Tech Lead trong 24 giờ
 
 Sau khi có BRD, bạn chuyển sang cho Tech Lead ước lượng với **deadline tiêu chuẩn là 24 giờ**.
 
@@ -211,7 +211,7 @@ Vì vậy, đừng bao giờ nhận từ Tech Lead một con số trơ trọi ki
 
 ---
 
-## Bước 3: `APPROVAL` — Mang đến cho AM bức tranh đủ để quyết trong 2 phút
+## Bước 3: `APPROVAL` — Gửi AM đủ thông tin để duyệt
 
 Trước khi trình bày với khách, bạn gửi BRD + Báo cáo Estimate cho **AM (Anderson / Brian)** duyệt ngân sách mở rộng và chốt mức chi phí. Tuỳ hoàn cảnh từng dự án, công ty có thể áp dụng mức phí mở rộng chuẩn **`$25/giờ`**, hoặc quyết định **tài trợ miễn phí** như một khoản đầu tư thiện chí cho khách hàng.
 
@@ -227,7 +227,7 @@ AM không ngồi họp hằng ngày với khách như bạn. Đừng đẩy lên
 
 ---
 
-## Bước 4: `PROPOSAL` — Minh bạch 4 hạng mục trước khi nói đến tiền & Khóa sổ bằng Email
+## Bước 4: `PROPOSAL` — Nói 4 hạng mục trước, nói giá sau
 
 Khi bước vào buổi trình bày Proposal cho khách hàng, sự tự tin của bạn đến từ tính minh bạch. Dù hôm đó bạn báo thu phí hay báo tin vui được công ty miễn phí, hãy giữ vững **4 nguyên tắc**:
 
@@ -242,7 +242,7 @@ Cuối buổi trình bày, luôn trao cho khách **quyền tự quyết về l�
 
 ---
 
-## Ngoại lệ nhạy cảm: Khi yêu cầu bị sai do khách mô tả nhầm hoặc hiểu lệch lúc giao tiếp
+## Khi hai bên hiểu lệch yêu cầu
 
 Trong thực tế làm dự án, chắc chắn sẽ có lúc team code đúng như những gì đã bàn ban đầu, nhưng khi lên buổi Demo khách hàng mới thốt lên: *"Chết rồi, lúc đầu anh diễn đạt nhầm ý..."* — hoặc giữa khách và team hiểu lệch nhau một khái niệm nghiệp vụ dẫn tới luồng làm ra không dùng được.
 
@@ -291,4 +291,4 @@ Toàn bộ cẩm nang xử lý Feature Request (`> 20h`) gói gọn trong bảng
 - [Quy trình Tiếp nhận & Xử lý Feature Request](./feature-request-process.md) — Flowchart, vai trò, quy tắc cứng & checklist
 - [Mẫu BRD & Báo giá mở rộng](./template/feature-request-brd-template.md) — File mẫu BRD kèm báo giá mở rộng cho PO copy sử dụng ngay
 - [AI Instruction viết BRD](./template/feature-request-brd-ai-instruction.md) — Đưa cho AI cùng ghi chú buổi họp để có bản nháp Mục 1–3
-- [Mẫu tin nhắn Không Tốt vs Tốt](./feature-request-example.md) — Toàn bộ mẫu tin nhắn copy-paste với David qua 4 bước
+- [Mẫu tin nhắn Feature Request](./feature-request-example.md) — Toàn bộ mẫu tin nhắn copy-paste với David qua 4 bước

@@ -6,7 +6,7 @@ updated-date: 2026-08-25
 author: anderson
 ---
 
-# Xử lý Bugs — Cẩm nang cho QA
+# Sổ tay xử lý bug
 
 Khi khách hàng báo lỗi, **QA là người đầu tiên họ nói chuyện.** Cách bạn phản hồi quyết định họ tin tưởng hay mất niềm tin vào cả team.
 

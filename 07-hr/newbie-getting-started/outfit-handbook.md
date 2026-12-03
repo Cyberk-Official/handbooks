@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# Trang Phục — Cẩm nang cho Newbie
+# Sổ tay trang phục
 
 **Người chịu trách nhiệm:** Anderson
 **Cập nhật lần cuối:** [ngày]

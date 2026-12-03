@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# Tạo Repository Mới — Quy trình
+# Quy trình tạo repository mới
 
 **Người chịu trách nhiệm:** PO dự án (tạo repo) + Developer (setup local)
 **Cập nhật lần cuối:** 2026-09-06
@@ -93,7 +93,7 @@ Mỗi dự án tại Cyberk bắt đầu bằng một repository. Tạo sai cấ
 ## Links
 
 - [Cẩm nang tạo repo — cách nghĩ & tốt/tồi](./dev-new-repo-handbook.md)
-- [Quy chuẩn Quản lý Source Code và Git](../../04-developer/dev-source-code-git/dev-source-code-git-policy.md) — nguồn chính thức cho tên branch, commit message, quy tắc PR và tag release
+- [Quy chuẩn quản lý source code và Git](../../04-developer/dev-source-code-git/dev-source-code-git-policy.md) — nguồn chính thức cho tên branch, commit message, quy tắc PR và tag release
 - [Ví dụ tốt — mẫu README, .gitignore, cấu trúc folder](./dev-new-repo-example.md)
 - [Onboarding dự án cho Developer](../../04-developer/dev-project-onboarding/dev-project-onboarding-process.md)
 - [Board Create — PO khởi tạo board sau khi có repo](../../05-product-owner/po-board-create/board-create-process.md)

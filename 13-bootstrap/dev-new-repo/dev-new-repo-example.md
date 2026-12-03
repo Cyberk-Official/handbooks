@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# Tạo Repository Mới — Mẫu tốt & không tốt
+# Mẫu repository
 
 **Người chịu trách nhiệm:** Anderson
 **Cập nhật lần cuối:** 2026-09-06

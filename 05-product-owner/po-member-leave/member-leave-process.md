@@ -7,7 +7,7 @@ author: Brian
 status: Đang dùng
 ---
 
-# Rời Dự Án — Quy trình cho Thành viên
+# Quy trình rời dự án
 
 **Người chịu trách nhiệm:** Product Owner
 **Cập nhật lần cuối:** 2026-11-26
@@ -100,4 +100,4 @@ flowchart LR
 - Cam kết Hoàn tất Rời dự án
 - [Cẩm nang Rời Dự Án cho Product Owner](./member-leave-lead-handbook.md)
 - [Cẩm nang Rời Dự Án cho Thành viên](./member-leave-member-handbook.md)
-- [Nhóm chat của dự án](../../00-account/team-chat-groups/chat-groups-handbook.md)
+- [Nhóm chat của dự án](../../13-bootstrap/create-chat-groups/chat-groups-handbook.md)

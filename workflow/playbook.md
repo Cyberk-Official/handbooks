@@ -127,6 +127,30 @@ Lý do: người đọc thường nhận ra mình trong ví dụ tồi trước 
 
 Các tiêu đề cố định lặp lại ở mọi trang dùng nhãn tiếng Anh ngắn, đọc lướt nhanh và không bị dịch gượng: **Why · Trigger · Flow · Roles · Steps · Rules · Exceptions · Checklist · Links · Contents**. Tiêu đề tình huống trong trang Handbook vẫn viết bằng tiếng Việt, dạng câu hỏi tự nhiên.
 
+### Đặt tiêu đề
+
+Tiêu đề nói thẳng trang này là gì. Người đọc nhìn là biết đây là quy trình hay sổ tay, và về việc gì.
+
+| Loại | Mẫu tiêu đề | Ví dụ |
+|---|---|---|
+| Process | `Quy trình [tên việc]` | Quy trình onboarding dự án mới |
+| Handbook | `Sổ tay [chủ đề]` | Sổ tay onboarding dự án |
+| Example | `Mẫu [cái gì]` | Mẫu tin nhắn Feature Request |
+| Policy | `Quy chuẩn / Chính sách [chủ đề]` | Quy chuẩn quản lý source code và Git |
+| Reference | `[Tên bảng tra]` | Giới hạn runtime Solana |
+
+❌ *Onboarding Dự Án — Cẩm nang cho Team* · *Cẩm Nang Toàn Tập Dành Cho Product Owner* · *Demo — sản phẩm phải tự nói*
+
+Tại sao tồi: đuôi "— Cẩm nang cho X" thừa; viết hoa từng chữ kiểu tiếng Anh; slogan sau dấu gạch là giọng quảng cáo.
+
+✅ *Sổ tay onboarding dự án* · *Product Owner* · *Demo trên sản phẩm thật*
+
+Quy tắc:
+1. Viết hoa như câu thường: chỉ chữ đầu và tên riêng (Cyberk, Milestone, Feature Request, Google Sheet).
+2. Không emoji, không số chương, không IN HOA để nhấn.
+3. Không slogan sau dấu gạch, không "không chỉ… mà…", không bộ ba tính từ.
+4. Tiêu đề mục `##` dưới 60 ký tự. Không dùng tiền tố "Tình huống N —"; câu hỏi tự nó đã là tình huống.
+
 ### Hệ thống 7 loại tài liệu
 
 Mỗi trang trong handbook thuộc một trong 7 loại. Mỗi loại có mục đích và lúc đọc khác nhau:
@@ -151,11 +175,10 @@ Cách tổ chức: đặt trong subfolder riêng (VD `daily-report-ai-instructio
 
 ### Cấu trúc folder cho mỗi chủ đề
 
-Một chủ đề phức tạp (nhiều file) nên gom thành folder:
+Một chủ đề phức tạp (nhiều file) nên gom thành folder. **Folder chủ đề không có `README.md`**: chỉ mỗi mảng lớn (`04-developer/`, `05-product-owner/`…) có một README tổng làm mục lục, link thẳng tới file Process của từng chủ đề. README nhỏ ở từng folder chỉ lặp lại danh sách file, dễ lệch với thực tế mà không thêm thông tin.
 
 ```
 handbook/[mục-lớn]/[chủ-đề]/
-├── README.md                              ← Mục lục + giải thích các loại tài liệu
 ├── [chủ-đề]-process.md                    ← Flowchart, bảng bước, quy tắc cứng
 ├── [chủ-đề]-handbook.md                   ← Cẩm nang cách nghĩ, mẫu tốt/tồi
 ├── [chủ-đề]-example.md                    ← Mẫu sẵn để copy-paste
@@ -199,7 +222,7 @@ Bảy template tương ứng 7 loại tài liệu. Copy nguyên khối khi tạo
 
 ### 3.1. Template — Trang QUY TRÌNH (Process / Workflow)
 ```
-# [Tên quy trình — bắt đầu bằng động từ]
+# Quy trình [tên việc]
 
 **Người chịu trách nhiệm:** [tên/vai trò — đúng MỘT người]
 **Cập nhật lần cuối:** [ngày]
@@ -279,7 +302,7 @@ Bảy template tương ứng 7 loại tài liệu. Copy nguyên khối khi tạo
 Dùng khi cần giải thích *cách nghĩ* và *cách làm* — không phải liệt kê bước khô khan mà nói chuyện trực tiếp với người đọc.
 
 ```
-# [Tên chủ đề] — Cẩm nang cho [đối tượng]
+# Sổ tay [tên chủ đề]
 
 **Người chịu trách nhiệm:** [...]
 **Cập nhật lần cuối:** [ngày]
@@ -312,7 +335,7 @@ Tại sao tốt: [...]
 Tập hợp mẫu sẵn để copy-paste. Mỗi mẫu có cặp tốt/tồi kèm giải thích.
 
 ```
-# [Mẫu gì] — Tốt vs Không Tốt
+# Mẫu [cái gì]
 
 **Người chịu trách nhiệm:** [...]
 **Cập nhật lần cuối:** [ngày]
@@ -340,7 +363,7 @@ Tốt vì: [...]
 Bảng tra nhanh — con số, phân loại, tiêu chuẩn. Tối thiểu text, tối đa bảng và chart.
 
 ```
-# [Tên bảng tra cứu] — Sổ tay cho [đối tượng]
+# [Tên bảng tra cứu]
 
 **Người chịu trách nhiệm:** [...]
 **Cập nhật lần cuối:** [ngày]

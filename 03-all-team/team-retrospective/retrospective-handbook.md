@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# Retrospective — Cẩm nang cho cả team
+# Sổ tay Retrospective
 
 **Người chịu trách nhiệm:** PO
 **Cập nhật lần cuối:** 2026-12-01

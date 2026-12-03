@@ -2,12 +2,12 @@
 type: handbook
 tags: [contributing, handbook]
 created-date: 2026-08-25
-updated-date: 2026-11-30
+updated-date: 2026-12-03
 author: anderson
 status: Nháp
 ---
 
-# Đóng góp Handbook — Cẩm nang cho mọi thành viên
+# Sổ tay đóng góp handbook
 
 **Người chịu trách nhiệm:** Anderson (CEO)
 **Cập nhật lần cuối:** 2026-08-25
@@ -155,4 +155,4 @@ VD: `handbook/add-code-review-guidelines`, `handbook/fix-onboarding-typo`
 
 - [Quy trình đề xuất & duyệt](./contributing-process.md)
 - [Bảng tra: ai chịu trách nhiệm mục nào](./owners-reference.md)
-- [Playbook — Bộ hướng dẫn chi tiết](../workflow/playbook.md)
+- [Playbook — Bộ hướng dẫn chi tiết](https://github.com/cyberk-io/gitbook/blob/main/workflow/playbook.md)

@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# Planning — Mẫu tin nhắn gửi board cho khách
+# Mẫu tin nhắn gửi board sau Planning
 
 **Người chịu trách nhiệm:** PO dự án
 **Cập nhật lần cuối:** 2026-11-26

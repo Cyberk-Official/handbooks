@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# Template: Biên Bản Mổ Xẻ Vấn Đề (Blameless Postmortem)
+# Mẫu Blameless Postmortem
 
 **Đối tượng:** Toàn bộ team.
 **Mục tiêu:** Phân tích một sự cố hoặc sai lầm để tìm ra nguyên nhân gốc rễ và cải thiện hệ thống. Nguyên tắc cốt lõi: Chúng ta tin rằng mọi người đã làm tốt nhất có thể với thông tin và nguồn lực họ có tại thời điểm đó. Chúng ta tập trung vào "CÁI GÌ" và "TẠI SAO", không phải "AI".

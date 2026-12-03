@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# Giao tiếp trong team — Cẩm nang cho mọi thành viên Cyberk
+# Sổ tay giao tiếp trong team
 
 **Người chịu trách nhiệm:** [COO/Anderson]
 **Cập nhật lần cuối:** 2026-08-27

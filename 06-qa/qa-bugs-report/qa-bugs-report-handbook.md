@@ -6,7 +6,7 @@ author: anderson
 status: Nháp
 ---
 
-# Viết QA Report cho khách: Cẩm nang cho QA
+# Sổ tay viết QA Report cho khách
 
 Một QA report tốt giúp khách trả lời được ba câu trong 2 phút: **bản build này có release được không? Lỗi nào phải sửa? Cyberk sẽ làm gì tiếp?** Một report sơ sài, lộ chi phí nội bộ, dùng thuật ngữ test hoặc trình bày lộn xộn sẽ làm khách mất niềm tin vào chính chất lượng mà mình đang báo cáo.
 

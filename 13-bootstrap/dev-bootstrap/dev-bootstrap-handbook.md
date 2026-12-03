@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# Bootstrap Dự Án — Cẩm nang cho CTO & Tech Lead
+# Sổ tay bootstrap dự án
 
 **Người chịu trách nhiệm:** CTO
 **Cập nhật lần cuối:** 2026-09-06

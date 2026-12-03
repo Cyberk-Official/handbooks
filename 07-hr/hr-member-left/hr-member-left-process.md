@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# Member Left — Chấm dứt Hợp đồng
+# Quy trình chấm dứt hợp đồng
 
 **Người chịu trách nhiệm:** Anderson (CEO)
 **Cập nhật lần cuối:** 2026-09-06

@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# Bắt đầu tại Cyberk — Cẩm nang cho Newbie
+# Sổ tay tuần đầu ở Cyberk
 
 **Người chịu trách nhiệm:** [HR / Line Manager]
 **Trạng thái:** Nháp
@@ -18,7 +18,7 @@ Ngày đầu có thể hơi bỡ ngỡ — bao nhiêu thứ mới, bao nhiêu ng
 
 ---
 
-## Ngày đầu — Làm gì trước?
+## Ngày đầu làm gì trước?
 
 Buổi sáng ngày 1 chỉ cần lo **nhận máy** và **3 thứ**: email, WiFi, và Telegram. Xong bước này là bạn "tồn tại" được trong công ty rồi 😄
 
@@ -45,7 +45,7 @@ Tại sao: Ở Cyberk, **chủ động hỏi** được khuyến khích. Không 
 
 ---
 
-## Ăn trưa — Đừng ăn một mình ngày đầu!
+## Ăn trưa ngày đầu
 
 Trưa ngày đầu, Buddy hoặc team sẽ rủ bạn ăn cùng. Nếu không ai rủ — **bạn cứ tự rủ** 😄
 
@@ -55,7 +55,7 @@ Cyberk có cơm nhà nấu tại văn phòng. Chi tiết xem ở [Cơm trưa](lu
 
 ---
 
-## Buổi chiều — Đọc gì? Làm gì?
+## Buổi chiều đọc gì, làm gì?
 
 Sau trưa, Manager sẽ dành 15–30 phút giải thích cho bạn những "luật chơi" cơ bản:
 
@@ -67,7 +67,7 @@ Sau đó, bạn sẽ nhận **task đầu tiên** — thường là một việc
 
 ---
 
-## Tuần 1–2 — Thấm nhuần The Cyberk Way
+## Tuần 1–2: đọc The Cyberk Way
 
 Không cần đọc hết trong 1 ngày. Nhẩn nha 1–2 tuần đầu, tìm hiểu dần:
 
@@ -79,7 +79,7 @@ Không cần đọc hết trong 1 ngày. Nhẩn nha 1–2 tuần đầu, tìm hi
 
 ---
 
-## Không hiểu gì — Hỏi ai?
+## Không hiểu thì hỏi ai?
 
 | Câu hỏi về | Hỏi ai |
 |-----------|--------|

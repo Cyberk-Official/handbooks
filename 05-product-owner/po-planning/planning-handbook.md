@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# Planning — Cẩm nang cho Product Owner
+# Sổ tay Internal Planning
 
 **Người chịu trách nhiệm:** PO dự án
 **Cập nhật lần cuối:** 2026-11-26

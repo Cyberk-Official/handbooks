@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# Internal Daily — Mẫu Daily Report & Tin nhắn Summary
+# Mẫu Daily Report và tin nhắn summary
 
 **Người chịu trách nhiệm:** PO dự án
 **Cập nhật lần cuối:** 2026-11-26

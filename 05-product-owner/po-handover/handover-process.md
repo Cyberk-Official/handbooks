@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# Bàn giao sản phẩm cho khách hàng
+# Quy trình bàn giao sản phẩm cho khách
 
 **Người chịu trách nhiệm:** PO dự án
 **Cập nhật lần cuối:** 2026-08-25

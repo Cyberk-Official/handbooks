@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# 11 — Design
+# Design
 
 > **Đối tượng:** Designer, PO, Sales
 > **Mục đích:** quy trình thiết kế của Cyberk: bản giới thiệu gửi khách hàng và checklist kiểm thử nội bộ cho designer.

@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# Làm dự án Solana contract — Quy trình cho Lead, Dev, Reviewer
+# Quy trình làm dự án Solana contract
 
 **Người chịu trách nhiệm:** Anderson (mặc định theo [owners-reference](../../02-about-handbook/owners-reference.md), chưa gán owner riêng)
 **Cập nhật lần cuối:** 2026-11-19
@@ -132,7 +132,7 @@ Một vai có thể do người hoặc AI session đảm nhận, và một ngư�
 | # | Việc làm | Ai làm | Đầu ra | Bằng chứng cần lưu |
 |---|----------|--------|--------|-------------------|
 | 3.1 | Scaffold và pin toolchain (Rust, Anchor, Solana CLI, platform-tools, kiến trúc sBPF, crate test và fuzz); Makefile, CI, verifiable build, `security.txt` | Dev | Workspace, CI xanh với program rỗng | File pin version trong repo |
-| 3.2 | Code phần lõi trước (state, phân quyền), phần tích hợp sau (CPI, oracle, token) | Dev, Lead review từng PR | Program + IDL | PR nhỏ theo [quy chuẩn Git](../../04-developer/dev-source-code-git/) |
+| 3.2 | Code phần lõi trước (state, phân quyền), phần tích hợp sau (CPI, oracle, token) | Dev, Lead review từng PR | Program + IDL | PR nhỏ theo [quy chuẩn Git](../../04-developer/dev-source-code-git/dev-source-code-git-policy.md) |
 | 3.3 | Unit test từng instruction, gồm đường lỗi: sai signer, sai owner, account trùng, số 0 và số max; đo CU | Dev | Bộ unit test | Bảng CU từng instruction |
 | 3.4 | Test trên fork mainnet mọi chỗ gọi program bên ngoài; test giới hạn byte và account của tx ở tầng này | Dev | Bộ fork test | Slot hoặc fixture đã dùng |
 | 3.5 | Fuzz các bất biến ở 1.4, kèm **planted control**: bản build cài sẵn bug để chứng minh fuzzer bắt được | Dev | Harness fuzz, bảng planted control | **Log bắt đủ N/N control**, thời gian bắt chậm nhất |
@@ -248,5 +248,5 @@ Các lý do dưới đây lấy từ kinh nghiệm thật của dự án tham ch
 
 - [Cẩm nang: vì sao của từng bước, gotcha, ví dụ từ dự án tham chiếu](./dev-solana-contract-handbook.md)
 - [Bảng giới hạn runtime Solana](./solana-runtime-limits-reference.md)
-- [Quy chuẩn Source Code & Git](../../04-developer/dev-source-code-git/)
-- [Tạo repository mới](../../13-bootstrap/dev-new-repo/)
+- [Quy chuẩn Source Code & Git](../../04-developer/dev-source-code-git/dev-source-code-git-policy.md)
+- [Tạo repository mới](../../13-bootstrap/dev-new-repo/dev-new-repo-process.md)

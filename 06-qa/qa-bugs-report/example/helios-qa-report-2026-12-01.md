@@ -9,7 +9,7 @@ date: 2 Dec 2026
 result: 26/27 pass, 1 fail, 10 observations, 2 checks pending
 ---
 
-# Helios QA Report · 1–2 Dec 2026 (INTERNAL)
+# Helios QA Report · 1–2 Dec 2026 (bản nội bộ)
 
 > ⚠️ **Internal edition — source of truth for the client report.** Sections marked 🔒 and lines marked 🔧 never go to the client. Build the client HTML from this file with `template/theme.md` and `template/template.html`.
 

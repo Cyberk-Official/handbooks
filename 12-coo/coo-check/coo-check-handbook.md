@@ -7,7 +7,7 @@ author: neo
 status: Nháp
 ---
 
-# CHECK — Handbook
+# Sổ tay kiểm tra dự án
 
 **Người chịu trách nhiệm:** COO
 **Cập nhật lần cuối:** 2026-11-30

@@ -7,7 +7,7 @@ author: Brian
 status: Đang dùng
 ---
 
-# Onboarding Dự Án — Cẩm nang cho Team
+# Sổ tay onboarding dự án
 
 **Người chịu trách nhiệm:** Product Owner  
 **Cập nhật lần cuối:** 2026-09-07
@@ -19,7 +19,7 @@ Dưới sự dẫn dắt trực tiếp của **Product Owner**, kết hợp vớ
 
 ---
 
-## Tình huống 1 — Ngày đầu vào dự án, tiếp cận thế nào để nắm bắt nhanh nhất mà không bị ngợp?
+## Ngày đầu vào dự án: đọc gì trước?
 
 Một dự án phần mềm có thể có khối lượng mã nguồn rất lớn và nhiều luồng nghiệp vụ phức tạp. Nếu thành viên mới tự mở từng file code ra đọc từ trên xuống dưới mà không có định hướng, họ sẽ chìm trong chi tiết vụn vặt và mất phương hướng.
 
@@ -44,7 +44,7 @@ Tại sao tồi: Tốn thời gian của cả Product Owner lẫn bản thân, t
 
 ---
 
-## Tình huống 2 — Cài đặt biến môi trường trên máy cá nhân gặp lỗi thì xử lý thế nào?
+## Cài biến môi trường bị lỗi thì làm gì?
 
 Repo phải có file `.env.example` liệt kê các biến cần thiết nhưng không chứa secret thật. Thành viên mới copy file này thành `.env`, sau đó điền giá trị development từ 1Password hoặc nguồn secrets được Product Owner chỉ định. File `.env` chỉ nằm trên máy cá nhân và phải được khai báo trong `.gitignore`.
 
@@ -79,7 +79,7 @@ Tại sao tồi: Làm phát tán secrets ngoài nguồn quản lý được phê
 
 ---
 
-## Tình huống 3 — Bạn là Product Owner, làm sao để hướng dẫn thành viên mới hiệu quả mà không bị ngốn hết thời gian?
+## PO hướng dẫn người mới mà không mất cả ngày
 
 Product Owner có trách nhiệm trực tiếp hướng dẫn thành viên mới, nhưng không có nghĩa là phải ngồi kèm cặp từng thao tác suốt cả ngày làm việc.
 
@@ -103,7 +103,7 @@ Tại sao tồi: Bỏ mặc khiến nhân sự mới mất niềm tin và làm c
 
 ---
 
-## Tình huống 4 — Thành viên mới tiếp nhận bàn giao từ người rời dự án (Member Leave) cần làm gì để đảm bảo an toàn?
+## Nhận bàn giao từ người rời dự án
 
 Khi tiếp nhận dự án để thay thế một nhân sự chuyển đi, mục tiêu là tiếp thu toàn bộ kiến thức nghiệp vụ và quyền hạn mà không để sót lỗ hổng kỹ thuật.
 
@@ -123,7 +123,7 @@ Tại sao tồi: Khi người cũ rời đi, mọi rủi ro kỹ thuật và l�
 
 ---
 
-## Tình huống 5 — Thực hiện và hoàn thành First PR trong Ngày thứ 2 như thế nào để đạt chuẩn?
+## First PR trong ngày thứ hai
 
 Task đầu tiên trong Ngày thứ 2 là cơ hội để thành viên mới làm quen với toàn bộ chu trình phát triển mã nguồn của Cyberk: từ quản lý board, tạo branch, viết code, kiểm thử đến mở Pull Request.
 
@@ -148,7 +148,7 @@ Tại sao tồi: Làm tăng nguy cơ lỗi cho hệ thống, thể hiện tác p
 
 ---
 
-## Tình huống 6 — Phát hiện tài liệu hướng dẫn (README.md) của dự án bị sai hoặc thiếu bước thì làm gì?
+## README dự án sai hoặc thiếu bước thì làm gì?
 
 Codebase thay đổi liên tục nhưng tài liệu hướng dẫn thường bị chậm cập nhật. Khi cài đặt môi trường trong Day 1, thành viên mới là người có điều kiện tốt nhất để phát hiện các điểm sai sót này.
 

@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# 💬 Mẫu Tin Nhắn Xử lý Feature Request — Không Tốt vs Tốt
+# Mẫu tin nhắn Feature Request
 
 **Người chịu trách nhiệm:** PO dự án
 **Cập nhật lần cuối:** 2026-11-19
@@ -356,4 +356,4 @@ Since both are essential baseline flows and take less than 8 hours in total, we'
 
 - [Quy trình Tiếp nhận & Xử lý Feature Request](./feature-request-process.md) — Luồng 4 bước `UNDERSTAND → ESTIMATE → APPROVAL → PROPOSAL`
 - [Mẫu BRD & Báo giá mở rộng](./template/feature-request-brd-template.md) — File mẫu đính kèm trong tin nhắn & Email chốt confirm
-- [Xử lý Feature Request — Cẩm nang cho PO](./feature-request-handbook.md) — Cách nghĩ chi tiết của PO ở từng bước
+- [Sổ tay xử lý Feature Request](./feature-request-handbook.md) — Cách nghĩ chi tiết của PO ở từng bước

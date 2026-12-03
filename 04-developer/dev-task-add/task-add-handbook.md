@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# Thêm task phát sinh lên Board — Cẩm nang cho Dev
+# Sổ tay thêm task phát sinh
 
 **Người chịu trách nhiệm:** Tech Lead
 **Cập nhật lần cuối:** 2026-12-01

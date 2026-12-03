@@ -7,7 +7,7 @@ author: neo
 status: Nháp
 ---
 
-# CHECK — Process
+# Quy trình kiểm tra dự án mỗi sáng
 
 **Người chịu trách nhiệm:** COO
 **Cập nhật lần cuối:** 2026-11-30
@@ -102,6 +102,6 @@ flowchart LR
 ## Links
 
 - [Vòng tròn một ngày của COO](../README.md) — CHECK → WATCH → FIX → REPORT
-- [Lập 4 group chat](../../00-account/team-chat-groups/chat-groups-handbook.md) — COO là admin group `Devs` và `Internal` của mọi dự án
+- [Lập 4 group chat](../../13-bootstrap/create-chat-groups/chat-groups-handbook.md) — COO là admin group `Devs` và `Internal` của mọi dự án
 - [Khởi tạo Board](../../05-product-owner/po-board-create/board-create-handbook.md) — các cột và tab của file Management
 - [Báo cáo cuối ngày](../coo-report/coo-report-process.md) — nơi tổng hợp những gì thấy ở CHECK

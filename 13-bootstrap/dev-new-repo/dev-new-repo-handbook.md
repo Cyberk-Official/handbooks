@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# Tạo Repository Mới — Cẩm nang cho Developer
+# Sổ tay tạo repository mới
 
 **Người chịu trách nhiệm:** PO dự án
 **Cập nhật lần cuối:** 2026-09-06
@@ -193,6 +193,6 @@ Không phải ai cũng cần `Admin` permission. Dùng quyền tối thiểu c�
 ## Links
 
 - [Quy trình các bước chi tiết](./dev-new-repo-process.md)
-- [Quy chuẩn Quản lý Source Code và Git](../../04-developer/dev-source-code-git/dev-source-code-git-policy.md) — nguồn chính thức cho tên branch, commit message, quy tắc PR và tag release
+- [Quy chuẩn quản lý source code và Git](../../04-developer/dev-source-code-git/dev-source-code-git-policy.md) — nguồn chính thức cho tên branch, commit message, quy tắc PR và tag release
 - [Mẫu README, .gitignore, cấu trúc folder](./dev-new-repo-example.md)
 - [Onboarding khi tham gia dự án đã có sẵn](../../04-developer/dev-project-onboarding/dev-project-onboarding-handbook.md)

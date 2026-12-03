@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# Quy trình Xử lý Bugs
+# Quy trình xử lý bug
 
 **Owner (DRI):** QA Lead
 **Trạng thái:** Nháp

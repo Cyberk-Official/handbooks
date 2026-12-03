@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# Khung nội dung A1–A4 — Sổ tay cho Content Writer
+# Bốn khung nội dung A1–A4
 
 **Người chịu trách nhiệm:** Content Writer
 **Cập nhật lần cuối:** 2026-11-28

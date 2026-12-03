@@ -7,7 +7,7 @@ author: Brian
 status: Đang dùng
 ---
 
-# Onboarding Dự Án
+# Quy trình onboarding dự án mới
 
 **Người chịu trách nhiệm:** Product Owner  
 **Trạng thái:** Đang dùng  

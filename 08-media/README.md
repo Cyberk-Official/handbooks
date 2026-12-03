@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# 🎬 Cẩm Nang Team Media (Media Handbook)
+# Media
 
 Tại Cyberk, mỗi ngày đều có chuyện đáng kể: một buổi demo cho khách, một bug khó vừa fix, một feature vừa ship. **Team Media biến những công việc sản phẩm thường ngày đó thành video** để người xem thấy Cyberk làm sản phẩm như thế nào.
 
@@ -52,26 +52,26 @@ Cả quy trình chỉ có **một bước REVIEW**: duyệt video ở đầu ch�
 
 ## 📖 Mục Lục Thứ Tự Đọc
 
-#### Chương 1: Săn Video Viral ([`media-hunt/`](./media-hunt/))
+#### Chương 1: Săn Video Viral ([`media-hunt/`](./media-hunt/hunt-process.md))
 > *Content Writer đi săn video trên 500k views, giải mã vì sao chúng viral, chép nguyên văn text gốc về cho team viết lại.*
 
 | Thứ tự | Bài đọc | Loại | Nội dung cốt lõi |
 |:------:|---------|------|------------------|
 | **1.1** | [Quy trình Săn video viral](./media-hunt/hunt-process.md) | Process | Luồng `SCROLL → DECODE → TEXT` |
-| **1.2** | [Săn video viral — Cẩm nang cho Content Writer](./media-hunt/hunt-handbook.md) | Handbook | Lướt và lọc có chủ đích, giải mã Hook & Why Viral, chép text-script gốc |
+| **1.2** | [Sổ tay tìm video viral](./media-hunt/hunt-handbook.md) | Handbook | Lướt và lọc có chủ đích, giải mã Hook & Why Viral, chép text-script gốc |
 | **1.3** | [Mẫu ghi video viral](./media-hunt/hunt-example.md) | Example | Điền bảng HUNT: tốt vs tồi |
 
-#### Chương 2: Viết Kịch Bản ([`media-script/`](./media-script/))
+#### Chương 2: Viết Kịch Bản ([`media-script/`](./media-script/script-process.md))
 > *Ghép chuyện thật Cyberk cần kể vào khung viral, viết thành kịch bản VJ cầm lên quay được ngay.*
 
 | Thứ tự | Bài đọc | Loại | Nội dung cốt lõi |
 |:------:|---------|------|------------------|
 | **2.1** | [Quy trình Viết kịch bản](./media-script/script-process.md) | Process | Luồng `IDEAS → CONTENT` |
-| **2.2** | [Viết kịch bản — Cẩm nang cho Content Writer](./media-script/script-handbook.md) | Handbook | Mượn khung không mượn chuyện, hook, kể bằng trải nghiệm, phần hình |
+| **2.2** | [Sổ tay viết kịch bản](./media-script/script-handbook.md) | Handbook | Mượn khung không mượn chuyện, hook, kể bằng trải nghiệm, phần hình |
 | **2.3** | [Mẫu kịch bản](./media-script/script-example.md) | Example | Kịch bản tốt vs tồi |
 | **2.4** | [Khung nội dung A1–A4](./media-script/script-frames-reference.md) | Reference | Product Walkthrough, Core Value, Workplace, Dumb & Trendy |
 
-#### Chương 3: Quay & Dựng ([`media-produce/`](./media-produce/))
+#### Chương 3: Quay & Dựng ([`media-produce/`](./media-produce/produce-process.md))
 > *Từ kịch bản ra bản dựng hoàn chỉnh: quay, lưu source lên NAS, dựng tinh.*
 
 | Thứ tự | Bài đọc | Loại | Nội dung cốt lõi |
@@ -80,7 +80,7 @@ Cả quy trình chỉ có **một bước REVIEW**: duyệt video ở đầu ch�
 | **3.2** | [Quay & Dựng — Cẩm nang](./media-produce/produce-handbook.md) | Handbook | Quay sao cho dễ dựng (kể cả trang phục khi quay), dựng đúng ý kịch bản |
 | **3.3** | [Quản lý Nguồn Media & NAS](./media-produce/source-management-policy.md) | Policy | Chuẩn đóng gói source, đặt tên file, cấu trúc NAS |
 
-#### Chương 4: Duyệt, Đăng & Chạy Ads ([`media-publish/`](./media-publish/))
+#### Chương 4: Duyệt, Đăng & Chạy Ads ([`media-publish/`](./media-publish/publish-process.md))
 > *Duyệt video ngay trước khi đăng, đưa video tới đúng người xem, chạy ads cho video đã chứng minh được là tốt, rút bài học về lại HUNT.*
 
 | Thứ tự | Bài đọc | Loại | Nội dung cốt lõi |

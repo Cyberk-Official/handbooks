@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# Mẫu task phát sinh — Chưa tốt vs Tốt
+# Mẫu task phát sinh
 
 **Người chịu trách nhiệm:** Tech Lead
 **Cập nhật lần cuối:** 2026-12-01

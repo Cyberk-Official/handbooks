@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# Quy trình thiết kế — Hướng dẫn cho Designer
+# Quy trình thiết kế
 
 **Người chịu trách nhiệm:** Design Lead
 **Cập nhật lần cuối:** 2026-11-15

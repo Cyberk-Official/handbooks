@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# Đón Người Mới — Cẩm nang cho Manager & Buddy
+# Sổ tay đón người mới
 
 **Người chịu trách nhiệm:** [HR / Line Manager]
 **Trạng thái:** Nháp

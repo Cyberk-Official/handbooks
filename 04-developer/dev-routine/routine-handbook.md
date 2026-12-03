@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# Nhịp làm việc 24 giờ — Cẩm nang cho Developer
+# Sổ tay Daily Routine
 
 **Người chịu trách nhiệm:** Anderson
 **Cập nhật lần cuối:** 2026-12-03
@@ -91,7 +91,7 @@ Nhìn vào phần task của một developer trên board 5 giây là biết deve
 
 ---
 
-## Tình huống 1 — Đầu ngày mở board ra, nhìn thấy gì và làm gì?
+## Đầu ngày mở board thì làm gì?
 
 Mở board ra là nhìn toàn cảnh — không phải để "biết mình có việc gì" (cái đó bạn biết rồi), mà để **chọn đúng việc quan trọng nhất** cho hôm nay. Não bạn sáng sớm còn tỉnh, đừng phí nó vào việc nhỏ.
 
@@ -124,7 +124,7 @@ Tại sao tốt: Chọn theo ưu tiên, không theo sở thích. Task quan trọ
 
 ---
 
-## Tình huống 2 — Task quá lớn hoặc không rõ ràng thì xử lý thế nào?
+## Task quá lớn hoặc không rõ thì sao?
 
 Nếu bạn nhìn vào một task mà cảm giác "không biết bắt đầu từ đâu" hoặc "cái này chắc mất 2–3 ngày" — đó là dấu hiệu task cần breakdown. Đừng cố ôm nguyên cục — chia nhỏ rồi chiến từng phần.
 
@@ -160,7 +160,7 @@ Tại sao tốt: Mỗi task đủ nhỏ để Done trong ngày, nên buổi họ
 
 ---
 
-## Tình huống 3 — Bị block, không làm tiếp được thì sao?
+## Bị block thì sao?
 
 Blocker là bình thường — chờ API từ team khác, chờ design, chờ approval. Vấn đề không phải là bị block, mà là **bị block mà im lặng**. Một blocker 5 phút có thể trở thành bottleneck 2 ngày nếu không ai biết.
 
@@ -194,7 +194,7 @@ Tại sao tốt: Team biết blocker ngay lập tức. PO có thể escalate n�
 
 ---
 
-## Tình huống 4 — Xong task trước deadline, còn thời gian rảnh?
+## Xong task sớm thì làm gì?
 
 Xong sớm là tốt — nhưng "rảnh" không có nghĩa là "chờ". Developer chuyên nghiệp không bao giờ chờ ai giao việc. Board luôn có task ở `Todo` của sprint này hoặc ở tab sprint tuần sau — tự pick.
 
@@ -225,7 +225,7 @@ Tại sao tốt: Chủ động, không chờ. Mỗi phút đều productive. PO 
 
 ---
 
-## Tình huống 5 — Cuối ngày, cần cập nhật gì trên board?
+## Cuối ngày cập nhật gì trên board?
 
 Cuối ngày là lúc "dọn dẹp" board — đảm bảo mọi thứ phản ánh đúng thực tế, và biết sáng mai mình sẽ demo gì. Board cũng là dữ liệu PO dùng để viết Daily Report gửi khách — board sai thì report sai. Mất 5 phút, nhưng tiết kiệm 30 phút sáng hôm sau khi phải nhớ lại "hôm qua mình làm gì nhỉ?".
 

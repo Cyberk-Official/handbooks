@@ -7,7 +7,7 @@ author: kane
 status: Đang dùng
 ---
 
-# Quy chuẩn Quản lý Source Code và Git
+# Quy chuẩn quản lý source code và Git
 
 **Người chịu trách nhiệm:** Bùi Đắc Huy (Kane) — Giám đốc Công nghệ (CTO)
 **Cập nhật lần cuối:** 2026-09-17
@@ -250,7 +250,7 @@ Mọi sửa đổi, bổ sung Quy chuẩn này do CTO phê duyệt và ban hành
 
 ## Links
 
-- [Tạo Repository Mới](../../13-bootstrap/dev-new-repo/) — đặt tên repo, branch protection, quyền team khi khởi tạo
-- [Quản lý công việc cá nhân hàng ngày](../dev-routine/) — lấy task từ board trước khi tạo branch
-- [Tạo & quản lý task trên board](../dev-task-add/) — nguồn của issue number dùng trong tên branch và commit
-- [Ban hành Policy](../../07-hr/leader-policy-issuance/) — quy trình ban hành và sửa đổi văn bản như Quy chuẩn này
+- [Tạo Repository Mới](../../13-bootstrap/dev-new-repo/dev-new-repo-process.md) — đặt tên repo, branch protection, quyền team khi khởi tạo
+- [Quản lý công việc cá nhân hàng ngày](../dev-routine/routine-process.md) — lấy task từ board trước khi tạo branch
+- [Tạo & quản lý task trên board](../dev-task-add/task-add-process.md) — nguồn của issue number dùng trong tên branch và commit
+- [Ban hành Policy](../../07-hr/leader-policy-issuance/policy-issuance-process.md) — quy trình ban hành và sửa đổi văn bản như Quy chuẩn này

@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# Kinh nghiệm bảo trì — Template
+# Mẫu file kinh nghiệm bảo trì
 
 > Copy file này vào repo dự án tại `docs/maintenance/[tên-bạn].md`, điền từng mục rồi gửi PR. Viết như đang dặn người sẽ sửa code của bạn vào tuần sau. Mỗi mục vài dòng là đủ, không cần đẹp. Repo thuộc khách hàng thì viết bằng tiếng Anh.
 

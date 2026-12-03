@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# Người chịu trách nhiệm từng mục — Sổ tay cho tất cả
+# Người phụ trách từng mục
 
 **Người chịu trách nhiệm:** Anderson (CEO)
 **Cập nhật lần cuối:** 2026-09-02
@@ -32,7 +32,7 @@ Bảng tra nhanh: ai là owner (người duyệt PR) cho mục nào trong handbo
 | **Bug Logging** | `06-qa/qa-bugs-logs/` | Kate | Anderson |
 | **Board Management** | `05-product-owner/po-board-create/`, `po-milestone-create/`, `po-internal-daily/` | Anderson | Tech Lead |
 | **PO Handover** | `05-product-owner/po-handover/` | Anderson | Tech Lead |
-| **Dev Routine** (nhịp làm việc 24 giờ) | `04-developer/dev-routine/` | Anderson | Tech Lead |
+| **Dev Routine** | `04-developer/dev-routine/` | Anderson | Tech Lead |
 | **Team Communicate** (Horenso) | `03-team/team-communicate/` | Anderson | — |
 | **Project Onboarding** (tham gia dự án) | `04-developer/dev-project-onboarding/` | Anderson | Tech Lead |
 | **Member Leave** (rời dự án) | `05-product-owner/po-member-leave/` | Anderson | Tech Lead |

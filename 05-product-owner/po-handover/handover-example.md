@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# Mẫu bàn giao — Template & Ví dụ cho từng bước
+# Mẫu tin nhắn và email bàn giao
 
 **Người chịu trách nhiệm:** PO dự án
 **Cập nhật lần cuối:** 2026-08-25
@@ -149,13 +149,13 @@ Slide 8: Thank You & Open Discussion
 
 ## Bước 2 — Hẹn lịch call, kèm nội dung trước
 
-### ❌ Mẫu KHÔNG TỐT
+### ❌ Mẫu chưa tốt
 
 > *Hi David, project is done. When can we schedule the handover meeting?*
 
 Tại sao tồi: "Done" khi vẫn còn bugs — không trung thực. Không có agenda → client vào họp không biết chuẩn bị gì. Không nhắc maintenance → client nghĩ handover = kết thúc.
 
-### ✅ Mẫu TỐT — Tin nhắn hẹn lịch bàn giao
+### ✅ Mẫu tốt — Tin nhắn hẹn lịch bàn giao
 
 > *Hi David, great news — we've completed the development phase! All main features are fully built and working, including the booking flow, admin dashboard, and payment integration.*
 >
@@ -258,14 +258,14 @@ Tốt vì: Trả lời 4 câu hỏi client quan tâm (xong gì, còn gì, bàn g
 
 ## Bước 4 — Gửi email tổng kết
 
-### ❌ Mẫu KHÔNG TỐT
+### ❌ Mẫu chưa tốt
 
 > *Hi David, đính kèm tài liệu bàn giao. Anh xem nhé, có gì liên hệ team.*
 > → Đính kèm file PDF 15 trang. Không recap, không action items.
 
 Tại sao tồi: Client không đọc 15 trang. Không có action items → mọi thứ nói trong buổi họp tan biến. 3 tuần sau hệ thống lỗi → mở file không biết phần nào liên quan.
 
-### ✅ Mẫu TỐT — Email recap sau buổi bàn giao
+### ✅ Mẫu tốt — Email recap sau buổi bàn giao
 
 > **Subject:** [Project Name] — Handover Complete | Documents & Next Steps
 >
