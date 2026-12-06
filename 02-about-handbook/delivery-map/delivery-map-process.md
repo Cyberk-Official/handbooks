@@ -96,7 +96,7 @@ Trước Zero to Product có ba cửa vào:
 
 | Tình huống của khách | Cửa vào | Quy trình nội bộ |
 |---------------------|---------|------------------|
-| Đang bidding | Concept: sản phẩm concept chơi được trước khi trả tiền | Chưa có |
+| Đang bidding | Concept: sản phẩm concept chơi được trước khi trả tiền | [Quy trình bán hàng](../../09-sales/sales-process/sales-process.md) |
 | Chưa chắc, muốn thử trước | 6-day Design | Dùng chung [quy trình thiết kế](../../11-design/design-process/design-process-process.md) |
 | Đã có source code | Source Code Rescue: audit code, báo cáo audit thành đầu vào của `UNDERSTAND` | Chưa có |
 

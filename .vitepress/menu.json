@@ -691,9 +691,91 @@
       "collapsed": true,
       "items": [
         {
-          "text": "Run the first call",
-          "link": "/09-sales/sales-first-call/client-first-call-handbook",
-          "desc": "Buổi call đầu với đối tác"
+          "text": "Sell to a new client",
+          "link": "/09-sales/sales-process/sales-process",
+          "tabs": [
+            {
+              "text": "Quy trình",
+              "link": "/09-sales/sales-process/sales-process"
+            },
+            {
+              "text": "Sổ tay",
+              "link": "/09-sales/sales-process/sales-handbook"
+            }
+          ],
+          "desc": "Từ lead tới hợp đồng"
+        },
+        {
+          "text": "Audit a new lead",
+          "link": "/09-sales/sales-audit/audit-process",
+          "tabs": [
+            {
+              "text": "Quy trình",
+              "link": "/09-sales/sales-audit/audit-process"
+            },
+            {
+              "text": "Sổ tay",
+              "link": "/09-sales/sales-audit/audit-handbook"
+            },
+            {
+              "text": "Mẫu báo cáo",
+              "link": "/09-sales/sales-audit/template/client-audit-report-template"
+            }
+          ],
+          "desc": "Khách có đáng đầu tư không"
+        },
+        {
+          "text": "Build a concept",
+          "link": "/09-sales/sales-concept/concept-process",
+          "tabs": [
+            {
+              "text": "Quy trình",
+              "link": "/09-sales/sales-concept/concept-process"
+            },
+            {
+              "text": "Sổ tay",
+              "link": "/09-sales/sales-concept/concept-handbook"
+            },
+            {
+              "text": "Playbook mẫu: CEX",
+              "link": "/09-sales/sales-concept/example/cex-playbook"
+            },
+            {
+              "text": "Q&A playbook",
+              "link": "/09-sales/sales-concept/template/qa-playbook-template"
+            }
+          ],
+          "desc": "Concept, câu hỏi, tập trước"
+        },
+        {
+          "text": "Run the first meeting",
+          "link": "/09-sales/sales-meet/meet-process",
+          "tabs": [
+            {
+              "text": "Quy trình",
+              "link": "/09-sales/sales-meet/meet-process"
+            },
+            {
+              "text": "Sổ tay",
+              "link": "/09-sales/sales-meet/meet-handbook"
+            }
+          ],
+          "desc": "Demo, lắng nghe, chốt lịch proposal"
+        },
+        {
+          "text": "Propose and sign",
+          "link": "/09-sales/sales-propose/propose-process",
+          "tabs": [
+            {
+              "text": "Quy trình",
+              "link": "/09-sales/sales-propose/propose-process"
+            },
+            {
+              "text": "Sổ tay",
+              "link": "/09-sales/sales-propose/propose-handbook"
+            }
+          ],
+          "desc": "Phương án, giá, hợp đồng, bàn giao PO"
         }
       ]
     },

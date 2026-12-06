@@ -99,7 +99,7 @@ handbook/
 │   └── media-publish/           #   Duyệt, đăng & chạy ads
 │
 ├── 💼 09-sales/                 # Bán hàng
-│   └── sales-first-call/        #   Buổi call đầu tiên với đối tác
+│   └── sales-process/           #   Quy trình bán hàng, buổi call đầu tiên
 │
 │
 ├── 🎨 11-design/                # Thiết kế

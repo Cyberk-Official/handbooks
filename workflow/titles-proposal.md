@@ -134,7 +134,7 @@ Quét 978 tiêu đề (`#` và `##`). File này không lên web (nằm trong `wo
 | `…/publish-process.md` | Duyệt, đăng video, chạy ads và rút bài học | Đăng video và chạy ads |
 | `…/publish-handbook.md` | Duyệt, Đăng & Chạy ads — Cẩm nang cho Content Writer | Duyệt video trước khi đăng |
 | `09-sales/README.md` | Sales Handbook | Sales |
-| `…/client-first-call-handbook.md` | Buổi call đầu tiên với đối tác — Cẩm nang cho người bán hàng | Buổi call đầu tiên với đối tác |
+| `…/meet-handbook.md` | Buổi call đầu tiên với đối tác — Cẩm nang cho người bán hàng | Buổi call đầu tiên với đối tác |
 | `10-services/README.md` | 10 — Services (nội bộ) | Dịch vụ |
 | `11-design/README.md` | 11 — Design | Design |
 | `…/design-process-process.md` | Quy trình thiết kế — Hướng dẫn cho Designer | Quy trình thiết kế |

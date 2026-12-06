@@ -2,7 +2,7 @@
 type: handbook
 tags: [sales, index]
 created-date: 2026-12-03
-updated-date: 2026-12-03
+updated-date: 2026-12-06
 author: neo
 ---
 
@@ -14,4 +14,8 @@ Tài liệu hỗ trợ đội ngũ Sales / BD trong quá trình tiếp cận kh�
 
 | Chủ đề | Nội dung |
 |---|---|
-| [Buổi gọi đầu tiên với khách hàng](./sales-first-call/client-first-call-handbook.md) | Cách chuẩn bị, đặt câu hỏi khám phá bài toán và trình bày case study Cyberk |
+| [Quy trình bán hàng](./sales-process/sales-process.md) | Từ lúc nhận lead tới lúc ký: `AUDIT → CONCEPT → MEET → PROPOSE`. Kèm [sổ tay](./sales-process/sales-handbook.md) |
+| [Audit khách mới](./sales-audit/audit-process.md) | Bước AUDIT: tra thông tin công khai, hỏi broker, xếp hạng A/B/C. Kèm [sổ tay](./sales-audit/audit-handbook.md) |
+| [Làm concept cho khách](./sales-concept/concept-process.md) | Bước CONCEPT: câu hỏi SPIN, build concept, Q&A playbook, tập trước buổi gặp. Kèm [sổ tay](./sales-concept/concept-handbook.md) và [playbook mẫu](./sales-concept/example/cex-playbook.md) |
+| [Buổi gặp đầu tiên](./sales-meet/meet-process.md) | Bước MEET: mở đầu bằng câu hỏi, cho khách tự bấm demo hoặc xem case study, hỏi SPIN, chốt lịch proposal. Kèm [sổ tay](./sales-meet/meet-handbook.md) |
+| [Trình bày phương án và ký](./sales-propose/propose-process.md) | Bước PROPOSE: soạn phương án, họp proposal, email xác nhận, hợp đồng, bàn giao cho PO. Kèm [sổ tay](./sales-propose/propose-handbook.md) |
