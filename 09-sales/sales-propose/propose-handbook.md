@@ -13,9 +13,24 @@ status: Nháp
 **Cập nhật lần cuối:** 2026-12-06
 **Trạng thái:** Nháp
 
-Khách đã gặp Cyberk, đã bấm thử concept hoặc đã kể đủ về sản phẩm, và đã đồng ý một buổi proposal. Trang này nói bạn soạn phương án thế nào, nói giá thế nào, và bàn giao cho PO thế nào. Đây là bước PROPOSE trong [Quy trình bán hàng](../sales-process/sales-process.md).
+Khách đã gặp Cyberk, đã bấm thử concept hoặc đã kể đủ về sản phẩm, và đã đồng ý một buổi proposal. Team kỹ thuật làm file proposal, bạn là người trình bày nó. Trang này nói bạn đưa đầu vào thế nào, đọc file thế nào, nói giá thế nào và bàn giao cho PO thế nào. Các bước PREPARE → PRESENT → CONFIRM → HANDOVER nằm trong [Quy trình trình bày proposal](./propose-process.md).
 
-> 🔒 **Quy trình chi tiết là quy trình nội bộ, không công khai.** Các bước soạn phương án, ước lượng, hợp đồng và hóa đơn được quản lý trong workspace proposal riêng, chỉ người phụ trách được truy cập. Cần quyền truy cập thì hỏi Anderson. Trang này chỉ là sổ tay tham khảo: cách nghĩ, cách nói và mẫu tin nhắn cho buổi proposal.
+> 🔒 **Quy trình làm file proposal là quy trình nội bộ, không công khai.** Team kỹ thuật làm file trong một workspace riêng. Cần quyền truy cập thì hỏi Anderson.
+
+---
+
+## Đưa đầu vào cho team làm proposal thế nào?
+
+Team kỹ thuật chưa gặp khách. File proposal chỉ tốt bằng những gì bạn kể cho họ. Gửi trong ngày sau buổi gặp:
+
+| Đầu vào | Vì sao team cần |
+|---|---|
+| Client note: MEDDIC, ai ký, duyệt theo bước nào | Biết file viết cho ai đọc |
+| Nỗi lo lớn nhất của khách, bằng lời của khách | Mục rủi ro và cách giải quyết phải trả lời đúng nỗi lo đó |
+| Góp ý của khách trên concept | Biết phần nào giữ, phần nào sửa, phần nào bỏ |
+| PRD hoặc brief | Phạm vi |
+| Gói dịch vụ dự kiến, ngân sách và ngày launch khách đã nói | Ước lượng nằm trong khoảng khách chấp nhận được |
+| Những gì đã hứa trong buổi gặp | File không được mâu thuẫn với lời Sales đã nói |
 
 ---
 
@@ -37,9 +52,11 @@ Khách đã dùng concept thì gói thường là Zero to Product: phần concep
 
 ---
 
-## Viết phạm vi thế nào?
+## Đọc file proposal trước khi trình bày thế nào?
 
-Phạm vi viết bằng lời của khách, không bằng tên module kỹ thuật. Khách đọc phải nhận ra sản phẩm của mình.
+Đọc hết file như thể bạn là khách. Mỗi dòng bạn phải giải thích được bằng một câu. Chỗ nào không giải thích được, hoặc khách chắc chắn sẽ hỏi mà file chưa trả lời, thì gửi lại team sửa. Không tự sửa phạm vi hay ước lượng.
+
+Phạm vi phải viết bằng lời của khách, không bằng tên module kỹ thuật. Khách đọc phải nhận ra sản phẩm của mình.
 
 **❌ Cách tồi:**
 
@@ -53,7 +70,7 @@ Tại sao tồi: khách không biết sau khi xong họ có gì trong tay.
 
 Tại sao tốt: khách thấy người dùng của họ làm được gì. Dòng cuối ghi rõ phần không làm, để sau này không thành tranh cãi.
 
-Một proposal đủ có 6 phần:
+Một file proposal đủ có 6 phần. Thiếu phần nào thì gửi lại team:
 
 1. Vấn đề của khách, bằng lời họ đã kể trong buổi gặp
 2. Phạm vi làm và không làm
@@ -62,7 +79,6 @@ Một proposal đủ có 6 phần:
 5. Giá và điều khoản thanh toán
 6. Rủi ro và giả định: những điều khách cần cung cấp, những gì phụ thuộc bên thứ ba
 
-AI soạn nháp được cả 6 phần bằng công cụ trong workspace proposal. Bạn đọc lại, sửa giọng theo luật viết của Cyberk (`marketing/skills/docs/writing-rules.md`), rồi gửi principal dev duyệt phạm vi và ước lượng.
 
 ---
 
@@ -80,6 +96,18 @@ Buổi họp khoảng 45 phút. Share màn hình proposal, đi theo đúng thứ
 | 6 | Bước tiếp theo | 5 phút |
 
 Phần 1 quan trọng hơn vẻ ngoài của nó. Khách gật đầu với vấn đề thì cũng dễ gật đầu với phạm vi giải quyết vấn đề đó.
+
+---
+
+## Tập trình bày thế nào?
+
+Tập một lượt khoảng 20 phút với principal dev hoặc Anderson, trước buổi họp ít nhất nửa ngày, để còn kịp nhờ team sửa file.
+
+1. Trình bày đúng thứ tự như buổi thật, share đúng file sẽ dùng.
+2. Người tập cùng đóng vai Economic buyer và mặc cả: "This is above our budget", "Company X quoted half of this".
+3. Câu nào trả lời chưa trôi thì sửa câu trả lời, hoặc nhờ team bổ sung vào file.
+
+Mục tiêu là lúc nói con số trong buổi thật, giọng bạn không đổi.
 
 ---
 
@@ -145,7 +173,7 @@ Khách đã kể câu chuyện của họ cho Sales. Họ không nên phải k�
 | Tài liệu | Ở đâu |
 |---|---|
 | Client note, gồm MEDDIC và lịch sử | `clients/[Tên].md` |
-| PRD và proposal đã ký | Workspace proposal |
+| File proposal đã ký | Workspace proposal |
 | Hợp đồng, hóa đơn cọc | Workspace proposal |
 | Concept, tài khoản demo, 3 báo cáo | Link trong client note |
 | Q&A playbook của khách | Client note |
@@ -182,16 +210,16 @@ Mẫu tin nhắn cho cả 3 lần nằm trong workspace proposal. Song song, h�
 
 | Bước | Một câu cần nhớ |
 |---|---|
-| Soạn phương án | Viết phạm vi bằng lời của khách, ghi rõ phần không làm. Principal dev duyệt ước lượng |
-| Họp proposal | Trong một buổi họp. Vấn đề, phạm vi, rồi mới giá. Nói con số một lần rồi im lặng |
-| Xác nhận | Email xác nhận trong ngày, khách reply. Không build trước khi ký và cọc |
-| Bàn giao | Khách không phải kể lại cho PO. Mọi lời hứa nằm trong gói bàn giao |
+| PREPARE | Kể cho team mọi điều về khách. Đọc hết file, giải thích được mọi dòng. Tập mặc cả trước |
+| PRESENT | Trong một buổi họp. Vấn đề, phạm vi, rồi mới giá. Nói con số một lần rồi im lặng |
+| CONFIRM | Email xác nhận trong ngày, khách reply. Không build trước khi ký và cọc |
+| HANDOVER | Khách không phải kể lại cho PO. Mọi lời hứa nằm trong gói bàn giao |
 
 ---
 
 ## Links
 
-- [Quy trình bán hàng](../sales-process/sales-process.md)
+- [Quy trình trình bày proposal](./propose-process.md) · [Quy trình bán hàng](../sales-process/sales-process.md)
 - Bước trước: [Sổ tay buổi call đầu tiên](../sales-meet/meet-handbook.md)
 - Sau khi bàn giao: [Kick-off](../../05-product-owner/po-kick-off/kick-off-handbook.md)
 - Dịch vụ và giá: `marketing/services/readme.md`

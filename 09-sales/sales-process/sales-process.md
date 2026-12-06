@@ -59,7 +59,7 @@ flowchart LR
 | 1 | **AUDIT — Kiểm tra khách trước khi bỏ công:** xin brief trong nhóm chat, tra thông tin công khai về pháp nhân, vốn, ý định build và lịch sử làm việc với Cyberk. Hỏi broker cảm nhận về khách. Chấm MEDDIC sơ bộ. Xếp hạng A/B/C, rồi quyết định demo: build mới, dùng bản dựng sẵn, hay không demo | Sales, Anderson duyệt hạng A và C | Một dòng trong tab Audit. Chi tiết: [Quy trình audit khách mới](../sales-audit/audit-process.md) | Trong ngày nhận lead, khoảng 30 phút |
 | 2 | **CONCEPT — Làm concept và tập trước buổi gặp:** soạn câu hỏi SPIN từ các ô MEDDIC còn trống trong client note. Tập một lượt buổi gặp, có demo hay không. Nếu có demo, Team Asimov build 24-Hour Concept hoặc chọn bản dựng sẵn. Chuẩn bị câu trả lời cho các câu hỏi vận hành và pháp lý. Chốt lịch call | Sales, Team Asimov | Câu hỏi SPIN. Link concept kèm Research Report, UX/UI Report, Concept Summary. Chi tiết: [Quy trình làm concept](../sales-concept/concept-process.md) | 24 giờ sau khi có brief |
 | 3 | **MEET — Buổi gặp đầu tiên:** mở đầu bằng một câu hỏi. Có demo thì để khách tự bấm thử. Không có demo thì nói nhịp làm việc và mở sản phẩm đã ship. Hỏi SPIN để lấp MEDDIC, trả lời theo Q&A playbook. Không báo giá. Kết thúc bằng lịch buổi proposal có ngày cụ thể | Sales, principal dev tham dự nếu có demo | Lịch PROPOSE. MEDDIC cập nhật. Link và báo cáo, hoặc PRD nháp gửi khách. Chi tiết: [Quy trình buổi gặp đầu tiên](../sales-meet/meet-process.md) | Tài liệu gửi trong 24 giờ sau buổi gặp |
-| 4 | **PROPOSE — Trình bày phương án và ký:** soạn phương án, principal dev duyệt ước lượng, Anderson duyệt giá. Họp proposal: vấn đề, phạm vi, timeline, rồi mới giá. Khách đồng ý thì gửi email xác nhận trong ngày, ký hợp đồng, nhận cọc. Bàn giao cho PO. Quy trình chi tiết là quy trình nội bộ, không công khai, xem [sổ tay tham khảo](../sales-propose/propose-handbook.md) | Sales, Anderson | Hợp đồng đã ký. Cọc đã nhận. PO đã nhận gói bàn giao | Phương án: 2 ngày làm việc sau MEET |
+| 4 | **PROPOSE — Trình bày proposal và ký:** gửi đầu vào cho team kỹ thuật làm file proposal (quy trình nội bộ). Đọc hết file, Anderson duyệt giá, tập trình bày. Họp proposal: vấn đề, phạm vi, timeline, rồi mới giá. Khách đồng ý thì gửi email xác nhận trong ngày, ký hợp đồng, nhận cọc. Bàn giao cho PO | Sales, team kỹ thuật, Anderson | Hợp đồng đã ký. Cọc đã nhận. PO đã nhận gói bàn giao. Chi tiết: [Quy trình trình bày proposal](../sales-propose/propose-process.md) | File proposal: 2 ngày làm việc sau MEET |
 
 ---
 
@@ -109,7 +109,7 @@ flowchart LR
 - CONCEPT: [Quy trình](../sales-concept/concept-process.md) · [Sổ tay](../sales-concept/concept-handbook.md)
 - Tài liệu gửi khách về concept: `marketing/services/concept-24h/cyberk-concept-24h-en.pdf`
 - MEET: [Quy trình](../sales-meet/meet-process.md) · [Sổ tay](../sales-meet/meet-handbook.md)
-- PROPOSE: [Sổ tay tham khảo](../sales-propose/propose-handbook.md) (quy trình chi tiết là nội bộ, không công khai)
+- PROPOSE: [Quy trình](../sales-propose/propose-process.md) · [Sổ tay](../sales-propose/propose-handbook.md)
 - Sau khi ký: [Quy trình làm một dự án tại Cyberk](../../02-about-handbook/delivery-map/delivery-map-process.md) · [Kick-off](../../05-product-owner/po-kick-off/kick-off-process.md)
 - Quy tắc "Proposal là một buổi họp": [Feature Request](../../05-product-owner/po-feature-request/feature-request-process.md)
 - Dịch vụ và giá: `marketing/services/readme.md`
