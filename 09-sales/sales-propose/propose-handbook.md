@@ -13,7 +13,9 @@ status: Nháp
 **Cập nhật lần cuối:** 2026-12-06
 **Trạng thái:** Nháp
 
-Khách đã gặp Cyberk, đã bấm thử concept hoặc đã kể đủ về sản phẩm, và đã đồng ý một buổi proposal. Trang này nói bạn soạn phương án thế nào, nói giá thế nào, và bàn giao cho PO thế nào. Các bước SCOPE → PRICE → CONFIRM → HANDOVER nằm trong [Quy trình trình bày phương án](./propose-process.md).
+Khách đã gặp Cyberk, đã bấm thử concept hoặc đã kể đủ về sản phẩm, và đã đồng ý một buổi proposal. Trang này nói bạn soạn phương án thế nào, nói giá thế nào, và bàn giao cho PO thế nào. Đây là bước PROPOSE trong [Quy trình bán hàng](../sales-process/sales-process.md).
+
+> 🔒 **Quy trình chi tiết là quy trình nội bộ, không công khai.** Các bước soạn phương án, ước lượng, hợp đồng và hóa đơn được quản lý trong workspace proposal riêng, chỉ người phụ trách được truy cập. Cần quyền truy cập thì hỏi Anderson. Trang này chỉ là sổ tay tham khảo: cách nghĩ, cách nói và mẫu tin nhắn cho buổi proposal.
 
 ---
 
@@ -60,7 +62,7 @@ Một proposal đủ có 6 phần:
 5. Giá và điều khoản thanh toán
 6. Rủi ro và giả định: những điều khách cần cung cấp, những gì phụ thuộc bên thứ ba
 
-Các skill trong `proposal/skills/` soạn nháp được cả 6 phần. Bạn đọc lại, sửa giọng theo luật viết của Cyberk (`marketing/skills/docs/writing-rules.md`), rồi gửi principal dev duyệt phạm vi và ước lượng.
+AI soạn nháp được cả 6 phần bằng công cụ trong workspace proposal. Bạn đọc lại, sửa giọng theo luật viết của Cyberk (`marketing/skills/docs/writing-rules.md`), rồi gửi principal dev duyệt phạm vi và ước lượng.
 
 ---
 
@@ -143,10 +145,10 @@ Khách đã kể câu chuyện của họ cho Sales. Họ không nên phải k�
 | Tài liệu | Ở đâu |
 |---|---|
 | Client note, gồm MEDDIC và lịch sử | `clients/[Tên].md` |
-| PRD và proposal đã ký | `proposal/bidding/[tên]/` |
-| Hợp đồng, hóa đơn cọc | `agreements/` |
+| PRD và proposal đã ký | Workspace proposal |
+| Hợp đồng, hóa đơn cọc | Workspace proposal |
 | Concept, tài khoản demo, 3 báo cáo | Link trong client note |
-| Q&A playbook của khách | Client note hoặc `proposal/bidding/[tên]/` |
+| Q&A playbook của khách | Client note |
 | Những điều đã hứa với khách, kể cả hứa miệng | Viết thành danh sách trong tin nhắn bàn giao |
 | Những điều khách lo nhất | Viết thành danh sách trong tin nhắn bàn giao |
 
@@ -172,7 +174,7 @@ Im lặng thường là bận, chưa chắc là từ chối. Follow-up tối đa
 | 2 | 5–7 ngày sau lần 1 | Hỏi thẳng hơn: phạm vi, timeline hay ngân sách cần chỉnh? |
 | 3 | 7 ngày sau lần 2 | Tin nhắn đóng lại lịch sự, để cửa mở |
 
-Mẫu tin nhắn cho cả 3 lần: `proposal/skills/_knowledge/bd-playbook.md`. Song song, hỏi riêng broker xem khách đang nghĩ gì.
+Mẫu tin nhắn cho cả 3 lần nằm trong workspace proposal. Song song, hỏi riêng broker xem khách đang nghĩ gì.
 
 ---
 
@@ -180,18 +182,17 @@ Mẫu tin nhắn cho cả 3 lần: `proposal/skills/_knowledge/bd-playbook.md`. 
 
 | Bước | Một câu cần nhớ |
 |---|---|
-| SCOPE | Viết phạm vi bằng lời của khách, ghi rõ phần không làm. Principal dev duyệt ước lượng |
-| PRICE | Trong một buổi họp. Vấn đề, phạm vi, rồi mới giá. Nói con số một lần rồi im lặng |
-| CONFIRM | Email xác nhận trong ngày, khách reply. Không build trước khi ký và cọc |
-| HANDOVER | Khách không phải kể lại cho PO. Mọi lời hứa nằm trong gói bàn giao |
+| Soạn phương án | Viết phạm vi bằng lời của khách, ghi rõ phần không làm. Principal dev duyệt ước lượng |
+| Họp proposal | Trong một buổi họp. Vấn đề, phạm vi, rồi mới giá. Nói con số một lần rồi im lặng |
+| Xác nhận | Email xác nhận trong ngày, khách reply. Không build trước khi ký và cọc |
+| Bàn giao | Khách không phải kể lại cho PO. Mọi lời hứa nằm trong gói bàn giao |
 
 ---
 
 ## Links
 
-- [Quy trình trình bày phương án](./propose-process.md)
+- [Quy trình bán hàng](../sales-process/sales-process.md)
 - Bước trước: [Sổ tay buổi call đầu tiên](../sales-meet/meet-handbook.md)
 - Sau khi bàn giao: [Kick-off](../../05-product-owner/po-kick-off/kick-off-handbook.md)
 - Dịch vụ và giá: `marketing/services/readme.md`
-- Follow-up và kinh nghiệm deal: `proposal/skills/_knowledge/bd-playbook.md`
 - Luật viết: `marketing/skills/docs/writing-rules.md`

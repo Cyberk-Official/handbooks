@@ -18,4 +18,4 @@ Tài liệu hỗ trợ đội ngũ Sales / BD trong quá trình tiếp cận kh�
 | [Audit khách mới](./sales-audit/audit-process.md) | Bước AUDIT: tra thông tin công khai, hỏi broker, xếp hạng A/B/C. Kèm [sổ tay](./sales-audit/audit-handbook.md) |
 | [Làm concept cho khách](./sales-concept/concept-process.md) | Bước CONCEPT: câu hỏi SPIN, build concept, Q&A playbook, tập trước buổi gặp. Kèm [sổ tay](./sales-concept/concept-handbook.md) và [playbook mẫu](./sales-concept/example/cex-playbook.md) |
 | [Buổi gặp đầu tiên](./sales-meet/meet-process.md) | Bước MEET: mở đầu bằng câu hỏi, cho khách tự bấm demo hoặc xem case study, hỏi SPIN, chốt lịch proposal. Kèm [sổ tay](./sales-meet/meet-handbook.md) |
-| [Trình bày phương án và ký](./sales-propose/propose-process.md) | Bước PROPOSE: soạn phương án, họp proposal, email xác nhận, hợp đồng, bàn giao cho PO. Kèm [sổ tay](./sales-propose/propose-handbook.md) |
+| [Trình bày phương án và ký](./sales-propose/propose-handbook.md) | Bước PROPOSE, sổ tay tham khảo: họp proposal, nói giá, email xác nhận, bàn giao cho PO. Quy trình chi tiết là nội bộ, không công khai |

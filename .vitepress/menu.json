@@ -764,17 +764,7 @@
         },
         {
           "text": "Propose and sign",
-          "link": "/09-sales/sales-propose/propose-process",
-          "tabs": [
-            {
-              "text": "Quy trình",
-              "link": "/09-sales/sales-propose/propose-process"
-            },
-            {
-              "text": "Sổ tay",
-              "link": "/09-sales/sales-propose/propose-handbook"
-            }
-          ],
+          "link": "/09-sales/sales-propose/propose-handbook",
           "desc": "Phương án, giá, hợp đồng, bàn giao PO"
         }
       ]
