@@ -2,7 +2,7 @@
 type: handbook
 tags: [handbook, dev-routine, testing, google-sheet]
 created-date: 2026-12-04
-updated-date: 2026-12-04
+updated-date: 2026-12-08
 author: anderson
 status: Nháp
 ---
@@ -10,7 +10,7 @@ status: Nháp
 # Sổ tay test cho Developer
 
 **Người chịu trách nhiệm:** Anderson
-**Cập nhật lần cuối:** 2026-12-04
+**Cập nhật lần cuối:** 2026-12-08
 **Trạng thái:** Nháp
 
 Bạn vừa code xong một task và muốn chuyển nó sang `Done` — hoặc vừa xong cả một Milestone. Bạn test bằng các test case trong tab `Testcase`, không test theo cảm tính. Trang này giúp bạn làm đúng hai việc còn lại: **TEST** — chạy test thế nào cho thật, và **REPORT** — báo cáo kết quả vào tab `Testcase` thế nào để người khác tin được. Luồng tổng xem ở [Quy trình test cho Developer](./dev-test-process.md) — đó là bước TEST của [Daily Routine](../dev-routine/routine-process.md) được chia nhỏ.
@@ -25,12 +25,12 @@ Tab `Testcase` nằm trong board dự án *(Google Sheet copy từ [`TEMPLATE`](
 
 | Cột | Ai điền | Nghĩa |
 |-----|---------|-------|
-| `ID` | QA | `TC_001`, `TC_002`... nối tiếp, không dùng lại |
-| `Feature/ Func` | QA | Nhóm lớn: Authentication, CRUD Operations, Connect wallet... |
-| `Sub-Func 1` | QA | Màn hình / luồng cụ thể: Email - Login, Verification / OTP... |
-| `Sub-Func 2` | QA | Loại case: `UI / State`, `Invalid`, `Valid`, `Edge Case` |
-| `Description` | QA | Làm gì → mong đợi gì, đo được |
-| `Note` | QA *(+ dev thêm lý do khi Pending/Blocked)* | Gợi ý test đủ các giá trị, các điểm "Dev check" |
+| `ID` | QA, hoặc dev khi chưa có case | `TC_001`, `TC_002`... nối tiếp, không dùng lại |
+| `Feature/ Func` | QA, hoặc dev khi chưa có case | Nhóm lớn: Authentication, CRUD Operations, Connect wallet... |
+| `Sub-Func 1` | QA, hoặc dev khi chưa có case | Màn hình / luồng cụ thể: Email - Login, Verification / OTP... |
+| `Sub-Func 2` | QA, hoặc dev khi chưa có case | Loại case: `UI / State`, `Invalid`, `Valid`, `Edge Case` |
+| `Description` | QA, hoặc dev khi chưa có case | Làm gì → mong đợi gì, đo được |
+| `Note` | QA, hoặc dev khi chưa có case *(+ dev thêm lý do khi Pending/Blocked)* | Gợi ý test đủ các giá trị, các điểm "Dev check" |
 | `Result` | **Dev khi REPORT** | `Pass` · `Fail` · `Pending` · `Blocked` |
 | `Executor` | **Dev khi REPORT** | Người thật sự chạy test |
 | `Execute date` | **Dev khi REPORT** | Ngày chạy lần cuối |
@@ -194,35 +194,41 @@ Tại sao tốt: Mỗi dòng tự trả lời được *ai, khi nào, kết qu�
 
 ## Phần mình làm chưa có test case thì sao?
 
-Template có sẵn các nhóm `Feature/ Func` *(Common, CRUD Operations, Connect wallet, Transaction Lifecycle...)* nhưng nhiều nhóm mới chỉ có tên, chưa có case. Gặp phần chưa có case → **báo QA bổ sung case, rồi chạy đúng các case đó.** Không tự nghĩ ra vài thao tác để thử rồi ghi Pass.
+Template có sẵn các nhóm `Feature/ Func` *(Common, CRUD Operations, Connect wallet, Transaction Lifecycle...)* nhưng nhiều nhóm mới chỉ có tên, chưa có case. Gặp phần chưa có case → **tự viết case trước, báo QA Tổng (Hương) ngay, rồi chạy đúng các case đó.** Người hiểu rõ nhất chỗ dễ vỡ của đoạn code là người vừa viết nó. Viết case không phải là được test theo cảm tính: case phải đúng format, ai cầm vào cũng chạy lại được.
 
 **❌ Cách tồi:**
 
 ```
 Task: Tạo sản phẩm. Tab Testcase chưa có case cho Product - Create.
 Dev tự thử: nhập tên + giá → lưu được → "ok rồi".
-Thêm 1 dòng: TC_065 | CRUD Operations | | | Test tạo sản phẩm | | Pass → chuyển Done.
+Thêm 1 dòng: TC_065 | CRUD Operations | | | Test tạo sản phẩm | | Pass → chuyển Done. Không báo ai.
 ```
 
-Tại sao tồi: Dev chỉ thử đúng luồng mình nghĩ tới lúc code — cũng chính là luồng mình đã code cho chạy. Không ai thử để trống, giá âm, bấm Lưu hai lần. "Pass" này không lặp lại được và không chứng minh được điều gì.
+Tại sao tồi: Không có màn hình, không có loại case, `Description` không nói làm gì và mong đợi gì. Dev chỉ thử đúng luồng mình đã code cho chạy — không ai thử để trống, giá âm, bấm Lưu hai lần. QA Tổng không biết có case mới, nên không ai soát.
 
 **✅ Cách tốt:**
 
 ```
-Dev nhắn QA trên Telegram:
-"Chị ơi, phần Product - Create (CRUD Operations) chưa có test case.
- Em gợi ý nên có: để trống Tên/Giá, giá âm/bằng 0/có chữ, double-click nút Lưu, tạo thành công hiện đầu danh sách."
-QA thêm TC_065 – TC_067 vào tab Testcase trong ngày.
-Dev chạy đúng 3 case đó → TC_067 Fail (double-click tạo 2 sản phẩm) → log #160, sửa, chạy lại → report → Done.
+TC_065 | CRUD Operations | Product - Create | Invalid
+  Description: Để trống Tên sản phẩm hoặc Giá → nút Lưu bị disable hoặc báo lỗi từng trường.
+  Note: Test cả toàn dấu cách ('   '), Giá âm, Giá = 0, Giá có chữ.
+TC_066 | CRUD Operations | Product - Create | Valid
+  Description: Nhập đủ trường hợp lệ → tạo thành công, sản phẩm hiện đầu danh sách, có thông báo thành công.
+TC_067 | CRUD Operations | Product - Create | UI / State
+  Description: Nút Lưu hiển thị Loading và bị disable khi đang gọi API.
+  Note: Dev check: double-click không tạo 2 sản phẩm.
+
+Nhắn chị Hương trên Telegram: "Chị ơi, em vừa thêm TC_065 – TC_067 cho Product - Create, chị xem giúp em."
+Chạy 3 case → TC_067 Fail → log #160, sửa, chạy lại → Pass → report → Done.
 ```
 
-Tại sao tốt: Case do QA viết theo đúng format, nên ai cầm vào cũng chạy lại được. Dev đóng góp hiểu biết về chỗ dễ vỡ bằng gợi ý, nhưng kết quả `Pass` đứng trên một case chuẩn, không đứng trên cảm tính.
+Tại sao tốt: Case đúng format của các case Authentication có sẵn — mỗi case một hành vi, đủ `Invalid`, `Valid`, `UI / State`. QA Tổng biết ngay có case mới để soát và bổ sung. Kết quả `Pass` đứng trên một case ai cũng chạy lại được.
 
 ---
 
 ## Khi nào một Milestone được coi là xong?
 
-Không phải khi task cuối chuyển `Done`, mà khi **cả Milestone đã được chạy lại một lượt và sạch**. Trong suốt Milestone, code và test là một vòng lặp: code → test → report → task tiếp → test... Lượt cuối là để chắc các task không làm vỡ lẫn nhau. Các bước xem ở [Test theo Milestone](./dev-test-process.md#test-theo-milestone).
+Không phải khi task cuối chuyển `Done`, mà khi **cả Milestone đã được chạy lại một lượt và sạch, và các task QA UI, QA của Milestone đã `Done`**. Trong suốt Milestone, code và test là một vòng lặp: code → test → report → task tiếp → test... Lượt cuối là để chắc các task không làm vỡ lẫn nhau. Các bước xem ở [Test theo Milestone](./dev-test-process.md#test-theo-milestone).
 
 **❌ Cách tồi:**
 
@@ -282,7 +288,7 @@ Tại sao tốt: Lỗi OAuth bị bắt trước khi khách thấy. PO quyết G
 
 | Bước | Ghi nhớ |
 |------|---------|
-| **CODE** | Lọc tab `Testcase` theo màn hình mình đụng vào; chưa có case thì báo QA bổ sung |
+| **CODE** | Lọc tab `Testcase` theo màn hình mình đụng vào; chưa có case thì tự viết case, báo QA Tổng (Hương) ngay |
 | **TEST** | Chạy đúng từng test case trên môi trường demo, thử đủ giá trị ở `Note`; bắt được bug → log GitHub Issue theo quy trình QA |
 | **REPORT** | `Result` + `Executor` + `Execute date` cho mọi case đã chạy; số issue về `Bug ID`; `Pending`/`Blocked` có lý do |
 | **Sau đó** | Mới chuyển task sang `Done`, rồi mới mở task tiếp theo |

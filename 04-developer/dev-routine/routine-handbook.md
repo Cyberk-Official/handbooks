@@ -2,7 +2,7 @@
 type: handbook
 tags: [handbook, dev-daily, personal-management, board, google-sheet]
 created-date: 2026-09-02
-updated-date: 2026-12-03
+updated-date: 2026-12-08
 author: anderson
 status: Nháp
 ---
@@ -10,7 +10,7 @@ status: Nháp
 # Sổ tay Daily Routine
 
 **Người chịu trách nhiệm:** Anderson
-**Cập nhật lần cuối:** 2026-12-03
+**Cập nhật lần cuối:** 2026-12-08
 **Trạng thái:** Nháp
 
 Bạn là developer tại Cyberk. Theo tinh thần Agile, bạn không phải người **chờ được giao việc** — bạn là người **tự giao việc cho mình**. PO định hướng Milestone và sprint, nhưng việc chọn task nào làm trước, breakdown ra sao, cập nhật board thế nào — đó là trách nhiệm của bạn.
@@ -160,6 +160,111 @@ Tại sao tốt: Mỗi task đủ nhỏ để Done trong ngày, nên buổi họ
 
 ---
 
+## Task làm lâu hơn Estimate thì sao?
+
+Estimate là dự đoán, thực tế mới là sự thật. Task ước 3 giờ mà làm 7 giờ là chuyện bình thường — **không bình thường là board vẫn ghi 3 giờ.** Khi đã làm lâu hơn Estimate, **tăng Estimate lên đúng số giờ thực tế, kể cả khi vượt 4 tiếng**, và ghi nguyên nhân vào cột Notes để cả team biết vì sao.
+
+Quy tắc 4 tiếng vẫn giữ: nhìn trước thấy task to thì tách *(xem phần trên)*. Nhưng giờ đã làm thì không tách ngược lại được — số giờ đã bỏ ra phải hiện đúng trên board.
+
+**❌ Cách tồi:**
+
+```
+Task: "Connect wallet with WalletConnect" — Estimate 3h
+Thực tế: 8h vì thư viện v2 đổi API, phải đọc lại docs và sửa adapter.
+Board: Estimate vẫn 3h, Status Done, Notes trống.
+```
+
+Tại sao tồi: Board nói task này mất 3 giờ. PO dựa vào đó tính các task WalletConnect còn lại cũng 3 giờ — sai ngày bàn giao. Tab `Members` cho thấy bạn làm ít hơn thực tế. Lần sau làm dự án ví khác, team lại estimate 3 giờ và lại lố đúng chỗ đó, vì không ai biết lý do.
+
+**✅ Cách tốt:**
+
+```
+Task: "Connect wallet with WalletConnect" — Estimate 3h → sửa thành 8h
+Notes: "Estimate 3h → 8h: WalletConnect v2 đổi API session, phải viết lại adapter. Các task ví còn lại nên cộng thêm 2h."
+Nhắn PO trên Telegram: "Task WalletConnect lố 5h vì v2 đổi API, em đã ghi Notes. Các task ví sau anh tính thêm giúp em."
+```
+
+Tại sao tốt: Board đúng thực tế, PO chỉnh được ngày bàn giao ngay hôm nay thay vì phát hiện ở cuối sprint. Nguyên nhân nằm ở Notes — người sau gặp lại WalletConnect đọc là biết, estimate lần sau sát hơn.
+
+> **Hậu quả khi giấu số giờ thật:** PO chốt ngày với khách dựa trên con số sai → trễ hạn mà không ai báo trước. Báo giá dự án sau dùng Estimate của dự án này làm mốc → báo giá thấp, team lại phải chạy đuổi. Giấu giờ không làm bạn trông nhanh hơn; nó chỉ chuyển cái trễ sang người khác.
+
+---
+
+## Khi nào task, Milestone mới được tính là xong?
+
+Code chạy được trên máy bạn chưa phải là xong. Ở Cyberk, "xong" có điều kiện rõ:
+
+| | Chỉ được đánh dấu xong khi |
+|---|---|
+| **Task** | Code xong và **test ngay**: dev đã **tự tay chạy hết test case của task đó** trong tab `Testcase`, report kết quả. Task chưa có test case → **tự viết case** đúng format, **báo QA Tổng (Hương) ngay** trên Telegram, rồi chạy |
+| **Milestone** | Mọi task dev đã `Done`, đã [chạy lại toàn bộ case của Milestone](../dev-test/dev-test-process.md#test-theo-milestone), và **các task QA của Milestone *(QA UI và QA)* đã `Done`** |
+
+Phần QA tương ứng chưa xong → **không được đánh dấu là xong**, dù code đã merge.
+
+**❌ Cách tồi:**
+
+```
+Thứ 5: Dev code xong 3 task của Milestone "Deposit", merge PR, chuyển cả 3 sang Done.
+Chưa chạy test case nào — "mai QA test".
+Task QA của Milestone còn Todo. PO thấy board toàn Done, báo khách: "Deposit đã xong."
+Thứ 6: khách thử nạp tiền bằng USDT → số dư không cập nhật.
+```
+
+Tại sao tồi — và hậu quả:
+- Khách là người đầu tiên test sản phẩm — đúng điều Cyberk không bao giờ muốn.
+- PO đã báo "xong" với khách, giờ phải xin lỗi và rút lại; uy tín mất trước khi bug kịp sửa.
+- Dev phải bỏ task đang làm, quay lại code đã quên, sửa gấp — tốn gấp nhiều lần so với test ngay hôm qua.
+- Board nói dối: Daily Report, tab `Members`, ngày bàn giao đều sai theo.
+
+**✅ Cách tốt:**
+
+```
+Code xong task "Deposit USDT" → chạy ngay TC_070 – TC_076 → TC_073 Fail (số dư không cập nhật khi token 6 decimals)
+→ log #210, sửa, chạy lại → Pass → report → Done.
+Task "Deposit history" chưa có test case → tự viết TC_077 – TC_079, nhắn chị Hương:
+  "Chị ơi, em vừa thêm TC_077 – TC_079 cho Deposit history, chị xem giúp em." → chạy → Done.
+Cả 3 task Done → chạy lại toàn bộ case của Milestone Deposit → sạch.
+Task QA của Milestone Deposit chuyển Done → PO báo khách: "Deposit đã xong."
+```
+
+Tại sao tốt: Bug decimals bị bắt trong 10 phút sau khi code, không phải sau khi khách nạp tiền thật. Mỗi `Done` trên board đều có kết quả test đứng sau. Khi PO nói "xong" với khách, "xong" đó là thật.
+
+---
+
+## Code UI xong thì nộp evidence gì?
+
+Code UI xong, bạn phải chứng minh UI đã đúng design: **ảnh Expected** *(màn hình trong design)* đặt cạnh **ảnh Actual** *(màn hình bạn vừa code, chụp trên môi trường dev)*, đính kèm vào Pull Request — theo [Quy chuẩn Git](../dev-source-code-git/dev-source-code-git-policy.md). Task QA UI của Milestone cũng do chính bạn làm — người code UI là người hiểu rõ nhất mình đã làm gì.
+
+**Tại sao phải có cả Expected lẫn Actual?** Để người review **so sánh ngay trong PR, không cần mở lại design**. Chỉ có ảnh Actual thì reviewer vẫn phải mở Figma, tìm đúng màn, đúng trạng thái rồi so bằng mắt giữa hai cửa sổ — mất thời gian nên thường bị bỏ qua, và PR được approve chỉ vì code trông ổn. Đặt hai ảnh cạnh nhau thì lệch màu, lệch khoảng cách, thiếu trạng thái hiện ra trong vài giây.
+
+**Không có design thì sao?** Vẫn nộp ảnh Actual, và **ghi chú rõ trong mô tả PR**: *"Không có design — Expected: …"*, kèm mô tả giao diện mong đợi hoặc màn hình đang dùng làm tham chiếu *(VD dùng lại style của màn Settings)*. Ghi chú để reviewer biết đây là thiếu design chứ không phải bạn quên ảnh, và để PO/Designer biết có màn cần bổ sung design.
+
+**❌ Cách tồi:**
+
+```
+PR: feat(profile): add profile page (#231)
+Mô tả: "Done theo Figma."
+```
+
+Tại sao tồi: "Theo Figma" không ai kiểm được nếu không tự mở cả hai ra so. Reviewer approve vì code ổn, nhưng nút Save lệch màu, khoảng cách form sai, trạng thái lỗi chưa làm — đến buổi DEMO hoặc tới tay khách mới lộ. **Hậu quả:** Designer và QA phải soát lại từng màn, bạn mở lại task đã đóng để sửa.
+
+**✅ Cách tốt:**
+
+```
+PR: feat(profile): add profile page (#231)
+Mô tả:
+  Closes #231
+  | Expected (design)        | Actual (dev)            |
+  | [ảnh Figma màn Profile]  | [ảnh màn Profile đã code] |
+  | [ảnh Figma trạng thái lỗi] | [ảnh trạng thái lỗi đã code] |
+  Màn "Đổi avatar": Không có design — Expected: dùng lại style modal của màn Settings.
+  | [ảnh modal Đổi avatar đã code] |
+```
+
+Tại sao tốt: Reviewer và QA nhìn hai cột là thấy ngay đúng hay lệch, không phải tự mở Figma. Bạn tự so trước khi nộp nên bắt được lỗi giao diện ngay lúc còn nhớ code. Ảnh nằm trong PR nên sau này ai hỏi "màn này từng làm đúng chưa?" đều tra lại được.
+
+---
+
 ## Bị block thì sao?
 
 Blocker là bình thường — chờ API từ team khác, chờ design, chờ approval. Vấn đề không phải là bị block, mà là **bị block mà im lặng**. Một blocker 5 phút có thể trở thành bottleneck 2 ngày nếu không ai biết.
@@ -225,37 +330,42 @@ Tại sao tốt: Chủ động, không chờ. Mỗi phút đều productive. PO 
 
 ---
 
-## Cuối ngày cập nhật gì trên board?
+## Cập nhật board lúc nào?
 
-Cuối ngày là lúc "dọn dẹp" board — đảm bảo mọi thứ phản ánh đúng thực tế, và biết sáng mai mình sẽ demo gì. Board cũng là dữ liệu PO dùng để viết Daily Report gửi khách — board sai thì report sai. Mất 5 phút, nhưng tiết kiệm 30 phút sáng hôm sau khi phải nhớ lại "hôm qua mình làm gì nhỉ?".
+**Ngay lúc việc xảy ra** — không có bước "dọn board cuối ngày". Mỗi lần trạng thái thay đổi, board thay đổi theo, mất 10 giây:
+
+| Lúc | Cập nhật gì |
+|-----|-------------|
+| Bắt đầu làm task | Status → `Doing` |
+| Phát hiện việc mới | Thêm task **trước** khi bắt tay làm |
+| Làm lâu hơn Estimate | Tăng Estimate theo giờ thực tế, ghi nguyên nhân ở Notes |
+| Bị block | Status → `Pending`, Notes ghi chờ gì, chờ ai; báo Telegram |
+| Code xong | Progress *(VD `80%` — code xong, chờ test)* → sang TEST ngay |
+| Test xong | Điền `Result`, `Executor`, `Execute date`, `Bug ID` vào tab `Testcase` → task `Done`, Progress `100%` |
+| Trước buổi họp | Liếc lại phần task của mình 2 phút, mở sẵn phần sẽ demo |
 
 **❌ Cách tồi:**
 
 ```
-17:00 — tắt máy luôn:
-→ Task đã xong nhưng vẫn Doing trên board
-→ Task mới nhận trong ngày chưa tạo trên board
-→ Sáng hôm sau mở board ra: "Ủa cái này mình xong rồi mà?
-   Cái kia mình đang làm dở ở đâu nhỉ?"
-→ Buổi họp: không biết demo gì, "Ờ hôm qua mình làm mấy cái... quên rồi"
+10:00 — code xong "Deposit confirmation email", board vẫn Todo 0%.
+14:00 — test xong, ghi nhớ "lát điền Testcase".
+16:30 — task "Leverage presets" lố 3h, định "cuối ngày sửa Estimate".
+17:00 — có việc gấp, tắt máy. Board: 1 task Todo đã xong, Testcase trống, Estimate sai.
+Sáng hôm sau: PO viết Daily Report từ board cũ, báo khách Deposit email "chưa bắt đầu".
 ```
 
-Tại sao tồi: Board nói dối — task xong vẫn hiện đang làm, task mới không có. PO nhìn board thấy sai. Buổi họp không có gì để demo vì không nhớ đã làm gì. Mọi dữ liệu trong sprint đều bị nhiễu.
+Tại sao tồi: Dồn cập nhật về cuối ngày thì chỉ cần một ngày bận là board sai cả ngày. PO, QA, khách đều nhìn một board nói dối. Kết quả test chỉ nằm trong trí nhớ — sáng hôm sau đã quên case nào pass, case nào fail.
 
 **✅ Cách tốt:**
 
 ```
-16:55 — trước khi tắt máy:
-1. ✅ Task "Deposit confirmation email" đã xong → chuyển `Done`, Progress 100%, Notes ghi "PR #127 merged"
-2. ✅ Task "Leverage presets" đang làm dở → giữ `Doing`, cập nhật Progress, ghi Notes:
-   "Done: API endpoint + validation. Remaining: unit test (~1h sáng mai)"
-3. ✅ Không có blocker → không cần báo
-4. ✅ Đối chiếu: mọi việc làm hôm nay đều có một task mang đúng tên việc đó
-5. ✅ Chuẩn bị sẵn demo cho buổi họp sáng mai: email xác nhận nạp tiền trên staging
-→ Board sạch, PO có dữ liệu viết Daily Report, sáng mai mở ra biết ngay làm gì tiếp
+10:00 — code xong "Deposit confirmation email" → Progress 80% → test ngay.
+10:40 — test xong TC_081 – TC_084, điền Result vào tab Testcase → Done, 100%.
+14:30 — "Leverage presets" lố → Estimate 3h → 6h, Notes: "Phải xử lý leverage theo từng market, API trả khác nhau."
+Sáng hôm sau trước giờ họp: liếc board 2 phút — đã đúng sẵn — mở staging chờ demo.
 ```
 
-Tại sao tốt: Board luôn đúng, nên Daily Report PO gửi khách cũng đúng. Demo sáng mai đã sẵn sàng. Sáng hôm sau mở board ra — tiếp tục ngay, không mất thời gian "ờ hôm qua mình đang ở đâu nhỉ".
+Tại sao tốt: Board đúng ở mọi thời điểm, không phụ thuộc vào việc bạn có nhớ "dọn" hay không. PO viết Daily Report đúng, QA biết case nào đã chạy, và bạn bước vào buổi DEMO với mọi thứ sẵn sàng.
 
 ---
 
@@ -267,9 +377,12 @@ Tại sao tốt: Board luôn đúng, nên Daily Report PO gửi khách cũng đ�
 | **Board khỏe** | Todo 3–5 task, `Doing` tối đa 3, task `Doing` không quá 2 ngày, mỗi ngày có task Done, không có việc ngoài board |
 | **Đầu ngày** | Mở board TRƯỚC, chọn task theo ưu tiên và tự hỏi "mai demo được gì?", KHÔNG mở IDE trước |
 | **Task quá to** | Tự tách, mỗi task không quá 4 giờ, rồi báo PO. "Vẫn đang làm" không phải progress |
+| **Làm lâu hơn Estimate** | Tăng Estimate theo giờ thực tế, kể cả quá 4 tiếng; ghi nguyên nhân ở Notes, báo PO |
+| **Code UI xong** | Nộp ảnh Expected *(design)* + Actual *(đã code)* trong Pull Request để reviewer so ngay, không cần mở design. Không có design → vẫn nộp Actual, ghi chú rõ. Task QA UI do chính dev code UI đó làm |
+| **Xong là gì** | Task: tự tay chạy hết test case của task *(chưa có case → tự viết, báo QA Tổng Hương)*. Milestone: các task QA UI và QA đã `Done`. Chưa xong phần QA → không đánh dấu xong |
 | **Bị block** | Báo Telegram NGAY + chuyển `Pending`, ghi Notes + pick task khác |
 | **Xong sớm** | Tự pick task tiếp. Không chờ ai giao. Board trống → báo PO |
-| **Cuối ngày** | 5 phút dọn board: Done đúng, Doing đúng, không có việc "không tên", biết mai demo gì |
+| **Cập nhật board** | Ngay lúc việc xảy ra: code xong → Progress; test xong → điền `Testcase`, `Done`. Không dồn cuối ngày. Trước giờ họp liếc lại 2 phút, mở sẵn phần demo |
 
 > **Một câu gói gọn tất cả:** Board là sự thật — nếu board không biết, team không biết. Cập nhật board không phải là "việc thêm", mà là cách bạn chứng minh mình đang làm việc.
 
@@ -281,4 +394,5 @@ Tại sao tốt: Board luôn đúng, nên Daily Report PO gửi khách cũng đ�
 - [Cẩm nang Board — Tổng quan quản lý dự án](../../05-product-owner/po-board-create/board-create-handbook.md)
 - [Daily Report — Quy trình báo cáo (PO)](../../05-product-owner/po-internal-daily/internal-daily-process.md)
 - [Dev Task Add — Thêm task phát sinh, tách task quá 4 tiếng](../dev-task-add/task-add-process.md)
+- [Quy trình test cho Developer](../dev-test/dev-test-process.md) — chạy test case, viết case còn thiếu, test theo Milestone
 - [Retrospective — Dấu hiệu theo tuần](../../03-all-team/team-retrospective/retrospective-handbook.md)

@@ -2,7 +2,7 @@
 type: process
 tags: [process, dev-routine, testing, google-sheet]
 created-date: 2026-12-04
-updated-date: 2026-12-04
+updated-date: 2026-12-08
 author: anderson
 status: Nháp
 ---
@@ -10,7 +10,7 @@ status: Nháp
 # Quy trình test cho Developer
 
 **Người chịu trách nhiệm:** Anderson
-**Cập nhật lần cuối:** 2026-12-04
+**Cập nhật lần cuối:** 2026-12-08
 **Trạng thái:** Nháp
 
 ## Why
@@ -53,7 +53,7 @@ flowchart LR
     style C fill:#69db7c,stroke:#333,color:#000
 ```
 
-Đây là bước **TEST** của [Daily Routine](../dev-routine/routine-process.md) *(`DEMO → CODE → TEST → UPDATE`)* được chia nhỏ: task chỉ được chuyển `Done` sau khi đã đi hết `CODE → TEST → REPORT`.
+Đây là bước **TEST** của [Daily Routine](../dev-routine/routine-process.md) *(`DEMO → CODE → TEST`)* được chia nhỏ: task chỉ được chuyển `Done` sau khi đã đi hết `CODE → TEST → REPORT`.
 
 **Đây là một vòng lặp, không phải một đường thẳng.** Test bắt được bug thì quay lại CODE, sửa xong lại TEST. Report xong một task thì quay lại CODE với task tiếp theo của Milestone. Vòng `CODE → TEST → REPORT` lặp liên tục cho đến khi Milestone xong — rồi chốt bằng một lượt [test cả Milestone](#test-theo-milestone).
 
@@ -63,8 +63,8 @@ flowchart LR
 
 | Vai trò | Chịu trách nhiệm gì |
 |---------|---------------------|
-| **Developer** | Code, chạy đúng các test case có trong tab `Testcase` cho phần mình làm, điền kết quả; phần chưa có case thì báo QA bổ sung, không tự chạy theo cảm tính |
-| **QA** | Duy trì tab `Testcase` theo [file mẫu](https://docs.google.com/spreadsheets/d/1PA2c5UgSfVdYbqnafB0_hLelpRm8gluAt0MIA2W8vlg/edit?gid=827810292#gid=827810292), viết và bổ sung case khi dev báo phần chưa có case, test lại các case dev đã `Pass` theo [quy trình kiểm thử](../../06-qa/qa-ai-testing/qa-ai-testing-process.md) |
+| **Developer** | Code, chạy đúng các test case có trong tab `Testcase` cho phần mình làm, điền kết quả; phần chưa có case thì tự viết case đúng format và báo QA Tổng (Hương) ngay, không test theo cảm tính; làm task QA UI cho phần UI mình code, nộp ảnh Expected + Actual trong Pull Request |
+| **QA** | Duy trì tab `Testcase` theo [file mẫu](https://docs.google.com/spreadsheets/d/1PA2c5UgSfVdYbqnafB0_hLelpRm8gluAt0MIA2W8vlg/edit?gid=827810292#gid=827810292), QA Tổng (Hương) review case dev viết thêm, test lại các case dev đã `Pass` theo [quy trình kiểm thử](../../06-qa/qa-ai-testing/qa-ai-testing-process.md) |
 | **Tech Lead** | Đảm bảo môi trường dev/staging chạy được để dev test; gỡ block khi dev không test được; điều phối lần chạy lại trước release day, launch day và gửi kết quả cho PO |
 | **PO** | Đọc tỉ lệ Pass / Fail ở đầu tab `Testcase` khi viết Daily Report; xác nhận lại hành vi đúng khi case mâu thuẫn với spec; quyết định **Go / No-go** cho release day, launch day dựa trên kết quả chạy lại |
 
@@ -74,9 +74,9 @@ flowchart LR
 
 | # | Việc làm | Ai làm | Đầu ra | Timeline |
 |---|----------|--------|--------|----------|
-| 1 | **CODE — Code task và tìm case của mình:** Làm task đang `Doing` theo [Daily Routine](../dev-routine/routine-process.md). Mở tab `Testcase` trên board dự án, lọc cột `Feature/ Func` và `Sub-Func 1` theo phần mình vừa code, ghi lại danh sách ID cần chạy *(VD `TC_010 → TC_017` cho Email - Login)*. Phần mình làm chưa có case → báo QA bổ sung case **trước khi** TEST *(xem [Sổ tay](./dev-test-handbook.md#phan-minh-lam-chua-co-test-case-thi-sao))* | Developer | Code đã commit; danh sách TC sẽ chạy | Trong lúc làm task |
+| 1 | **CODE — Code task và tìm case của mình:** Làm task đang `Doing` theo [Daily Routine](../dev-routine/routine-process.md). Mở tab `Testcase` trên board dự án, lọc cột `Feature/ Func` và `Sub-Func 1` theo phần mình vừa code, ghi lại danh sách ID cần chạy *(VD `TC_010 → TC_017` cho Email - Login)*. Phần mình làm chưa có case → tự viết case đúng format, báo QA Tổng (Hương) ngay, **trước khi** TEST *(xem [Sổ tay](./dev-test-handbook.md#phan-minh-lam-chua-co-test-case-thi-sao))* | Developer | Code đã commit; danh sách TC sẽ chạy | Trong lúc làm task |
 | 2 | **TEST — Chạy đúng từng test case:** Mở sản phẩm đang chạy, tự thao tác theo **đúng từng** TC trong danh sách trên môi trường sẽ dùng để demo, làm theo cột `Description` và các gợi ý ở cột `Note` *(VD "Test đủ: thiếu @, thiếu domain..." là phải thử đủ từng giá trị)*. Bắt được bug → log GitHub Issue ngay theo [quy trình log bug](../../06-qa/qa-bugs-logs/qa-bugs-logs-process.md) *(dev đóng vai QA trong quy trình đó)*. Bug nằm trong task của mình → sửa luôn, PR ghi `Fixes #<issue>`, rồi chạy lại case | Developer | Kết quả cuối của từng TC: Pass / Fail / Pending / Blocked; mỗi bug một GitHub Issue | Ngay sau CODE, trước khi chuyển `Done` |
-| 3 | **REPORT — Báo cáo kết quả vào tab `Testcase`:** Với mỗi TC đã chạy: chọn `Result` từ dropdown, điền `Executor` *(tên mình, viết giống cột Assignee trên board)*, `Execute date` *(VD `4-Dec-2026`)*. Case nào đã log bug ở bước TEST → điền số issue vào `Bug ID` *(VD `#142`)*, kể cả khi bug đã sửa và case giờ `Pass`. `Pending` / `Blocked` → thêm lý do ở cuối ô `Note`. Xong mới chuyển task sang `Done` | Developer | Tab `Testcase` đúng thực tế; task `Done` | Cùng ngày với TEST, trước bước UPDATE cuối ngày |
+| 3 | **REPORT — Báo cáo kết quả vào tab `Testcase`:** Với mỗi TC đã chạy: chọn `Result` từ dropdown, điền `Executor` *(tên mình, viết giống cột Assignee trên board)*, `Execute date` *(VD `4-Dec-2026`)*. Case nào đã log bug ở bước TEST → điền số issue vào `Bug ID` *(VD `#142`)*, kể cả khi bug đã sửa và case giờ `Pass`. `Pending` / `Blocked` → thêm lý do ở cuối ô `Note`. Xong mới chuyển task sang `Done`, Progress `100%` trên board | Developer | Tab `Testcase` đúng thực tế; task `Done` | Ngay sau TEST, không để cuối ngày |
 
 > **Tại sao test trên môi trường demo, không chỉ trên local?**
 > Bước DEMO hôm sau show sản phẩm thật. Case pass trên local nhưng fail trên môi trường dev — thiếu biến môi trường, thiếu migration, CORS — vẫn là fail trước mặt team. Test đúng chỗ sẽ demo thì kết quả REPORT mới có nghĩa.
@@ -89,7 +89,7 @@ Khi task cuối của Milestone đã `Done`, owner Milestone chạy lại **toà
 |---|----------|--------|--------|----------|
 | 1 | **CODE — Chốt danh sách case của Milestone:** Mọi task của Milestone đã `Done`. Lọc tab `Testcase` lấy mọi case của các `Feature/ Func`, `Sub-Func 1` thuộc Milestone, cộng case của module khác mà Milestone có đụng vào *(VD sửa chung hàm validate, đổi schema)* | Owner Milestone | Danh sách case của Milestone | Ngay khi task cuối `Done` |
 | 2 | **TEST — Chạy lại toàn bộ, lặp tới khi sạch:** Chạy lại cả danh sách trên môi trường dev/staging, case từng có `Bug ID` chạy trước. Bug → log GitHub Issue, quay lại CODE sửa, rồi TEST lại case đó và các case cùng `Sub-Func 1`. Lặp cho đến khi không còn case `Fail` | Owner Milestone *(dev cùng Milestone hỗ trợ)* | Mọi case của Milestone có kết quả mới | Trước Expected done date của Milestone |
-| 3 | **REPORT — Report vào tab `Testcase`, báo Milestone xong:** Cập nhật `Result`, `Executor`, `Execute date`, `Bug ID` cho mọi case đã chạy lại. Nhắn PO trên Telegram: tên Milestone, số case Pass / Fail / Pending / Blocked, bug còn mở. Buổi DEMO hôm sau show **cả luồng của Milestone**, không chỉ task cuối | Owner Milestone → PO | Tab `Testcase` cập nhật; PO xác nhận Milestone xong | Cùng ngày với TEST |
+| 3 | **REPORT — Report vào tab `Testcase`, báo Milestone xong:** Cập nhật `Result`, `Executor`, `Execute date`, `Bug ID` cho mọi case đã chạy lại. Nhắn PO trên Telegram: tên Milestone, số case Pass / Fail / Pending / Blocked, bug còn mở. Buổi DEMO hôm sau show **cả luồng của Milestone**, không chỉ task cuối | Owner Milestone → PO | Tab `Testcase` cập nhật; PO xác nhận Milestone xong khi các task QA UI, QA của Milestone cũng đã `Done` | Cùng ngày với TEST |
 
 > **Tại sao phải chạy lại cả Milestone, khi từng task đã test rồi?**
 > Mỗi task được test lúc nó vừa xong, trên code của hôm đó. Task thứ 8 sửa chung hàm validate với task thứ 2 — task thứ 2 lặng lẽ vỡ mà không ai chạy lại. Lượt test cả Milestone bắt đúng loại lỗi này, khi Milestone còn đang trong tay bạn và sửa còn rẻ. Milestone nào cũng sạch thì lượt chạy trước release cũng nhẹ đi rất nhiều.
@@ -114,7 +114,7 @@ Vẫn đi đủ `CODE → TEST → REPORT`, nhưng phạm vi là **cả bản ph
 | Quy tắc | Lý do |
 |---------|-------|
 | **Làm task nào, test task đó ngay — không gom nhiều task để test một lần** | Vừa code xong là lúc nhớ rõ nhất mình đụng vào đâu, sửa rẻ nhất. Gom lại thì bug của nhiều task trộn vào nhau, không biết task nào gây ra |
-| **Chưa REPORT thì chưa được chuyển task sang `Done`** | `Done` mà không có kết quả test chỉ là "em nghĩ là xong". QA và PO cần thấy bằng chứng |
+| **Code xong phải test ngay. Chưa tự tay chạy hết test case của task và REPORT thì chưa được chuyển `Done`** | `Done` mà không có kết quả test chỉ là "em nghĩ là xong". QA và PO cần thấy bằng chứng |
 | **Chỉ test theo test case có trong tab `Testcase`, không test theo cảm tính** | Test theo cảm tính thì mỗi người test một kiểu, không lặp lại được, và `Pass` không chứng minh được điều gì |
 | **Chỉ điền `Pass` cho case chính mình đã chạy, lần chạy cuối** | Một dòng `Pass` sai làm QA bỏ qua đúng chỗ có lỗi. Điền thiếu còn hơn điền dối |
 | **`Executor` là người thật sự chạy test** | Có lỗi thì biết hỏi ai về cách đã test |
@@ -122,7 +122,7 @@ Vẫn đi đủ `CODE → TEST → REPORT`, nhưng phạm vi là **cả bản ph
 | **`Fail` luôn có `Bug ID`** | Fail không có issue thì không ai được giao sửa |
 | **Không sửa `ID`, `Description` của case có sẵn để case "pass"** | Case sai so với spec thì báo QA/PO sửa. Tự sửa đề để qua bài là xoá mất lưới an toàn của cả team |
 | **Không xoá gợi ý có sẵn ở cột `Note`** | Đó là hướng dẫn test của người viết case; người chạy sau còn cần |
-| **Milestone chỉ xong khi đã chạy lại toàn bộ case của nó, không còn case `Fail` và không còn bug P0/P1 mở** | Task `Done` hết chưa có nghĩa là tính năng chạy được. Owner Milestone chịu trách nhiệm cả Milestone chạy tốt, không chỉ từng task |
+| **Milestone chỉ xong khi đã chạy lại toàn bộ case của nó, không còn case `Fail`, không còn bug P0/P1 mở, và các task QA UI, QA của Milestone đã `Done`** | Task `Done` hết chưa có nghĩa là tính năng chạy được. Owner Milestone chịu trách nhiệm cả Milestone chạy tốt, không chỉ từng task |
 | **Không release, không launch khi lần chạy lại còn case chưa có `Result` hoặc còn bug P0/P1 mở** | Case chưa chạy là vùng mù; bug P0/P1 lọt ra ngoài thì người dùng thật gánh, và uy tín của khách lẫn Cyberk gánh theo |
 
 ---
@@ -131,7 +131,7 @@ Vẫn đi đủ `CODE → TEST → REPORT`, nhưng phạm vi là **cả bản ph
 
 | Tình huống | Hành động |
 |-----------|----------|
-| Phần mình code **chưa có case nào** trong tab `Testcase` | Không tự nghĩ ra thao tác để test rồi ghi Pass. Nhắn QA trên Telegram: phần nào, màn hình nào, kèm gợi ý các trường hợp nên test. QA thêm case vào tab trong ngày làm việc; dev chạy đúng các case đó. Trong lúc chờ, task chưa được chuyển `Done` |
+| Phần mình code **chưa có case nào** trong tab `Testcase` | Tự viết case ngay dưới nhóm `Feature/ Func` tương ứng, đúng format các case có sẵn, ID nối tiếp ID lớn nhất. Nhắn QA Tổng (Hương) trên Telegram ngay kèm dải ID. Rồi chạy đúng các case vừa viết — không thử vài thao tác rồi ghi Pass |
 | Case **mâu thuẫn với spec hiện tại** *(VD case nói khoá sau 5 lần sai, spec mới là 3 lần)* | Không tự sửa case. Điền `Pending`, ghi lý do ở `Note`, nhắn PO/QA trên Telegram. PO chốt hành vi đúng, QA sửa case, dev chạy lại |
 | **Môi trường hỏng** hoặc thiếu phụ thuộc *(SMTP chưa có, API bên thứ ba down, chưa có ví test)* | Điền `Blocked`, ghi đang chờ gì, chờ ai ở `Note`. Task trên board chuyển `Pending` theo [Daily Routine](../dev-routine/routine-process.md), báo Telegram |
 | Case fail **ngoài phạm vi task** của mình *(lỗi ở module người khác)* | Log GitHub Issue, assign người phụ trách module, điền `Fail` + `Bug ID`. Không tự sửa code của người khác — PO tạo task sửa theo [quy trình xử lý bug](../../06-qa/qa-bugs-handling/bug-handling-process.md) |
@@ -146,7 +146,7 @@ Vẫn đi đủ `CODE → TEST → REPORT`, nhưng phạm vi là **cả bản ph
 
 **CODE**
 - [ ] Đã lọc tab `Testcase` và có danh sách TC cho phần mình làm
-- [ ] Phần chưa có case đã báo QA bổ sung; chỉ chạy case đã có trong tab
+- [ ] Phần chưa có case đã tự viết case đúng format, đã báo QA Tổng (Hương)
 
 **TEST**
 - [ ] Đã chạy từng TC trong danh sách trên môi trường sẽ demo, thử đủ các giá trị gợi ý ở `Note`

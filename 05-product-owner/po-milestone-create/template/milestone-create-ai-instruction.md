@@ -35,7 +35,8 @@ Nếu đầu vào chưa trả lời được *"Milestone này xong thì khách d
 
 ### Board Rule — bắt buộc trong mọi Milestone
 - **1 task UX/UI** — tên bắt đầu bằng `UX/UI:`
-- **1 task QA** — tên bắt đầu bằng `QA:`, đứng sau các task dev
+- **Ít nhất 1 task QA UI** — tên bắt đầu bằng `QA UI:`, do chính dev code UI đó làm: soát giao diện đã code so với design và chuẩn design, nộp ảnh Expected + Actual; đứng ngay sau các task dev giao diện
+- **1 task QA** — tên bắt đầu bằng `QA:`, kiểm kết quả cuối cùng, đứng sau các task dev
 - **1 task Code Refactor** — tên bắt đầu bằng `Code Refactor:`
 - **Task xử lý lỗi** riêng cho luồng chạy sai (dữ liệu sai, server lỗi, giao dịch treo, bên thứ ba trả lỗi…)
 - Chưa biết cách làm (bên thứ ba chưa rõ tài liệu, công nghệ mới) → tạo **task research** trước, tên bắt đầu bằng `Research:`, đầu ra là báo cáo *"các cách giải quyết, chọn cách nào, tại sao"*
@@ -138,4 +139,4 @@ trả USDC lúc 00:00 UTC). Out of Scope: hoa hồng nhiều tầng.
 - Bảng task là **bản nháp** — PO và Tech Lead soát và chốt số giờ ở bước ESTIMATE.
 - Không tự thêm scope. Thiếu → *Gợi ý cho PO*. Mơ hồ → *Câu hỏi mở*.
 - Không cộng buffer vào Estimate.
-- Đủ UX/UI, QA, Code Refactor, xử lý lỗi trong mọi Milestone.
+- Đủ UX/UI, QA UI, QA, Code Refactor, xử lý lỗi trong mọi Milestone.

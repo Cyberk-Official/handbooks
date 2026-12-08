@@ -36,15 +36,16 @@ Xem [mẫu đặt tên Milestone](./milestone-create-example.md#1-milestone).
 
 ---
 
-## Bốn task Milestone nào cũng phải có
+## Năm task Milestone nào cũng phải có
 
-Đây là 3 luật đầu tiên trong Board Rule *(nằm ở tab `README` của mọi board, xem đủ ở phần quy tắc cứng của [quy trình Khởi tạo Board](../po-board-create/board-create-process.md))*. Ba luật này là ba việc **dễ bị quên nhất** — không có dòng trên board thì không ai làm:
+Đây là 4 luật đầu tiên trong Board Rule *(nằm ở tab `README` của mọi board, xem đủ ở phần quy tắc cứng của [quy trình Khởi tạo Board](../po-board-create/board-create-process.md))*. Bốn luật này là bốn việc **dễ bị quên nhất** — không có dòng trên board thì không ai làm:
 
 - **UX/UI** — Dev code xong mới phát hiện chưa có design cho trạng thái lỗi, trạng thái rỗng. Có task UX/UI ngay từ đầu Milestone = design đi trước code.
+- **QA UI** — Task QA tổng chỉ kiểm kết quả cuối cùng: tính năng chạy đúng hay sai. Giao diện lệch design *(sai khoảng cách, sai màu, thiếu trạng thái loading/rỗng/lỗi, vỡ trên màn hình nhỏ)* vẫn "chạy đúng" nên dễ lọt tới khách. Mỗi Milestone có ít nhất 1 task QA UI, giao cho **chính dev đã code UI đó**: soát giao diện trên sản phẩm thật so với design, nộp ảnh Expected *(design)* và Actual *(đã code)* trong Pull Request = sản phẩm xịn và đúng chuẩn, không chỉ chạy được.
 - **QA** — Không có task QA, đến ngày bàn giao mới thấy chưa ai test. Có task QA với Expected done date sau các task dev = QA có chỗ đứng trong kế hoạch, không phải "làm thêm nếu còn thời gian".
 - **Code Refactor** — Refactor là nợ kỹ thuật mà **chỉ dev biết** — code cũ cần viết lại, performance cần tối ưu, dependency cần cập nhật. Không có task riêng, refactor sẽ luôn bị đẩy xuống cuối vì không "gấp" bằng feature mới — rồi nợ chồng nợ cho đến khi hệ thống quá chậm hoặc quá khó maintain. Mỗi Milestone một task refactor = trả nợ đều đặn, không để dồn.
 
-Ngoài 3 luật trên, khi tách Milestone thành task, hãy kiểm thêm **xử lý lỗi**. Task thường chỉ được viết cho luồng người dùng làm đúng và mạng chạy ổn: đặt lệnh thành công, rút tiền thành công. Lúc lệnh bị từ chối, sàn trả lỗi, giao dịch treo giữa chừng thì không có task nào, nên cũng không có giờ nào trong Estimate. Tách xử lý lỗi thành task riêng thì nó được estimate, được làm, và được QA test. Xem [mẫu danh sách task của một Milestone](./milestone-create-example.md#danh-sách-task-của-một-milestone--mẫu-chưa-tốt).
+Ngoài 4 luật trên, khi tách Milestone thành task, hãy kiểm thêm **xử lý lỗi**. Task thường chỉ được viết cho luồng người dùng làm đúng và mạng chạy ổn: đặt lệnh thành công, rút tiền thành công. Lúc lệnh bị từ chối, sàn trả lỗi, giao dịch treo giữa chừng thì không có task nào, nên cũng không có giờ nào trong Estimate. Tách xử lý lỗi thành task riêng thì nó được estimate, được làm, và được QA test. Xem [mẫu danh sách task của một Milestone](./milestone-create-example.md#danh-sách-task-của-một-milestone--mẫu-chưa-tốt).
 
 ---
 
@@ -137,7 +138,7 @@ Vì vậy task mới lên board lúc nào cũng có số giờ, ước lượng 
 | Milestone lớn cỡ nào? | Một tính năng, 1 người hoặc team < 5 người làm dưới 1 tuần |
 | Ai chịu trách nhiệm? | Đúng 1 người cho 1 Milestone tại 1 thời điểm |
 | Đặt tên thế nào? | Đối tượng cụ thể + việc cần làm: `Lighter Platform Integration` |
-| Tách task cần đủ gì? | UX/UI, QA, Code Refactor, xử lý lỗi, mỗi task ≤ 4 tiếng |
+| Tách task cần đủ gì? | UX/UI, QA UI, QA, Code Refactor, xử lý lỗi, mỗi task ≤ 4 tiếng |
 | Estimate với ai? | PO ngồi cùng Tech Lead / Dev có kinh nghiệm. Ghi giờ thật, buffer cộng ở bước báo giá |
 | Chưa biết cách làm thì sao? | Tạo task research ≤ 4 tiếng, nộp báo cáo: các cách giải quyết, cách chọn và lý do |
 | Dùng AI tách task được không? | Được — AI ra bản nháp đủ hạng mục; PO soát truy ngược về BRD, đủ tầng, tên task; Tech Lead chốt số giờ |

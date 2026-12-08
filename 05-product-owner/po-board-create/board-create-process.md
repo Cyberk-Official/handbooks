@@ -68,6 +68,7 @@ flowchart LR
 | Quy tắc | Lý do |
 |---------|-------|
 | Mỗi Milestones phải có 1 task UX/UI | Design đi trước code, không để dev code xong mới thiếu màn hình |
+| Mỗi Milestones phải có ít nhất 1 task QA UI, Assignee là dev đã code UI đó. Dev soát giao diện trên sản phẩm thật so với design và chuẩn design *(bố cục, khoảng cách, màu, font, các trạng thái loading/rỗng/lỗi, responsive)*, nộp ảnh **Expected** *(design)* và **Actual** *(đã code)* trong Pull Request | Task QA tổng chỉ kiểm kết quả cuối cùng, nên giao diện lệch design dễ lọt. Người code UI hiểu rõ nhất mình đã làm gì; ảnh Expected đặt cạnh Actual là bằng chứng ai cũng kiểm lại được |
 | Mỗi Milestones phải có 1 task dành cho QA | Không có dòng trên board thì không ai test |
 | Mỗi Milestones phải có 1 task dành cho Code Refactor | Trả nợ kỹ thuật đều đặn, không để dồn |
 | Mỗi Sub-task không quá 4 tiếng | Task nhỏ thì estimate đúng hơn và xong được trong ngày |

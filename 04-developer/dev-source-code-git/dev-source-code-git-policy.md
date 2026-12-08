@@ -48,6 +48,8 @@ status: Đang dùng
 
 - Tiêu đề PR theo chuẩn Conventional Commits.
 - Mô tả PR bắt buộc gắn mã đóng task: `Closes #<issue-number>` hoặc `Fixes #<issue-number>`.
+- PR có thay đổi giao diện bắt buộc đính kèm ảnh **Expected** *(màn hình trong design)* và **Actual** *(màn hình đã code, chụp trên môi trường dev)* trong mô tả PR, mỗi màn hình, mỗi trạng thái *(loading, rỗng, lỗi, mobile)* một cặp ảnh đặt cạnh nhau — để reviewer so sánh ngay trong PR mà không cần mở lại design.
+- Không có design cho phần giao diện đó: vẫn đính kèm ảnh Actual, và ghi chú rõ trong mô tả PR *"Không có design — Expected: [mô tả hành vi/giao diện mong đợi, hoặc màn hình tham chiếu đang dùng]"*.
 - PR chỉ được merge khi CI/CD pass (lint, test, build) và đủ số reviewer approve theo quy mô team:
 
 | Quy mô team | Yêu cầu review |
@@ -214,6 +216,7 @@ GitHub Username đổi tại `github.com/settings/profile`, mục *Name* và *Us
 | Commit message mơ hồ | `update code`, `fix bug` | `fix(competition): fix total reward calculation (#1363)` | Rõ scope, hành động cụ thể, tự link Issue |
 | Gom nhiều việc | 1 commit vừa thêm checkout, vừa sửa navbar, vừa sửa DB | 3 commit tách biệt theo từng mục đích | Tách biệt rủi ro, rollback độc lập khi có sự cố |
 | Sửa bug kèm format | Sửa 1 dòng bug nhưng format lại 500 dòng | 2 commit riêng: `style(billing): format service` và `fix(billing): handle discount zero division` | Tránh nhiễu khi review code |
+| PR giao diện không có evidence | Mô tả PR: "Done theo Figma." | Bảng 2 cột Expected (design) \| Actual (đã code) cho từng màn, từng trạng thái; không có design thì ghi chú rõ | Reviewer so sánh ngay trong PR, không cần mở lại design |
 | Commit rác | `wip`, `fix again` | Squash hoặc amend thành 1 commit hoàn chỉnh trước khi push | Giữ lịch sử Git sạch, không gãy build |
 | Release Tag | `git tag 1.2`, `git tag "release"` | `git tag -a v1.2.0 -m "Release v1.2.0"` | Tuân thủ SemVer và là Annotated Tag |
 
@@ -228,6 +231,7 @@ GitHub Username đổi tại `github.com/settings/profile`, mục *Name* và *Us
 - [ ] Mỗi commit chỉ làm đúng 1 nhiệm vụ và build thành công, pass test.
 - [ ] Commit message đúng format `type(scope): description (#issue)`.
 - [ ] Đã dọn dẹp các commit rác (`wip`, `temp`).
+- [ ] PR có thay đổi giao diện đã đính kèm ảnh Expected + Actual *(không có design → đã ghi chú)*.
 - [ ] Khi có Release mới, đã đánh Annotated Tag đúng chuẩn SemVer và push lên remote.
 
 ### 9.2. Giám sát

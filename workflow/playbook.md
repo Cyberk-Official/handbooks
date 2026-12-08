@@ -112,10 +112,10 @@ Tại sao tồi: 6 bước, có icon và chú thích trong ô, hai bước trùn
 ✅ Tốt:
 
 ```
-DEMO → CODE → TEST → UPDATE
+DEMO → CODE → TEST
 ```
 
-Tại sao tốt: 4 từ, đọc một lần là nhớ. Chi tiết từng bước nằm ở bảng Steps ngay bên dưới.
+Tại sao tốt: 3 từ, đọc một lần là nhớ. Chi tiết từng bước nằm ở bảng Steps ngay bên dưới.
 
 ### Ví dụ tồi đặt trước, ví dụ tốt đặt sau
 

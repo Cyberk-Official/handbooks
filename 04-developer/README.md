@@ -13,7 +13,7 @@ Tài liệu dành cho **Developer** tại Cyberk. Mọi quy trình, cẩm nang v
         ↓
 2. dev-bootstrap      ← Bootstrap nền tảng: ERD, auth, admin, API (CTO viết, team đọc)
         ↓
-3. dev-routine        ← Daily Routine: DEMO → CODE → TEST → UPDATE
+3. dev-routine        ← Daily Routine: DEMO → CODE → TEST
         ↓
 3b. dev-test         ← Bước TEST chia nhỏ: CODE → TEST → REPORT vào tab Testcase
         ↓
