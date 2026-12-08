@@ -244,10 +244,10 @@ Bảy template tương ứng 7 loại tài liệu. Copy nguyên khối khi tạo
 [Định nghĩa vai trò TRƯỚC khi liệt kê bước]
 
 ## Steps
-| # | Việc làm | Ai làm | Đầu ra/Ghi chú |
-|---|----------|--------|-----------------|
-| 1 | **STEP1 — ...:** ... | ... | ... |
-[Mỗi bước trong Flow đúng một dòng, mở đầu bằng tên bước]
+| Việc làm | Ai làm | Đầu ra |
+|----------|--------|--------|
+| **STEP1 — ...:** ... | ... | ... |
+[Mỗi bước trong Flow đúng một dòng, mở đầu bằng tên bước. Không cột số thứ tự, không cột Timeline — thời điểm làm (nếu cần) ghi ngắn trong cột Việc làm]
 
 ## Rules
 [Các quy tắc bất di bất dịch, mỗi cái KÈM lý do. VD: "người viết không tự duyệt việc của mình — để đảm bảo khách quan"]

@@ -267,40 +267,128 @@
 /* Checklist */
 .vp-doc ul li:has(> input[type='checkbox']) { list-style: none; }
 
-/* ---------- Mermaid — đen trắng, ghi đè màu tô trong từng sơ đồ ---------- */
+/* ---------- Mermaid — theo bảng màu Cyberk (CYBERK_GUIDLINE: #0A0A0A · #FFFFFF · #717070 · #D9212E) ----------
+   - Bước thường: khối đen navy #0A0A0A, chữ trắng.
+   - Không đổi cỡ, độ đậm, khoảng cách chữ bằng CSS: Mermaid đo chữ trước khi CSS áp vào, đổi sẽ làm chữ bị cắt.
+   - Bước cuối của Flow: đỏ #D9212E — điểm nhấn duy nhất, là đích đến của quy trình.
+   - Điểm rẽ nhánh (hình thoi): nền trắng, viền đỏ.
+   - Mũi tên, nhãn: xám #717070. Nhóm (subgraph): nền xám rất nhạt.
+   Màu riêng viết trong từng sơ đồ (style/classDef) vẫn bị bỏ ở config.mts để mọi Flow cùng một bộ màu. */
 .cyberk-mermaid {
+  --mm-ink: #0a0a0a;
+  --mm-on-ink: #ffffff;
+  --mm-red: #d9212e;
+  --mm-grey: #717070;
+  --mm-paper: #ffffff;
+  --mm-soft: #f7f7f8;
+  --mm-line: #e4e4e7;
   margin: 28px 0;
-  padding: 28px 16px;
-  border: 1px solid var(--ck-line);
+  padding: 32px 16px;
+  border: 1px solid var(--mm-line);
   border-radius: 8px;
-  background: var(--vp-c-bg);
+  background:
+    radial-gradient(circle at 1px 1px, rgba(10, 10, 10, 0.07) 1px, transparent 0) 0 0 / 16px 16px,
+    var(--mm-paper);
   overflow-x: auto;
   display: flex;
   justify-content: center;
 }
+.dark .cyberk-mermaid {
+  --mm-ink: #ffffff;
+  --mm-on-ink: #0a0a0a;
+  --mm-grey: #a1a1aa;
+  --mm-paper: #0a0a0a;
+  --mm-soft: #171717;
+  --mm-line: #2e2e2e;
+  background:
+    radial-gradient(circle at 1px 1px, rgba(255, 255, 255, 0.07) 1px, transparent 0) 0 0 / 16px 16px,
+    var(--mm-paper);
+}
 .cyberk-mermaid svg { max-width: 100%; height: auto; }
+
+/* Bước thường */
 .cyberk-mermaid .node rect,
-.cyberk-mermaid .node polygon,
 .cyberk-mermaid .node circle,
+.cyberk-mermaid .node ellipse,
 .cyberk-mermaid .node path {
-  fill: var(--vp-c-bg) !important;
-  stroke: var(--ck-ink) !important;
+  fill: var(--mm-ink) !important;
+  stroke: var(--mm-ink) !important;
   stroke-width: 1px !important;
 }
+.cyberk-mermaid .node rect { rx: 6px; ry: 6px; }
 .cyberk-mermaid .nodeLabel,
 .cyberk-mermaid .nodeLabel *,
-.cyberk-mermaid .node text,
-.cyberk-mermaid .edgeLabel,
-.cyberk-mermaid .label {
-  color: var(--vp-c-text-1) !important;
-  fill: var(--vp-c-text-1) !important;
+.cyberk-mermaid .node text {
+  color: var(--mm-on-ink) !important;
+  fill: var(--mm-on-ink) !important;
 }
+
+/* Bước cuối của Flow — đích đến, tô đỏ */
+.cyberk-mermaid .nodes > .node:last-child rect,
+.cyberk-mermaid .nodes > .node:last-child circle,
+.cyberk-mermaid .nodes > .node:last-child path {
+  fill: var(--mm-red) !important;
+  stroke: var(--mm-red) !important;
+}
+.cyberk-mermaid .nodes > .node:last-child .nodeLabel,
+.cyberk-mermaid .nodes > .node:last-child .nodeLabel *,
+.cyberk-mermaid .nodes > .node:last-child text {
+  color: #ffffff !important;
+  fill: #ffffff !important;
+}
+
+/* Điểm rẽ nhánh (hình thoi) */
+.cyberk-mermaid .node polygon {
+  fill: var(--mm-paper) !important;
+  stroke: var(--mm-red) !important;
+  stroke-width: 2px !important;
+}
+.cyberk-mermaid .node:has(polygon) .nodeLabel,
+.cyberk-mermaid .node:has(polygon) .nodeLabel *,
+.cyberk-mermaid .node:has(polygon) text {
+  color: var(--mm-ink) !important;
+  fill: var(--mm-ink) !important;
+}
+
+/* Mũi tên và nhãn mũi tên */
 .cyberk-mermaid .flowchart-link,
-.cyberk-mermaid .edgePath path { stroke: var(--ck-ink) !important; }
+.cyberk-mermaid .edgePath path {
+  stroke: var(--mm-grey) !important;
+  stroke-width: 1.5px !important;
+}
 .cyberk-mermaid marker path,
-.cyberk-mermaid .arrowheadPath { fill: var(--ck-ink) !important; stroke: var(--ck-ink) !important; }
+.cyberk-mermaid .arrowheadPath,
+.cyberk-mermaid .arrowMarkerPath {
+  fill: var(--mm-grey) !important;
+  stroke: var(--mm-grey) !important;
+}
+.cyberk-mermaid .edgeLabel,
+.cyberk-mermaid .edgeLabel * {
+  color: var(--mm-grey) !important;
+  fill: var(--mm-grey) !important;
+}
 .cyberk-mermaid .edgeLabel rect,
-.cyberk-mermaid .labelBkg { fill: var(--vp-c-bg) !important; background: var(--vp-c-bg) !important; }
+.cyberk-mermaid .labelBkg,
+.cyberk-mermaid .edgeLabel p,
+.cyberk-mermaid .edgeLabel span {
+  fill: var(--mm-paper) !important;
+  background: var(--mm-paper) !important;
+  background-color: var(--mm-paper) !important;
+}
+
+/* Nhóm bước (subgraph) */
+.cyberk-mermaid .cluster rect {
+  fill: var(--mm-soft) !important;
+  stroke: var(--mm-line) !important;
+  stroke-width: 1px !important;
+  rx: 8px; ry: 8px;
+}
+.cyberk-mermaid .cluster-label .nodeLabel,
+.cyberk-mermaid .cluster-label .nodeLabel *,
+.cyberk-mermaid .cluster text {
+  color: var(--mm-grey) !important;
+  fill: var(--mm-grey) !important;
+}
 
 /* ---------- Mục lục phải, chân trang ---------- */
 .VPDocAsideOutline .outline-title {

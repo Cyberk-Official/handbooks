@@ -51,11 +51,12 @@ flowchart LR
 
 ## Steps
 
-<!-- Mỗi bước trong Flow là đúng MỘT dòng ở đây, mở đầu bằng tên bước: **STEP1 — [mô tả ngắn]:** ... -->
+<!-- Mỗi bước trong Flow là đúng MỘT dòng ở đây, mở đầu bằng tên bước: **STEP1 — [mô tả ngắn]:** ...
+     Không cột số thứ tự, không cột Timeline. Thời điểm làm (nếu cần) ghi ngắn trong cột Việc làm. -->
 
-| # | Việc làm | Ai làm | Đầu ra | Timeline |
-|---|----------|--------|--------|----------|
-| 1 | **STEP1 — [mô tả ngắn]:** ... | ... | ... | ... |
+| Việc làm | Ai làm | Đầu ra |
+|----------|--------|--------|
+| **STEP1 — [mô tả ngắn]:** ... | ... | ... |
 
 ---
 

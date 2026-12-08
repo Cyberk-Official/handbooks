@@ -44,7 +44,7 @@ export default withMermaid(
             '',
           )
         })
-        // Sơ đồ Mermaid: bỏ lệnh tô màu riêng (style/classDef/linkStyle) để mọi Flow cùng theme đen trắng
+        // Sơ đồ Mermaid: bỏ lệnh tô màu riêng (style/classDef/linkStyle) để mọi Flow cùng bộ màu Cyberk (xem theme/custom.css)
         md.core.ruler.push('mono_mermaid', (state) => {
           for (const tk of state.tokens) {
             if (tk.type === 'fence' && tk.info.trim() === 'mermaid') {
