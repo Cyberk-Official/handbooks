@@ -2,7 +2,7 @@
 type: template
 tags: [handbook, template, process]
 created-date: 2026-08-25
-updated-date: 2026-12-03
+updated-date: 2026-12-08
 author: anderson
 ---
 
@@ -51,16 +51,28 @@ flowchart LR
 
 ## Steps
 
-<!-- Mỗi bước trong Flow là đúng MỘT dòng ở đây, mở đầu bằng tên bước: **STEP1 — [mô tả ngắn]:** ...
-     Không cột số thứ tự, không cột Timeline. Thời điểm làm (nếu cần) ghi ngắn trong cột Việc làm. -->
+<!-- Mỗi bước trong Flow là đúng MỘT mục `###` ở đây, mở đầu bằng tên bước: ### 1. STEP1 — [Mô tả ngắn].
+     Luôn nêu Ai làm + Đầu ra ngay dưới tiêu đề. Dùng bullet (`-`) cho việc làm, hoặc đánh số (`1.`) nếu thao tác con có thứ tự bắt buộc.
+     Thời điểm làm (nếu cần) ghi ngắn ngay trong ý việc làm — không tách mục Timeline. -->
 
-| Việc làm | Ai làm | Đầu ra |
-|----------|--------|--------|
-| **STEP1 — [mô tả ngắn]:** ... | ... | ... |
+### 1. STEP1 — [Mô tả ngắn]
+
+**Ai làm:** [Vai trò] · **Đầu ra:** [Kết quả cụ thể]
+
+- [Hành động 1 — bắt đầu bằng động từ]
+- [Hành động 2 — thời điểm/điều kiện nếu có]
+
+### 2. STEP2 — [Mô tả ngắn]
+
+**Ai làm:** [Vai trò] · **Đầu ra:** [Kết quả cụ thể]
+
+- [Hành động 1 — bắt đầu bằng động từ]
 
 ---
 
 ## Rules
+
+<!-- Tối đa 5 quy tắc để anh em nhớ được. Nếu nhiều hơn 5, gộp lại hoặc chuyển hướng dẫn mềm sang Steps / Handbook. -->
 
 | Quy tắc | Lý do |
 |---------|-------|

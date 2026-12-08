@@ -23,3 +23,7 @@ npm-debug.log*
 # OS
 .DS_Store
 Thumbs.db
+
+
+# Generated PDFs (do not commit)
+.pdf/

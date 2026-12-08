@@ -2,7 +2,7 @@
 type: handbook
 tags: [contributing, process]
 created-date: 2026-08-25
-updated-date: 2026-12-03
+updated-date: 2026-12-08
 author: anderson
 status: Nháp
 ---
@@ -52,16 +52,37 @@ flowchart LR
 
 ## Steps
 
-| # | Việc làm | Ai làm | Đầu ra | Timeline |
-|---|----------|--------|--------|----------|
-| 1 | Phát hiện thông tin cần sửa/thêm | Bất kỳ ai | Ý tưởng thay đổi | — |
-| 2 | Tạo branch mới từ `main` | Người đề xuất | Branch `handbook/[mô-tả-ngắn]` | — |
-| 3 | Viết/sửa nội dung theo playbook | Người đề xuất | File `.md` đúng format | — |
-| 4 | Tự kiểm theo checklist Phần 4 playbook | Người đề xuất | Checklist pass | Trước khi mở PR |
-| 5 | Mở Pull Request, mô tả lý do thay đổi | Người đề xuất | PR trên GitHub | — |
-| 6 | Review nội dung + format | Owner của mục | Approve / Request changes | Trong 2 ngày làm việc |
-| 7 | Merge vào main | Owner / Biên tập | Handbook cập nhật | Sau khi approve |
-| 8 | Thông báo trên Telegram kèm link | Người đề xuất | "Đã cập nhật handbook, xem ở đây" | Ngay sau merge |
+### 1. Phát hiện thông tin cần sửa/thêm
+
+**Ai làm:** Bất kỳ ai · **Đầu ra:** Ý tưởng thay đổi
+
+### 2. Tạo branch mới từ `main`
+
+**Ai làm:** Người đề xuất · **Đầu ra:** Branch `handbook/[mô-tả-ngắn]`
+
+### 3. Viết/sửa nội dung theo playbook
+
+**Ai làm:** Người đề xuất · **Đầu ra:** File `.md` đúng format
+
+### 4. Tự kiểm theo checklist Phần 4 playbook
+
+**Ai làm:** Người đề xuất · **Đầu ra:** Checklist pass · **Timeline:** Trước khi mở PR
+
+### 5. Mở Pull Request, mô tả lý do thay đổi
+
+**Ai làm:** Người đề xuất · **Đầu ra:** PR trên GitHub
+
+### 6. Review nội dung + format
+
+**Ai làm:** Owner của mục · **Đầu ra:** Approve / Request changes · **Timeline:** Trong 2 ngày làm việc
+
+### 7. Merge vào main
+
+**Ai làm:** Owner / Biên tập · **Đầu ra:** Handbook cập nhật · **Timeline:** Sau khi approve
+
+### 8. Thông báo trên Telegram kèm link
+
+**Ai làm:** Người đề xuất · **Đầu ra:** "Đã cập nhật handbook, xem ở đây" · **Timeline:** Ngay sau merge
 
 ---
 

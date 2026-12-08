@@ -2,7 +2,7 @@
 type: process
 tags: [delivery-map, concept, zero-to-product, bootstrap, sharpen, tech-labs, care-plus, source-code-rescue, overview]
 created-date: 2026-11-02
-updated-date: 2026-12-03
+updated-date: 2026-12-08
 author: anderson
 status: Nháp
 ---
@@ -66,13 +66,40 @@ Sơ đồ có hai tầng:
 
 ## Steps
 
-| Bước | Khi nào | Ai dẫn | Việc chính | Xong khi | Quy trình chi tiết |
-|------|---------|--------|------------|----------|--------------------|
-| `UNDERSTAND` | Ngày 1–6 | PO, Design | Kick-off. Viết specs (PRD). Thiết kế mọi màn hình chính, bám vào concept. Chốt kế hoạch kỹ thuật. Dựng board | Khách duyệt specs và design | [Kick-off](../../05-product-owner/po-kick-off/kick-off-process.md) · [Lập group chat](../../13-bootstrap/create-chat-groups/chat-groups-setup-process.md) · [Tạo board](../../05-product-owner/po-board-create/board-create-process.md) · [Tạo Milestone](../../05-product-owner/po-milestone-create/milestone-create-process.md) · [Internal Planning](../../05-product-owner/po-planning/planning-process.md) · [Thiết kế](../../11-design/design-process/design-process-process.md) |
-| `BOOTSTRAP` *(nội bộ)* | Sau kick-off, song song với design, xong trước ngày 7 | Team Asimov, CTO duyệt | Nối tiếp từ concept: môi trường dev, staging, production; CI/CD; database schema; auth; admin; API scaffold; frontend khung | Devs clone về chạy được, các môi trường sẵn sàng | [Bootstrap dự án](../../13-bootstrap/dev-bootstrap/dev-bootstrap-process.md) · [Tạo repository](../../13-bootstrap/dev-new-repo/dev-new-repo-process.md) |
-| `BUILD` | Ngày 7–27 | Devs, QA | Đắp design lên base, làm tính năng riêng. Demo với khách mỗi ngày, sửa góp ý trong 24 giờ. QA và stress test | Qua production review | [Daily Routine](../../04-developer/dev-routine/routine-process.md) · [Internal Daily](../../05-product-owner/po-internal-daily/internal-daily-process.md) · [Thêm task](../../04-developer/dev-task-add/task-add-process.md) · [Feature Request](../../05-product-owner/po-feature-request/feature-request-process.md) · [Log bug](../../06-qa/qa-bugs-logs/qa-bugs-logs-process.md) · [QA Report](../../06-qa/qa-bugs-report/qa-bugs-report-handbook.md) |
-| `LAUNCH` | Ngày 28 | Devs, PO | Lên production theo checklist. Trực hệ thống 24 giờ đầu. Bàn giao code, hạ tầng và file design | Chạy ổn định sau 24 giờ | [Bàn giao sản phẩm](../../05-product-owner/po-handover/handover-process.md) |
-| `CARE` | Sau ngày 30 | Maintainer | Cảnh báo sức khoẻ, tải và bảo mật. Báo cáo tự động. 30 ngày sửa bug miễn phí | Khách nghe về sự cố từ Cyberk trước | [Chính sách bảo trì](../../05-product-owner/po-handover/maintenance-policy-reference.md) · [Xử lý bug khách báo](../../06-qa/qa-bugs-handling/bug-handling-process.md) |
+### 1. `UNDERSTAND`
+
+**Khi nào:** Ngày 1–6 · **Ai dẫn:** PO, Design · **Xong khi:** Khách duyệt specs và design
+
+- **Việc chính:** Kick-off. Viết specs (PRD). Thiết kế mọi màn hình chính, bám vào concept. Chốt kế hoạch kỹ thuật. Dựng board
+- **Quy trình chi tiết:** [Kick-off](../../05-product-owner/po-kick-off/kick-off-process.md) · [Lập group chat](../../13-bootstrap/create-chat-groups/chat-groups-setup-process.md) · [Tạo board](../../05-product-owner/po-board-create/board-create-process.md) · [Tạo Milestone](../../05-product-owner/po-milestone-create/milestone-create-process.md) · [Internal Planning](../../05-product-owner/po-planning/planning-process.md) · [Thiết kế](../../11-design/design-process/design-process-process.md)
+
+### 2. `BOOTSTRAP` *(nội bộ)*
+
+**Khi nào:** Sau kick-off, song song với design, xong trước ngày 7 · **Ai dẫn:** Team Asimov, CTO duyệt · **Xong khi:** Devs clone về chạy được, các môi trường sẵn sàng
+
+- **Việc chính:** Nối tiếp từ concept: môi trường dev, staging, production; CI/CD; database schema; auth; admin; API scaffold; frontend khung
+- **Quy trình chi tiết:** [Bootstrap dự án](../../13-bootstrap/dev-bootstrap/dev-bootstrap-process.md) · [Tạo repository](../../13-bootstrap/dev-new-repo/dev-new-repo-process.md)
+
+### 3. `BUILD`
+
+**Khi nào:** Ngày 7–27 · **Ai dẫn:** Devs, QA · **Xong khi:** Qua production review
+
+- **Việc chính:** Đắp design lên base, làm tính năng riêng. Demo với khách mỗi ngày, sửa góp ý trong 24 giờ. QA và stress test
+- **Quy trình chi tiết:** [Daily Routine](../../04-developer/dev-routine/routine-process.md) · [Internal Daily](../../05-product-owner/po-internal-daily/internal-daily-process.md) · [Thêm task](../../04-developer/dev-task-add/task-add-process.md) · [Feature Request](../../05-product-owner/po-feature-request/feature-request-process.md) · [Log bug](../../06-qa/qa-bugs-logs/qa-bugs-logs-process.md) · [QA Report](../../06-qa/qa-bugs-report/qa-bugs-report-handbook.md)
+
+### 4. `LAUNCH`
+
+**Khi nào:** Ngày 28 · **Ai dẫn:** Devs, PO · **Xong khi:** Chạy ổn định sau 24 giờ
+
+- **Việc chính:** Lên production theo checklist. Trực hệ thống 24 giờ đầu. Bàn giao code, hạ tầng và file design
+- **Quy trình chi tiết:** [Bàn giao sản phẩm](../../05-product-owner/po-handover/handover-process.md)
+
+### 5. `CARE`
+
+**Khi nào:** Sau ngày 30 · **Ai dẫn:** Maintainer · **Xong khi:** Khách nghe về sự cố từ Cyberk trước
+
+- **Việc chính:** Cảnh báo sức khoẻ, tải và bảo mật. Báo cáo tự động. 30 ngày sửa bug miễn phí
+- **Quy trình chi tiết:** [Chính sách bảo trì](../../05-product-owner/po-handover/maintenance-policy-reference.md) · [Xử lý bug khách báo](../../06-qa/qa-bugs-handling/bug-handling-process.md)
 
 ### Concept và Bootstrap khác nhau thế nào
 

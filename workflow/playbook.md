@@ -2,12 +2,12 @@
 type: handbook
 tags: [playbook, handbook, process]
 created-date: 2026-08-25
-updated-date: 2026-12-03
+updated-date: 2026-12-08
 author: anderson
 status: Nháp
 ---
 
-# CyberK Handbook Playbook v2.2
+# CyberK Handbook Playbook v2.3
 ### Bộ hướng dẫn để viết Handbook cho CyberK
 
 > **Playbook này là gì:** hướng dẫn *CÁCH* viết một handbook tốt cho CyberK — nguyên tắc, template, và cách duy trì.
@@ -96,7 +96,7 @@ Mọi trang Process có một **Flow** — và Flow phải đọc được trong
 
 - **Tối đa 4 bước.** Quy trình cần hơn 4 bước là đang ôm quá nhiều: gộp các bước cùng một mục đích, hoặc tách thành 2 quy trình và link sang nhau.
 - **Mỗi bước là MỘT từ tiếng Anh, viết IN HOA:** `DEMO → CHANGE → REPORT`, `DEFINE → BREAKDOWN → ESTIMATE`, `UNDERSTAND → ESTIMATE → APPROVAL → PROPOSAL`. Không icon, không xuống dòng, không chú thích trong ô sơ đồ.
-- **Flow chỉ có tên bước, giải thích nằm ở Steps.** Mỗi bước trong Flow là đúng một dòng trong bảng Steps, mở đầu bằng chính tên bước: `**DEMO — Show sản phẩm hôm qua:** ...`. Checklist cũng chia theo đúng các bước đó.
+- **Flow chỉ có tên bước, giải thích nằm ở Steps.** Mỗi bước trong Flow là đúng một mục `###` ở phần Steps (mở đầu bằng chính tên bước: `### 1. DEMO — Show sản phẩm hôm qua`), nêu rõ **Ai làm · Đầu ra** rồi liệt kê việc làm bằng bullet hoặc danh sách đánh số — không nhét bước vào bảng vì tốn bề ngang và khó đọc. Checklist cũng chia theo đúng các bước đó.
 
 Lý do: một từ in hoa thì cả team gọi tên bước giống nhau trong buổi họp (*"mình đang ở bước CHANGE"*). 4 bước thì ai cũng nhớ được mà không cần mở tài liệu.
 
@@ -115,7 +115,7 @@ Tại sao tồi: 6 bước, có icon và chú thích trong ô, hai bước trùn
 DEMO → CODE → TEST
 ```
 
-Tại sao tốt: 3 từ, đọc một lần là nhớ. Chi tiết từng bước nằm ở bảng Steps ngay bên dưới.
+Tại sao tốt: 3 từ, đọc một lần là nhớ. Chi tiết từng bước nằm ở phần Steps ngay bên dưới.
 
 ### Ví dụ tồi đặt trước, ví dụ tốt đặt sau
 
@@ -157,7 +157,7 @@ Mỗi trang trong handbook thuộc một trong 7 loại. Mỗi loại có mục 
 
 | Loại | Ý nghĩa | Khi nào đọc | Hậu tố file |
 |------|---------|-------------|-------------|
-| **Process** | Quy trình chính thức — chart, bảng bước, vai trò, quy tắc cứng | Cần biết **luồng tổng thể** và ai làm gì | `-process.md` |
+| **Process** | Quy trình chính thức — chart, các bước, vai trò, quy tắc cứng | Cần biết **luồng tổng thể** và ai làm gì | `-process.md` |
 | **Handbook** | Cẩm nang — giải thích cách nghĩ, cách làm, mẫu tốt/tồi | Cần hiểu **cách thực hiện cụ thể** | `-handbook.md` |
 | **Policy** | Chính sách — quy định, điều khoản, phạm vi áp dụng | Cần biết **quy định chính thức** | `-policy.md` |
 | **Example** | Mẫu sẵn — tin nhắn, template, ví dụ tốt vs tồi | Cần **copy-paste** hoặc học cách làm đúng | `-example.md` |
@@ -179,7 +179,7 @@ Một chủ đề phức tạp (nhiều file) nên gom thành folder. **Folder c
 
 ```
 handbook/[mục-lớn]/[chủ-đề]/
-├── [chủ-đề]-process.md                    ← Flowchart, bảng bước, quy tắc cứng
+├── [chủ-đề]-process.md                    ← Flowchart, các bước, quy tắc cứng
 ├── [chủ-đề]-handbook.md                   ← Cẩm nang cách nghĩ, mẫu tốt/tồi
 ├── [chủ-đề]-example.md                    ← Mẫu sẵn để copy-paste
 ├── [tên-cụ-thể]-reference.md              ← Bảng tra cứu
@@ -244,13 +244,17 @@ Bảy template tương ứng 7 loại tài liệu. Copy nguyên khối khi tạo
 [Định nghĩa vai trò TRƯỚC khi liệt kê bước]
 
 ## Steps
-| Việc làm | Ai làm | Đầu ra |
-|----------|--------|--------|
-| **STEP1 — ...:** ... | ... | ... |
-[Mỗi bước trong Flow đúng một dòng, mở đầu bằng tên bước. Không cột số thứ tự, không cột Timeline — thời điểm làm (nếu cần) ghi ngắn trong cột Việc làm]
+### 1. STEP1 — [Mô tả ngắn]
+**Ai làm:** [Vai trò] · **Đầu ra:** [Kết quả cụ thể]
+- [Hành động 1 — bắt đầu bằng động từ]
+- [Hành động 2 — thời điểm/điều kiện nếu có]
+[Mỗi bước trong Flow là đúng một mục ###, mở đầu bằng tên bước. Dùng bullet (-) hoặc đánh số (1.) nếu thao tác con có thứ tự bắt buộc. Không tách mục Timeline — thời điểm làm (nếu cần) ghi ngắn ngay trong ý việc làm]
 
 ## Rules
-[Các quy tắc bất di bất dịch, mỗi cái KÈM lý do. VD: "người viết không tự duyệt việc của mình — để đảm bảo khách quan"]
+| Quy tắc | Lý do |
+|---------|-------|
+| ...     | ...   |
+[Tối đa 5 quy tắc bất di bất dịch để anh em nhớ được, mỗi cái KÈM lý do. Nhiều hơn 5 thì gộp lại hoặc chuyển hướng dẫn mềm sang Steps / Handbook]
 
 ## Checklist
 - [ ] ...
@@ -425,7 +429,8 @@ Các quy tắc cần tuân thủ:
 - [ ] Công cụ đúng tên: **Telegram** (không Slack), **Google Sheet** cho board dự án (không Jira)
 - [ ] Mỗi hướng dẫn quan trọng có cặp **tồi + tốt** kèm giải thích — **ví dụ tồi đặt trước**
 - [ ] (Process) Flow **tối đa 4 bước**, mỗi bước **một từ in hoa**, không icon, không chú thích trong ô
-- [ ] (Process) Mỗi bước trong Flow là đúng một dòng ở Steps và một dòng ở Checklist, mở đầu bằng tên bước
+- [ ] (Process) Mỗi bước trong Flow là đúng một mục `###` ở Steps (có **Ai làm · Đầu ra**) và một dòng ở Checklist, mở đầu bằng tên bước
+- [ ] (Process) Rules **tối đa 5 quy tắc**, mỗi quy tắc kèm lý do
 - [ ] Tên file đúng quy ước `[chủ-đề]-[loại].md`
 - [ ] **Giữ hồn** — migrate tài liệu cũ không mất triết lý, câu chuyện, lý do
 - [ ] **Audience rõ** — trang này ai đọc? Nếu ≥ 2 đối tượng → đã tách chưa?
@@ -440,8 +445,8 @@ Ba thể loại trang, mỗi loại có công thức riêng đã được kiểm
 ### 4B.1. Trang QUY TRÌNH
 1. **Mở bằng mục đích, nêu tiêu chí chất lượng:** ngay đầu trang cho biết quy trình này hướng tới cái gì (VD: "để code hiệu quả, dễ hiểu, dễ bảo trì, an toàn"). Người đọc biết ngay *đích đến*.
 2. **Phân vai rạch ròi TRƯỚC khi liệt kê bước:** một quy trình tốt định nghĩa vai trò, không chỉ liệt kê bước. VD với code review: Author (người viết) → Reviewer (soát domain) → người duyệt cuối (lo kiến trúc tổng thể, tính nhất quán). Mỗi vai một trách nhiệm khác nhau.
-3. **Luồng tuần tự rõ, tối giản:** tối đa 4 bước, mỗi bước một từ in hoa. Ai làm gì ở mỗi chặng đều rõ trong bảng Steps.
-4. **Quy tắc cứng tách khỏi hướng dẫn mềm, luôn kèm lý do:** VD "người viết code không được tự duyệt việc của mình" — và ghi rõ vì sao (đảm bảo khách quan). Khi có quy tắc bất di bất dịch, tách riêng.
+3. **Luồng tuần tự rõ, tối giản:** tối đa 4 bước, mỗi bước một từ in hoa. Chi tiết từng bước viết dạng heading + bullet ở phần Steps, nêu rõ **Ai làm · Đầu ra** ở từng chặng (giữ bảng cho Roles, Rules, Exceptions).
+4. **Quy tắc cứng tách khỏi hướng dẫn mềm, tối đa 5 quy tắc, luôn kèm lý do:** VD "người viết code không được tự duyệt việc của mình" — và ghi rõ vì sao (đảm bảo khách quan). Quá 5 quy tắc thì không ai nhớ nổi — gộp lại hoặc chuyển hướng dẫn mềm sang Steps / Handbook.
 5. **Nhúng checklist ngay trong trang:** để người thực hiện tự xác nhận đã cân nhắc các rủi ro. Đừng để checklist rời.
 6. **Nhất quán tinh thần "nói lý do":** VD hướng dẫn viết comment code nên "giải thích *vì sao*, không giải thích *cái gì*".
 
@@ -545,9 +550,10 @@ CyberK Handbook
 **Sau đó:** mỗi tuần thêm 2–3 trang, ưu tiên theo "cái gì đang hay bị hỏi lại nhiều nhất".
 
 ---
-*Playbook v2.1 — dành riêng cho CyberK. Đây là tài liệu sống: chính playbook này cũng nên được cải tiến khi CyberK bắt đầu viết handbook thật và rút ra bài học.*
+*Playbook v2.3 — dành riêng cho CyberK. Đây là tài liệu sống: chính playbook này cũng nên được cải tiến khi CyberK bắt đầu viết handbook thật và rút ra bài học.*
 
 *Changelog:*
+*- v2.3 (2026-12-08): Chuyển phần Steps trong Process từ bảng sang heading + bullet/numbered list (giữ Ai làm · Đầu ra trong từng bước, giữ bảng cho Roles/Rules/Exceptions). Thêm quy tắc tối đa 5 Rules để team nhớ được.*
 *- v2.2 (2026-12-03): Thêm 2 nguyên tắc: quy trình tối đa 4 bước, Flow mỗi bước một từ in hoa; ví dụ tồi đặt trước, ví dụ tốt đặt sau. Cập nhật template Process, Handbook, Example và checklist Phần 4.*
 *- v2.1 (2026-08-25): Thêm 3 nguyên tắc mới (1.5 Có hồn, 1.6 Audience split, 1.7 Template trống trước). Thêm loại tài liệu thứ 7: AI Instruction. Cập nhật folder structure, checklist, và ví dụ thực tế.*
 *- v2.0 (2026-08-25): Thêm hệ thống 6 loại tài liệu, quy ước đặt tên, 3 template mới (Handbook, Example, Reference).*
