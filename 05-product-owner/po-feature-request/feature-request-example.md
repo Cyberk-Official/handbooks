@@ -143,7 +143,7 @@ Hi David 👋 Quick heads-up on the Auto Copy-Trading Vault estimate we discusse
 
 Our Tech Lead has been mapping out how automated order mirroring interacts with our current trade execution engine and wallet custody rules. Because this touches user funds and real-time slippage handling, we're taking one extra day with Anderson and our senior architect to check all side effects carefully — so we give you an accurate hour count with zero hidden risks.
 
-I'll have the complete breakdown and proposal ready for you tomorrow by 4:00 PM GMT+8 👍
+I'll walk you through the complete breakdown in a call tomorrow at 4:00 PM GMT+8 — does that time work for you? 👍
 ```
 
 ---
@@ -185,6 +185,8 @@ Anh duyệt giúp em ca này mình thu $600 hay hỗ trợ miễn phí cho David
 
 ## Bước 4: `PROPOSAL` — Trình bày BRD, 4 hạng mục & chi phí cho khách hàng
 
+> Proposal là **một buổi họp**. Tin nhắn chỉ dùng để hẹn lịch, không kèm con số. Các mẫu ✅ dưới đây là lời PO nói trong buổi họp, vừa nói vừa share màn hình BRD.
+
 ### 4.1. Trường hợp **CÓ tính phí mở rộng** (`38h × $25/hr = $950`)
 
 > **Bối cảnh:** Quay lại tính năng **Referral & 20% Fee Rebate Dashboard**. Tech Lead ước lượng tổng **38 giờ** (đã gộp kín buffer 30%–50%), tính theo mức chuẩn `$25/giờ = $950`. AM duyệt tính phí theo đơn giá chuẩn.
@@ -192,27 +194,27 @@ Anh duyệt giúp em ca này mình thu $600 hay hỗ trợ miễn phí cho David
 **❌ Mẫu KHÔNG TỐT (Báo giá trần trụi hoặc lộ dòng Buffer):**
 
 ```
-# Sai lầm A — Quăng cục tiền lẻ trơ trọi, khô khốc như đòi nợ:
+# Sai lầm A — Gửi báo giá qua Telegram, quăng cục tiền trơ trọi như đòi nợ:
 Hi David, I talked to the tech team. Adding the Referral feature will take 38 hours ($950). Let me know if you approve.
 ```
 ```
-# Sai lầm B — Thật thà ghi lộ dòng chữ "Buffer" cho khách mặc cả:
-Hi David, here is the estimate for the Referral system:
+# Sai lầm B — Trong buổi họp, slide ghi lộ dòng chữ "Buffer" cho khách mặc cả:
+Estimate for the Referral system:
 - UI + Backend/Frontend + QA: 26 hours
 - Risk buffer (45%): 12 hours
 Total: 38 hours × $25/hr = $950
 ```
 
 Tại sao tồi:
-- **Sai lầm A** thiếu 4 hạng mục giải thích: khách chỉ thấy một con số, không thấy khối lượng việc đằng sau nên dễ nghĩ đối tác đang *"bào tiền"*.
+- **Sai lầm A** gửi giá qua tin nhắn, thiếu 4 hạng mục giải thích: David đọc một mình, chỉ thấy một con số, không ai ở đó giải thích khối lượng việc đằng sau, nên sốc trước và dễ nghĩ đối tác đang *"bào tiền"*.
 - **Sai lầm B** tự mời David gạch bỏ dòng buffer: *"Team em quen code rồi, bỏ 12 tiếng dự phòng đi, tính anh 26 tiếng thôi nhé!"*.
 
-👉 **Cách sửa đúng:** Mở rõ **BRD + đủ 4 hạng mục kỹ thuật cụ thể**, tính minh bạch `38 hours × $25/hour = $950`, và trao 2 lựa chọn lịch trình:
+👉 **Cách sửa đúng:** Nhắn David hẹn một call 20 phút. Trong buổi họp, mở **BRD**, đi qua **đủ 4 hạng mục kỹ thuật cụ thể** trước, rồi mới nói `38 hours × $25/hour = $950`, và trao 2 lựa chọn lịch trình:
 
 **✅ Mẫu TỐT:**
 
 ```
-Hi David — we've completed the technical review for the Referral & Fee Rebate system! Based on the BRD we aligned on yesterday, here is the full breakdown:
+PO (share màn hình BRD): "Thanks for making time, David. We've completed the technical review for the Referral & Fee Rebate system. Based on the BRD we aligned on yesterday, let me walk you through the full breakdown first:
 
 🔍 Scope & Technical Impact:
 1. UX/UI Design: 4 new screens — Referral Hub, Share Invite Modal, Rebate Earnings Table, and Admin Payout Overview.
@@ -225,7 +227,7 @@ Hi David — we've completed the technical review for the Referral & Fee Rebate 
 • Option A (Recommended): Keep your v1 launch locked on Friday, Nov 28, and ship the Referral system right after as v1.1 on Thursday, Dec 4.
 • Option B: Include it directly in the v1 build, moving our launch date by 4 working days to Dec 4.
 
-Let me know which option fits your go-to-market plan best — happy to walk through every line item on our call today!
+Which option fits your go-to-market plan best? And any line item you'd like me to go deeper on?"
 ```
 
 ---
@@ -242,12 +244,12 @@ No worries David, we'll add the PDF/CSV export for free! Should be easy 👍
 
 Tại sao tồi: Một câu nói vô tình xóa sạch giá trị 24 giờ cày cuốc (trị giá `$600`) của cả team, và tập cho David thói quen nghĩ rằng mọi tính năng xuất báo cáo về sau đều "dễ ợt và miễn phí".
 
-👉 **Cách sửa đúng:** Vẫn trình bày đầy đủ **4 hạng mục tác động & giá trị tương đương (`24h × $25/hr = $600`)** trước để David thấy rõ sức nặng công việc, rồi mới thông báo Cyberk tài trợ (*on the house*):
+👉 **Cách sửa đúng:** Kể cả miễn phí, vẫn hẹn một buổi họp ngắn. Trình bày đầy đủ **4 hạng mục tác động & giá trị tương đương (`24h × $25/hr = $600`)** trước để David thấy rõ sức nặng công việc, rồi mới thông báo Cyberk tài trợ (*on the house*):
 
 **✅ Mẫu TỐT:**
 
 ```
-Hi David — we finished reviewing the Portfolio Tax & PnL Export feature from yesterday's meeting!
+PO (share màn hình BRD): "David, we finished reviewing the Portfolio Tax & PnL Export feature from yesterday's meeting.
 
 To make sure the numbers are institutional-grade accurate without slowing down the live dashboard, here's the work required from our team:
 1. UX/UI Design: Export filter modal (date range, asset filter, realized vs. unrealized PnL view) + branded PDF report layout.
@@ -257,19 +259,19 @@ To make sure the numbers are institutional-grade accurate without slowing down t
 
 At our standard $25/hour expansion rate, this 24-hour module comes out to $600. However, since we know how important next week's institutional investor demo is for you, Cyberk is happy to cover this one on the house 🙌
 
-Just one quick note on schedule: adding this cleanly will move our staging freeze by 2 days from Monday to Wednesday, Nov 26 — still well ahead of your investor demo. Shall we lock this in?
+Just one quick note on schedule: adding this cleanly will move our staging freeze by 2 days from Monday to Wednesday, Nov 26 — still well ahead of your investor demo. Shall we lock this in?"
 ```
 
 ---
 
 ### 4.3. Gửi Email chốt confirm sau khi khách gật đầu đồng ý chi phí
 
-> **Bối cảnh:** Sau khi xem Proposal hệ thống **Referral & 20% Fee Rebate (`$950`)**, David hào hứng nhắn trên Telegram: *"Deal! Option A looks great, let's go ahead with $800 and ship it on Dec 4!"*.
+> **Bối cảnh:** Cuối buổi họp Proposal hệ thống **Referral & 20% Fee Rebate (`$950`)**, David nói: *"Deal! Option A looks great, let's go ahead and ship it on Dec 4!"*.
 
 **❌ Mẫu KHÔNG TỐT:**
 
 ```
-# Chỉ thả tim hoặc nhắn lại trên Telegram rồi xua quân đi code luôn:
+# Cảm ơn trong buổi họp, nhắn lại trên Telegram rồi xua quân đi code luôn:
 Awesome, thanks David! Team is starting on it right away 🚀
 ```
 
@@ -281,7 +283,7 @@ Tại sao tồi: Một tháng sau khi gửi hóa đơn thu thêm `$950`, dòng c
 
 ```
 Subject: [Helios] Scope & Cost Confirmation — Referral & 20% Fee Rebate Expansion
-To: jon@helios.xyz
+To: david@helios.xyz
 Cc: anderson@cyberk.ai
 
 Hi David,
@@ -347,7 +349,7 @@ Since both are essential baseline flows and take less than 8 hours in total, we'
 | **1. Understand** | Phủ đầu *"Out of contract"* hoặc họp xong im lặng không nhắn gì | **Nhắn ngay sau buổi họp**: gửi BRD + báo quy trình tiếp theo + báo trước mức **`$25/hour`** |
 | **2. Estimate** | Ném câu chat cụt ngủn cho TL đoán mò; quá 24h thì im thin thít | Giao **BRD** để TL tính đủ 4 hạng mục (+ buffer 30%–50%) trong **24h**; quá 24h báo Anderson & update khách chủ động |
 | **3. Approval** | Hỏi AM trống không *"thu tiền hay free anh?"* | Trình đủ **BRD + 4 mục Estimate + mức phí `$25/h` + bối cảnh khách** trong 1 tin nhắn |
-| **4. Proposal** | Báo cục tiền trơ trọi, lộ chữ *"buffer"*, hoặc khách gật đầu trên chat là đi code luôn không lưu Email | Trình bày **BRD + 4 hạng mục + tổng giờ** → Khách đồng ý xong **gửi ngay Email chốt confirm** (CC AM) chờ khách reply *"Confirmed"* |
+| **4. Proposal** | Gửi báo giá qua tin nhắn, báo cục tiền trơ trọi, lộ chữ *"buffer"*, hoặc khách gật đầu là đi code luôn không lưu Email | **Hẹn buổi họp**, trình bày **BRD + 4 hạng mục + tổng giờ** trước, nói giá sau → Khách đồng ý xong **gửi ngay Email chốt confirm** (CC AM) chờ khách reply *"Confirmed"* |
 | **Ngoại lệ `< 8h`** | Máy móc bắt làm BRD & thu phí lẻ tẻ cho *Forgot Password, 2FA, Terms...* | Bỏ qua quy trình 4 bước, đưa lên board làm luôn cho khách |
 
 ---

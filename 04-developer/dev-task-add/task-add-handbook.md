@@ -86,7 +86,7 @@ Link báo cáo ở cột Notes. Nếu cách được chọn sinh ra thêm việc
 
 ### 4. Tách task quá 4 tiếng
 
-Nhịp của bạn là **24 giờ**: task nhận ở buổi họp hôm nay, buổi họp hôm sau demo được kết quả *(xem [Dev Routine](../dev-routine/routine-process.md))*. Task được giao mà bạn thấy không thể xong kịp — Estimate quá 4 tiếng, hoặc làm tới nơi mới thấy lớn hơn nhiều — thì **tự tách**, đừng ôm nguyên cục rồi 3 ngày liền đi họp "vẫn đang làm".
+Nhịp của bạn là **24 giờ**: việc làm hôm nay, buổi họp hôm sau demo được kết quả *(xem [Dev Routine](../dev-routine/routine-process.md))*. Task trong Milestone của bạn mà bạn thấy không thể xong kịp — Estimate quá 4 tiếng, hoặc làm tới nơi mới thấy lớn hơn nhiều — thì **tự tách**, đừng ôm nguyên cục rồi 3 ngày liền đi họp "vẫn đang làm".
 
 - Tách thành các task cùng Milestone, mỗi task không quá 4 tiếng và **demo được riêng**: `Profile page: layout and navigation`, `Profile page: avatar upload with preview`.
 - Xoá task gốc, hoặc đổi task gốc thành một trong các task con — để tổng Estimate không bị đếm hai lần.

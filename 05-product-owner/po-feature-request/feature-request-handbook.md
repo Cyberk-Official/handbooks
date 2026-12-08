@@ -227,7 +227,37 @@ AM không ngồi họp hằng ngày với khách như bạn. Đừng đẩy lên
 
 ---
 
-## Bước 4: `PROPOSAL` — Nói 4 hạng mục trước, nói giá sau
+## Bước 4: `PROPOSAL` — Một buổi họp: nói 4 hạng mục trước, nói giá sau
+
+### Tại sao Proposal phải là một buổi họp?
+
+Proposal **luôn là một buổi họp** *(call hoặc gặp trực tiếp)*. **Không gửi báo giá qua tin nhắn.**
+
+Một con số gửi qua Telegram, khách đọc một mình, thường là trên điện thoại, giữa lúc đang làm việc khác. Không ai ngồi đó giải thích con số đến từ đâu. Khách thấy `$950` trước khi thấy 4 màn hình mới, 2 bảng dữ liệu mới, một worker đối soát mỗi đêm — và câu đầu tiên trong đầu họ là *"Sao đắt thế?"*. Từ lúc đó, mọi giải thích phía sau đều thành biện hộ.
+
+Trong buổi họp thì ngược lại. Bạn dẫn khách đi qua khối lượng việc trước, khách thấy được phần chìm dưới mặt nước, hỏi được ngay chỗ nào chưa rõ, rồi mới nghe tới con số. Lúc đó, khách tự thấy mức giá là **reasonable**, vì họ vừa nhìn thấy những gì nằm sau nó.
+
+Nên sau khi AM duyệt, tin nhắn gửi khách chỉ để hẹn lịch họp, không kèm con số:
+
+**Cách tồi:**
+
+```
+Hi David, the estimate is done: 38 hours × $25/hour = $950. Let me know if you approve.
+```
+
+Tại sao tồi: Khách nhận một cục tiền không có ngữ cảnh. Khách sốc trước, hỏi sau, và có thể đã kịp nghĩ team đang *"bào tiền"*.
+
+**Cách tốt:**
+
+```
+Hi David — the technical review for the Referral & Fee Rebate system is done! I'd love to walk you through the scope, the work behind it, and the timeline options. Do you have 20 minutes today at 4 PM or tomorrow at 10 AM?
+```
+
+Tại sao tốt: Khách biết team đã làm xong phần việc của mình và sắp được xem toàn cảnh. Con số được để dành cho buổi họp, nơi nó đi cùng lời giải thích.
+
+Nếu khách nhắn hỏi thẳng *"How much?"* trước buổi họp, vẫn không gửi số. Đề xuất một call ngắn 15 phút ngay trong ngày: *"It's easier to explain in 15 minutes — the cost makes much more sense once you see what's behind it."*
+
+### Trong buổi họp: 4 nguyên tắc
 
 Khi bước vào buổi trình bày Proposal cho khách hàng, sự tự tin của bạn đến từ tính minh bạch. Dù hôm đó bạn báo thu phí hay báo tin vui được công ty miễn phí, hãy giữ vững **4 nguyên tắc**:
 
@@ -281,7 +311,7 @@ Toàn bộ cẩm nang xử lý Feature Request (`> 20h`) gói gọn trong bảng
 | **1. UNDERSTAND** | Hào hứng làm rõ trong họp → Viết **BRD** đủ 3 phần (Summary có chỉ số, Scope có Out of Scope kèm lý do, `BR-XXX` có tiêu chí kiểm chứng được) → Nhắn sau họp báo quy trình tiếp theo & mức **`$25/giờ`** | Phủ đầu *"Ngoài hợp đồng"*, họp xong im lặng không nhắn gì, hoặc gửi BRD sơ sài / viết tech spec thay Tech Lead |
 | **2. ESTIMATE** | Giao BRD để Tech Lead tính đủ **4 hạng mục + buffer 30%–50%** trong **≤ 24h** *(quá 24h báo Anderson)* | Bắt Tech Lead nhẩm mò khi chưa có BRD; quá 24h để khách tự hỏi |
 | **3. APPROVAL** | Trình **AM (Anderson / Brian)** đủ BRD + 4 mục Estimate + mức phí `$25/h` + bối cảnh khách hàng | Hỏi trống không *"Ca này thu tiền hay free anh?"* |
-| **4. PROPOSAL** | Trình bày **BRD + 4 hạng mục + tổng giờ** + chi phí → Khi khách gật đầu, **gửi Email chốt confirm** chờ khách reply xác nhận | Báo cục giá trơ trọi, lộ chữ *"buffer"*, hoặc chỉ chốt miệng trên call/chat mà không có Email lưu bằng chứng |
+| **4. PROPOSAL** | **Hẹn một buổi họp**, trình bày **BRD + 4 hạng mục + tổng giờ** trước rồi mới nói chi phí, để khách thấy giá reasonable → Khi khách gật đầu, **gửi Email chốt confirm** chờ khách reply xác nhận | Gửi báo giá qua tin nhắn, báo cục giá trơ trọi, lộ chữ *"buffer"*, hoặc chỉ chốt miệng trên call/chat mà không có Email lưu bằng chứng |
 | **Lệch ý do giao tiếp** | Không đổ lỗi → Đề xuất với AM **miễn phí lần đầu** để khách không thấy ấm ức, kèm cách xác nhận BRD kỹ hơn cho các lần sau | Đôi co *"anh đã duyệt spec cũ"* và bắt khách chịu 100% phí sửa đổi |
 
 ---

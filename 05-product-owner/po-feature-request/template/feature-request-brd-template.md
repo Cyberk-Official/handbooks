@@ -42,7 +42,8 @@ HƯỚNG DẪN SỬ DỤNG CHO PO & TECH LEAD (XÓA KHỐI NÀY TRƯỚC KHI XU�
        và giá trị quy đổi ($25/h) để khách thấy rõ giá trị được tài trợ (xóa bảng Tính phí).
 
 4. BƯỚC PROPOSAL & EMAIL CONFIRM (PO):
-   - Dùng tài liệu hoàn chỉnh này để share màn hình trình bày trực tiếp cho khách.
+   - Proposal là một buổi họp: dùng tài liệu hoàn chỉnh này để share màn hình trình bày trực tiếp
+     cho khách. Không gửi file có Mục 5 (chi phí) qua tin nhắn trước buổi họp.
    - Khi khách gật đầu đồng ý chi phí & chọn Option lịch trình, xuất file này ra PDF bằng skill
      export-pdf và đính kèm vào Email chốt confirm để khách reply "Confirmed".
 ================================================================================

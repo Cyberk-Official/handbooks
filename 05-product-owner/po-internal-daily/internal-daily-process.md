@@ -46,7 +46,7 @@ flowchart LR
 | Vai trò | Chịu trách nhiệm gì |
 |---------|---------------------|
 | **Product Owner (PO)** | Dẫn buổi họp, ghi lại mọi thay đổi và việc mới phát hiện (*Demo*); đưa thay đổi lên board, viết Daily Report ở đầu tab sprint — dự án đã launch thì lấy thêm Production Metrics (*Change*); export PDF và gửi khách kèm tin nhắn summary (*Report*) |
-| **Dev / Designer** | Show trên sản phẩm thật phần mình làm xong hôm qua (*Demo*); xác nhận task mới được giao, cập nhật Status và Progress task của mình, kể rõ mình đang kẹt ở đâu để PO viết vào phần vấn đề của Daily Report (*Change*) |
+| **Dev / Designer** | Show trên sản phẩm thật phần mình làm xong hôm qua (*Demo*); nhận sửa bug thuộc module mình, cập nhật Status và Progress task của mình, kể rõ mình đang kẹt ở đâu để PO viết vào phần vấn đề của Daily Report (*Change*) |
 | **Tech Lead** | Đưa ra các giải pháp kỹ thuật kèm cái giá cho từng vấn đề trong Daily Report (*Change*) |
 | **QA** | Dùng thử sản phẩm cùng team, chỉ ra lỗi ngay tại chỗ (*Demo*); chụp ảnh và đưa bug thẳng lên GitHub Issue theo [QA Bugs Logs](../../06-qa/qa-bugs-logs/qa-bugs-logs-process.md) (*Change*) |
 | **Khách hàng** | Nhận bản PDF và tin nhắn summary mỗi ngày trong group `[Project] - Cyberk devs` (*Report*) |

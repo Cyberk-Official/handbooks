@@ -222,7 +222,22 @@
               "link": "/04-developer/dev-routine/routine-handbook"
             }
           ],
-          "desc": "Họp hôm trước, demo hôm sau"
+          "desc": "Làm, tự test, demo hôm sau"
+        },
+        {
+          "text": "Test your code",
+          "link": "/04-developer/dev-test/dev-test-process",
+          "tabs": [
+            {
+              "text": "Quy trình",
+              "link": "/04-developer/dev-test/dev-test-process"
+            },
+            {
+              "text": "Sổ tay",
+              "link": "/04-developer/dev-test/dev-test-handbook"
+            }
+          ],
+          "desc": "Code → test → report Testcase"
         },
         {
           "text": "Add tasks to the board",

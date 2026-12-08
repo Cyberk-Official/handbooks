@@ -102,7 +102,7 @@ flowchart LR
 | Thứ tự | Bài đọc | Loại | Nội dung cốt lõi |
 |:------:|---------|------|------------------|
 | **6.1** | [Sổ tay xử lý Feature Request](./po-feature-request/feature-request-handbook.md) | Handbook | Tư duy cơ hội, gỡ 3 nỗi sợ thấy "phiền", đơn giá chuẩn `$25/giờ` & xử lý lệch ý giao tiếp |
-| **6.2** | [Quy trình Tiếp nhận & Xử lý Feature Request](./po-feature-request/feature-request-process.md) | Process | Luồng 4 bước `UNDERSTAND → ESTIMATE (≤ 24h) → APPROVAL → PROPOSAL ($25/h)` & Email confirm |
+| **6.2** | [Quy trình Tiếp nhận & Xử lý Feature Request](./po-feature-request/feature-request-process.md) | Process | Luồng 4 bước `UNDERSTAND → ESTIMATE (≤ 24h) → APPROVAL → PROPOSAL (họp, $25/h)` & Email confirm |
 | **6.3** | [Mẫu tin nhắn Feature Request](./po-feature-request/feature-request-example.md) | Example | Chuỗi tình huống thực chiến với khách hàng David từ sau buổi họp đến Email chốt confirm |
 
 #### Chương 7: Điều Phối Khi Thành Viên Rời Dự Án ([`po-member-leave/`](./po-member-leave/member-leave-process.md))

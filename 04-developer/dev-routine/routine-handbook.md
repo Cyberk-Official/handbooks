@@ -17,7 +17,7 @@ Bạn là developer tại Cyberk. Theo tinh thần Agile, bạn không phải ng
 
 Một lập trình viên chuyên nghiệp không đợi ai mở board giúp mình. Bạn tự mở, tự chọn, tự quản lý — và board chính là công cụ để bạn làm điều đó.
 
-Và nhịp của bạn là **24 giờ**: task nhận ở buổi họp hôm nay, buổi họp hôm sau bạn mở sản phẩm ra demo kết quả. Không phải "đang làm", không phải "sắp xong" — mà là thứ chạy được để cả team cùng nhìn. Đó là cách Cyberk [phản hồi mỗi ngày](../../01-cyberk-way/5.1-sprint-mot-ngay.md): sai hướng bị bắt sau một ngày, không phải sau một tuần.
+Việc của bạn được chia theo Milestone ngay từ đầu tuần, trong buổi Retro — bạn là owner phần module đó, chịu trách nhiệm nó chạy tốt. Còn nhịp hằng ngày là **24 giờ**: làm và tự test hôm nay, buổi họp hôm sau bạn mở sản phẩm ra demo để cả team cùng soi, cùng bắt bug. Không phải "đang làm", không phải "sắp xong" — mà là thứ chạy được để cả team cùng nhìn. Đó là cách Cyberk [phản hồi mỗi ngày](../../01-cyberk-way/5.1-sprint-mot-ngay.md): sai hướng bị bắt sau một ngày, không phải sau một tuần.
 
 Trang này hướng dẫn bạn **cách nghĩ** và **cách làm** trong từng tình huống hàng ngày.
 
@@ -263,7 +263,7 @@ Tại sao tốt: Board luôn đúng, nên Daily Report PO gửi khách cũng đ�
 
 | Tình huống | Nguyên tắc |
 |-----------|-----------|
-| **Nhịp 24 giờ** | Task nhận ở buổi họp hôm nay → buổi họp hôm sau demo được kết quả |
+| **Nhịp 24 giờ** | Làm và tự test hôm nay → buổi họp hôm sau demo được kết quả, cả team cùng bắt bug |
 | **Board khỏe** | Todo 3–5 task, `Doing` tối đa 3, task `Doing` không quá 2 ngày, mỗi ngày có task Done, không có việc ngoài board |
 | **Đầu ngày** | Mở board TRƯỚC, chọn task theo ưu tiên và tự hỏi "mai demo được gì?", KHÔNG mở IDE trước |
 | **Task quá to** | Tự tách, mỗi task không quá 4 giờ, rồi báo PO. "Vẫn đang làm" không phải progress |

@@ -112,7 +112,7 @@ Tại sao tồi: 6 bước, có icon và chú thích trong ô, hai bước trùn
 ✅ Tốt:
 
 ```
-DEMO → PICK → CODE → UPDATE
+DEMO → CODE → TEST → UPDATE
 ```
 
 Tại sao tốt: 4 từ, đọc một lần là nhớ. Chi tiết từng bước nằm ở bảng Steps ngay bên dưới.

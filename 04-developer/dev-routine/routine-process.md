@@ -2,7 +2,7 @@
 type: process
 tags: [process, dev-daily, personal-management, board, google-sheet]
 created-date: 2026-09-02
-updated-date: 2026-12-03
+updated-date: 2026-12-04
 author: anderson
 status: Nháp
 ---
@@ -10,7 +10,7 @@ status: Nháp
 # Quy trình Daily Routine
 
 **Người chịu trách nhiệm:** Brian
-**Cập nhật lần cuối:** 2026-12-03
+**Cập nhật lần cuối:** 2026-12-04
 **Trạng thái:** Nháp
 
 ## Why
@@ -36,12 +36,12 @@ Nếu bạn ngồi xuống và lập tức bắt đầu code mà không kiểm t
 
 ## Flow
 
-Một ngày của developer là một vòng **24 giờ** khép kín: **task nhận ở buổi họp hôm nay, buổi họp hôm sau phải demo được kết quả.** Board là trung tâm — mọi bước bắt đầu và kết thúc ở board.
+Việc của tuần đã được chia theo Milestone ngay từ đầu tuần, trong buổi [Retro](../../03-all-team/team-retrospective/retrospective-process.md): mỗi người nhận trọn phần Milestone, phần module của mình, và chịu trách nhiệm module đó chạy tốt. Trong tuần, một ngày của developer là một vòng **24 giờ** khép kín: **làm và tự test hôm nay, buổi họp hôm sau demo cho cả team cùng soi.** Board là trung tâm — mọi bước bắt đầu và kết thúc ở board.
 
 ```mermaid
 flowchart LR
-    A["DEMO"] --> B["PICK"]
-    B --> C["CODE"]
+    A["DEMO"] --> B["CODE"]
+    B --> C["TEST"]
     C --> D["UPDATE"]
     D -.-> A
 
@@ -59,8 +59,8 @@ flowchart LR
 
 | Vai trò | Chịu trách nhiệm gì |
 |---------|---------------------|
-| **Developer** | Chủ động quản lý phần task của mình trên board: chọn task theo ưu tiên, cập nhật Status và Progress, báo blocker, thêm task phát sinh theo [Dev Task Add](../dev-task-add/task-add-process.md) |
-| **PO** | Dẫn buổi [Internal Daily](../../05-product-owner/po-internal-daily/internal-daily-process.md), giao việc, xác nhận task phát sinh, viết Daily Report gửi khách từ board |
+| **Developer** | Owner của phần Milestone, phần module mình nhận từ đầu tuần — đảm bảo module đó chạy tốt, kể cả sửa bug của nó. Chủ động quản lý phần task của mình trên board: chọn task theo ưu tiên, cập nhật Status và Progress, báo blocker, thêm task phát sinh theo [Dev Task Add](../dev-task-add/task-add-process.md) |
+| **PO** | Chia việc theo Milestone cho cả tuần ở buổi [Retro](../../03-all-team/team-retrospective/retrospective-process.md) đầu tuần; dẫn buổi [Internal Daily](../../05-product-owner/po-internal-daily/internal-daily-process.md); cùng owner module lên plan sửa bug bắt được trong DEMO; xác nhận task phát sinh; viết Daily Report gửi khách từ board |
 | **Tech Lead** | Hỗ trợ khi dev bị block, xem lại task refactor / research, giúp tách task khó |
 
 ---
@@ -69,9 +69,9 @@ flowchart LR
 
 | # | Việc làm | Ai làm | Đầu ra | Timeline |
 |---|----------|--------|--------|----------|
-| 1 | **DEMO — Show kết quả hôm qua & ghi việc mới lên board:** Trong buổi [Internal Daily](../../05-product-owner/po-internal-daily/internal-daily-process.md), mở sản phẩm đang chạy và show phần mình làm xong từ buổi họp hôm qua — bằng sản phẩm thật, không bằng lời kể. Nêu blocker nếu có. Ngay trong buổi họp, ghi mọi việc mới lên board:<br>• Việc PO giao → xác nhận trên board<br>• Việc phát sinh của mình *(user flow bị sót, Code Refactor, Research, task quá 4 tiếng cần tách)* → thêm task theo [Dev Task Add](../dev-task-add/task-add-process.md)<br>• Bug → chụp ảnh, đưa lên GitHub Issue, PO tạo task sửa | Developer | Team thấy tận mắt kết quả 24 giờ qua; việc mới đã có trên board | Giờ họp cố định của team |
-| 2 | **PICK — Chọn task sẽ demo được ở buổi họp hôm sau:** Mở tab sprint, lọc cột Assignee theo tên mình. Dùng [ma trận Quan trọng – Khẩn cấp](./routine-handbook.md#ma-trận-ưu-tiên--cách-chọn-task-đầu-ngày) để chọn task, và tự hỏi: *"Đến buổi họp ngày mai, mình show được gì?"* Task không xong kịp trong 24 giờ → tách nhỏ trước khi làm. Chuyển task đã chọn sang `Doing` *(tối đa 3 task)* | Developer | Task của 24 giờ tới đã ở `Doing` | Ngay sau buổi họp, trước khi mở IDE |
-| 3 | **CODE — Làm task, board chạy cùng nhịp:** Tập trung vào task đang `Doing`:<br>• Xong task → chuyển `Done`, Progress `100%` ngay, pick task tiếp theo<br>• Phát hiện việc mới → thêm task **trước** khi bắt tay làm<br>• Gặp blocker → chuyển `Pending`, ghi ở Notes đang chờ gì, chờ ai, nhắn Telegram cho PO ngay. Pick task khác trong lúc chờ | Developer | Code / deliverable; board luôn đúng thực tế | Trong ngày |
+| 1 | **DEMO — Show kết quả, cùng bắt bug, lên plan sửa luôn:** Trong buổi [Internal Daily](../../05-product-owner/po-internal-daily/internal-daily-process.md), mở sản phẩm đang chạy và show phần mình làm xong từ buổi họp hôm qua — bằng sản phẩm thật, không bằng lời kể. Cả team dùng thử, cả luồng đúng lẫn trường hợp lỗi, và nói thẳng **đúng hay chưa đúng** so với yêu cầu:<br>• Chưa đúng yêu cầu → ghi lại phản hồi, chỉnh trong hôm nay<br>• Bug → log GitHub Issue theo [quy trình log bug](../../06-qa/qa-bugs-logs/qa-bugs-logs-process.md), **lên plan sửa ngay trong buổi**: owner của module nhận sửa, có task sửa trong Milestone đó, có ngày xong<br>• Việc phát sinh của mình *(user flow bị sót, Code Refactor, Research)* → thêm task theo [Dev Task Add](../dev-task-add/task-add-process.md)<br>DEMO **không phải buổi chia việc** — việc đã chia theo Milestone từ đầu tuần | Developer *(cả team cùng soi)* | Team thấy tận mắt kết quả 24 giờ qua; mọi bug bắt được đã có issue, người sửa và ngày sửa | Giờ họp cố định của team |
+| 2 | **CODE — Chọn task rồi làm, board chạy cùng nhịp:** Trước khi mở IDE, mở tab sprint, lọc cột Assignee theo tên mình — đó là phần Milestone bạn đã nhận từ đầu tuần, cộng task sửa bug vừa lên plan ở DEMO. Dùng [ma trận Quan trọng – Khẩn cấp](./routine-handbook.md#ma-tran-uu-tien-—-cach-chon-task-đau-ngay) để chọn task, và tự hỏi: *"Đến buổi họp ngày mai, mình show được gì?"* Task không xong kịp trong 24 giờ → tách nhỏ trước khi làm. Chuyển task đã chọn sang `Doing` *(tối đa 3 task)*, rồi tập trung code:<br>• Phát hiện việc mới → thêm task **trước** khi bắt tay làm<br>• Gặp blocker → chuyển `Pending`, ghi ở Notes đang chờ gì, chờ ai, nhắn Telegram cho PO ngay. Chọn task khác trong lúc chờ<br>• Xong code → lint, unit test xanh, commit → sang TEST, chưa chuyển `Done` | Developer | Task của 24 giờ tới ở `Doing`; code đã commit | Ngay sau buổi họp và trong ngày |
+| 3 | **TEST — Tự test, log bug, report vào tab `Testcase`:** Làm theo [Quy trình test cho Developer](../dev-test/dev-test-process.md) *(`CODE → TEST → REPORT`)*: chạy đúng các test case trong tab `Testcase` *(manual test, không test theo cảm tính)*, bug bắt được log lên GitHub theo [quy trình log bug](../../06-qa/qa-bugs-logs/qa-bugs-logs-process.md), kết quả và Bug ID report vào tab `Testcase` trên board. Làm xong task nào test **ngay** task đó, không gom nhiều task test một lần. Report xong mới chuyển task `Done`, Progress `100%`, rồi quay lại CODE với task tiếp theo. CODE ↔ TEST lặp liên tục cho đến khi xong Milestone; task cuối xong thì [chạy lại toàn bộ case của Milestone](../dev-test/dev-test-process.md#test-theo-milestone) trước khi báo Milestone xong | Developer | Tab `Testcase` đúng thực tế; task `Done` | Ngay sau khi xong code mỗi task |
 | 4 | **UPDATE — Dọn board trước khi tắt máy:** Status, Progress đúng thực tế; mọi việc làm hôm nay đều có một task mang đúng tên việc đó; chuẩn bị sẵn thứ sẽ demo ở buổi họp hôm sau. Board là dữ liệu PO dùng để viết Daily Report gửi khách | Developer | Board sạch, không có việc "không tên", sẵn sàng cho DEMO | Cuối ngày |
 
 > **Tại sao là 24 giờ?**
@@ -88,8 +88,11 @@ flowchart LR
 |---------|-------|
 | **Phản xạ đầu ngày: mở Board, không phải IDE** | Code trước khi check board = có thể đang làm sai việc |
 | **Board = thực tế — mọi lúc** | Board nói dối → team nhìn sai → quyết định sai |
-| **Task nhận hôm nay → buổi họp hôm sau demo được kết quả** | Phản hồi mỗi ngày: sai hướng bị bắt sau 24 giờ, không phải sau 3 ngày |
+| **Việc làm hôm nay → buổi họp hôm sau demo được kết quả** | Phản hồi mỗi ngày: sai hướng bị bắt sau 24 giờ, không phải sau 3 ngày. Demo càng nhiều, sản phẩm càng ổn định |
+| **DEMO để show và bắt bug, không để chia việc** | Việc đã chia theo Milestone từ đầu tuần. Biến DEMO thành buổi giao việc thì không còn thời gian soi sản phẩm, và mất tính ownership |
+| **Bug trong module của mình là việc của mình** | Owner hiểu module nhất, sửa nhanh nhất. Ownership nghĩa là chịu trách nhiệm module chạy tốt, không chỉ là code xong task |
 | **Tối đa 3 task `Doing` cùng lúc** | Nhiều hơn = không task nào được tập trung. Context switching giết năng suất |
+| **Chưa TEST và report vào tab `Testcase` thì chưa được chuyển `Done`** | `Done` mà không có kết quả test chỉ là "em nghĩ là xong" — lỗi sẽ để QA hoặc khách bắt hộ |
 | **Blocker → chuyển `Pending`, ghi Notes, báo Telegram ngay — không chờ buổi họp hôm sau** | Chờ 1 ngày = cả team mất 1 ngày |
 | **Mọi việc phải có trên board, mang đúng tên việc đó** | Việc "vô hình" = không ai giúp được khi kẹt, và không trả lời được *"hôm nay bạn đã làm gì?"* |
 
@@ -112,16 +115,19 @@ flowchart LR
 
 **DEMO**
 - [ ] Đã show trên sản phẩm phần làm xong từ buổi họp hôm qua
-- [ ] Việc mới trong buổi họp đã có trên board
+- [ ] Phản hồi đúng / chưa đúng đã ghi lại
+- [ ] Mỗi bug bắt được đã có GitHub Issue, người sửa và ngày sửa
 
-**PICK**
+**CODE**
 - [ ] Đã mở tab sprint trước khi mở IDE, lọc theo tên mình
 - [ ] Task đã chọn demo được ở buổi họp hôm sau; task quá to đã tách
 - [ ] Đã chuyển sang `Doing` *(không quá 3 task)*
-
-**CODE**
 - [ ] Việc phát sinh đã thành task trước khi bắt tay làm
 - [ ] Task bị block đã ở `Pending`, Notes ghi đang chờ gì, chờ ai, đã báo Telegram
+
+**TEST**
+- [ ] Đã chạy test theo [Quy trình test cho Developer](../dev-test/dev-test-process.md); bug bắt được đã có GitHub Issue
+- [ ] Kết quả và Bug ID đã report vào tab `Testcase` trước khi chuyển `Done`
 
 **UPDATE**
 - [ ] Task xong đã `Done`, `100%`; task dở đã cập nhật Progress
@@ -134,6 +140,7 @@ flowchart LR
 
 - [Dev Routine Handbook — Cẩm nang cách nghĩ](./routine-handbook.md) — Ma trận ưu tiên, board khỏe hay bệnh, các tình huống hằng ngày
 - [Dev Task Add](../dev-task-add/task-add-process.md) — Thêm task phát sinh, tách task quá 4 tiếng
+- [Quy trình test cho Developer](../dev-test/dev-test-process.md) — bước TEST chia nhỏ: `CODE → TEST → REPORT`
 - [Internal Daily (PO)](../../05-product-owner/po-internal-daily/internal-daily-process.md) — Buổi họp hằng ngày và Daily Report gửi khách
 - [Cẩm nang Board — 8 cột, Status](../../05-product-owner/po-board-create/board-create-handbook.md)
 - [Quy chuẩn quản lý source code và Git](../dev-source-code-git/dev-source-code-git-policy.md) — tên branch, commit message, quy tắc PR và tag release

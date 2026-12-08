@@ -45,6 +45,7 @@ Quy ước chung xem metadata-rule.
 | `policy` | Chính sách của Cyberk |
 | `media` | Tài liệu của team Media (kịch bản, quay dựng, review, đăng & ads) |
 | `dev-routine` | Daily Routine của Developer |
+| `testing` | Chạy test, test case, kết quả test |
 | `setup` | Khởi tạo, cài đặt |
 | `workflow` | Luồng công việc |
 
