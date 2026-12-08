@@ -2,7 +2,7 @@
 type: hr
 tags: [onboarding, manager, hr]
 created-date: 2026-08-25
-updated-date: 2026-11-30
+updated-date: 2026-12-08
 author: anderson
 status: Nháp
 ---
@@ -58,20 +58,55 @@ flowchart LR
 
 ## Steps
 
-| # | Việc | Ai | Đầu ra | Timeline |
-|---|------|----|--------|----------|
-| 1 | Chuẩn bị bàn làm việc, kiểm tra và reset sạch thiết bị (không còn dữ liệu/Apple ID của người cũ) | Manager / HR | Chỗ ngồi & máy sạch sẵn sàng | Trước ngày đến |
-| 2 | Thông báo trên group chat nội bộ: "Ngày mai có newbie vào" | Manager | Team biết, chuẩn bị chào đón | Trước ngày đến |
-| 3 | Tạo sẵn email công ty + các tài khoản cần thiết | Manager + HR | Email + password sẵn sàng | Trước ngày đến |
-| 4 | Đích thân đón newbie, dẫn tham quan văn phòng (vệ sinh, nước, nghỉ ngơi) | Buddy | Newbie biết không gian | Sáng |
-| 5 | Giới thiệu sơ lược với các thành viên khác — ice-breaking | Buddy | Phá băng | Sáng |
-| 6 | Bàn giao thiết bị làm việc, cùng newbie kiểm tra tình trạng máy/phụ kiện, ký biên bản bàn giao và đảm bảo máy đã được reset sạch (xem [Nhận & Cài đặt máy](../newbie-getting-started/device-setup-handbook.md)) | HR / Manager | Biên bản bàn giao đã ký, máy sạch, đặt mật khẩu & Auto-Lock | Sáng |
-| 7 | Bàn giao: email, WiFi, hướng dẫn tạo Chrome Profile + Telegram | Manager/Buddy | Newbie online và nhận được tin nhắn | Sáng |
-| 8 | Rủ newbie ăn trưa cùng team (hoặc nhắc team mời) | Buddy | Không khí thân thiện | Trưa |
-| 9 | Hướng dẫn đăng ký cơm trưa | Buddy | Newbie biết cách đặt cơm | Trưa |
-| 10 | Gửi link tài liệu onboarding, yêu cầu đọc nghiêm túc | Manager | Newbie có tài liệu | Chiều |
-| 11 | Dành 15–30 phút giải thích "luật chơi": Horenso, trang phục, bảo mật | Manager | Newbie nắm quy định cốt lõi | Chiều |
-| 12 | Giao task đầu tiên — nhỏ, đơn giản (clone repo, chạy local, hoặc bài giới thiệu) | Manager | Newbie bắt đầu làm quen workflow | Chiều |
+### 1. Chuẩn bị bàn làm việc, kiểm tra và reset sạch thiết bị (không còn dữ liệu/Apple ID của người cũ)
+
+**Ai làm:** Manager / HR · **Đầu ra:** Chỗ ngồi & máy sạch sẵn sàng · **Timeline:** Trước ngày đến
+
+### 2. Thông báo trên group chat nội bộ: "Ngày mai có newbie vào"
+
+**Ai làm:** Manager · **Đầu ra:** Team biết, chuẩn bị chào đón · **Timeline:** Trước ngày đến
+
+### 3. Tạo sẵn email công ty + các tài khoản cần thiết
+
+**Ai làm:** Manager + HR · **Đầu ra:** Email + password sẵn sàng · **Timeline:** Trước ngày đến
+
+### 4. Đích thân đón newbie, dẫn tham quan văn phòng (vệ sinh, nước, nghỉ ngơi)
+
+**Ai làm:** Buddy · **Đầu ra:** Newbie biết không gian · **Timeline:** Sáng
+
+### 5. Giới thiệu sơ lược với các thành viên khác — ice-breaking
+
+**Ai làm:** Buddy · **Đầu ra:** Phá băng · **Timeline:** Sáng
+
+### 6. Bàn giao thiết bị làm việc
+
+**Ai làm:** HR / Manager · **Đầu ra:** Biên bản bàn giao đã ký, máy sạch, đặt mật khẩu & Auto-Lock · **Timeline:** Sáng
+
+- Bàn giao thiết bị làm việc, cùng newbie kiểm tra tình trạng máy/phụ kiện, ký biên bản bàn giao và đảm bảo máy đã được reset sạch (xem [Nhận & Cài đặt máy](../newbie-getting-started/device-setup-handbook.md))
+
+### 7. Bàn giao: email, WiFi, hướng dẫn tạo Chrome Profile + Telegram
+
+**Ai làm:** Manager/Buddy · **Đầu ra:** Newbie online và nhận được tin nhắn · **Timeline:** Sáng
+
+### 8. Rủ newbie ăn trưa cùng team (hoặc nhắc team mời)
+
+**Ai làm:** Buddy · **Đầu ra:** Không khí thân thiện · **Timeline:** Trưa
+
+### 9. Hướng dẫn đăng ký cơm trưa
+
+**Ai làm:** Buddy · **Đầu ra:** Newbie biết cách đặt cơm · **Timeline:** Trưa
+
+### 10. Gửi link tài liệu onboarding, yêu cầu đọc nghiêm túc
+
+**Ai làm:** Manager · **Đầu ra:** Newbie có tài liệu · **Timeline:** Chiều
+
+### 11. Dành 15–30 phút giải thích "luật chơi": Horenso, trang phục, bảo mật
+
+**Ai làm:** Manager · **Đầu ra:** Newbie nắm quy định cốt lõi · **Timeline:** Chiều
+
+### 12. Giao task đầu tiên — nhỏ, đơn giản (clone repo, chạy local, hoặc bài giới thiệu)
+
+**Ai làm:** Manager · **Đầu ra:** Newbie bắt đầu làm quen workflow · **Timeline:** Chiều
 
 ---
 

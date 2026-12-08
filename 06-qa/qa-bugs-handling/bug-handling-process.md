@@ -2,7 +2,7 @@
 type: qa
 tags: [bug-handling, process, workflow]
 created-date: 2026-08-25
-updated-date: 2026-11-30
+updated-date: 2026-12-08
 author: anderson
 status: Nháp
 ---
@@ -59,15 +59,37 @@ flowchart LR
 
 ## Steps
 
-| # | Việc | Ai | Đầu ra | Timeline |
-|---|------|----|--------|----------|
-| 1 | Nhận bug từ khách (Telegram / GitHub) | QA | Nắm nội dung bug report | — |
-| 2 | **Triage nhanh + Reply** xác nhận + mã tracking + timeline. Đọc bug report → đánh giá sơ severity (dựa trên mô tả: hệ thống down = P0, chức năng chính hỏng = P1, có workaround = P2, UI/typo = P3) → reply theo SLA tương ứng | QA | Khách biết đã nhận | **Theo [SLA severity](bug-severity-sla-handbook.md):** P0 ≤30p, P1 ≤1h, P2 ≤4h, P3 ≤1 ngày |
-| 3 | Tạo task validate trên board, tái hiện bug | QA | Kết quả: bug / not bug / cần thêm info | 2h–1 ngày |
-| 4 | Nếu bug → đóng task validate, tạo Bug Issue trên GitHub (severity, labels, deadline) | QA | GitHub Issue chính thức | Ngay sau validate |
-| 5 | Báo khách: mã bug + link + timeline fix. Assign developer + deadline | QA | Khách được cập nhật. Dev được giao việc | Ngay sau log |
-| 6 | Fix bug | Dev | PR/commit | Theo SLA severity |
-| 7 | Verify fix. Pass → đóng issue + báo khách. Fail → reopen + tag dev | QA | Bug closed hoặc reopened | Khi dev fix xong |
+### 1. Nhận bug từ khách (Telegram / GitHub)
+
+**Ai làm:** QA · **Đầu ra:** Nắm nội dung bug report
+
+### 2. Triage nhanh + Reply
+
+**Ai làm:** QA · **Đầu ra:** Khách biết đã nhận · **Timeline:** **Theo [SLA severity](bug-severity-sla-handbook.md):** P0 ≤30p, P1 ≤1h, P2 ≤4h, P3 ≤1 ngày
+
+- Triage nhanh + Reply xác nhận + mã tracking + timeline. Đọc bug report → đánh giá sơ severity (dựa trên mô tả: hệ thống down = P0, chức năng chính hỏng = P1, có workaround = P2, UI/typo = P3) → reply theo SLA tương ứng
+
+### 3. Tạo task validate trên board, tái hiện bug
+
+**Ai làm:** QA · **Đầu ra:** Kết quả: bug / not bug / cần thêm info · **Timeline:** 2h–1 ngày
+
+### 4. Nếu bug → đóng task validate, tạo Bug Issue trên GitHub (severity, labels, deadline)
+
+**Ai làm:** QA · **Đầu ra:** GitHub Issue chính thức · **Timeline:** Ngay sau validate
+
+### 5. Báo khách: mã bug + link + timeline fix. Assign developer + deadline
+
+**Ai làm:** QA · **Đầu ra:** Khách được cập nhật. Dev được giao việc · **Timeline:** Ngay sau log
+
+### 6. Fix bug
+
+**Ai làm:** Dev · **Đầu ra:** PR/commit · **Timeline:** Theo SLA severity
+
+### 7. Verify fix
+
+**Ai làm:** QA · **Đầu ra:** Bug closed hoặc reopened · **Timeline:** Khi dev fix xong
+
+- Verify fix. Pass → đóng issue + báo khách. Fail → reopen + tag dev
 
 > Nếu bug đến từ **kênh không chính thức** (nhóm chung, DM): reply ngay tại kênh đó, sau đó chuyển về nhóm bugs-report chính thức.
 

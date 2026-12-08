@@ -2,7 +2,7 @@
 type: team
 tags: [offboarding, project, developer, process]
 created-date: 2026-09-17
-updated-date: 2026-11-30
+updated-date: 2026-12-08
 status: Nháp
 ---
 
@@ -66,16 +66,53 @@ Luồng trên dành cho bàn giao theo kế hoạch. Khi phải khóa quyền kh
 
 ## Steps
 
-| # | Việc làm | Ai làm | Đầu ra | Timeline |
-|---|----------|--------|--------|----------|
-| 1 | **Xác nhận kế hoạch bàn giao.** Gửi PO link danh sách repo/module và công việc đang phụ trách. Xác nhận ngày cuối, Cutoff Date, Receiver, lịch review/demo và thời điểm thu hồi quyền. | Developer + PO | Kế hoạch ghi rõ người nhận và hạn cho từng phần; link hồ sơ bàn giao trong repo dự án | Khi PO tiếp nhận thông báo |
-| 2 | **Rà toàn bộ công việc trên board.** Lọc task của mình trên board dự án, đối chiếu với issue, PR và cam kết còn mở trong Daily Report. Cùng PO chốt việc hoàn tất trước khi rời đi và việc chuyển tiếp; dừng nhận task mới từ Cutoff Date. | Developer; PO chốt ưu tiên | Mỗi task còn mở có trạng thái thật, link code, next step, blocker và người nhận dự kiến | Trước Cutoff Date; cập nhật mỗi ngày đến khi chuyển giao |
-| 3 | **Đóng gói code.** Rà working tree, stash, file chưa track và branch local của dự án. Kiểm tra secrets trước khi commit/push mọi phần code cần bàn giao lên remote được phê duyệt. Mở Draft PR cho phần dở; phần hoàn tất đi qua review thông thường. | Developer | Issue ↔ branch/commit ↔ PR truy vết được; ghi kết quả test, phần chưa test và phần chưa hoàn thành | Trước buổi duyệt tài liệu |
-| 4 | **Cập nhật tài liệu tại nguồn.** Sửa README, `.env.example`, PRD/BRD, ADR hoặc hướng dẫn vận hành khi thiếu/sai; mở PR để review. Tạo hồ sơ bàn giao Markdown trong repo, ví dụ `docs/handover/<ten-dev>-<ngay-roi>.md`, dẫn link tới các nguồn này. Xem [cách viết hồ sơ](./dev-project-offboarding-handbook.md). | Developer; PO duyệt | Hồ sơ gồm công việc, logic kỹ thuật, môi trường/quyền và demo; Receiver truy cập được mọi link cần thiết | Theo mốc duyệt tài liệu trong kế hoạch |
-| 5 | **Demo và kiểm chứng ngược (Reverse Demo).** Trình diễn phần phụ trách, lỗi đã biết và cách debug. Receiver tự lấy code từ remote, setup theo README bằng quyền của mình, chạy luồng chính và test liên quan. Ghi commit đã kiểm tra, kết quả và câu hỏi còn mở vào hồ sơ. | Developer + Receiver; PO chủ trì | Xác nhận của Receiver và link video buổi bàn giao do PO lưu; điểm chưa đạt có người xử lý và hạn kiểm tra lại | Tại buổi bàn giao; kiểm tra lại trước sign-off nếu chưa đạt |
-| 6 | **Chuyển trách nhiệm và quyền.** Sau khi Receiver xác nhận, cập nhật Assignee trên task còn mở. Bàn giao danh mục dịch vụ/quyền cho PO; phối hợp chuyển Owner và rotate credentials từng nắm giữ theo Member Leave, gồm credentials automation đang dùng. Receiver kiểm tra dịch vụ bằng quyền mới, người quản trị xác nhận thu hồi quyền cũ. | Developer phối hợp; PO điều phối; Receiver xác nhận | Task có đúng một Assignee; danh mục quyền có người thực hiện, thời điểm và bằng chứng chuyển/thu hồi | Theo lịch chuyển giao và thu hồi quyền PO đã chốt |
-| 7 | **Ký NDA bảo mật sau khi rời dự án.** Nhận mẫu từ HR khi chốt kế hoạch, đọc và làm rõ phạm vi/nghĩa vụ trước khi ký. Thực hiện theo [yêu cầu NDA trong Member Leave](../../05-product-owner/po-member-leave/member-leave-process.md#yêu-cầu-ký-nda-khi-off-boarding), kể cả khi điều chuyển nội bộ. | Developer ký; HR chuẩn bị và lưu; PO theo dõi | HR xác nhận NDA đã ký đầy đủ; hồ sơ bàn giao ghi trạng thái, ngày ký và mã tham chiếu | Chuẩn bị từ khi chốt kế hoạch; ký chậm nhất ngày cuối, trước sign-off |
-| 8 | **Chốt hồ sơ và nhận sign-off.** Đối chiếu checklist, gửi PO link hồ sơ cùng các xác nhận, gồm xác nhận NDA từ HR. Cập nhật board trước Daily Report cuối; chuyển đầu mối công việc đang theo dõi cho Receiver. Developer hoàn tất phần cập nhật trước khi bị thu hồi quyền; PO bổ sung bằng chứng thu hồi, xác nhận NDA và thông báo sign-off qua kênh liên hệ đã thống nhất. | Developer; PO sign-off | PO xác nhận hoàn tất trong hồ sơ; mọi việc chuyển tiếp có owner và ETA, không còn blocker bàn giao chưa xử lý | Ngày làm việc cuối cùng |
+### 1. Xác nhận kế hoạch bàn giao
+
+**Ai làm:** Developer + PO · **Đầu ra:** Kế hoạch ghi rõ người nhận và hạn cho từng phần; link hồ sơ bàn giao trong repo dự án · **Timeline:** Khi PO tiếp nhận thông báo
+
+- Gửi PO link danh sách repo/module và công việc đang phụ trách. Xác nhận ngày cuối, Cutoff Date, Receiver, lịch review/demo và thời điểm thu hồi quyền.
+
+### 2. Rà toàn bộ công việc trên board
+
+**Ai làm:** Developer; PO chốt ưu tiên · **Đầu ra:** Mỗi task còn mở có trạng thái thật, link code, next step, blocker và người nhận dự kiến · **Timeline:** Trước Cutoff Date; cập nhật mỗi ngày đến khi chuyển giao
+
+- Lọc task của mình trên board dự án, đối chiếu với issue, PR và cam kết còn mở trong Daily Report. Cùng PO chốt việc hoàn tất trước khi rời đi và việc chuyển tiếp; dừng nhận task mới từ Cutoff Date.
+
+### 3. Đóng gói code
+
+**Ai làm:** Developer · **Đầu ra:** Issue ↔ branch/commit ↔ PR truy vết được; ghi kết quả test, phần chưa test và phần chưa hoàn thành · **Timeline:** Trước buổi duyệt tài liệu
+
+- Rà working tree, stash, file chưa track và branch local của dự án. Kiểm tra secrets trước khi commit/push mọi phần code cần bàn giao lên remote được phê duyệt. Mở Draft PR cho phần dở; phần hoàn tất đi qua review thông thường.
+
+### 4. Cập nhật tài liệu tại nguồn
+
+**Ai làm:** Developer; PO duyệt · **Đầu ra:** Hồ sơ gồm công việc, logic kỹ thuật, môi trường/quyền và demo; Receiver truy cập được mọi link cần thiết · **Timeline:** Theo mốc duyệt tài liệu trong kế hoạch
+
+- Sửa README, `.env.example`, PRD/BRD, ADR hoặc hướng dẫn vận hành khi thiếu/sai; mở PR để review. Tạo hồ sơ bàn giao Markdown trong repo, ví dụ `docs/handover/<ten-dev>-<ngay-roi>.md`, dẫn link tới các nguồn này. Xem [cách viết hồ sơ](./dev-project-offboarding-handbook.md).
+
+### 5. Demo và kiểm chứng ngược (Reverse Demo)
+
+**Ai làm:** Developer + Receiver; PO chủ trì · **Đầu ra:** Xác nhận của Receiver và link video buổi bàn giao do PO lưu; điểm chưa đạt có người xử lý và hạn kiểm tra lại · **Timeline:** Tại buổi bàn giao; kiểm tra lại trước sign-off nếu chưa đạt
+
+- Trình diễn phần phụ trách, lỗi đã biết và cách debug. Receiver tự lấy code từ remote, setup theo README bằng quyền của mình, chạy luồng chính và test liên quan. Ghi commit đã kiểm tra, kết quả và câu hỏi còn mở vào hồ sơ.
+
+### 6. Chuyển trách nhiệm và quyền
+
+**Ai làm:** Developer phối hợp; PO điều phối; Receiver xác nhận · **Đầu ra:** Task có đúng một Assignee; danh mục quyền có người thực hiện, thời điểm và bằng chứng chuyển/thu hồi · **Timeline:** Theo lịch chuyển giao và thu hồi quyền PO đã chốt
+
+- Sau khi Receiver xác nhận, cập nhật Assignee trên task còn mở. Bàn giao danh mục dịch vụ/quyền cho PO; phối hợp chuyển Owner và rotate credentials từng nắm giữ theo Member Leave, gồm credentials automation đang dùng. Receiver kiểm tra dịch vụ bằng quyền mới, người quản trị xác nhận thu hồi quyền cũ.
+
+### 7. Ký NDA bảo mật sau khi rời dự án
+
+**Ai làm:** Developer ký; HR chuẩn bị và lưu; PO theo dõi · **Đầu ra:** HR xác nhận NDA đã ký đầy đủ; hồ sơ bàn giao ghi trạng thái, ngày ký và mã tham chiếu · **Timeline:** Chuẩn bị từ khi chốt kế hoạch; ký chậm nhất ngày cuối, trước sign-off
+
+- Nhận mẫu từ HR khi chốt kế hoạch, đọc và làm rõ phạm vi/nghĩa vụ trước khi ký. Thực hiện theo [yêu cầu NDA trong Member Leave](../../05-product-owner/po-member-leave/member-leave-process.md#yêu-cầu-ký-nda-khi-off-boarding), kể cả khi điều chuyển nội bộ.
+
+### 8. Chốt hồ sơ và nhận sign-off
+
+**Ai làm:** Developer; PO sign-off · **Đầu ra:** PO xác nhận hoàn tất trong hồ sơ; mọi việc chuyển tiếp có owner và ETA, không còn blocker bàn giao chưa xử lý · **Timeline:** Ngày làm việc cuối cùng
+
+- Đối chiếu checklist, gửi PO link hồ sơ cùng các xác nhận, gồm xác nhận NDA từ HR. Cập nhật board trước Daily Report cuối; chuyển đầu mối công việc đang theo dõi cho Receiver. Developer hoàn tất phần cập nhật trước khi bị thu hồi quyền; PO bổ sung bằng chứng thu hồi, xác nhận NDA và thông báo sign-off qua kênh liên hệ đã thống nhất.
 
 ---
 

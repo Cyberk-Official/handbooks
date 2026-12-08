@@ -2,7 +2,7 @@
 type: process
 tags: [hr, issue, warning, email]
 created-date: 2026-09-06
-updated-date: 2026-11-30
+updated-date: 2026-12-08
 author: anderson
 status: Nháp
 ---
@@ -36,13 +36,25 @@ Quy trình này giải quyết giai đoạn đầu: **ghi nhận chính thức b
 
 ## Steps
 
-| # | Việc làm | Ai làm | Đầu ra |
-|---|----------|--------|--------|
-| 1 | Xác nhận sự việc — ghi chép cụ thể: ngày, hành vi, tần suất | Leader | Ghi chú có bằng chứng |
-| 2 | Gặp 1:1 ngắn (10–15 phút) — nêu vấn đề, lắng nghe, không phán xét | Leader | Nhân viên đã được nghe |
-| 3 | Gửi **email cảnh báo chính thức** theo mẫu (xem handbook) — CC Anderson | Leader | Email timestamp rõ ràng |
-| 4 | Lưu email vào file hồ sơ nhân sự nội bộ | Leader | Record tồn tại |
-| 5 | Theo dõi 30 ngày — không làm gì thêm nếu hành vi không tái diễn | Leader | Kết quả sau 30 ngày |
+### 1. Xác nhận sự việc — ghi chép cụ thể: ngày, hành vi, tần suất
+
+**Ai làm:** Leader · **Đầu ra:** Ghi chú có bằng chứng
+
+### 2. Gặp 1:1 ngắn (10–15 phút) — nêu vấn đề, lắng nghe, không phán xét
+
+**Ai làm:** Leader · **Đầu ra:** Nhân viên đã được nghe
+
+### 3. Gửi **email cảnh báo chính thức** theo mẫu (xem handbook) — CC Anderson
+
+**Ai làm:** Leader · **Đầu ra:** Email timestamp rõ ràng
+
+### 4. Lưu email vào file hồ sơ nhân sự nội bộ
+
+**Ai làm:** Leader · **Đầu ra:** Record tồn tại
+
+### 5. Theo dõi 30 ngày — không làm gì thêm nếu hành vi không tái diễn
+
+**Ai làm:** Leader · **Đầu ra:** Kết quả sau 30 ngày
 
 ## Rules
 

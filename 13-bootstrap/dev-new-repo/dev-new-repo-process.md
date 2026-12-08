@@ -2,7 +2,7 @@
 type: process
 tags: [github, repository, setup, developer]
 created-date: 2026-09-06
-updated-date: 2026-11-30
+updated-date: 2026-12-08
 author: anderson
 status: Nháp
 ---
@@ -35,28 +35,87 @@ Mỗi dự án tại Cyberk bắt đầu bằng một repository. Tạo sai cấ
 
 ### Phần A — Tạo Repository trên GitHub
 
-| # | Việc làm | Ai làm | Đầu ra |
-|---|----------|--------|--------|
-| 1 | **Đặt tên repo** — theo quy ước `[client]-[project]` (VD: `orion-backend`, `helios-mobile`). Dùng kebab-case, không dùng camelCase hay underscore. | PO / Tech Lead | Tên repo đã chốt |
-| 2 | **Tạo repo** trên GitHub tại `github.com/Cyberk-Official/` — **Private** mặc định. Không tạo repo Public trừ khi đã được Anderson duyệt. | Developer | Repo tồn tại trên GitHub |
-| 3 | **Cấu hình Repository Settings** — (xem chi tiết ở Bước 3 của handbook) | Developer | Settings đã đúng chuẩn |
-| 4 | **Khởi tạo nhánh chuẩn** — tạo `main` (production) và `develop` (integration). Set `develop` làm default branch. | Developer | 2 nhánh đã tồn tại |
-| 5 | **Thêm `.gitignore`** — chọn đúng ngôn ngữ/framework. Bổ sung thêm các entry đặc thù dự án. | Developer | `.gitignore` commit đầu tiên |
-| 6 | **Tạo `README.md` khởi đầu** — theo template chuẩn (xem example). Tối thiểu: mô tả dự án, tech stack, hướng dẫn setup local. | Developer | README commit đầu tiên |
-| 7 | **Thêm `AGENTS.md`** (nếu dự án có AI agent làm việc) — quy tắc cho AI agents trong repo này. | Developer | AGENTS.md commit đầu tiên |
-| 8 | **Cấu hình Branch Protection Rules** cho nhánh `main` và `develop` | Developer | Không ai push thẳng được vào main |
-| 9 | **Add team members** — thêm đúng nhân sự vào repo với đúng permission level | PO / Tech Lead | Mọi người vào được |
-| 10 | **Thông báo team** qua Telegram — gửi link repo, mô tả ngắn, ai làm gì | PO | Team nhận thông báo |
+#### 1. Đặt tên repo
+
+**Ai làm:** PO / Tech Lead · **Đầu ra:** Tên repo đã chốt
+
+- theo quy ước `[client]-[project]` (VD: `orion-backend`, `helios-mobile`). Dùng kebab-case, không dùng camelCase hay underscore.
+
+#### 2. Tạo repo
+
+**Ai làm:** Developer · **Đầu ra:** Repo tồn tại trên GitHub
+
+- Tạo repo trên GitHub tại `github.com/Cyberk-Official/` — **Private** mặc định. Không tạo repo Public trừ khi đã được Anderson duyệt.
+
+#### 3. Cấu hình Repository Settings
+
+**Ai làm:** Developer · **Đầu ra:** Settings đã đúng chuẩn
+
+- (xem chi tiết ở Bước 3 của handbook)
+
+#### 4. Khởi tạo nhánh chuẩn
+
+**Ai làm:** Developer · **Đầu ra:** 2 nhánh đã tồn tại
+
+- tạo `main` (production) và `develop` (integration). Set `develop` làm default branch.
+
+#### 5. Thêm `.gitignore`
+
+**Ai làm:** Developer · **Đầu ra:** `.gitignore` commit đầu tiên
+
+- chọn đúng ngôn ngữ/framework. Bổ sung thêm các entry đặc thù dự án.
+
+#### 6. Tạo `README.md` khởi đầu
+
+**Ai làm:** Developer · **Đầu ra:** README commit đầu tiên
+
+- theo template chuẩn (xem example). Tối thiểu: mô tả dự án, tech stack, hướng dẫn setup local.
+
+#### 7. Thêm `AGENTS.md`
+
+**Ai làm:** Developer · **Đầu ra:** AGENTS.md commit đầu tiên
+
+- (nếu dự án có AI agent làm việc) — quy tắc cho AI agents trong repo này.
+
+#### 8. Cấu hình Branch Protection Rules
+
+**Ai làm:** Developer · **Đầu ra:** Không ai push thẳng được vào main
+
+- Cấu hình Branch Protection Rules cho nhánh `main` và `develop`
+
+#### 9. Add team members
+
+**Ai làm:** PO / Tech Lead · **Đầu ra:** Mọi người vào được
+
+- thêm đúng nhân sự vào repo với đúng permission level
+
+#### 10. Thông báo team
+
+**Ai làm:** PO · **Đầu ra:** Team nhận thông báo
+
+- Thông báo team qua Telegram — gửi link repo, mô tả ngắn, ai làm gì
 
 ### Phần B — Setup Local (mỗi Developer)
 
-| # | Việc làm | Ai làm | Đầu ra |
-|---|----------|--------|--------|
-| 1 | `git clone [repo-url]` và `cd [project-name]` | Developer | Code về máy |
-| 2 | Copy `.env.example` → `.env`, điền giá trị thật (lấy từ PO hoặc 1Password) | Developer | `.env` đã đủ key |
-| 3 | Cài dependencies (`npm install` / `bun install` / `pip install`...) | Developer | Dependencies installed |
-| 4 | Chạy dự án lần đầu, xác nhận không có lỗi | Developer | App chạy được trên local |
-| 5 | Tạo nhánh cá nhân đầu tiên từ `develop`, commit nhỏ để test flow | Developer | Đã biết workflow Git |
+#### 1. `git clone [repo-url]` và `cd [project-name]`
+
+**Ai làm:** Developer · **Đầu ra:** Code về máy
+
+#### 2. Copy `.env.example` → `.env`, điền giá trị thật (lấy từ PO hoặc 1Password)
+
+**Ai làm:** Developer · **Đầu ra:** `.env` đã đủ key
+
+#### 3. Cài dependencies (`npm install` / `bun install` / `pip install`...)
+
+**Ai làm:** Developer · **Đầu ra:** Dependencies installed
+
+#### 4. Chạy dự án lần đầu, xác nhận không có lỗi
+
+**Ai làm:** Developer · **Đầu ra:** App chạy được trên local
+
+#### 5. Tạo nhánh cá nhân đầu tiên từ `develop`, commit nhỏ để test flow
+
+**Ai làm:** Developer · **Đầu ra:** Đã biết workflow Git
 
 ## Rules
 

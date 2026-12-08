@@ -2,7 +2,7 @@
 type: process
 tags: [design, process, handbook, internal]
 created-date: 2026-11-15
-updated-date: 2026-11-30
+updated-date: 2026-12-08
 author: anderson
 status: Nháp
 ---
@@ -89,11 +89,23 @@ flowchart LR
 
 > *Đúng vấn đề, đúng luồng*
 
-| # | Việc làm | Ai làm | Đầu ra | Bằng chứng cần lưu |
-|---|----------|--------|--------|-------------------|
-| 1.1 | Nghiên cứu đối thủ & thị trường | Designer | Bảng so sánh đối thủ | **Chụp ảnh màn hình các app reference** → lưu vào page "Research" trong Figma, ghi chú điểm hay/dở |
-| 1.2 | Nghiên cứu người dùng | Designer + PO | Chân dung người dùng (User Persona) | Ghi chú phỏng vấn, insight từ data |
-| 1.3 | Vẽ User Flow + Wireframe | Designer | Sơ đồ luồng sử dụng kèm wireframe từng màn hình | Flow phải cover luồng chính + các nhánh lỗi |
+#### 1.1. Nghiên cứu đối thủ & thị trường
+
+**Ai làm:** Designer · **Đầu ra:** Bảng so sánh đối thủ
+
+- **Bằng chứng cần lưu:** **Chụp ảnh màn hình các app reference** → lưu vào page "Research" trong Figma, ghi chú điểm hay/dở
+
+#### 1.2. Nghiên cứu người dùng
+
+**Ai làm:** Designer + PO · **Đầu ra:** Chân dung người dùng (User Persona)
+
+- **Bằng chứng cần lưu:** Ghi chú phỏng vấn, insight từ data
+
+#### 1.3. Vẽ User Flow + Wireframe
+
+**Ai làm:** Designer · **Đầu ra:** Sơ đồ luồng sử dụng kèm wireframe từng màn hình
+
+- **Bằng chứng cần lưu:** Flow phải cover luồng chính + các nhánh lỗi
 
 **📦 Output (đầu ra):**
 - Danh sách các sản phẩm tương tự, tham khảo — kèm link và screenshot (để khách hàng dễ nhìn)
@@ -107,12 +119,29 @@ flowchart LR
 
 > *Thử phong cách trên vài màn hình*
 
-| # | Việc làm | Ai làm | Đầu ra | Bằng chứng cần lưu |
-|---|----------|--------|--------|-------------------|
-| 2.1 | Tạo Moodboard | Designer | Bảng định hướng phong cách (màu, chữ, hình ảnh) | **Lưu references vào page "Moodboard"** trong Figma — ghi chú tại sao chọn mỗi reference |
-| 2.2 | Thiết kế 2–4 Key Mockup | Designer | Màn hình mẫu hoàn chỉnh | Nếu có nhiều phương án → **lưu tất cả phương án**, ghi lý do chọn phương án cuối |
-| 2.3 | Kiểm tra trên thiết bị thật | Designer | Ảnh chụp / ghi chú | Chụp ảnh điện thoại đang hiển thị mockup (nếu có vấn đề) |
-| 2.4 | Chuẩn bị presentation cho khách | Designer + PO | Slide / file trình bày | **Viết lý do thiết kế bên cạnh mỗi mockup** — tại sao chọn style này, tại sao bố cục như thế |
+#### 2.1. Tạo Moodboard
+
+**Ai làm:** Designer · **Đầu ra:** Bảng định hướng phong cách (màu, chữ, hình ảnh)
+
+- **Bằng chứng cần lưu:** **Lưu references vào page "Moodboard"** trong Figma — ghi chú tại sao chọn mỗi reference
+
+#### 2.2. Thiết kế 2–4 Key Mockup
+
+**Ai làm:** Designer · **Đầu ra:** Màn hình mẫu hoàn chỉnh
+
+- **Bằng chứng cần lưu:** Nếu có nhiều phương án → **lưu tất cả phương án**, ghi lý do chọn phương án cuối
+
+#### 2.3. Kiểm tra trên thiết bị thật
+
+**Ai làm:** Designer · **Đầu ra:** Ảnh chụp / ghi chú
+
+- **Bằng chứng cần lưu:** Chụp ảnh điện thoại đang hiển thị mockup (nếu có vấn đề)
+
+#### 2.4. Chuẩn bị presentation cho khách
+
+**Ai làm:** Designer + PO · **Đầu ra:** Slide / file trình bày
+
+- **Bằng chứng cần lưu:** **Viết lý do thiết kế bên cạnh mỗi mockup** — tại sao chọn style này, tại sao bố cục như thế
 
 **📦 Output (đầu ra):**
 - Moodboard kèm lý do
@@ -125,11 +154,21 @@ flowchart LR
 
 > *Chọn Design System có sẵn, xây component quan trọng*
 
-| # | Việc làm | Ai làm | Đầu ra | Bằng chứng cần lưu |
-|---|----------|--------|--------|-------------------|
-| 3.1 | Chọn Design System có sẵn phù hợp với dự án | Designer | Lựa chọn Design System kèm lý do | Ghi chú tại sao chọn system này, so sánh với các lựa chọn khác |
-| 3.2 | Xây dựng các components quan trọng từ system đã chọn | Designer | Bộ components dùng lại | — |
-| 3.3 | Stress test Design System | Designer | Kết quả kiểm tra | Ghi chú các lỗi tìm thấy và cách sửa |
+#### 3.1. Chọn Design System có sẵn phù hợp với dự án
+
+**Ai làm:** Designer · **Đầu ra:** Lựa chọn Design System kèm lý do
+
+- **Bằng chứng cần lưu:** Ghi chú tại sao chọn system này, so sánh với các lựa chọn khác
+
+#### 3.2. Xây dựng các components quan trọng từ system đã chọn
+
+**Ai làm:** Designer · **Đầu ra:** Bộ components dùng lại
+
+#### 3.3. Stress test Design System
+
+**Ai làm:** Designer · **Đầu ra:** Kết quả kiểm tra
+
+- **Bằng chứng cần lưu:** Ghi chú các lỗi tìm thấy và cách sửa
 
 > Chi tiết các phép thử: xem Design Validation Checklist — STEP 04
 
@@ -145,14 +184,35 @@ flowchart LR
 
 > *Không bỏ sót màn hình nào*
 
-| # | Việc làm | Ai làm | Đầu ra | Bằng chứng cần lưu |
-|---|----------|--------|--------|-------------------|
-| 4.1 | Thiết kế toàn bộ màn hình còn lại | Designer | Mọi màn hình của sản phẩm | — |
-| 4.2 | Thiết kế Edge Cases | Designer | Empty, Loading, Error, Success, Disabled cho mỗi màn hình | **Checklist trạng thái** cho mỗi màn hình |
-| 4.3 | Stress test nội dung | Designer | Kết quả kiểm tra | Ghi chú các trường hợp tên dài, số lớn, danh sách rỗng... |
-| 4.4 | Prototype end-to-end | Designer | Prototype hoàn chỉnh bấm được từ đầu đến cuối | — |
-| 4.5 | Kiểm tra trên thiết bị thật | Designer | Ghi chú vấn đề (nếu có) | — |
-| 4.6 | Chuẩn bị Handoff | Designer | File Figma sạch, sẵn sàng cho Dev | Ghi chú spacing, interaction, animation bên cạnh mỗi màn hình |
+#### 4.1. Thiết kế toàn bộ màn hình còn lại
+
+**Ai làm:** Designer · **Đầu ra:** Mọi màn hình của sản phẩm
+
+#### 4.2. Thiết kế Edge Cases
+
+**Ai làm:** Designer · **Đầu ra:** Empty, Loading, Error, Success, Disabled cho mỗi màn hình
+
+- **Bằng chứng cần lưu:** **Checklist trạng thái** cho mỗi màn hình
+
+#### 4.3. Stress test nội dung
+
+**Ai làm:** Designer · **Đầu ra:** Kết quả kiểm tra
+
+- **Bằng chứng cần lưu:** Ghi chú các trường hợp tên dài, số lớn, danh sách rỗng...
+
+#### 4.4. Prototype end-to-end
+
+**Ai làm:** Designer · **Đầu ra:** Prototype hoàn chỉnh bấm được từ đầu đến cuối
+
+#### 4.5. Kiểm tra trên thiết bị thật
+
+**Ai làm:** Designer · **Đầu ra:** Ghi chú vấn đề (nếu có)
+
+#### 4.6. Chuẩn bị Handoff
+
+**Ai làm:** Designer · **Đầu ra:** File Figma sạch, sẵn sàng cho Dev
+
+- **Bằng chứng cần lưu:** Ghi chú spacing, interaction, animation bên cạnh mỗi màn hình
 
 > Chi tiết các phép thử: xem Design Validation Checklist — STEP 05
 
@@ -169,13 +229,31 @@ flowchart LR
 
 > *Dựng portfolio — mỗi dự án là một cơ hội marketing cho Cyberk*
 
-| # | Việc làm | Ai làm | Đầu ra | Ghi chú |
-|---|----------|--------|--------|---------|
-| 5.1 | Chọn highlights từ bằng chứng đã lưu | Designer | Danh sách ảnh + nội dung sẽ dùng | Lấy từ page Research, Moodboard, các mockup đẹp nhất |
-| 5.2 | Viết nội dung case study | Designer | Bài viết ngắn gọn | Giới thiệu dự án, bài toán, quá trình, kết quả |
-| 5.3 | Dựng layout Behance | Designer | File Figma hoặc trực tiếp trên Behance | — |
-| 5.4 | Review nội bộ | Design Lead | Feedback | — |
-| 5.5 | Publish lên Behance | Designer | Bài case study đã publish | Thêm vào profile Cyberk |
+#### 5.1. Chọn highlights từ bằng chứng đã lưu
+
+**Ai làm:** Designer · **Đầu ra:** Danh sách ảnh + nội dung sẽ dùng
+
+- **Ghi chú:** Lấy từ page Research, Moodboard, các mockup đẹp nhất
+
+#### 5.2. Viết nội dung case study
+
+**Ai làm:** Designer · **Đầu ra:** Bài viết ngắn gọn
+
+- **Ghi chú:** Giới thiệu dự án, bài toán, quá trình, kết quả
+
+#### 5.3. Dựng layout Behance
+
+**Ai làm:** Designer · **Đầu ra:** File Figma hoặc trực tiếp trên Behance
+
+#### 5.4. Review nội bộ
+
+**Ai làm:** Design Lead · **Đầu ra:** Feedback
+
+#### 5.5. Publish lên Behance
+
+**Ai làm:** Designer · **Đầu ra:** Bài case study đã publish
+
+- **Ghi chú:** Thêm vào profile Cyberk
 
 **Nội dung case study tiêu chuẩn:**
 1. **Cover / Thumbnail** — ấn tượng, đại diện cho dự án

@@ -2,7 +2,7 @@
 type: team
 tags: [onboarding, project, team]
 created-date: 2026-08-25
-updated-date: 2026-11-30
+updated-date: 2026-12-08
 author: Brian
 status: Đang dùng
 ---
@@ -55,15 +55,57 @@ flowchart TD
 
 ## Steps
 
-| # | Việc làm | Ai làm | Đầu ra | Timeline |
-|---|----------|--------|--------|----------|
-| 1 | **Chuẩn bị quyền & tài nguyên**<br>- Rà soát danh mục tài nguyên cần cấp.<br>- Chuẩn bị quyền truy cập GitHub Repo, group Telegram, Board dự án và 1Password vault chứa secrets của môi trường development.<br>- Kiểm tra `.env.example` đầy đủ và `.env` đã nằm trong `.gitignore`. | Product Owner | Quyền truy cập và hướng dẫn cấu hình local đã sẵn sàng | **Day 0** (Trước ngày gia nhập 1 ngày) |
-| 2 | **Giới thiệu dự án & Cấp quyền**<br>- Add thành viên vào Group/Topic Telegram dự án và giới thiệu với team.<br>- Cấp quyền GitHub, Board và kho secrets development cần thiết.<br>- Tổ chức buổi giới thiệu tổng quan (30–45 phút) về mục tiêu dự án, khách hàng, timeline và kiến trúc hệ thống. | Product Owner + Thành viên mới | Thành viên truy cập đủ tài nguyên và nắm bối cảnh | **Day 1** (Trước 10:00 sáng) |
-| 3 | **Cài đặt môi trường dưới sự hướng dẫn của Product Owner**<br>- Product Owner hướng dẫn quy trình cài đặt local theo `README.md`.<br>- Thành viên mới clone repo, copy `.env.example` thành `.env`, điền giá trị từ nguồn secrets được cấp, cài dependencies, chạy migrations/seed database và khởi động ứng dụng.<br>- Nếu gặp lỗi, kết hợp AI phân tích log nhưng không đưa giá trị secret vào prompt. | Thành viên mới (Product Owner hướng dẫn) | Ứng dụng chạy được trên máy cá nhân, test local pass | **Day 1** (Buổi chiều) |
-| 4 | **Xác nhận chạy thành công trên máy (Local Run)**<br>- Thành viên mới chạy thử trực tiếp cho Product Owner thấy ứng dụng hoạt động tốt trên `localhost`.<br>- Nếu phát hiện tài liệu `README.md` bị thiếu/sai bước: thành viên mới mở PR cập nhật lại tài liệu ngay. | Thành viên mới + Product Owner | Xác nhận hoàn tất chạy local trong 24 giờ | **Day 1** (Trước 17:30) |
-| 5 | **Giao việc & Thực hiện First Task**<br>- Product Owner chọn và giao 1 task nhỏ, cô lập trên Board dự án.<br>- Thành viên mới tạo branch đúng chuẩn, kết hợp AI hỗ trợ sinh test/refactor và tự kiểm thử kỹ lưỡng. | Product Owner (Giao) + Thành viên mới (Làm) | Branch code sạch, vượt qua kiểm thử cá nhân | **Day 2** (Buổi sáng) |
-| 6 | **Mở Pull Request & Code Review**<br>- Thành viên mới mở PR kèm mô tả chi tiết, bằng chứng kiểm thử (ảnh chụp/video).<br>- Product Owner review, hướng dẫn chuẩn hóa convention và merge PR vào nhánh phát triển. | Thành viên mới + Product Owner | Pull Request đầu tiên được review và merge thành công | **Day 2** (Trước 17:30) |
-| 7 | **Đánh giá hoàn tất & Bắt nhịp Sprint**<br>- Họp 15 phút rà soát kết quả tiếp nhận, giải đáp các câu hỏi còn tồn đọng.<br>- Product Owner xác nhận hoàn tất checklist và chính thức phân bổ công việc vào Sprint tiếp theo. | Product Owner + Thành viên mới | Ký duyệt hoàn tất tiếp nhận, thành viên vào Sprint chính thức | **Day 3** (Đầu giờ sáng) |
+### 1. Chuẩn bị quyền & tài nguyên
+
+**Ai làm:** Product Owner · **Đầu ra:** Quyền truy cập và hướng dẫn cấu hình local đã sẵn sàng · **Timeline:** **Day 0** (Trước ngày gia nhập 1 ngày)
+
+- Rà soát danh mục tài nguyên cần cấp.
+- Chuẩn bị quyền truy cập GitHub Repo, group Telegram, Board dự án và 1Password vault chứa secrets của môi trường development.
+- Kiểm tra `.env.example` đầy đủ và `.env` đã nằm trong `.gitignore`.
+
+### 2. Giới thiệu dự án & Cấp quyền
+
+**Ai làm:** Product Owner + Thành viên mới · **Đầu ra:** Thành viên truy cập đủ tài nguyên và nắm bối cảnh · **Timeline:** **Day 1** (Trước 10:00 sáng)
+
+- Add thành viên vào Group/Topic Telegram dự án và giới thiệu với team.
+- Cấp quyền GitHub, Board và kho secrets development cần thiết.
+- Tổ chức buổi giới thiệu tổng quan (30–45 phút) về mục tiêu dự án, khách hàng, timeline và kiến trúc hệ thống.
+
+### 3. Cài đặt môi trường dưới sự hướng dẫn của Product Owner
+
+**Ai làm:** Thành viên mới (Product Owner hướng dẫn) · **Đầu ra:** Ứng dụng chạy được trên máy cá nhân, test local pass · **Timeline:** **Day 1** (Buổi chiều)
+
+- Product Owner hướng dẫn quy trình cài đặt local theo `README.md`.
+- Thành viên mới clone repo, copy `.env.example` thành `.env`, điền giá trị từ nguồn secrets được cấp, cài dependencies, chạy migrations/seed database và khởi động ứng dụng.
+- Nếu gặp lỗi, kết hợp AI phân tích log nhưng không đưa giá trị secret vào prompt.
+
+### 4. Xác nhận chạy thành công trên máy (Local Run)
+
+**Ai làm:** Thành viên mới + Product Owner · **Đầu ra:** Xác nhận hoàn tất chạy local trong 24 giờ · **Timeline:** **Day 1** (Trước 17:30)
+
+- Thành viên mới chạy thử trực tiếp cho Product Owner thấy ứng dụng hoạt động tốt trên `localhost`.
+- Nếu phát hiện tài liệu `README.md` bị thiếu/sai bước: thành viên mới mở PR cập nhật lại tài liệu ngay.
+
+### 5. Giao việc & Thực hiện First Task
+
+**Ai làm:** Product Owner (Giao) + Thành viên mới (Làm) · **Đầu ra:** Branch code sạch, vượt qua kiểm thử cá nhân · **Timeline:** **Day 2** (Buổi sáng)
+
+- Product Owner chọn và giao 1 task nhỏ, cô lập trên Board dự án.
+- Thành viên mới tạo branch đúng chuẩn, kết hợp AI hỗ trợ sinh test/refactor và tự kiểm thử kỹ lưỡng.
+
+### 6. Mở Pull Request & Code Review
+
+**Ai làm:** Thành viên mới + Product Owner · **Đầu ra:** Pull Request đầu tiên được review và merge thành công · **Timeline:** **Day 2** (Trước 17:30)
+
+- Thành viên mới mở PR kèm mô tả chi tiết, bằng chứng kiểm thử (ảnh chụp/video).
+- Product Owner review, hướng dẫn chuẩn hóa convention và merge PR vào nhánh phát triển.
+
+### 7. Đánh giá hoàn tất & Bắt nhịp Sprint
+
+**Ai làm:** Product Owner + Thành viên mới · **Đầu ra:** Ký duyệt hoàn tất tiếp nhận, thành viên vào Sprint chính thức · **Timeline:** **Day 3** (Đầu giờ sáng)
+
+- Họp 15 phút rà soát kết quả tiếp nhận, giải đáp các câu hỏi còn tồn đọng.
+- Product Owner xác nhận hoàn tất checklist và chính thức phân bổ công việc vào Sprint tiếp theo.
 
 ---
 

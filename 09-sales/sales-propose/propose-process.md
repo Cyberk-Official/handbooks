@@ -2,7 +2,7 @@
 type: sales
 tags: [sales, process, proposal, pricing, contract, handover]
 created-date: 2026-12-06
-updated-date: 2026-12-06
+updated-date: 2026-12-08
 author: anderson
 status: Nháp
 ---
@@ -56,12 +56,29 @@ flowchart LR
 
 ## Steps
 
-| # | Việc làm | Ai làm | Đầu ra | Timeline |
-|---|----------|--------|--------|----------|
-| 1 | **PREPARE — Chuẩn bị proposal:** gửi team kỹ thuật đầu vào: client note (MEDDIC, nỗi lo của khách), ghi chú buổi gặp, góp ý của khách trên concept, PRD nếu có, gói dịch vụ dự kiến và ngân sách khách đã nói. Nhận file proposal, đọc kỹ: phạm vi viết bằng lời của khách, có phần không làm, timeline, team, giá, rủi ro. Chỗ nào khách sẽ hỏi mà file chưa trả lời thì gửi lại team sửa. Anderson duyệt giá. Tập trình bày một lượt, có người đóng vai khách mặc cả | Sales, team kỹ thuật làm file, Anderson duyệt giá | File proposal đã duyệt. Một lượt tập trình bày | Đầu vào: trong ngày sau MEET. File: 2 ngày làm việc. Tập: trước buổi họp |
-| 2 | **PRESENT — Trình bày proposal:** buổi họp 45 phút, share màn hình file proposal. Đi theo thứ tự: nhắc lại vấn đề của khách, phạm vi (mở lại concept nếu có), timeline và team, rồi mới tới giá. Trả lời theo Q&A playbook. Khách muốn đổi hay mặc cả thì ghi lại, không chốt giá mới ngay trong buổi họp | Sales, principal dev nếu cần | Khách đồng ý phương án, hoặc danh sách điều chỉnh | Buổi họp 45 phút |
-| 3 | **CONFIRM — Xác nhận bằng văn bản và ký:** khách đồng ý thì gửi email xác nhận ngay trong ngày (CC Anderson): phạm vi, giá, timeline, điều khoản thanh toán. Khách reply xác nhận. Gửi hợp đồng và hóa đơn cọc. Khách muốn điều chỉnh thì nhờ team sửa file và gửi lại trong 24 giờ | Sales, Anderson duyệt hợp đồng | Email khách xác nhận. Hợp đồng đã ký. Khách đã trả cọc | Email: trong ngày. Hợp đồng: trong 3 ngày làm việc |
-| 4 | **HANDOVER — Bàn giao cho PO:** gửi PO gói bàn giao: client note, file proposal đã ký, hợp đồng, concept và 3 báo cáo, Q&A playbook, danh sách điều đã hứa với khách và điều khách lo nhất. Giới thiệu PO trong nhóm chat. Cập nhật tab Audit. PO bắt đầu [Internal Planning](../../05-product-owner/po-planning/planning-process.md) rồi [Kick-off](../../05-product-owner/po-kick-off/kick-off-process.md) | Sales, PO | PO đã nhận đủ gói bàn giao. Khách đã gặp PO trong nhóm chat | Trong ngày nhận cọc |
+### 1. PREPARE — Chuẩn bị proposal
+
+**Ai làm:** Sales, team kỹ thuật làm file, Anderson duyệt giá · **Đầu ra:** File proposal đã duyệt. Một lượt tập trình bày · **Timeline:** Đầu vào: trong ngày sau MEET. File: 2 ngày làm việc. Tập: trước buổi họp
+
+- gửi team kỹ thuật đầu vào: client note (MEDDIC, nỗi lo của khách), ghi chú buổi gặp, góp ý của khách trên concept, PRD nếu có, gói dịch vụ dự kiến và ngân sách khách đã nói. Nhận file proposal, đọc kỹ: phạm vi viết bằng lời của khách, có phần không làm, timeline, team, giá, rủi ro. Chỗ nào khách sẽ hỏi mà file chưa trả lời thì gửi lại team sửa. Anderson duyệt giá. Tập trình bày một lượt, có người đóng vai khách mặc cả
+
+### 2. PRESENT — Trình bày proposal
+
+**Ai làm:** Sales, principal dev nếu cần · **Đầu ra:** Khách đồng ý phương án, hoặc danh sách điều chỉnh · **Timeline:** Buổi họp 45 phút
+
+- buổi họp 45 phút, share màn hình file proposal. Đi theo thứ tự: nhắc lại vấn đề của khách, phạm vi (mở lại concept nếu có), timeline và team, rồi mới tới giá. Trả lời theo Q&A playbook. Khách muốn đổi hay mặc cả thì ghi lại, không chốt giá mới ngay trong buổi họp
+
+### 3. CONFIRM — Xác nhận bằng văn bản và ký
+
+**Ai làm:** Sales, Anderson duyệt hợp đồng · **Đầu ra:** Email khách xác nhận. Hợp đồng đã ký. Khách đã trả cọc · **Timeline:** Email: trong ngày. Hợp đồng: trong 3 ngày làm việc
+
+- khách đồng ý thì gửi email xác nhận ngay trong ngày (CC Anderson): phạm vi, giá, timeline, điều khoản thanh toán. Khách reply xác nhận. Gửi hợp đồng và hóa đơn cọc. Khách muốn điều chỉnh thì nhờ team sửa file và gửi lại trong 24 giờ
+
+### 4. HANDOVER — Bàn giao cho PO
+
+**Ai làm:** Sales, PO · **Đầu ra:** PO đã nhận đủ gói bàn giao. Khách đã gặp PO trong nhóm chat · **Timeline:** Trong ngày nhận cọc
+
+- gửi PO gói bàn giao: client note, file proposal đã ký, hợp đồng, concept và 3 báo cáo, Q&A playbook, danh sách điều đã hứa với khách và điều khách lo nhất. Giới thiệu PO trong nhóm chat. Cập nhật tab Audit. PO bắt đầu [Internal Planning](../../05-product-owner/po-planning/planning-process.md) rồi [Kick-off](../../05-product-owner/po-kick-off/kick-off-process.md)
 
 📝 TODO: điều khoản thanh toán mặc định (tỷ lệ cọc, các mốc thanh toán). Anderson chốt, ghi vào `marketing/services/`.
 

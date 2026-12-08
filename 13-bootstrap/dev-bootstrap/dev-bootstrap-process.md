@@ -2,7 +2,7 @@
 type: process
 tags: [bootstrap, setup, project-kickoff, developer, cto]
 created-date: 2026-09-06
-updated-date: 2026-11-30
+updated-date: 2026-12-08
 author: anderson
 status: Nháp
 ---
@@ -65,67 +65,133 @@ Có nguy cơ trễ ngày 7 → CTO báo Anderson, đề xuất cắt bớt phạ
 
 ### Milestone 0 — Chuẩn bị (Ngày 1 sáng)
 
-| # | Việc làm | Ai làm | Đầu ra |
-|---|----------|--------|--------|
-| 0.0 | Nhận lại concept từ lúc bidding: repo, phần đã chạy, những gì khách đã góp ý | Team Asimov | Danh sách phần giữ lại và phần cần dựng thêm |
-| 0.1 | Đọc PRD/BRD, liệt kê các entity chính (User, Product, Order...) | CTO + Team Asimov | Danh sách entities |
-| 0.2 | Chọn tech stack dứt khoát — không thay đổi sau bước này | CTO | Tech stack document |
-| 0.3 | Tạo repository theo chuẩn ([dev-new-repo](../dev-new-repo/dev-new-repo-process.md)) | Team Asimov | Repo live trên GitHub |
-| 0.4 | Setup project từ concept, hoặc từ platform core nếu chưa có concept | Team Asimov | App chạy được |
-| 0.5 | Dựng môi trường **dev, staging, production** và CI/CD deploy tự động lên từng môi trường | Team Asimov | Mỗi lần merge, staging tự cập nhật |
+#### 0.0. Nhận lại concept từ lúc bidding: repo, phần đã chạy, những gì khách đã góp ý
+
+**Ai làm:** Team Asimov · **Đầu ra:** Danh sách phần giữ lại và phần cần dựng thêm
+
+#### 0.1. Đọc PRD/BRD, liệt kê các entity chính (User, Product, Order...)
+
+**Ai làm:** CTO + Team Asimov · **Đầu ra:** Danh sách entities
+
+#### 0.2. Chọn tech stack dứt khoát — không thay đổi sau bước này
+
+**Ai làm:** CTO · **Đầu ra:** Tech stack document
+
+#### 0.3. Tạo repository theo chuẩn ([dev-new-repo](../dev-new-repo/dev-new-repo-process.md))
+
+**Ai làm:** Team Asimov · **Đầu ra:** Repo live trên GitHub
+
+#### 0.4. Setup project từ concept, hoặc từ platform core nếu chưa có concept
+
+**Ai làm:** Team Asimov · **Đầu ra:** App chạy được
+
+#### 0.5. Dựng môi trường **dev, staging, production** và CI/CD deploy tự động lên từng môi trường
+
+**Ai làm:** Team Asimov · **Đầu ra:** Mỗi lần merge, staging tự cập nhật
 
 ### Milestone 1 — Database & Architecture (Ngày 1–2)
 
-| # | Việc làm | Ai làm | Đầu ra |
-|---|----------|--------|--------|
-| 1.1 | Vẽ **ERD** (Entity Relationship Diagram) — tất cả bảng, quan hệ, index | Team Asimov | ERD file (dbdiagram.io hoặc tương đương) |
-| 1.2 | Review ERD với CTO — duyệt trước khi code | CTO | ERD đã duyệt |
-| 1.3 | Viết **Database Schema** (migration files) từ ERD đã duyệt | Team Asimov | Migration files commit |
-| 1.4 | Chạy migration thành công trên local | Team Asimov | DB local có đầy đủ bảng |
-| 1.5 | Setup **seed data** tối thiểu — đủ để test | Team Asimov | Seed script hoạt động |
+#### 1.1. Vẽ **ERD** (Entity Relationship Diagram) — tất cả bảng, quan hệ, index
+
+**Ai làm:** Team Asimov · **Đầu ra:** ERD file (dbdiagram.io hoặc tương đương)
+
+#### 1.2. Review ERD với CTO — duyệt trước khi code
+
+**Ai làm:** CTO · **Đầu ra:** ERD đã duyệt
+
+#### 1.3. Viết **Database Schema** (migration files) từ ERD đã duyệt
+
+**Ai làm:** Team Asimov · **Đầu ra:** Migration files commit
+
+#### 1.4. Chạy migration thành công trên local
+
+**Ai làm:** Team Asimov · **Đầu ra:** DB local có đầy đủ bảng
+
+#### 1.5. Setup **seed data** tối thiểu — đủ để test
+
+**Ai làm:** Team Asimov · **Đầu ra:** Seed script hoạt động
 
 ### Milestone 2 — Authentication (Ngày 2–3)
 
-| # | Việc làm | Ai làm | Đầu ra |
-|---|----------|--------|--------|
-| 2.1 | Implement **Authentication** — Register / Login / Logout / Refresh Token | Team Asimov | Auth API chạy được |
-| 2.2 | Setup **Role-based Access Control (RBAC)** — các role từ PRD | Team Asimov | Middleware phân quyền hoạt động |
-| 2.3 | Test auth flow đầy đủ (happy path + error cases) | Team Asimov | Auth tested, không có lỗi cơ bản |
+#### 2.1. Implement **Authentication** — Register / Login / Logout / Refresh Token
+
+**Ai làm:** Team Asimov · **Đầu ra:** Auth API chạy được
+
+#### 2.2. Setup **Role-based Access Control (RBAC)** — các role từ PRD
+
+**Ai làm:** Team Asimov · **Đầu ra:** Middleware phân quyền hoạt động
+
+#### 2.3. Test auth flow đầy đủ (happy path + error cases)
+
+**Ai làm:** Team Asimov · **Đầu ra:** Auth tested, không có lỗi cơ bản
 
 ### Milestone 3 — Admin Panel (Ngày 3–4)
 
-| # | Việc làm | Ai làm | Đầu ra |
-|---|----------|--------|--------|
-| 3.1 | Setup **Admin Panel** — CRUD cho các entity chính | Team Asimov | Admin panel chạy được |
-| 3.2 | Admin có thể login, quản lý users, xem data | Team Asimov | Admin flow hoạt động |
-| 3.3 | Review với CTO | CTO | Duyệt hoặc feedback |
+#### 3.1. Setup **Admin Panel** — CRUD cho các entity chính
+
+**Ai làm:** Team Asimov · **Đầu ra:** Admin panel chạy được
+
+#### 3.2. Admin có thể login, quản lý users, xem data
+
+**Ai làm:** Team Asimov · **Đầu ra:** Admin flow hoạt động
+
+#### 3.3. Review với CTO
+
+**Ai làm:** CTO · **Đầu ra:** Duyệt hoặc feedback
 
 ### Milestone 4 — API Scaffold (Ngày 3–4)
 
-| # | Việc làm | Ai làm | Đầu ra |
-|---|----------|--------|--------|
-| 4.1 | Viết **API scaffold** cho tất cả entity trong ERD — CRUD cơ bản | Team Asimov | API endpoints tồn tại, trả về đúng format |
-| 4.2 | Setup **API documentation** (Swagger / Postman Collection) | Team Asimov | Docs có thể share cho frontend/client |
-| 4.3 | Không cần có business logic — chỉ cần đúng contract (request/response shape) | Team Asimov | Frontend có thể mock data từ API thật |
+#### 4.1. Viết **API scaffold** cho tất cả entity trong ERD — CRUD cơ bản
+
+**Ai làm:** Team Asimov · **Đầu ra:** API endpoints tồn tại, trả về đúng format
+
+#### 4.2. Setup **API documentation** (Swagger / Postman Collection)
+
+**Ai làm:** Team Asimov · **Đầu ra:** Docs có thể share cho frontend/client
+
+#### 4.3. Không cần có business logic — chỉ cần đúng contract (request/response shape)
+
+**Ai làm:** Team Asimov · **Đầu ra:** Frontend có thể mock data từ API thật
 
 ### Milestone 5 — Frontend Foundation (Ngày 4–5)
 
-| # | Việc làm | Ai làm | Đầu ra |
-|---|----------|--------|--------|
-| 5.1 | Setup frontend project, routing, layout chính | Team Asimov | App frontend chạy được |
-| 5.2 | Kết nối frontend với backend — auth flow chạy end-to-end | Team Asimov | Login từ UI → JWT → API hoạt động |
-| 5.3 | Setup các trang skeleton cho từng major feature (chỉ cần UI khung, chưa cần data thật) | Team Asimov | Team frontend có thể làm việc ngay |
+#### 5.1. Setup frontend project, routing, layout chính
+
+**Ai làm:** Team Asimov · **Đầu ra:** App frontend chạy được
+
+#### 5.2. Kết nối frontend với backend — auth flow chạy end-to-end
+
+**Ai làm:** Team Asimov · **Đầu ra:** Login từ UI → JWT → API hoạt động
+
+#### 5.3. Setup các trang skeleton cho từng major feature (chỉ cần UI khung, chưa cần data thật)
+
+**Ai làm:** Team Asimov · **Đầu ra:** Team frontend có thể làm việc ngay
 
 ### Milestone 6 — Documentation & Handover (Ngày 5)
 
-| # | Việc làm | Ai làm | Đầu ra |
-|---|----------|--------|--------|
-| 6.1 | Cập nhật `README.md` — setup guide đầy đủ, ai clone về cũng tự chạy được | Team Asimov | README hoàn chỉnh |
-| 6.2 | Viết **Architecture Decision Record (ADR)** — ghi lại mọi quyết định kiến trúc quan trọng và lý do | CTO | ADR document |
-| 6.3 | Tạo **Environment Setup Guide** — `.env.example` đầy đủ, mô tả từng key | Team Asimov | `.env.example` commit |
-| 6.4 | CTO review toàn bộ codebase — check naming, structure, patterns | CTO | Review comment đã resolved |
-| 6.5 | Demo ngắn cho team (15 phút) — clone, chạy, xem flow | CTO | Mọi developer biết cách chạy |
-| 6.6 | Thông báo PO: Bootstrap xong, sẵn sàng `BUILD` | CTO | PO cập nhật lịch |
+#### 6.1. Cập nhật `README.md` — setup guide đầy đủ, ai clone về cũng tự chạy được
+
+**Ai làm:** Team Asimov · **Đầu ra:** README hoàn chỉnh
+
+#### 6.2. Viết **Architecture Decision Record (ADR)** — ghi lại mọi quyết định kiến trúc quan trọng và lý do
+
+**Ai làm:** CTO · **Đầu ra:** ADR document
+
+#### 6.3. Tạo **Environment Setup Guide** — `.env.example` đầy đủ, mô tả từng key
+
+**Ai làm:** Team Asimov · **Đầu ra:** `.env.example` commit
+
+#### 6.4. CTO review toàn bộ codebase — check naming, structure, patterns
+
+**Ai làm:** CTO · **Đầu ra:** Review comment đã resolved
+
+#### 6.5. Demo ngắn cho team (15 phút) — clone, chạy, xem flow
+
+**Ai làm:** CTO · **Đầu ra:** Mọi developer biết cách chạy
+
+#### 6.6. Thông báo PO: Bootstrap xong, sẵn sàng `BUILD`
+
+**Ai làm:** CTO · **Đầu ra:** PO cập nhật lịch
 
 ---
 

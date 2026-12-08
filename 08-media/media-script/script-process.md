@@ -2,7 +2,7 @@
 type: media
 tags: [media, script, process]
 created-date: 2026-11-28
-updated-date: 2026-11-30
+updated-date: 2026-12-08
 author: anderson
 status: Nháp
 ---
@@ -62,10 +62,19 @@ flowchart LR
 
 ## Steps
 
-| # | Việc làm | Ai làm | Đầu ra |
-|---|----------|--------|--------|
-| 1 | **IDEAS — Nghiên cứu Cyberk, chọn chuyện đáng để kể:** Content Writer không làm dự án, nhưng **tự đi lấy chuyện**: phỏng vấn anh em, xem demo dự án, dự họp (Internal Daily, kick-off, tab Họp), đọc board, Daily Report, group Telegram dự án. Chọn chuyện bằng câu hỏi *"Người ngoài nghe chuyện này có muốn kể lại cho bạn bè không?"* Mỗi chuyện có **thông điệp** (Cyberk muốn người xem nhớ gì) **+ chuyện thật chứng minh**. Viết thành **Tên video** một dòng và làm **phép thử tương cà**: tên đó có khiến người ta muốn bấm vào xem không? Chọn một khung A1–A4. Thêm hàng vào tab SCRIPT: Khung, Tên video, 1–2 câu idea, **Trạng thái** = `Đang lên` | Content Writer | Hàng mới trong tab SCRIPT |
-| 2 | **CONTENT — Ghép video viral và viết kịch bản:**<br>• **Ghép:** tìm trong tab HUNT một video `done` có khung hợp với idea. Ghi link ở dòng `Viral ref` đầu kịch bản<br>• **Viết:** mở **Text per Scence** của video viral, đi từng cảnh: **giữ vai trò của cảnh, viết lại toàn bộ lời bằng chuyện Cyberk**. Theo khung nhịp: **0–3s** hook là một **lời hứa** khớp với Tên video, đánh dấu `[HOOK – KHÔNG ĐỔI]`; **3–15s** bắt đầu giữ lời hứa, show thật; **khoảng mỗi 10–15s** một điểm mới *(gợi ý)*; **cuối** trả lời lời hứa, rồi tới thông điệp **from idea to product in 30 days**. Mỗi SCENE có **Visual**, **VO**, **Sound**; cuối kịch bản có **Production notes** và **Caption idea**<br>• **Đẩy đi:** tự soát checklist, **Trạng thái** = `Đã xong`, ghi lịch quay vào cột ghi chú, gửi link cho VJ qua Telegram | Content Writer | Kịch bản `Đã xong`, VJ đã nhận |
+### 1. IDEAS — Nghiên cứu Cyberk, chọn chuyện đáng để kể
+
+**Ai làm:** Content Writer · **Đầu ra:** Hàng mới trong tab SCRIPT
+
+Content Writer không làm dự án, nhưng **tự đi lấy chuyện**: phỏng vấn anh em, xem demo dự án, dự họp (Internal Daily, kick-off, tab Họp), đọc board, Daily Report, group Telegram dự án. Chọn chuyện bằng câu hỏi *"Người ngoài nghe chuyện này có muốn kể lại cho bạn bè không?"* Mỗi chuyện có **thông điệp** (Cyberk muốn người xem nhớ gì) **+ chuyện thật chứng minh**. Viết thành **Tên video** một dòng và làm **phép thử tương cà**: tên đó có khiến người ta muốn bấm vào xem không? Chọn một khung A1–A4. Thêm hàng vào tab SCRIPT: Khung, Tên video, 1–2 câu idea, **Trạng thái** = `Đang lên`
+
+### 2. CONTENT — Ghép video viral và viết kịch bản
+
+**Ai làm:** Content Writer · **Đầu ra:** Kịch bản `Đã xong`, VJ đã nhận
+
+- **Ghép:** tìm trong tab HUNT một video `done` có khung hợp với idea. Ghi link ở dòng `Viral ref` đầu kịch bản
+- **Viết:** mở **Text per Scence** của video viral, đi từng cảnh: **giữ vai trò của cảnh, viết lại toàn bộ lời bằng chuyện Cyberk**. Theo khung nhịp: **0–3s** hook là một **lời hứa** khớp với Tên video, đánh dấu `[HOOK – KHÔNG ĐỔI]`; **3–15s** bắt đầu giữ lời hứa, show thật; **khoảng mỗi 10–15s** một điểm mới *(gợi ý)*; **cuối** trả lời lời hứa, rồi tới thông điệp **from idea to product in 30 days**. Mỗi SCENE có **Visual**, **VO**, **Sound**; cuối kịch bản có **Production notes** và **Caption idea**
+- **Đẩy đi:** tự soát checklist, **Trạng thái** = `Đã xong`, ghi lịch quay vào cột ghi chú, gửi link cho VJ qua Telegram
 
 > **Xong CONTENT là tự sang PRODUCE.** Kịch bản `Đã xong` là chặng PRODUCE bắt đầu, không cần chờ ai cho phép.
 

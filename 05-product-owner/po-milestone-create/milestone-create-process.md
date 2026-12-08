@@ -2,7 +2,7 @@
 type: delivery
 tags: [process, milestone, estimate, board, google-sheet]
 created-date: 2026-11-26
-updated-date: 2026-12-01
+updated-date: 2026-12-08
 author: anderson
 status: Nháp
 ---
@@ -54,11 +54,29 @@ flowchart LR
 
 ## Steps
 
-| # | Việc làm | Ai làm | Đầu ra | Timeline |
-|---|----------|--------|--------|----------|
-| 1 | **DEFINE — Phân tích yêu cầu & đặt tên Milestone:** PO đọc đầu vào *(proposal, PRD, BRD của Feature Request, hoặc ghi chú buổi Demo)* và trả lời: Milestone này xong thì khách dùng được gì mới? Từ câu trả lời đó, đặt tên theo dạng **đối tượng + việc cần làm** *(VD `Lighter Platform Integration`)*, rồi viết 1–2 câu mô tả phạm vi. Kiểm độ lớn: 1 người hoặc team dưới 5 người làm dưới 1 tuần. Lớn hơn thì tách thành 2 Milestone | PO | **Tên Milestone** + **mô tả phạm vi 1–2 câu** | Ngay khi có đầu vào |
-| 2 | **BREAKDOWN — Tách Milestone thành task:** PO cùng Tech Lead liệt kê các task để hoàn thành Milestone:<br>• Các task cho luồng chạy đúng<br>• Task xử lý lỗi *(dữ liệu sai, server lỗi, giao dịch treo...)*<br>• 1 task UX/UI, ít nhất 1 task QA UI, 1 task QA, 1 task Code Refactor<br>Mỗi task không quá 4 tiếng, tên task = hành động + đối tượng, khách đọc là hiểu. Mỗi task truy ngược được về một yêu cầu trong đầu vào *(BR-XXX, mục In Scope)*. Có thể dùng [AI Instruction tách task](./template/milestone-create-ai-instruction.md) để có bản nháp, rồi soát theo [cẩm nang](./milestone-create-handbook.md#dùng-ai-tách-task-từ-brd--po-và-tech-lead-chốt-lại) | PO + Tech Lead | **Danh sách task** của Milestone | Sau DEFINE |
-| 3 | **ESTIMATE — Ước lượng số giờ:** PO ngồi cùng Tech Lead đi qua từng task, ghi số giờ vào cột **Estimate (h)**, rồi cộng tổng giờ của cả Milestone. Ghi **số giờ thật, chưa cộng buffer** — buffer cộng ở bước báo giá *(VD bước Estimate của [Feature Request](../po-feature-request/feature-request-process.md))* | PO + Tech Lead | **Bảng `Milestones · Tasks · Estimate (h)`** + **tổng giờ** của Milestone, sẵn sàng dán vào board hoặc đưa vào proposal | Sau BREAKDOWN |
+### 1. DEFINE — Phân tích yêu cầu & đặt tên Milestone
+
+**Ai làm:** PO · **Đầu ra:** **Tên Milestone** + **mô tả phạm vi 1–2 câu** · **Timeline:** Ngay khi có đầu vào
+
+PO đọc đầu vào *(proposal, PRD, BRD của Feature Request, hoặc ghi chú buổi Demo)* và trả lời: Milestone này xong thì khách dùng được gì mới? Từ câu trả lời đó, đặt tên theo dạng **đối tượng + việc cần làm** *(VD `Lighter Platform Integration`)*, rồi viết 1–2 câu mô tả phạm vi. Kiểm độ lớn: 1 người hoặc team dưới 5 người làm dưới 1 tuần. Lớn hơn thì tách thành 2 Milestone
+
+### 2. BREAKDOWN — Tách Milestone thành task
+
+**Ai làm:** PO + Tech Lead · **Đầu ra:** **Danh sách task** của Milestone · **Timeline:** Sau DEFINE
+
+PO cùng Tech Lead liệt kê các task để hoàn thành Milestone:
+
+- Các task cho luồng chạy đúng
+- Task xử lý lỗi *(dữ liệu sai, server lỗi, giao dịch treo...)*
+- 1 task UX/UI, ít nhất 1 task QA UI, 1 task QA, 1 task Code Refactor
+
+Mỗi task không quá 4 tiếng, tên task = hành động + đối tượng, khách đọc là hiểu. Mỗi task truy ngược được về một yêu cầu trong đầu vào *(BR-XXX, mục In Scope)*. Có thể dùng [AI Instruction tách task](./template/milestone-create-ai-instruction.md) để có bản nháp, rồi soát theo [cẩm nang](./milestone-create-handbook.md#dùng-ai-tách-task-từ-brd--po-và-tech-lead-chốt-lại)
+
+### 3. ESTIMATE — Ước lượng số giờ
+
+**Ai làm:** PO + Tech Lead · **Đầu ra:** **Bảng `Milestones · Tasks · Estimate (h)`** + **tổng giờ** của Milestone, sẵn sàng dán vào board hoặc đưa vào proposal · **Timeline:** Sau BREAKDOWN
+
+PO ngồi cùng Tech Lead đi qua từng task, ghi số giờ vào cột **Estimate (h)**, rồi cộng tổng giờ của cả Milestone. Ghi **số giờ thật, chưa cộng buffer** — buffer cộng ở bước báo giá *(VD bước Estimate của [Feature Request](../po-feature-request/feature-request-process.md))*
 
 ---
 

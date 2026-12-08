@@ -2,7 +2,7 @@
 type: process
 tags: [solana, smart-contract, process, developer]
 created-date: 2026-11-19
-updated-date: 2026-11-30
+updated-date: 2026-12-08
 author: anderson
 status: Nháp
 ---
@@ -89,12 +89,31 @@ Một vai có thể do người hoặc AI session đảm nhận, và một ngư�
 
 > *Account trước, code sau*
 
-| # | Việc làm | Ai làm | Đầu ra | Bằng chứng cần lưu |
-|---|----------|--------|--------|-------------------|
-| 1.1 | Chốt scope và mô hình tin cậy: cái gì nằm on-chain, ai được upgrade / pause / đổi config, program upgradeable hay bất biến | Lead, Owner dự án chốt | Danh sách role và quyền | **Bảng quyết định**: mỗi dòng có lý do, người chốt, ngày |
-| 1.2 | Thiết kế account model: có những account nào, seed PDA, kích thước, ai trả rent, ai được đóng | Lead + Dev | Bảng account | Lý do tách hoặc gộp account |
-| 1.3 | Lập bảng instruction × account: account nào signer, writable; CPI sang program nào; PDA nào ký; event nào | Dev | Bảng instruction × account | — |
-| 1.4 | Viết danh sách bất biến (invariant) và các giả định về runtime, program bên ngoài | Lead | Bất biến có đánh số, danh sách giả định | **Mỗi giả định một nhãn** `[V]` / `[ER]` / `[U]` |
+#### 1.1. Chốt scope và mô hình tin cậy
+
+**Ai làm:** Lead, Owner dự án chốt · **Đầu ra:** Danh sách role và quyền
+
+- Chốt scope và mô hình tin cậy: cái gì nằm on-chain, ai được upgrade / pause / đổi config, program upgradeable hay bất biến
+- **Bằng chứng cần lưu:** **Bảng quyết định**: mỗi dòng có lý do, người chốt, ngày
+
+#### 1.2. Thiết kế account model
+
+**Ai làm:** Lead + Dev · **Đầu ra:** Bảng account
+
+- Thiết kế account model: có những account nào, seed PDA, kích thước, ai trả rent, ai được đóng
+- **Bằng chứng cần lưu:** Lý do tách hoặc gộp account
+
+#### 1.3. Lập bảng instruction × account
+
+**Ai làm:** Dev · **Đầu ra:** Bảng instruction × account
+
+- Lập bảng instruction × account: account nào signer, writable; CPI sang program nào; PDA nào ký; event nào
+
+#### 1.4. Viết danh sách bất biến (invariant) và các giả định về runtime, program bên ngoài
+
+**Ai làm:** Lead · **Đầu ra:** Bất biến có đánh số, danh sách giả định
+
+- **Bằng chứng cần lưu:** **Mỗi giả định một nhãn** `[V]` / `[ER]` / `[U]`
 
 **✅ Xong khi:**
 - [ ] Mọi instruction có danh sách account kèm signer / writable
@@ -107,14 +126,42 @@ Một vai có thể do người hoặc AI session đảm nhận, và một ngư�
 
 > *Đo bằng tx thật, đừng tin docs*
 
-| # | Việc làm | Ai làm | Đầu ra | Bằng chứng cần lưu |
-|---|----------|--------|--------|-------------------|
-| 2.1 | Viết câu hỏi spike từ các giả định `[ER]` / `[U]`: tx có vừa không, bao nhiêu account, bao nhiêu CU, CPI sâu mấy tầng, program bên ngoài có trên devnet không | Lead | Danh sách câu hỏi | — |
-| 2.2 | Dựng harness trên fork mainnet, gửi tx thật, đo byte / account / CU / rent | Dev | Báo cáo số đo | **File số đo thô + lệnh chạy lại**, mỗi số một nhãn |
-| 2.3 | Kiểm giới hạn runtime và hành vi của dependency từ source hoặc on-chain, đối chiếu [bảng giới hạn](./solana-runtime-limits-reference.md) | Dev | Bảng claim: đúng / sai / đã đổi | Link source tại commit, hoặc kết quả RPC kèm slot |
-| 2.4 | Thử toolchain: build, test runner, fuzzer có chạy được đúng kiến trúc sBPF và version toolchain sẽ deploy không | Dev | Stack đã chọn kèm version, danh sách gotcha | Kết quả thử trên một program nhỏ có bug cài sẵn |
-| 2.5 | Sửa doc thiết kế theo số đo | Lead | Doc thiết kế bản mới | Mỗi phát hiện kèm một dòng "sửa ở đâu trong doc" |
-| 2.6 | Review phản biện doc thiết kế + báo cáo spike | Reviewer | Finding theo mức độ | **Bảng triage**: sửa / không sửa kèm lý do / hỏi owner |
+#### 2.1. Viết câu hỏi spike từ các giả định `[ER]` / `[U]`
+
+**Ai làm:** Lead · **Đầu ra:** Danh sách câu hỏi
+
+- Viết câu hỏi spike từ các giả định `[ER]` / `[U]`: tx có vừa không, bao nhiêu account, bao nhiêu CU, CPI sâu mấy tầng, program bên ngoài có trên devnet không
+
+#### 2.2. Dựng harness trên fork mainnet, gửi tx thật, đo byte / account / CU / rent
+
+**Ai làm:** Dev · **Đầu ra:** Báo cáo số đo
+
+- **Bằng chứng cần lưu:** **File số đo thô + lệnh chạy lại**, mỗi số một nhãn
+
+#### 2.3. Kiểm giới hạn runtime và hành vi của dependency từ source hoặc on-chain, đối chiếu [bảng giới hạn](./solana-runtime-limits-reference.md)
+
+**Ai làm:** Dev · **Đầu ra:** Bảng claim: đúng / sai / đã đổi
+
+- **Bằng chứng cần lưu:** Link source tại commit, hoặc kết quả RPC kèm slot
+
+#### 2.4. Thử toolchain
+
+**Ai làm:** Dev · **Đầu ra:** Stack đã chọn kèm version, danh sách gotcha
+
+- Thử toolchain: build, test runner, fuzzer có chạy được đúng kiến trúc sBPF và version toolchain sẽ deploy không
+- **Bằng chứng cần lưu:** Kết quả thử trên một program nhỏ có bug cài sẵn
+
+#### 2.5. Sửa doc thiết kế theo số đo
+
+**Ai làm:** Lead · **Đầu ra:** Doc thiết kế bản mới
+
+- **Bằng chứng cần lưu:** Mỗi phát hiện kèm một dòng "sửa ở đâu trong doc"
+
+#### 2.6. Review phản biện doc thiết kế + báo cáo spike
+
+**Ai làm:** Reviewer · **Đầu ra:** Finding theo mức độ
+
+- **Bằng chứng cần lưu:** **Bảng triage**: sửa / không sửa kèm lý do / hỏi owner
 
 **✅ Xong khi:**
 - [ ] Lead đã ký danh sách `[U]` còn lại, mỗi cái kèm lý do không chặn thiết kế
@@ -129,14 +176,44 @@ Một vai có thể do người hoặc AI session đảm nhận, và một ngư�
 
 > *Mỗi instruction có test đường lỗi*
 
-| # | Việc làm | Ai làm | Đầu ra | Bằng chứng cần lưu |
-|---|----------|--------|--------|-------------------|
-| 3.1 | Scaffold và pin toolchain (Rust, Anchor, Solana CLI, platform-tools, kiến trúc sBPF, crate test và fuzz); Makefile, CI, verifiable build, `security.txt` | Dev | Workspace, CI xanh với program rỗng | File pin version trong repo |
-| 3.2 | Code phần lõi trước (state, phân quyền), phần tích hợp sau (CPI, oracle, token) | Dev, Lead review từng PR | Program + IDL | PR nhỏ theo [quy chuẩn Git](../../04-developer/dev-source-code-git/dev-source-code-git-policy.md) |
-| 3.3 | Unit test từng instruction, gồm đường lỗi: sai signer, sai owner, account trùng, số 0 và số max; đo CU | Dev | Bộ unit test | Bảng CU từng instruction |
-| 3.4 | Test trên fork mainnet mọi chỗ gọi program bên ngoài; test giới hạn byte và account của tx ở tầng này | Dev | Bộ fork test | Slot hoặc fixture đã dùng |
-| 3.5 | Fuzz các bất biến ở 1.4, kèm **planted control**: bản build cài sẵn bug để chứng minh fuzzer bắt được | Dev | Harness fuzz, bảng planted control | **Log bắt đủ N/N control**, thời gian bắt chậm nhất |
-| 3.6 | Chạy e2e trên devnet theo runbook; phần phụ thuộc program không có trên devnet thì chạy trên fork | Dev | Runbook chạy từ đầu đến cuối | Log và tx của lần chạy |
+#### 3.1. Scaffold và pin toolchain
+
+**Ai làm:** Dev · **Đầu ra:** Workspace, CI xanh với program rỗng
+
+- Scaffold và pin toolchain (Rust, Anchor, Solana CLI, platform-tools, kiến trúc sBPF, crate test và fuzz); Makefile, CI, verifiable build, `security.txt`
+- **Bằng chứng cần lưu:** File pin version trong repo
+
+#### 3.2. Code phần lõi trước (state, phân quyền), phần tích hợp sau (CPI, oracle, token)
+
+**Ai làm:** Dev, Lead review từng PR · **Đầu ra:** Program + IDL
+
+- **Bằng chứng cần lưu:** PR nhỏ theo [quy chuẩn Git](../../04-developer/dev-source-code-git/dev-source-code-git-policy.md)
+
+#### 3.3. Unit test từng instruction, gồm đường lỗi
+
+**Ai làm:** Dev · **Đầu ra:** Bộ unit test
+
+- Unit test từng instruction, gồm đường lỗi: sai signer, sai owner, account trùng, số 0 và số max; đo CU
+- **Bằng chứng cần lưu:** Bảng CU từng instruction
+
+#### 3.4. Test trên fork mainnet mọi chỗ gọi program bên ngoài; test giới hạn byte và account của tx ở tầng này
+
+**Ai làm:** Dev · **Đầu ra:** Bộ fork test
+
+- **Bằng chứng cần lưu:** Slot hoặc fixture đã dùng
+
+#### 3.5. Fuzz các bất biến ở 1.4, kèm **planted control**
+
+**Ai làm:** Dev · **Đầu ra:** Harness fuzz, bảng planted control
+
+- Fuzz các bất biến ở 1.4, kèm **planted control**: bản build cài sẵn bug để chứng minh fuzzer bắt được
+- **Bằng chứng cần lưu:** **Log bắt đủ N/N control**, thời gian bắt chậm nhất
+
+#### 3.6. Chạy e2e trên devnet theo runbook; phần phụ thuộc program không có trên devnet thì chạy trên fork
+
+**Ai làm:** Dev · **Đầu ra:** Runbook chạy từ đầu đến cuối
+
+- **Bằng chứng cần lưu:** Log và tx của lần chạy
 
 **✅ Xong khi:**
 - [ ] CI xanh trên bản build cùng kiến trúc sBPF và cùng version toolchain với bản sẽ deploy
@@ -151,13 +228,36 @@ Một vai có thể do người hoặc AI session đảm nhận, và một ngư�
 
 > *Người viết không tự duyệt*
 
-| # | Việc làm | Ai làm | Đầu ra | Bằng chứng cần lưu |
-|---|----------|--------|--------|-------------------|
-| 4.1 | Đóng băng code program tại một commit pin; viết brief: scope, spec cần đọc, các claim cần kiểm, ngôn từ trung tính | Lead | Brief + commit pin | Hash commit |
-| 4.2 | Review độc lập: mỗi reviewer một bản, không đọc bản của nhau | Reviewer | Báo cáo finding, `file:dòng` tại pin | **Hash của từng báo cáo** trước khi gộp |
-| 4.3 | Gộp finding, triage: sửa / không sửa kèm lý do / hỏi owner | Lead | Bảng finding đã gộp | Finding nào do mấy reviewer tìm ra |
-| 4.4 | Fix | Dev | Commit fix | Test tái hiện lỗi, hoặc planted control mới cho finding đó |
-| 4.5 | Verify lại: reviewer kiểm chính các bản fix. Còn finding mới thì quay lại 4.4 | Reviewer | Báo cáo verify | Kết luận từng finding: đã đóng / chưa đóng |
+#### 4.1. Đóng băng code program tại một commit pin; viết brief
+
+**Ai làm:** Lead · **Đầu ra:** Brief + commit pin
+
+- Đóng băng code program tại một commit pin; viết brief: scope, spec cần đọc, các claim cần kiểm, ngôn từ trung tính
+- **Bằng chứng cần lưu:** Hash commit
+
+#### 4.2. Review độc lập: mỗi reviewer một bản, không đọc bản của nhau
+
+**Ai làm:** Reviewer · **Đầu ra:** Báo cáo finding, `file:dòng` tại pin
+
+- **Bằng chứng cần lưu:** **Hash của từng báo cáo** trước khi gộp
+
+#### 4.3. Gộp finding, triage: sửa / không sửa kèm lý do / hỏi owner
+
+**Ai làm:** Lead · **Đầu ra:** Bảng finding đã gộp
+
+- **Bằng chứng cần lưu:** Finding nào do mấy reviewer tìm ra
+
+#### 4.4. Fix
+
+**Ai làm:** Dev · **Đầu ra:** Commit fix
+
+- **Bằng chứng cần lưu:** Test tái hiện lỗi, hoặc planted control mới cho finding đó
+
+#### 4.5. Verify lại: reviewer kiểm chính các bản fix. Còn finding mới thì quay lại 4.4
+
+**Ai làm:** Reviewer · **Đầu ra:** Báo cáo verify
+
+- **Bằng chứng cần lưu:** Kết luận từng finding: đã đóng / chưa đóng
 
 **✅ Xong khi:**
 - [ ] Không còn finding Critical / High đang mở
@@ -173,15 +273,46 @@ Một vai có thể do người hoặc AI session đảm nhận, và một ngư�
 
 > ⚠️ Bước này chưa có bằng chứng từ dự án thật trên mainnet. Dự án tham chiếu mới deploy devnet (16/11/2026). Các việc mainnet dưới đây dựa trên tài liệu công khai và lệnh CLI đã kiểm, xem [cẩm nang](./dev-solana-contract-handbook.md#launch-deploy-đúng-cái-đã-audit-nghĩa-là-gì).
 
-| # | Việc làm | Ai làm | Đầu ra | Bằng chứng cần lưu |
-|---|----------|--------|--------|-------------------|
-| 5.1 | Build artifact trong Docker bằng `solana-verify` từ **commit đã audit**, trên một checkout sạch | Dev | File `.so` + hash | **Hash, commit, lệnh build** |
-| 5.2 | Diễn tập trên devnet bằng chính artifact đó và đúng cấu trúc multisig sẽ dùng: deploy, khởi tạo state, chuyển authority, propose / approve / execute; chạy smoke test trên artifact | Dev + Lead | Runbook đã chạy thử | Log và tx từng bước |
-| 5.3 | Deploy mainnet từ artifact; đóng buffer thừa | Dev, Lead duyệt | Program ID | Output `solana program show` |
-| 5.4 | Khởi tạo config / state ngay sau deploy, **trước khi chuyển authority** | Dev, Lead duyệt | State đã khởi tạo, các role (admin, pauser…) đúng bảng quyết định | Tx init, nội dung account config |
-| 5.5 | Chuyển upgrade authority sang multisig (hoặc đặt bất biến nếu owner dự án đã chốt ở 1.1), rồi kiểm lại | Lead | Authority đúng bảng quyết định | Output `solana program show` sau khi chuyển |
-| 5.6 | So hash on-chain với hash artifact; đăng ký verified build | Dev | Program đã verify | Hai hash đặt cạnh nhau |
-| 5.7 | Bàn giao | Lead | Bộ bàn giao | — |
+#### 5.1. Build artifact trong Docker bằng `solana-verify` từ **commit đã audit**, trên một checkout sạch
+
+**Ai làm:** Dev · **Đầu ra:** File `.so` + hash
+
+- **Bằng chứng cần lưu:** **Hash, commit, lệnh build**
+
+#### 5.2. Diễn tập trên devnet bằng chính artifact đó và đúng cấu trúc multisig sẽ dùng
+
+**Ai làm:** Dev + Lead · **Đầu ra:** Runbook đã chạy thử
+
+- Diễn tập trên devnet bằng chính artifact đó và đúng cấu trúc multisig sẽ dùng: deploy, khởi tạo state, chuyển authority, propose / approve / execute; chạy smoke test trên artifact
+- **Bằng chứng cần lưu:** Log và tx từng bước
+
+#### 5.3. Deploy mainnet từ artifact; đóng buffer thừa
+
+**Ai làm:** Dev, Lead duyệt · **Đầu ra:** Program ID
+
+- **Bằng chứng cần lưu:** Output `solana program show`
+
+#### 5.4. Khởi tạo config / state ngay sau deploy, **trước khi chuyển authority**
+
+**Ai làm:** Dev, Lead duyệt · **Đầu ra:** State đã khởi tạo, các role (admin, pauser…) đúng bảng quyết định
+
+- **Bằng chứng cần lưu:** Tx init, nội dung account config
+
+#### 5.5. Chuyển upgrade authority sang multisig (hoặc đặt bất biến nếu owner dự án đã chốt ở 1.1), rồi kiểm lại
+
+**Ai làm:** Lead · **Đầu ra:** Authority đúng bảng quyết định
+
+- **Bằng chứng cần lưu:** Output `solana program show` sau khi chuyển
+
+#### 5.6. So hash on-chain với hash artifact; đăng ký verified build
+
+**Ai làm:** Dev · **Đầu ra:** Program đã verify
+
+- **Bằng chứng cần lưu:** Hai hash đặt cạnh nhau
+
+#### 5.7. Bàn giao
+
+**Ai làm:** Lead · **Đầu ra:** Bộ bàn giao
 
 - Artifact mainnet khác artifact devnet (program có cargo feature theo cluster) thì chạy smoke test của artifact mainnet trên fork mainnet trước 5.3.
 - Lệnh init phải được thiết kế từ bước Thiết kế để người ngoài không gọi trước được.

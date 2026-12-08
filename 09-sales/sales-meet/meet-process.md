@@ -2,7 +2,7 @@
 type: sales
 tags: [sales, process, first-call, demo, spin, meddic]
 created-date: 2026-12-06
-updated-date: 2026-12-06
+updated-date: 2026-12-08
 author: anderson
 status: Nháp
 ---
@@ -54,12 +54,29 @@ flowchart LR
 
 ## Steps
 
-| # | Việc làm | Ai làm | Đầu ra | Timeline |
-|---|----------|--------|--------|----------|
-| 1 | **GREET — Chào hỏi và mời khách kể:** đây là lần đầu hai bên gặp nhau. Chào hỏi, giới thiệu ngắn những người bên Cyberk có mặt (tên và vai trò, một câu mỗi người). Không giới thiệu công ty, broker đã làm việc đó. Mời khách giới thiệu về họ, vấn đề họ gặp và ý tưởng sản phẩm | Sales | Khách đã kể vấn đề và ý tưởng bằng lời của họ | 5–10 phút đầu |
-| 2 | **SHOW — Cho khách thấy:** có demo thì gửi link concept vào chat, để khách tự bấm, Sales im lặng và chỉ trả lời khi được hỏi. Không demo thì nói nhịp làm việc ngày/tuần/tháng, một đầu mối PO, và mở 2–3 sản phẩm đã ship gần với bài toán của khách | Sales, principal dev nếu có demo | Khách đã tự bấm demo, hoặc đã xem sản phẩm thật | 10–20 phút |
-| 3 | **LISTEN — Lắng nghe và lấp MEDDIC:** hỏi "What feels right, and what feels wrong?" (có demo). Hỏi bộ câu SPIN, ưu tiên người ra quyết định và quy trình duyệt. Trả lời câu hỏi của khách theo Q&A playbook. Câu chưa trả lời được thì ghi lại, hẹn trả lời bằng văn bản | Sales | Góp ý của khách. Câu trả lời cho các ô MEDDIC. Danh sách câu hỏi còn nợ | Phần lớn thời gian còn lại |
-| 4 | **BOOK — Chốt bước tiếp theo:** không báo giá. Chốt lịch PROPOSE có ngày giờ. Sau buổi gặp: cập nhật MEDDIC trong client note, gửi tài liệu, trả lời câu còn nợ, cập nhật playbook ngành trong `example/` | Sales, AI soạn nháp | Lịch PROPOSE. Client note cập nhật. Tin nhắn sau buổi gặp kèm link và báo cáo, hoặc PRD nháp | Lịch: cuối buổi gặp. Tài liệu và câu trả lời: trong 24 giờ |
+### 1. GREET — Chào hỏi và mời khách kể
+
+**Ai làm:** Sales · **Đầu ra:** Khách đã kể vấn đề và ý tưởng bằng lời của họ · **Timeline:** 5–10 phút đầu
+
+- đây là lần đầu hai bên gặp nhau. Chào hỏi, giới thiệu ngắn những người bên Cyberk có mặt (tên và vai trò, một câu mỗi người). Không giới thiệu công ty, broker đã làm việc đó. Mời khách giới thiệu về họ, vấn đề họ gặp và ý tưởng sản phẩm
+
+### 2. SHOW — Cho khách thấy
+
+**Ai làm:** Sales, principal dev nếu có demo · **Đầu ra:** Khách đã tự bấm demo, hoặc đã xem sản phẩm thật · **Timeline:** 10–20 phút
+
+- có demo thì gửi link concept vào chat, để khách tự bấm, Sales im lặng và chỉ trả lời khi được hỏi. Không demo thì nói nhịp làm việc ngày/tuần/tháng, một đầu mối PO, và mở 2–3 sản phẩm đã ship gần với bài toán của khách
+
+### 3. LISTEN — Lắng nghe và lấp MEDDIC
+
+**Ai làm:** Sales · **Đầu ra:** Góp ý của khách. Câu trả lời cho các ô MEDDIC. Danh sách câu hỏi còn nợ · **Timeline:** Phần lớn thời gian còn lại
+
+- hỏi "What feels right, and what feels wrong?" (có demo). Hỏi bộ câu SPIN, ưu tiên người ra quyết định và quy trình duyệt. Trả lời câu hỏi của khách theo Q&A playbook. Câu chưa trả lời được thì ghi lại, hẹn trả lời bằng văn bản
+
+### 4. BOOK — Chốt bước tiếp theo
+
+**Ai làm:** Sales, AI soạn nháp · **Đầu ra:** Lịch PROPOSE. Client note cập nhật. Tin nhắn sau buổi gặp kèm link và báo cáo, hoặc PRD nháp · **Timeline:** Lịch: cuối buổi gặp. Tài liệu và câu trả lời: trong 24 giờ
+
+- không báo giá. Chốt lịch PROPOSE có ngày giờ. Sau buổi gặp: cập nhật MEDDIC trong client note, gửi tài liệu, trả lời câu còn nợ, cập nhật playbook ngành trong `example/`
 
 📝 TODO: 3 báo cáo của concept (Research, UX/UI, Concept Summary) gửi một lần sau buổi gặp, hay gửi dần? Anderson chốt. Đề xuất: gửi cùng tin nhắn sau buổi gặp.
 

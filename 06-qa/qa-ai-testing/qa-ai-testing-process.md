@@ -2,6 +2,7 @@
 type: qa
 tags: [ai-testing, scenario, run, report, process, workflow]
 created-date: 2026-12-02
+updated-date: 2026-12-08
 author: anderson
 status: Nháp
 ---
@@ -82,36 +83,117 @@ flowchart LR
 
 ### Giai đoạn 1: SCENARIO (phát triển tài liệu test)
 
-| # | Việc | Ai | Đầu ra | Timeline |
-|---|---|---|---|---|
-| 1.1 | **Đọc nguồn:** PRD, user story, Figma, API spec của tính năng | QA | Danh sách hành vi cần kiểm tra | Khi có spec |
-| 1.2 | **Viết scenario** vào test catalogue theo [chuẩn scenario](#chuẩn-một-scenario) (ID, mục tiêu, điều kiện, bước, Expected, check, vai trò, bước nhạy cảm, evidence) | QA | Scenario trạng thái **Draft** | ≤ 1 ngày / tính năng |
-| 1.3 | **Review Expected** với PO/Dev cho những điểm spec chưa rõ | QA + PO/Dev | Expected đã chốt | ≤ 1 ngày |
-| 1.4 | **AI dry-run:** cho AI chạy thử từng scenario mới một lần. Sửa mọi bước AI phải hỏi lại, đoán, hoặc làm sai | QA + AI | Scenario chạy được từ đầu đến cuối | Trước lần RUN đầu tiên |
-| 1.5 | **Confirm:** QA Lead duyệt, chuyển trạng thái sang **Confirmed**. Chỉ scenario Confirmed mới được đưa vào RUN | QA Lead | Scenario **Confirmed** | ≤ 1 ngày |
+#### 1.1. Đọc nguồn
+
+**Ai làm:** QA · **Đầu ra:** Danh sách hành vi cần kiểm tra · **Timeline:** Khi có spec
+
+- PRD, user story, Figma, API spec của tính năng
+
+#### 1.2. Viết scenario
+
+**Ai làm:** QA · **Đầu ra:** Scenario trạng thái **Draft** · **Timeline:** ≤ 1 ngày / tính năng
+
+- Viết scenario vào test catalogue theo [chuẩn scenario](#chuẩn-một-scenario) (ID, mục tiêu, điều kiện, bước, Expected, check, vai trò, bước nhạy cảm, evidence)
+
+#### 1.3. Review Expected
+
+**Ai làm:** QA + PO/Dev · **Đầu ra:** Expected đã chốt · **Timeline:** ≤ 1 ngày
+
+- Review Expected với PO/Dev cho những điểm spec chưa rõ
+
+#### 1.4. AI dry-run
+
+**Ai làm:** QA + AI · **Đầu ra:** Scenario chạy được từ đầu đến cuối · **Timeline:** Trước lần RUN đầu tiên
+
+- cho AI chạy thử từng scenario mới một lần. Sửa mọi bước AI phải hỏi lại, đoán, hoặc làm sai
+
+#### 1.5. Confirm
+
+**Ai làm:** QA Lead · **Đầu ra:** Scenario **Confirmed** · **Timeline:** ≤ 1 ngày
+
+- QA Lead duyệt, chuyển trạng thái sang **Confirmed**. Chỉ scenario Confirmed mới được đưa vào RUN
 
 ### Giai đoạn 2: RUN (chạy test, phát hiện lỗi, thu thập vấn đề)
 
-| # | Việc | Ai | Đầu ra | Timeline |
-|---|---|---|---|---|
-| 2.1 | **Chốt scope:** chọn các scenario Confirmed sẽ chạy (toàn bộ, theo khu vực, hoặc chỉ re-test) | QA Lead | Danh sách scenario của lần RUN | Trước khi chạy |
-| 2.2 | **Chuẩn bị:** môi trường (URL user app, admin portal), tài khoản test, dữ liệu ban đầu (ghi lại số dư đầu kỳ), mỗi vai trò một tab trình duyệt; tạo thư mục lần chạy `<client>-<yyyy-mm-dd>/` | QA | Môi trường sẵn sàng | ≤ 30 phút |
-| 2.3 | **Chạy:** orchestrator chia scenario thành các block, runner thao tác. Khi tới **bước nhạy cảm**, runner dừng và QA tự làm | AI + QA | Kết quả từng scenario | Theo lần RUN |
-| 2.4 | **Thu thập:** với mỗi scenario ghi Actual, kết quả từng check, 1–4 ảnh (khoanh vùng phần tử được kiểm tra), ghi chú; ghi token và thời gian chạy | AI | Run log + ảnh | Trong lúc chạy |
-| 2.5 | **Xử lý bất thường** theo [Exceptions](#exceptions): chạy lại khi flow lệch, đánh dấu Blocked khi môi trường lỗi, **dừng và báo ngay** khi gặp P0 | AI + QA | Kết quả cuối của từng scenario | Ngay khi xảy ra |
-| 2.6 | **Khoá kết quả:** QA soát nhanh run log: đủ scenario, đủ ảnh, không ảnh nào lộ dữ liệu nhạy cảm | QA | Run log đã khoá | ≤ 30 phút sau khi chạy xong |
+#### 2.1. Chốt scope
+
+**Ai làm:** QA Lead · **Đầu ra:** Danh sách scenario của lần RUN · **Timeline:** Trước khi chạy
+
+- chọn các scenario Confirmed sẽ chạy (toàn bộ, theo khu vực, hoặc chỉ re-test)
+
+#### 2.2. Chuẩn bị
+
+**Ai làm:** QA · **Đầu ra:** Môi trường sẵn sàng · **Timeline:** ≤ 30 phút
+
+- môi trường (URL user app, admin portal), tài khoản test, dữ liệu ban đầu (ghi lại số dư đầu kỳ), mỗi vai trò một tab trình duyệt; tạo thư mục lần chạy `<client>-<yyyy-mm-dd>/`
+
+#### 2.3. Chạy
+
+**Ai làm:** AI + QA · **Đầu ra:** Kết quả từng scenario · **Timeline:** Theo lần RUN
+
+- orchestrator chia scenario thành các block, runner thao tác. Khi tới **bước nhạy cảm**, runner dừng và QA tự làm
+
+#### 2.4. Thu thập
+
+**Ai làm:** AI · **Đầu ra:** Run log + ảnh · **Timeline:** Trong lúc chạy
+
+- với mỗi scenario ghi Actual, kết quả từng check, 1–4 ảnh (khoanh vùng phần tử được kiểm tra), ghi chú; ghi token và thời gian chạy
+
+#### 2.5. Xử lý bất thường
+
+**Ai làm:** AI + QA · **Đầu ra:** Kết quả cuối của từng scenario · **Timeline:** Ngay khi xảy ra
+
+- Xử lý bất thường theo [Exceptions](#exceptions): chạy lại khi flow lệch, đánh dấu Blocked khi môi trường lỗi, **dừng và báo ngay** khi gặp P0
+
+#### 2.6. Khoá kết quả
+
+**Ai làm:** QA · **Đầu ra:** Run log đã khoá · **Timeline:** ≤ 30 phút sau khi chạy xong
+
+- QA soát nhanh run log: đủ scenario, đủ ảnh, không ảnh nào lộ dữ liệu nhạy cảm
 
 ### Giai đoạn 3: REPORT (tổng hợp thành Bug, báo cáo khách)
 
-| # | Việc | Ai | Đầu ra | Timeline |
-|---|---|---|---|---|
-| 3.1 | **Phân loại thành Bug:** mỗi Fail → một issue; mỗi Observation đáng báo → một issue. Gán mã `<CODE>-NN` và severity theo [sổ tay severity](../qa-bugs-handling/bug-severity-sla-handbook.md) | AI đề xuất, QA chốt | Issues register | ≤ 1 giờ |
-| 3.2 | **Log bug:** tạo GitHub issue cho mọi P0/P1 (và P2/P3 nếu dự án yêu cầu) theo [quy trình log bug](../qa-bugs-logs/qa-bugs-logs-process.md); alert P0/P1 theo [quy trình xử lý bug](../qa-bugs-handling/bug-handling-process.md) | QA | Ticket GitHub | Ngay sau 3.1 |
-| 3.3 | **Báo cáo nội bộ:** `<Client> QA Report <date> (internal).md`, gồm kết quả, issues, token, chi phí, sự cố, bài học, flow cần cập nhật | AI | File `.md` | ≤ 1 giờ sau khi chạy xong |
-| 3.4 | **Báo cáo khách:** dựng `.html` từ [template](https://github.com/cyberk-io/gitbook/blob/main/06-qa/qa-bugs-report/template/template.html) theo [theme.md](../qa-bugs-report/template/theme.md); xuất `.pdf` | AI + QA | `.html` + `.pdf` | ≤ 1 giờ |
-| 3.5 | **Kiểm tra & duyệt:** chạy checklist của theme; PO duyệt verdict và Next steps nếu có P0/P1 | QA + PO | Báo cáo được duyệt | Trong ngày |
-| 3.6 | **Gửi khách** qua team chat chung, kèm tin nhắn tóm tắt | QA | Khách nhận báo cáo | ≤ 1 ngày làm việc sau lần RUN |
-| 3.7 | **Đóng vòng:** đưa "flow cần cập nhật" về giai đoạn SCENARIO; lên lịch re-test các fix | QA | Scenario được cập nhật; lịch re-test | Trong tuần |
+#### 3.1. Phân loại thành Bug
+
+**Ai làm:** AI đề xuất, QA chốt · **Đầu ra:** Issues register · **Timeline:** ≤ 1 giờ
+
+- mỗi Fail → một issue; mỗi Observation đáng báo → một issue. Gán mã `<CODE>-NN` và severity theo [sổ tay severity](../qa-bugs-handling/bug-severity-sla-handbook.md)
+
+#### 3.2. Log bug
+
+**Ai làm:** QA · **Đầu ra:** Ticket GitHub · **Timeline:** Ngay sau 3.1
+
+- tạo GitHub issue cho mọi P0/P1 (và P2/P3 nếu dự án yêu cầu) theo [quy trình log bug](../qa-bugs-logs/qa-bugs-logs-process.md); alert P0/P1 theo [quy trình xử lý bug](../qa-bugs-handling/bug-handling-process.md)
+
+#### 3.3. Báo cáo nội bộ
+
+**Ai làm:** AI · **Đầu ra:** File `.md` · **Timeline:** ≤ 1 giờ sau khi chạy xong
+
+- `<Client> QA Report <date> (internal).md`, gồm kết quả, issues, token, chi phí, sự cố, bài học, flow cần cập nhật
+
+#### 3.4. Báo cáo khách
+
+**Ai làm:** AI + QA · **Đầu ra:** `.html` + `.pdf` · **Timeline:** ≤ 1 giờ
+
+- dựng `.html` từ [template](https://github.com/cyberk-io/gitbook/blob/main/06-qa/qa-bugs-report/template/template.html) theo [theme.md](../qa-bugs-report/template/theme.md); xuất `.pdf`
+
+#### 3.5. Kiểm tra & duyệt
+
+**Ai làm:** QA + PO · **Đầu ra:** Báo cáo được duyệt · **Timeline:** Trong ngày
+
+- chạy checklist của theme; PO duyệt verdict và Next steps nếu có P0/P1
+
+#### 3.6. Gửi khách
+
+**Ai làm:** QA · **Đầu ra:** Khách nhận báo cáo · **Timeline:** ≤ 1 ngày làm việc sau lần RUN
+
+- Gửi khách qua team chat chung, kèm tin nhắn tóm tắt
+
+#### 3.7. Đóng vòng
+
+**Ai làm:** QA · **Đầu ra:** Scenario được cập nhật; lịch re-test · **Timeline:** Trong tuần
+
+- đưa "flow cần cập nhật" về giai đoạn SCENARIO; lên lịch re-test các fix
 
 Chi tiết cách viết và trình bày báo cáo: [qa-bugs-report/](../qa-bugs-report/qa-bugs-report-handbook.md).
 

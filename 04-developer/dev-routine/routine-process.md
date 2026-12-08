@@ -65,11 +65,36 @@ flowchart LR
 
 ## Steps
 
-| Việc làm | Ai làm | Đầu ra |
-|----------|--------|--------|
-| **DEMO — Show kết quả, cùng bắt bug, lên plan sửa luôn:** Trước giờ họp: liếc lại phần task của mình trên board, đảm bảo đúng thực tế *(PO viết Daily Report gửi khách từ board ngay sau buổi họp)*, và mở sẵn trên môi trường dev/staging phần sẽ show. Trong buổi [Internal Daily](../../05-product-owner/po-internal-daily/internal-daily-process.md), mở sản phẩm đang chạy và show phần mình làm xong từ buổi họp hôm qua — bằng sản phẩm thật, không bằng lời kể. Cả team dùng thử, cả luồng đúng lẫn trường hợp lỗi, và nói thẳng **đúng hay chưa đúng** so với yêu cầu:<br>• Chưa đúng yêu cầu → ghi lại phản hồi, chỉnh trong hôm nay<br>• Bug → log GitHub Issue theo [quy trình log bug](../../06-qa/qa-bugs-logs/qa-bugs-logs-process.md), **lên plan sửa ngay trong buổi**: owner của module nhận sửa, có task sửa trong Milestone đó, có ngày xong<br>• Việc phát sinh của mình *(user flow bị sót, Code Refactor, Research)* → thêm task theo [Dev Task Add](../dev-task-add/task-add-process.md)<br>DEMO **không phải buổi chia việc** — việc đã chia theo Milestone từ đầu tuần | Developer *(cả team cùng soi)* | Team thấy tận mắt kết quả 24 giờ qua; mọi bug bắt được đã có issue, người sửa và ngày sửa |
-| **CODE — Chọn task, code, cập nhật board ngay khi có thay đổi:** *(Ngay sau buổi họp, trong ngày)* Trước khi mở IDE, mở tab sprint, lọc cột Assignee theo tên mình — đó là phần Milestone bạn đã nhận từ đầu tuần, cộng task sửa bug vừa lên plan ở DEMO. Dùng [ma trận Quan trọng – Khẩn cấp](./routine-handbook.md#ma-tran-uu-tien-—-cach-chon-task-đau-ngay) để chọn task, và tự hỏi: *"Đến buổi họp ngày mai, mình show được gì?"* Task không xong kịp trong 24 giờ → tách nhỏ trước khi làm. Board cập nhật **ngay lúc việc xảy ra**, không dồn cuối ngày:<br>• Bắt đầu làm → chuyển `Doing` *(tối đa 3 task)*<br>• Phát hiện việc mới → thêm task **trước** khi bắt tay làm<br>• Làm lâu hơn Estimate → tăng Estimate theo giờ thực tế, ghi nguyên nhân ở Notes<br>• Gặp blocker → chuyển `Pending`, ghi ở Notes đang chờ gì, chờ ai, nhắn Telegram cho PO ngay. Chọn task khác trong lúc chờ<br>• Code UI xong → chụp ảnh **Actual** *(UI đã code trên môi trường dev)*, đặt cạnh ảnh **Expected** *(design)*, đính kèm vào Pull Request làm evidence UI đã code đúng theo [Quy chuẩn Git](../dev-source-code-git/dev-source-code-git-policy.md). Không có design → vẫn đính kèm Actual, ghi chú rõ trong PR<br>• Code xong → lint, unit test xanh, commit, **cập nhật Progress** *(VD `80%` — code xong, chờ test)* → sang TEST ngay, chưa chuyển `Done` | Developer | Code đã commit; Status, Progress, Estimate trên board đúng thực tế |
-| **TEST — Test ngay, điền kết quả, chuyển `Done`:** Làm theo [Quy trình test cho Developer](../dev-test/dev-test-process.md) *(`CODE → TEST → REPORT`)*: code xong là test **ngay**: tự tay chạy hết test case của task trong tab `Testcase` *(manual test)*, không có case thì tự viết và báo QA Tổng (Hương), bug bắt được log lên GitHub theo [quy trình log bug](../../06-qa/qa-bugs-logs/qa-bugs-logs-process.md), **điền ngay** `Result`, `Executor`, `Execute date`, `Bug ID` vào tab `Testcase`. Làm xong task nào test **ngay** task đó, không gom nhiều task test một lần. Điền xong mới chuyển task `Done`, Progress `100%` trên board, rồi quay lại CODE với task tiếp theo. CODE ↔ TEST lặp liên tục cho đến khi xong Milestone; task cuối xong thì [chạy lại toàn bộ case của Milestone](../dev-test/dev-test-process.md#test-theo-milestone) trước khi báo Milestone xong | Developer | Tab `Testcase` đúng thực tế; task `Done` |
+### 1. DEMO — Show kết quả, cùng bắt bug, lên plan sửa luôn
+
+**Ai làm:** Developer *(cả team cùng soi)* · **Đầu ra:** Team thấy tận mắt kết quả 24 giờ qua; mọi bug bắt được đã có issue, người sửa và ngày sửa
+
+Trước giờ họp: liếc lại phần task của mình trên board, đảm bảo đúng thực tế *(PO viết Daily Report gửi khách từ board ngay sau buổi họp)*, và mở sẵn trên môi trường dev/staging phần sẽ show. Trong buổi [Internal Daily](../../05-product-owner/po-internal-daily/internal-daily-process.md), mở sản phẩm đang chạy và show phần mình làm xong từ buổi họp hôm qua — bằng sản phẩm thật, không bằng lời kể. Cả team dùng thử, cả luồng đúng lẫn trường hợp lỗi, và nói thẳng **đúng hay chưa đúng** so với yêu cầu:
+
+- Chưa đúng yêu cầu → ghi lại phản hồi, chỉnh trong hôm nay
+- Bug → log GitHub Issue theo [quy trình log bug](../../06-qa/qa-bugs-logs/qa-bugs-logs-process.md), **lên plan sửa ngay trong buổi**: owner của module nhận sửa, có task sửa trong Milestone đó, có ngày xong
+- Việc phát sinh của mình *(user flow bị sót, Code Refactor, Research)* → thêm task theo [Dev Task Add](../dev-task-add/task-add-process.md)
+
+DEMO **không phải buổi chia việc** — việc đã chia theo Milestone từ đầu tuần
+
+### 2. CODE — Chọn task, code, cập nhật board ngay khi có thay đổi
+
+**Ai làm:** Developer · **Đầu ra:** Code đã commit; Status, Progress, Estimate trên board đúng thực tế
+
+*(Ngay sau buổi họp, trong ngày)* Trước khi mở IDE, mở tab sprint, lọc cột Assignee theo tên mình — đó là phần Milestone bạn đã nhận từ đầu tuần, cộng task sửa bug vừa lên plan ở DEMO. Dùng [ma trận Quan trọng – Khẩn cấp](./routine-handbook.md#ma-tran-uu-tien-—-cach-chon-task-đau-ngay) để chọn task, và tự hỏi: *"Đến buổi họp ngày mai, mình show được gì?"* Task không xong kịp trong 24 giờ → tách nhỏ trước khi làm. Board cập nhật **ngay lúc việc xảy ra**, không dồn cuối ngày:
+
+- Bắt đầu làm → chuyển `Doing` *(tối đa 3 task)*
+- Phát hiện việc mới → thêm task **trước** khi bắt tay làm
+- Làm lâu hơn Estimate → tăng Estimate theo giờ thực tế, ghi nguyên nhân ở Notes
+- Gặp blocker → chuyển `Pending`, ghi ở Notes đang chờ gì, chờ ai, nhắn Telegram cho PO ngay. Chọn task khác trong lúc chờ
+- Code UI xong → chụp ảnh **Actual** *(UI đã code trên môi trường dev)*, đặt cạnh ảnh **Expected** *(design)*, đính kèm vào Pull Request làm evidence UI đã code đúng theo [Quy chuẩn Git](../dev-source-code-git/dev-source-code-git-policy.md). Không có design → vẫn đính kèm Actual, ghi chú rõ trong PR
+- Code xong → lint, unit test xanh, commit, **cập nhật Progress** *(VD `80%` — code xong, chờ test)* → sang TEST ngay, chưa chuyển `Done`
+
+### 3. TEST — Test ngay, điền kết quả, chuyển `Done`
+
+**Ai làm:** Developer · **Đầu ra:** Tab `Testcase` đúng thực tế; task `Done`
+
+Làm theo [Quy trình test cho Developer](../dev-test/dev-test-process.md) *(`CODE → TEST → REPORT`)*: code xong là test **ngay**: tự tay chạy hết test case của task trong tab `Testcase` *(manual test)*, không có case thì tự viết và báo QA Tổng (Hương), bug bắt được log lên GitHub theo [quy trình log bug](../../06-qa/qa-bugs-logs/qa-bugs-logs-process.md), **điền ngay** `Result`, `Executor`, `Execute date`, `Bug ID` vào tab `Testcase`. Làm xong task nào test **ngay** task đó, không gom nhiều task test một lần. Điền xong mới chuyển task `Done`, Progress `100%` trên board, rồi quay lại CODE với task tiếp theo. CODE ↔ TEST lặp liên tục cho đến khi xong Milestone; task cuối xong thì [chạy lại toàn bộ case của Milestone](../dev-test/dev-test-process.md#test-theo-milestone) trước khi báo Milestone xong
 
 > **Tại sao là 24 giờ?**
 > Cyberk chạy sprint 1 tuần nhưng [phản hồi mỗi ngày](../../01-cyberk-way/5.1-sprint-mot-ngay.md). Task nhận hôm nay mà ba ngày sau mới show thì ba ngày đó team, PO và khách đều không biết bạn đang đi đúng hay sai hướng. Task xong trong 24 giờ thì sai hướng bị bắt ngay hôm sau — sửa mất vài giờ, không phải vài ngày. Đó cũng là lý do mỗi task không quá 4 tiếng.

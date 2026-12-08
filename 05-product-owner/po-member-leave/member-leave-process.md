@@ -2,7 +2,7 @@
 type: team
 tags: [offboarding, member-leave, process]
 created-date: 2026-08-25
-updated-date: 2026-11-30
+updated-date: 2026-12-08
 author: Brian
 status: Đang dùng
 ---
@@ -53,12 +53,32 @@ flowchart LR
 
 ## Steps
 
-| # | Việc làm | Ai làm | Đầu ra | Timeline |
-|---|----------|--------|--------|----------|
-| 1 | **THANK-YOU — Cảm ơn khách hàng và team:** PO hướng dẫn thành viên viết một lời cảm ơn gửi khách hàng (external team) trong group `[Project] - Cyberk devs`, và một lời cảm ơn gửi team trong group nội bộ. PO nói rõ vì sao nên làm vậy: khách nhớ người đã làm cho họ bằng lời chào cuối, team biết công sức của nhau được ghi nhận, và cánh cửa quay lại dự án vẫn mở | Thành viên (viết) + PO (hướng dẫn) | Lời cảm ơn đã gửi trong group external và internal | Ngay khi chốt ngày rời |
-| 2 | **HANDOVER — Viết file kinh nghiệm bảo trì:** Thành viên viết file **kinh nghiệm bảo trì** cho phần code mình viết theo [template](./template/maintenance-notes-template.md): code nằm ở đâu, chỗ nào dễ hỏng, việc cần làm định kỳ, việc còn dở. File đặt trong repo dự án, gửi qua PR. Task còn mở trên board: thành viên cập nhật Status và Notes, PO đổi Assignee | Thành viên (viết) + PO (đọc, đổi Assignee) | File kinh nghiệm bảo trì đã merge vào repo | Trước ngày làm việc cuối cùng |
-| 3 | **REMOVE — Gỡ quyền truy cập và dữ liệu:**<br>• Rời group Telegram: internal, external và các nhóm liên quan<br>• Gỡ quyền vào repo<br>• Gỡ quyền vào design file<br>• Xoá source code ở máy local và các tài liệu liên quan | PO (gỡ quyền repo, design file, group) + Thành viên (xoá dữ liệu trên máy) | Không còn quyền truy cập, không còn dữ liệu dự án trên máy cá nhân | Ngày làm việc cuối cùng |
-| 4 | **AGREEMENT — Ký cam kết hoàn tất:** Thành viên ký Cam kết Hoàn tất Rời dự án, xác nhận đã làm đầy đủ bước Handover và Remove. PO gửi bản ký cho HR lưu | Thành viên (ký) + PO (gửi HR) | Cam kết đã ký, HR đã lưu | Ngày làm việc cuối cùng, sau Remove |
+### 1. THANK-YOU — Cảm ơn khách hàng và team
+
+**Ai làm:** Thành viên (viết) + PO (hướng dẫn) · **Đầu ra:** Lời cảm ơn đã gửi trong group external và internal · **Timeline:** Ngay khi chốt ngày rời
+
+PO hướng dẫn thành viên viết một lời cảm ơn gửi khách hàng (external team) trong group `[Project] - Cyberk devs`, và một lời cảm ơn gửi team trong group nội bộ. PO nói rõ vì sao nên làm vậy: khách nhớ người đã làm cho họ bằng lời chào cuối, team biết công sức của nhau được ghi nhận, và cánh cửa quay lại dự án vẫn mở
+
+### 2. HANDOVER — Viết file kinh nghiệm bảo trì
+
+**Ai làm:** Thành viên (viết) + PO (đọc, đổi Assignee) · **Đầu ra:** File kinh nghiệm bảo trì đã merge vào repo · **Timeline:** Trước ngày làm việc cuối cùng
+
+Thành viên viết file **kinh nghiệm bảo trì** cho phần code mình viết theo [template](./template/maintenance-notes-template.md): code nằm ở đâu, chỗ nào dễ hỏng, việc cần làm định kỳ, việc còn dở. File đặt trong repo dự án, gửi qua PR. Task còn mở trên board: thành viên cập nhật Status và Notes, PO đổi Assignee
+
+### 3. REMOVE — Gỡ quyền truy cập và dữ liệu
+
+**Ai làm:** PO (gỡ quyền repo, design file, group) + Thành viên (xoá dữ liệu trên máy) · **Đầu ra:** Không còn quyền truy cập, không còn dữ liệu dự án trên máy cá nhân · **Timeline:** Ngày làm việc cuối cùng
+
+- Rời group Telegram: internal, external và các nhóm liên quan
+- Gỡ quyền vào repo
+- Gỡ quyền vào design file
+- Xoá source code ở máy local và các tài liệu liên quan
+
+### 4. AGREEMENT — Ký cam kết hoàn tất
+
+**Ai làm:** Thành viên (ký) + PO (gửi HR) · **Đầu ra:** Cam kết đã ký, HR đã lưu · **Timeline:** Ngày làm việc cuối cùng, sau Remove
+
+Thành viên ký Cam kết Hoàn tất Rời dự án, xác nhận đã làm đầy đủ bước Handover và Remove. PO gửi bản ký cho HR lưu
 
 ---
 

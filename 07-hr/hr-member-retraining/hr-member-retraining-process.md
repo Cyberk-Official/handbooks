@@ -2,7 +2,7 @@
 type: process
 tags: [hr, retraining, pip, performance, skill]
 created-date: 2026-09-06
-updated-date: 2026-11-30
+updated-date: 2026-12-08
 author: anderson
 status: Nháp
 ---
@@ -42,28 +42,49 @@ Quy trình này **không phải kỷ luật** — đây là cơ hội cuối cù
 
 ### Phần A — Thiết kế chương trình Retraining (Ngày 1–2)
 
-| # | Việc làm | Ai làm | Đầu ra |
-|---|----------|--------|--------|
-| 1 | Anderson + CTO xác định rõ: gap kỹ năng cụ thể là gì (không phán đoán, dựa trên bằng chứng output) | Anderson + CTO | Danh sách gap rõ ràng |
-| 2 | Thiết kế chương trình 30 ngày: mục tiêu theo tuần, task cụ thể, tài nguyên học tập | CTO | Tài liệu Retraining Plan |
-| 3 | Họp 1:1 Anderson + Nhân viên — giải thích bối cảnh, trình bày Retraining Plan, nghe phản hồi | Anderson | Nhân viên hiểu rõ |
-| 4 | Nhân viên ký cam kết Retraining Plan — xác nhận đây là cơ hội cuối | Nhân viên | Bản ký cam kết |
+#### 1. Anderson + CTO xác định rõ: gap kỹ năng cụ thể là gì (không phán đoán, dựa trên bằng chứng output)
+
+**Ai làm:** Anderson + CTO · **Đầu ra:** Danh sách gap rõ ràng
+
+#### 2. Thiết kế chương trình 30 ngày: mục tiêu theo tuần, task cụ thể, tài nguyên học tập
+
+**Ai làm:** CTO · **Đầu ra:** Tài liệu Retraining Plan
+
+#### 3. Họp 1:1 Anderson + Nhân viên — giải thích bối cảnh, trình bày Retraining Plan, nghe phản hồi
+
+**Ai làm:** Anderson · **Đầu ra:** Nhân viên hiểu rõ
+
+#### 4. Nhân viên ký cam kết Retraining Plan — xác nhận đây là cơ hội cuối
+
+**Ai làm:** Nhân viên · **Đầu ra:** Bản ký cam kết
 
 ### Phần B — Thực hiện (30 ngày)
 
-| # | Việc làm | Ai làm | Đầu ra |
-|---|----------|--------|--------|
-| 5 | Nhân viên học theo tài nguyên, hoàn thành task được giao mỗi tuần | Nhân viên | Output hàng tuần |
-| 6 | CTO check-in hàng tuần (30 phút): đánh giá output, cho feedback cụ thể | CTO | Biên bản check-in |
-| 7 | CTO báo cáo Anderson tóm tắt tuần (ngắn, qua Telegram) | CTO | Anderson nắm tiến độ |
+#### 5. Nhân viên học theo tài nguyên, hoàn thành task được giao mỗi tuần
+
+**Ai làm:** Nhân viên · **Đầu ra:** Output hàng tuần
+
+#### 6. CTO check-in hàng tuần (30 phút): đánh giá output, cho feedback cụ thể
+
+**Ai làm:** CTO · **Đầu ra:** Biên bản check-in
+
+#### 7. CTO báo cáo Anderson tóm tắt tuần (ngắn, qua Telegram)
+
+**Ai làm:** CTO · **Đầu ra:** Anderson nắm tiến độ
 
 ### Phần C — Đánh giá cuối (Ngày 30)
 
-| # | Việc làm | Ai làm | Đầu ra |
-|---|----------|--------|--------|
-| 8 | CTO viết đánh giá tổng thể: đạt / không đạt / đạt một phần — kèm bằng chứng output cụ thể | CTO | Báo cáo đánh giá |
-| 9 | Anderson review báo cáo và quyết định | Anderson | Quyết định bằng văn bản |
-| 10 | Họp thông báo kết quả với nhân viên | Anderson | Nhân viên biết kết quả |
+#### 8. CTO viết đánh giá tổng thể: đạt / không đạt / đạt một phần — kèm bằng chứng output cụ thể
+
+**Ai làm:** CTO · **Đầu ra:** Báo cáo đánh giá
+
+#### 9. Anderson review báo cáo và quyết định
+
+**Ai làm:** Anderson · **Đầu ra:** Quyết định bằng văn bản
+
+#### 10. Họp thông báo kết quả với nhân viên
+
+**Ai làm:** Anderson · **Đầu ra:** Nhân viên biết kết quả
 
 ## Rules
 

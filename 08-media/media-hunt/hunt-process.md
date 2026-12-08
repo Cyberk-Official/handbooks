@@ -2,7 +2,7 @@
 type: media
 tags: [media, hunt, viral, process]
 created-date: 2026-11-28
-updated-date: 2026-11-30
+updated-date: 2026-12-08
 author: anderson
 status: Nháp
 ---
@@ -67,11 +67,44 @@ flowchart LR
 
 ## Steps
 
-| # | Việc làm | Ai làm | Đầu ra |
-|---|----------|--------|--------|
-| 1 | **SCROLL — Lướt và lọc:** Lướt TikTok có chủ đích, không phải lướt giải trí. Lọc ngay khi xem, chỉ giữ video đạt cả 3:<br>• **Trên 500k views** *(đề xuất: đăng trong 3 tháng gần nhất)*<br>• **Khung có chỗ cho chuyện thật của Cyberk:** khung thử thách cần một thử thách thật, khung trước/sau cần một sự thay đổi thật<br>• **Không làm xấu hình ảnh Cyberk:** không nhảm, không phản cảm, không dính chính trị, không động tới quyền lợi của người khác<br>Không giới hạn ở video công nghệ: khung của video nấu ăn, thử thách, vlog vẫn dùng được. Điền cột **Link**, ghi số view vào **Notes**, **Status** = `todo` | Content Writer, người có ý tưởng | Cột Link |
-| 2 | **DECODE — Giải mã vì sao viral:** Điền 2 cột:<br>• **Hook:** 3 giây đầu làm gì để người xem không lướt qua<br>• **Why Viral:** vì sao video viral. Ghi rõ:<br>&nbsp;&nbsp;– **Lời hứa:** 3 giây đầu hứa với người xem điều gì, và video giữ lời hứa đó ở giây thứ mấy<br>&nbsp;&nbsp;– **Chỗ khơi lại sự chú ý:** giây thứ mấy có twist, reveal hay điểm mới để người xem không lướt đi<br>&nbsp;&nbsp;– Cấu trúc (trình tự video), nhịp (bao lâu cắt một lần, chữ, nhạc), cách kết<br>Rồi gói lại thành lý do chính<br>**Status** = `doing` | Content Writer | Cột Hook, Why Viral |
-| 3 | **TEXT — Chép text-script gốc:** Điền 2 cột:<br>• **Text per Scence:** chép nguyên văn lời thoại và chữ trên màn hình, **chia theo từng cảnh**. Mỗi cảnh ghi: thời gian, lời, chữ trên màn hình, **vai trò** (hook, đặt vấn đề, mồi tò mò, twist, giải pháp, kết...). 📝 TODO: công cụ lấy text (VD: caption tự động của TikTok, AI transcribe)<br>• **Ideas:** chuyện thật nào của Cyberk kể được theo khung này<br>**Status** = `done` | Content Writer | Cột Text per Scence, Ideas; video `done` |
+### 1. SCROLL — Lướt và lọc
+
+**Ai làm:** Content Writer, người có ý tưởng · **Đầu ra:** Cột Link
+
+Lướt TikTok có chủ đích, không phải lướt giải trí. Lọc ngay khi xem, chỉ giữ video đạt cả 3:
+
+- **Trên 500k views** *(đề xuất: đăng trong 3 tháng gần nhất)*
+- **Khung có chỗ cho chuyện thật của Cyberk:** khung thử thách cần một thử thách thật, khung trước/sau cần một sự thay đổi thật
+- **Không làm xấu hình ảnh Cyberk:** không nhảm, không phản cảm, không dính chính trị, không động tới quyền lợi của người khác
+
+Không giới hạn ở video công nghệ: khung của video nấu ăn, thử thách, vlog vẫn dùng được. Điền cột **Link**, ghi số view vào **Notes**, **Status** = `todo`
+
+### 2. DECODE — Giải mã vì sao viral
+
+**Ai làm:** Content Writer · **Đầu ra:** Cột Hook, Why Viral
+
+Điền 2 cột:
+
+- **Hook:** 3 giây đầu làm gì để người xem không lướt qua
+- **Why Viral:** vì sao video viral. Ghi rõ:
+  - **Lời hứa:** 3 giây đầu hứa với người xem điều gì, và video giữ lời hứa đó ở giây thứ mấy
+  - **Chỗ khơi lại sự chú ý:** giây thứ mấy có twist, reveal hay điểm mới để người xem không lướt đi
+  - Cấu trúc (trình tự video), nhịp (bao lâu cắt một lần, chữ, nhạc), cách kết
+
+Rồi gói lại thành lý do chính
+
+**Status** = `doing`
+
+### 3. TEXT — Chép text-script gốc
+
+**Ai làm:** Content Writer · **Đầu ra:** Cột Text per Scence, Ideas; video `done`
+
+Điền 2 cột:
+
+- **Text per Scence:** chép nguyên văn lời thoại và chữ trên màn hình, **chia theo từng cảnh**. Mỗi cảnh ghi: thời gian, lời, chữ trên màn hình, **vai trò** (hook, đặt vấn đề, mồi tò mò, twist, giải pháp, kết...). 📝 TODO: công cụ lấy text (VD: caption tự động của TikTok, AI transcribe)
+- **Ideas:** chuyện thật nào của Cyberk kể được theo khung này
+
+**Status** = `done`
 
 > **Xong TEXT là tự sang SCRIPT.** Video ở Status `done` là Content Writer dùng được ngay ở bước CONTENT, không cần chờ ai cho phép.
 

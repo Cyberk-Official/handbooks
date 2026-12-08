@@ -2,7 +2,7 @@
 type: delivery
 tags: [planning, process]
 created-date: 2026-08-27
-updated-date: 2026-11-30
+updated-date: 2026-12-08
 author: anderson
 status: Nháp
 ---
@@ -53,11 +53,29 @@ flowchart LR
 
 ## Steps
 
-| # | Việc làm | Ai làm | Đầu ra | Timeline |
-|---|----------|--------|--------|----------|
-| 1 | **PRIORITY — Tìm ra Key Success Features:** PO trình bày bối cảnh dự án — khách hàng là ai, vấn đề họ đang giải quyết, mục đích *(gọi vốn? doanh thu? user?)*. Từ mục đích đó, cả team thống nhất 4 mức ưu tiên *(Key Success → Thiết yếu → Không ưu tiên → Nice-to-have)*. Các Milestone **Key Success Features** được **bôi màu đỏ và đưa lên trên cùng** tab sprint, để ai mở board cũng biết đó là việc quan trọng nhất | PO + cả team | **Key Success Features bôi đỏ, nằm trên cùng board** | 30 phút |
-| 2 | **ASSIGN — Chia việc, soát việc của mình, cam kết EOD:** Bắt đầu từ Key Success Features — giao cho người giỏi và đáng tin nhất, làm đầu tiên. Chia theo **độ quan trọng**, không theo độ khó. Mỗi task đúng 1 người, đúng vai trò, mỗi member 2 task/ngày, 10 task/tuần. Nhận việc xong, mỗi người soát kỹ phần của mình:<br>• Đọc lại PRD ở phần mình, task thừa hay thiếu ở đâu?<br>• Estimate và ngày xong có đúng không?<br>• Chỗ nào chưa rõ → câu hỏi cho khách; rủi ro gì → kèm giải pháp<br>PO sửa board theo góp ý. Cuối ngày, mỗi người **cam kết**: nếu không có vấn đề gì phát sinh, phần việc của mình có release đúng ngày đã estimate không? Được thì đi tiếp. Không được thì điều chỉnh *(tách task, chuyển việc, dời Milestone ít quan trọng)* rồi cam kết lại | PO + cả team | **Mỗi task có 1 Assignee** + **cam kết EOD của từng người** | Buổi họp 30–45 phút, cam kết trước EOD |
-| 3 | **SEND — Gửi board cho khách:** Khi cả team đã cam kết, PO viết [Daily Report](../po-internal-daily/internal-daily-handbook.md) đầu tiên ở đầu tab `sprint_1`: kế hoạch đã chốt, rủi ro chính và câu hỏi cho khách, giải pháp team chọn. Export PDF, cấp quyền **xem** board cho khách, gửi vào group `[Project] - Cyberk devs` kèm tin nhắn summary *(Approach, Key Risks, Strategy — xem [mẫu](./planning-example.md))*. Gửi Anderson/COO qua Telegram kèm tóm tắt rủi ro chính | PO | Khách nhận board, leaders nắm tình hình | Ngay sau khi có đủ cam kết EOD |
+### 1. PRIORITY — Tìm ra Key Success Features
+
+**Ai làm:** PO + cả team · **Đầu ra:** **Key Success Features bôi đỏ, nằm trên cùng board** · **Timeline:** 30 phút
+
+PO trình bày bối cảnh dự án — khách hàng là ai, vấn đề họ đang giải quyết, mục đích *(gọi vốn? doanh thu? user?)*. Từ mục đích đó, cả team thống nhất 4 mức ưu tiên *(Key Success → Thiết yếu → Không ưu tiên → Nice-to-have)*. Các Milestone **Key Success Features** được **bôi màu đỏ và đưa lên trên cùng** tab sprint, để ai mở board cũng biết đó là việc quan trọng nhất
+
+### 2. ASSIGN — Chia việc, soát việc của mình, cam kết EOD
+
+**Ai làm:** PO + cả team · **Đầu ra:** **Mỗi task có 1 Assignee** + **cam kết EOD của từng người** · **Timeline:** Buổi họp 30–45 phút, cam kết trước EOD
+
+Bắt đầu từ Key Success Features — giao cho người giỏi và đáng tin nhất, làm đầu tiên. Chia theo **độ quan trọng**, không theo độ khó. Mỗi task đúng 1 người, đúng vai trò, mỗi member 2 task/ngày, 10 task/tuần. Nhận việc xong, mỗi người soát kỹ phần của mình:
+
+- Đọc lại PRD ở phần mình, task thừa hay thiếu ở đâu?
+- Estimate và ngày xong có đúng không?
+- Chỗ nào chưa rõ → câu hỏi cho khách; rủi ro gì → kèm giải pháp
+
+PO sửa board theo góp ý. Cuối ngày, mỗi người **cam kết**: nếu không có vấn đề gì phát sinh, phần việc của mình có release đúng ngày đã estimate không? Được thì đi tiếp. Không được thì điều chỉnh *(tách task, chuyển việc, dời Milestone ít quan trọng)* rồi cam kết lại
+
+### 3. SEND — Gửi board cho khách
+
+**Ai làm:** PO · **Đầu ra:** Khách nhận board, leaders nắm tình hình · **Timeline:** Ngay sau khi có đủ cam kết EOD
+
+Khi cả team đã cam kết, PO viết [Daily Report](../po-internal-daily/internal-daily-handbook.md) đầu tiên ở đầu tab `sprint_1`: kế hoạch đã chốt, rủi ro chính và câu hỏi cho khách, giải pháp team chọn. Export PDF, cấp quyền **xem** board cho khách, gửi vào group `[Project] - Cyberk devs` kèm tin nhắn summary *(Approach, Key Risks, Strategy — xem [mẫu](./planning-example.md))*. Gửi Anderson/COO qua Telegram kèm tóm tắt rủi ro chính
 
 ---
 

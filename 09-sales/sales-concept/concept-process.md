@@ -2,7 +2,7 @@
 type: sales
 tags: [sales, process, concept-24h, spin, demo, rehearsal]
 created-date: 2026-12-06
-updated-date: 2026-12-06
+updated-date: 2026-12-08
 author: anderson
 status: Nháp
 ---
@@ -52,11 +52,23 @@ flowchart LR
 
 ## Steps
 
-| # | Việc làm | Ai làm | Đầu ra | Timeline |
-|---|----------|--------|--------|----------|
-| 1 | **SPIN — Soạn câu hỏi từ chỗ còn trống:** lấy các ô MEDDIC còn Đoán hoặc Chưa biết trong client note, biến thành câu hỏi theo SPIN. Bỏ qua câu hỏi bối cảnh vì AUDIT đã có. Thêm câu hỏi về người quyết định và quy trình duyệt | Sales, AI soạn nháp | 8–10 câu hỏi, lưu trong client note | 30 phút |
-| 2 | **BUILD — Làm demo (chỉ hạng A):** giao Team Asimov build 24-Hour Concept từ brief và client note, hoặc chọn bản dựng sẵn rồi bỏ brand và dữ liệu khách cũ. Hạng B bỏ qua bước này | Team Asimov | Link concept, tài khoản demo, Research Report, UX/UI Report, Concept Summary | 24 giờ |
-| 3 | **REHEARSE — Tập trước buổi gặp:** soạn Q&A playbook cho khách: copy playbook mẫu cùng ngành trong `example/` nếu đã có, thêm câu hỏi riêng của khách do AI đóng vai CTO, compliance, nhà đầu tư của khách liệt kê từ brief và client note. Principal dev duyệt câu trả lời kỹ thuật. Chốt lịch, mời đủ người ra quyết định. Tập một lượt buổi gặp: Sales hỏi bộ câu SPIN, principal dev đóng vai khách hỏi vặn theo playbook, chạy demo trên link thật. Kiểm tra demo lần cuối trong vòng 1 giờ trước giờ gặp | Sales, principal dev | Lịch gặp đã chốt. Q&A playbook đã duyệt. Một lượt tập 30 phút. Demo đã kiểm tra | Trước giờ gặp |
+### 1. SPIN — Soạn câu hỏi từ chỗ còn trống
+
+**Ai làm:** Sales, AI soạn nháp · **Đầu ra:** 8–10 câu hỏi, lưu trong client note · **Timeline:** 30 phút
+
+- lấy các ô MEDDIC còn Đoán hoặc Chưa biết trong client note, biến thành câu hỏi theo SPIN. Bỏ qua câu hỏi bối cảnh vì AUDIT đã có. Thêm câu hỏi về người quyết định và quy trình duyệt
+
+### 2. BUILD — Làm demo (chỉ hạng A)
+
+**Ai làm:** Team Asimov · **Đầu ra:** Link concept, tài khoản demo, Research Report, UX/UI Report, Concept Summary · **Timeline:** 24 giờ
+
+- giao Team Asimov build 24-Hour Concept từ brief và client note, hoặc chọn bản dựng sẵn rồi bỏ brand và dữ liệu khách cũ. Hạng B bỏ qua bước này
+
+### 3. REHEARSE — Tập trước buổi gặp
+
+**Ai làm:** Sales, principal dev · **Đầu ra:** Lịch gặp đã chốt. Q&A playbook đã duyệt. Một lượt tập 30 phút. Demo đã kiểm tra · **Timeline:** Trước giờ gặp
+
+- soạn Q&A playbook cho khách: copy playbook mẫu cùng ngành trong `example/` nếu đã có, thêm câu hỏi riêng của khách do AI đóng vai CTO, compliance, nhà đầu tư của khách liệt kê từ brief và client note. Principal dev duyệt câu trả lời kỹ thuật. Chốt lịch, mời đủ người ra quyết định. Tập một lượt buổi gặp: Sales hỏi bộ câu SPIN, principal dev đóng vai khách hỏi vặn theo playbook, chạy demo trên link thật. Kiểm tra demo lần cuối trong vòng 1 giờ trước giờ gặp
 
 📝 TODO: khi concept là bất ngờ, 3 báo cáo gửi khách một lần sau buổi gặp, hay gửi dần theo từng mốc giờ? Anderson chốt.
 

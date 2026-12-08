@@ -2,7 +2,7 @@
 type: delivery
 tags: [process, project-management, client-management, workflow]
 created-date: 2026-11-30
-updated-date: 2026-11-30
+updated-date: 2026-12-08
 author: neo
 status: Nháp
 ---
@@ -50,11 +50,23 @@ flowchart LR
 
 ## Steps
 
-| # | Việc làm | Ai làm | Đầu ra |
-|---|----------|--------|--------|
-| 1 | **LISTEN — Nghe khách hàng nói gì:** *(08:30 – 08:50)* đọc tin nhắn trong group `[Project] - Cyberk devs` của từng dự án từ hôm qua tới giờ. Tìm **phàn nàn**, **khen ngợi** và **dấu hiệu bất thường** *(khách hỏi lại nhiều lần, im lặng bất thường, yêu cầu mới, nhắc deadline)*. Đây là cách COO tự nắm sự hài lòng của khách, thay vì chờ PO báo cáo | COO + AI | Mức hài lòng của khách từng dự án |
-| 2 | **TRACK — Theo dõi tiến độ:** *(08:50 – 09:10)* mở file Management từng dự án: tiến độ *(trung bình cột Progress của mọi dòng task)*, Milestone gần nhất và hạn, board có cập nhật hôm qua không, task nào nằm ở `Doing` quá 2 ngày, khách có nhận Daily Report không | COO + AI | Tiến độ và điểm bất thường từng dự án |
-| 3 | **SCAN — Đọc thay đổi source code:** *(09:10 – 09:30)* đọc **delta report của Asimov Lens** ngày hôm trước: repo nào có cập nhật, repo nào đứng yên. Đối chiếu với board — board ghi xong mà code không đổi, hoặc code đổi nhiều mà board đứng yên, đều là dấu hiệu cần hỏi | COO + AI | Team nào đang làm việc, team nào đứng yên |
+### 1. LISTEN — Nghe khách hàng nói gì
+
+**Ai làm:** COO + AI · **Đầu ra:** Mức hài lòng của khách từng dự án
+
+*(08:30 – 08:50)* đọc tin nhắn trong group `[Project] - Cyberk devs` của từng dự án từ hôm qua tới giờ. Tìm **phàn nàn**, **khen ngợi** và **dấu hiệu bất thường** *(khách hỏi lại nhiều lần, im lặng bất thường, yêu cầu mới, nhắc deadline)*. Đây là cách COO tự nắm sự hài lòng của khách, thay vì chờ PO báo cáo
+
+### 2. TRACK — Theo dõi tiến độ
+
+**Ai làm:** COO + AI · **Đầu ra:** Tiến độ và điểm bất thường từng dự án
+
+*(08:50 – 09:10)* mở file Management từng dự án: tiến độ *(trung bình cột Progress của mọi dòng task)*, Milestone gần nhất và hạn, board có cập nhật hôm qua không, task nào nằm ở `Doing` quá 2 ngày, khách có nhận Daily Report không
+
+### 3. SCAN — Đọc thay đổi source code
+
+**Ai làm:** COO + AI · **Đầu ra:** Team nào đang làm việc, team nào đứng yên
+
+*(09:10 – 09:30)* đọc **delta report của Asimov Lens** ngày hôm trước: repo nào có cập nhật, repo nào đứng yên. Đối chiếu với board — board ghi xong mà code không đổi, hoặc code đổi nhiều mà board đứng yên, đều là dấu hiệu cần hỏi
 
 **Ở cả ba bước:** phát hiện điều gì mới thì **ghi ngay** vào tab Operation của [Cyberk Overviews](https://docs.google.com/spreadsheets/d/1LltPRDfQwDAtt2BiXZrYwWxB_6GJZ9I6Fkrd2fqynZ4/edit?gid=859723289#gid=859723289), cột ngày hôm nay — tiến độ vào dòng **Tiến độ**, điều bất thường vào dòng **Hiện tượng**.
 

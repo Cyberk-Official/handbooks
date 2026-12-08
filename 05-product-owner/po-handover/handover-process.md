@@ -2,7 +2,7 @@
 type: delivery
 tags: [handover, process]
 created-date: 2026-08-25
-updated-date: 2026-11-30
+updated-date: 2026-12-08
 author: anderson
 status: Nháp
 ---
@@ -47,12 +47,29 @@ flowchart LR
 
 ## Steps
 
-| # | Việc làm | Ai làm | Đầu ra/Ghi chú |
-|---|----------|--------|-----------------|
-| 1 | **Chuẩn bị tài liệu, slide, đóng gói repository** — tài liệu handover, slide tổng kết dự án, repo sạch sẽ có README | PO + TL + Dev | Slide deck, handover doc, repo đóng gói |
-| 2 | **Hẹn lịch call với khách hàng, kèm nội dung trước** — gửi trước ít nhất 1 ngày làm việc, đính kèm agenda để client biết sẽ thảo luận gì | PO | Lịch hẹn + agenda gửi client (xem [mẫu tin nhắn](./handover-example.md)) |
-| 3 | **Call với khách hàng — thảo luận, làm rõ** — demo sản phẩm trên production, walk through tài liệu handover, giải thích maintenance policy, open talk | PO + TL + Dev | Buổi bàn giao hoàn tất, action items ghi nhận |
-| 4 | **Gửi email tổng kết** — recap buổi họp, đính kèm toàn bộ tài liệu, liệt kê action items, nhắc lại maintenance timeline | PO | Email tổng kết (xem [mẫu email](./handover-example.md)) |
+### 1. Chuẩn bị tài liệu, slide, đóng gói repository
+
+**Ai làm:** PO + TL + Dev · **Đầu ra/Ghi chú:** Slide deck, handover doc, repo đóng gói
+
+- tài liệu handover, slide tổng kết dự án, repo sạch sẽ có README
+
+### 2. Hẹn lịch call với khách hàng, kèm nội dung trước
+
+**Ai làm:** PO · **Đầu ra/Ghi chú:** Lịch hẹn + agenda gửi client (xem [mẫu tin nhắn](./handover-example.md))
+
+- gửi trước ít nhất 1 ngày làm việc, đính kèm agenda để client biết sẽ thảo luận gì
+
+### 3. Call với khách hàng — thảo luận, làm rõ
+
+**Ai làm:** PO + TL + Dev · **Đầu ra/Ghi chú:** Buổi bàn giao hoàn tất, action items ghi nhận
+
+- demo sản phẩm trên production, walk through tài liệu handover, giải thích maintenance policy, open talk
+
+### 4. Gửi email tổng kết
+
+**Ai làm:** PO · **Đầu ra/Ghi chú:** Email tổng kết (xem [mẫu email](./handover-example.md))
+
+- recap buổi họp, đính kèm toàn bộ tài liệu, liệt kê action items, nhắc lại maintenance timeline
 
 ---
 

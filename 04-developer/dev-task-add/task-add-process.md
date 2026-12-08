@@ -2,7 +2,7 @@
 type: delivery
 tags: [tasks, google-sheet, dev, process, board]
 created-date: 2026-09-01
-updated-date: 2026-12-01
+updated-date: 2026-12-08
 author: anderson
 status: Nháp
 ---
@@ -59,11 +59,33 @@ flowchart LR
 
 ## Steps
 
-| # | Việc làm | Ai làm | Đầu ra | Timeline |
-|---|----------|--------|--------|----------|
-| 1 | **CHECK — Việc này thuộc Milestone nào?** Mở tab sprint hiện tại, tìm Milestone mà việc phát sinh phục vụ.<br>• **Thuộc một Milestone đang có** → sang ADD.<br>• **Không thuộc Milestone nào**, hoặc là một tính năng mới khách chưa yêu cầu, hoặc là việc mới ước chừng **từ 8 giờ trở lên** → **dừng, báo PO**. *(Tách một task đã được giao thì không tính — đó không phải việc mới.)* PO xử lý theo [Tạo Milestone](../../05-product-owner/po-milestone-create/milestone-create-process.md) hoặc [Feature Request](../../05-product-owner/po-feature-request/feature-request-process.md) | Dev | Biết task thuộc Milestone nào, hoặc đã báo PO | Ngay khi phát hiện |
-| 2 | **ADD — Thêm task vào tab sprint, đủ 8 cột:** Thêm dòng ngay dưới Milestone đó:<br>• **Tasks:** hành động + đối tượng, khách đọc là hiểu. Task refactor bắt đầu bằng `Code Refactor:`, task research bắt đầu bằng `Research:`. Task tách ra từ task lớn thì mỗi task demo được riêng, và **xoá task gốc hoặc đổi task gốc thành một trong các task con** — không để trùng giờ<br>• **Assignee:** chính bạn *(1 người)*<br>• **Status / Progress:** `Todo` / `0%`<br>• **Estimate (h):** số giờ thật, không quá 4 tiếng — lớn hơn thì tách<br>• **Expected done date:** ngày cụ thể<br>• **Notes:** việc phát sinh vì sao *(VD `Found while building withdraw form`, `Split from User profile page (10h)`)*. Task research khi xong thì gắn link báo cáo | Dev | Task mới trên board, đủ 8 cột | Ngay sau CHECK, trước khi bắt tay làm |
-| 3 | **NOTIFY — Báo PO:** Nêu task vừa thêm trong buổi [Internal Daily](../../05-product-owner/po-internal-daily/internal-daily-process.md) gần nhất. Nếu task phát sinh **làm trễ Expected done date** của task khác hoặc của Milestone → nhắn PO ngay trên group Internal, không chờ buổi họp | Dev | PO đã biết; PO xác nhận ở bước CHANGE | Internal Daily gần nhất, hoặc ngay nếu ảnh hưởng tiến độ |
+### 1. CHECK — Việc này thuộc Milestone nào?
+
+**Ai làm:** Dev · **Đầu ra:** Biết task thuộc Milestone nào, hoặc đã báo PO · **Timeline:** Ngay khi phát hiện
+
+Mở tab sprint hiện tại, tìm Milestone mà việc phát sinh phục vụ.
+
+- **Thuộc một Milestone đang có** → sang ADD.
+- **Không thuộc Milestone nào**, hoặc là một tính năng mới khách chưa yêu cầu, hoặc là việc mới ước chừng **từ 8 giờ trở lên** → **dừng, báo PO**. *(Tách một task đã được giao thì không tính — đó không phải việc mới.)* PO xử lý theo [Tạo Milestone](../../05-product-owner/po-milestone-create/milestone-create-process.md) hoặc [Feature Request](../../05-product-owner/po-feature-request/feature-request-process.md)
+
+### 2. ADD — Thêm task vào tab sprint, đủ 8 cột
+
+**Ai làm:** Dev · **Đầu ra:** Task mới trên board, đủ 8 cột · **Timeline:** Ngay sau CHECK, trước khi bắt tay làm
+
+Thêm dòng ngay dưới Milestone đó:
+
+- **Tasks:** hành động + đối tượng, khách đọc là hiểu. Task refactor bắt đầu bằng `Code Refactor:`, task research bắt đầu bằng `Research:`. Task tách ra từ task lớn thì mỗi task demo được riêng, và **xoá task gốc hoặc đổi task gốc thành một trong các task con** — không để trùng giờ
+- **Assignee:** chính bạn *(1 người)*
+- **Status / Progress:** `Todo` / `0%`
+- **Estimate (h):** số giờ thật, không quá 4 tiếng — lớn hơn thì tách
+- **Expected done date:** ngày cụ thể
+- **Notes:** việc phát sinh vì sao *(VD `Found while building withdraw form`, `Split from User profile page (10h)`)*. Task research khi xong thì gắn link báo cáo
+
+### 3. NOTIFY — Báo PO
+
+**Ai làm:** Dev · **Đầu ra:** PO đã biết; PO xác nhận ở bước CHANGE · **Timeline:** Internal Daily gần nhất, hoặc ngay nếu ảnh hưởng tiến độ
+
+Nêu task vừa thêm trong buổi [Internal Daily](../../05-product-owner/po-internal-daily/internal-daily-process.md) gần nhất. Nếu task phát sinh **làm trễ Expected done date** của task khác hoặc của Milestone → nhắn PO ngay trên group Internal, không chờ buổi họp
 
 ---
 

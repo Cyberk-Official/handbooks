@@ -2,7 +2,7 @@
 type: process
 tags: [policy, governance, decision-making, cyberk-way]
 created-date: 2026-09-01
-updated-date: 2026-11-30
+updated-date: 2026-12-08
 author: anderson
 ---
 
@@ -48,13 +48,25 @@ flowchart LR
 
 ## Steps
 
-| # | Việc làm | Mô tả |
-|---|----------|-------|
-| **1** | Soạn bản nháp | Soạn nội dung policy theo skill create-decision, xuất file HTML để dễ đọc |
-| **2** | Trình bày Leaders | Đăng bản nháp trong nhóm `C-LEVEL` hoặc `LEADERS` trên Telegram, giải thích ngắn vì sao cần policy này |
-| **3** | Thông báo toàn công ty *(nếu nhạy cảm)* | Gửi bản nháp trong nhóm chung, ghi rõ "đây là bản nháp, mời góp ý trước ngày [DD/MM]". Thu góp ý 3-5 ngày, cập nhật nếu cần |
-| **4** | Duyệt & xuất PDF | CEO phê duyệt bản cuối, xuất file PDF chính thức |
-| **5** | Gửi Admin phân phối | Chuyển PDF cho Admin kèm hướng dẫn nội dung email. Admin gửi email cho toàn bộ công ty |
+### 1. Soạn bản nháp
+
+- Soạn nội dung policy theo skill create-decision, xuất file HTML để dễ đọc
+
+### 2. Trình bày Leaders
+
+- Đăng bản nháp trong nhóm `C-LEVEL` hoặc `LEADERS` trên Telegram, giải thích ngắn vì sao cần policy này
+
+### 3. Thông báo toàn công ty *(nếu nhạy cảm)*
+
+- Gửi bản nháp trong nhóm chung, ghi rõ "đây là bản nháp, mời góp ý trước ngày [DD/MM]". Thu góp ý 3-5 ngày, cập nhật nếu cần
+
+### 4. Duyệt & xuất PDF
+
+- CEO phê duyệt bản cuối, xuất file PDF chính thức
+
+### 5. Gửi Admin phân phối
+
+- Chuyển PDF cho Admin kèm hướng dẫn nội dung email. Admin gửi email cho toàn bộ công ty
 
 > **Khi nào cần Bước 3?** Khi policy ảnh hưởng tới quyền lợi hoặc thói quen hàng ngày của nhân viên: nghỉ phép, WFH, lương, giờ làm, kỷ luật. Policy thuần kỹ thuật (quy chuẩn Git, naming convention) nhảy thẳng từ Bước 2 sang Bước 4.
 

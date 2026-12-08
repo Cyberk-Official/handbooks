@@ -2,7 +2,7 @@
 type: delivery
 tags: [process, dev-daily, board, google-sheet, client-management]
 created-date: 2026-11-26
-updated-date: 2026-12-03
+updated-date: 2026-12-08
 author: anderson
 status: Nháp
 ---
@@ -55,11 +55,41 @@ flowchart LR
 
 ## Steps
 
-| # | Việc làm | Ai làm | Đầu ra | Timeline |
-|---|----------|--------|--------|----------|
-| 1 | **DEMO — Show sản phẩm của cả team hôm qua đã làm:** Mỗi người lần lượt mở sản phẩm đang chạy *(môi trường dev / staging)* và show phần mình làm xong hôm qua — bằng sản phẩm thật, không bằng code hay lời kể. Cả team đặt mình vào vị trí người dùng, dùng thử cả luồng chạy đúng lẫn các trường hợp lỗi *(nhập sai, để trống rồi submit, mất mạng...)* và nói ra vấn đề ngay tại chỗ:<br>• Designer show màn hình mới<br>• Dev show luồng đã chạy được<br>• QA chỉ ra lỗi thấy được trên sản phẩm<br>PO ghi lại mọi thay đổi, việc mới và bug phát hiện trong buổi | PO dẫn + cả team | **Danh sách thay đổi, task mới, bug** phát hiện trong buổi Demo | Giờ họp cố định mỗi ngày, do team tự quyết định |
-| 2 | **CHANGE — Đưa thay đổi lên board & viết Daily Report:** Từ danh sách vừa ghi, PO cập nhật tab sprint hiện tại:<br>• Đưa task mới lên board, đủ 8 cột. Bug thì chụp ảnh, đưa thẳng lên GitHub Issue. Bug nào cần sửa, PO tạo task tương ứng cho đúng bug đó trong tab sprint, link issue ở cột Notes<br>• Xác nhận task phát sinh Dev tự thêm theo [Dev Task Add](../../04-developer/dev-task-add/task-add-process.md): giữ, chỉnh tên, dời sprint, hoặc chuyển thành Milestone mới nếu lớn hơn dự kiến<br>• Điều chỉnh task đang có cho hợp lý: Expected done date, Assignee; task quá 4 tiếng mà Dev chưa tự tách thì tách ngay<br>• Task nằm ở `Doing` quá 2 ngày → **bôi đỏ** dòng task, hỏi người làm đang kẹt ở đâu<br>• Việc không kịp trong tuần → đưa sang sprint tiếp theo, có ngày cụ thể<br>Member cập nhật Status, Progress task của mình. Sau đó PO viết **Daily Report** bằng tiếng Anh ở đầu tab sprint *(xem [cách viết](./internal-daily-handbook.md#viết-daily-report-thế-nào), có thể dùng [AI Instruction](./daily-report-ai-instruction/daily-report-instruction.md) viết nháp)*:<br>• Dòng tiến độ: % của Milestone *(trung bình cột Progress các task trong Milestone)*, đúng hay chậm kế hoạch<br>• 4 câu: team đã làm xong những gì → đang gặp vấn đề gì → có những giải pháp nào → chọn giải pháp nào, tại sao<br>• Dự án đã launch: thêm **Production Metrics** *(Users, Business, Bugs — snapshot cuối ngày hôm trước, có nguồn)* ngay sau câu 1 | PO + Member | **Board đúng thực tế** + **Daily Report** ở đầu tab sprint | Ngay sau DEMO |
-| 3 | **REPORT — Gửi báo cáo cho khách hàng:** PO export tab sprint ra PDF trực tiếp từ file Management *(Tệp → Tải xuống → PDF, chọn trang tính hiện tại)*, kiểm bản PDF đọc rõ, đủ cột, rồi gửi vào group `[Project] - Cyberk devs` kèm **tin nhắn summary** ngắn: việc nổi bật đã xong, việc team tập trung hôm nay, rủi ro khách cần biết | PO | **PDF + tin nhắn summary** đã gửi khách | Ngay sau CHANGE |
+### 1. DEMO — Show sản phẩm của cả team hôm qua đã làm
+
+**Ai làm:** PO dẫn + cả team · **Đầu ra:** **Danh sách thay đổi, task mới, bug** phát hiện trong buổi Demo · **Timeline:** Giờ họp cố định mỗi ngày, do team tự quyết định
+
+Mỗi người lần lượt mở sản phẩm đang chạy *(môi trường dev / staging)* và show phần mình làm xong hôm qua — bằng sản phẩm thật, không bằng code hay lời kể. Cả team đặt mình vào vị trí người dùng, dùng thử cả luồng chạy đúng lẫn các trường hợp lỗi *(nhập sai, để trống rồi submit, mất mạng...)* và nói ra vấn đề ngay tại chỗ:
+
+- Designer show màn hình mới
+- Dev show luồng đã chạy được
+- QA chỉ ra lỗi thấy được trên sản phẩm
+
+PO ghi lại mọi thay đổi, việc mới và bug phát hiện trong buổi
+
+### 2. CHANGE — Đưa thay đổi lên board & viết Daily Report
+
+**Ai làm:** PO + Member · **Đầu ra:** **Board đúng thực tế** + **Daily Report** ở đầu tab sprint · **Timeline:** Ngay sau DEMO
+
+Từ danh sách vừa ghi, PO cập nhật tab sprint hiện tại:
+
+- Đưa task mới lên board, đủ 8 cột. Bug thì chụp ảnh, đưa thẳng lên GitHub Issue. Bug nào cần sửa, PO tạo task tương ứng cho đúng bug đó trong tab sprint, link issue ở cột Notes
+- Xác nhận task phát sinh Dev tự thêm theo [Dev Task Add](../../04-developer/dev-task-add/task-add-process.md): giữ, chỉnh tên, dời sprint, hoặc chuyển thành Milestone mới nếu lớn hơn dự kiến
+- Điều chỉnh task đang có cho hợp lý: Expected done date, Assignee; task quá 4 tiếng mà Dev chưa tự tách thì tách ngay
+- Task nằm ở `Doing` quá 2 ngày → **bôi đỏ** dòng task, hỏi người làm đang kẹt ở đâu
+- Việc không kịp trong tuần → đưa sang sprint tiếp theo, có ngày cụ thể
+
+Member cập nhật Status, Progress task của mình. Sau đó PO viết **Daily Report** bằng tiếng Anh ở đầu tab sprint *(xem [cách viết](./internal-daily-handbook.md#viết-daily-report-thế-nào), có thể dùng [AI Instruction](./daily-report-ai-instruction/daily-report-instruction.md) viết nháp)*:
+
+- Dòng tiến độ: % của Milestone *(trung bình cột Progress các task trong Milestone)*, đúng hay chậm kế hoạch
+- 4 câu: team đã làm xong những gì → đang gặp vấn đề gì → có những giải pháp nào → chọn giải pháp nào, tại sao
+- Dự án đã launch: thêm **Production Metrics** *(Users, Business, Bugs — snapshot cuối ngày hôm trước, có nguồn)* ngay sau câu 1
+
+### 3. REPORT — Gửi báo cáo cho khách hàng
+
+**Ai làm:** PO · **Đầu ra:** **PDF + tin nhắn summary** đã gửi khách · **Timeline:** Ngay sau CHANGE
+
+PO export tab sprint ra PDF trực tiếp từ file Management *(Tệp → Tải xuống → PDF, chọn trang tính hiện tại)*, kiểm bản PDF đọc rõ, đủ cột, rồi gửi vào group `[Project] - Cyberk devs` kèm **tin nhắn summary** ngắn: việc nổi bật đã xong, việc team tập trung hôm nay, rủi ro khách cần biết
 
 ---
 

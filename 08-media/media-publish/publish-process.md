@@ -2,7 +2,7 @@
 type: media
 tags: [media, publish, ads, process]
 created-date: 2026-11-28
-updated-date: 2026-11-30
+updated-date: 2026-12-08
 author: anderson
 status: Nháp
 ---
@@ -65,11 +65,25 @@ flowchart LR
 
 ## Steps
 
-| # | Việc làm | Ai làm | Đầu ra |
-|---|----------|--------|--------|
-| 1 | **REVIEW — Duyệt video trước khi đăng:** Content Writer và Anderson xem hết video, đối chiếu với kịch bản. Hai câu hỏi đầu tiên: *3 giây đầu có đúng lời hứa của Tên video và thumbnail không?* và *có quãng nào quá 15 giây mà không có điểm mới không?* Content Writer **gộp mọi góp ý thành một danh sách**, mỗi ý có **timestamp + muốn sửa thành gì**, gửi Editor. Editor sửa, gửi lại. Đạt thì Content Writer chốt; Editor export final vào NAS `social/` đúng [chuẩn đặt tên](../media-produce/source-management-policy.md), điền **Output source URI**, **Date**, tick **Đã dựng**, **−1** vào *Số vid source chưa dựng* | Content Writer (chốt), Anderson (góp ý), Editor (sửa) | File final trong NAS `social/` |
-| 2 | **POST — Đăng video:** Lấy file từ **Output source URI**. Đăng đúng **Kênh**, đúng **Ngày up** trong tab Lịch đẩy vid. Caption lấy từ **Caption idea** của kịch bản; cover dùng đúng thumbnail. Đăng xong: điền **Link Tik Tok**, **Trạng thái** = `Đã upload` | Content Writer | Video trên kênh, hàng trong tab Lịch đẩy vid |
-| 3 | **BOOST — Theo dõi, chạy ads, rút bài học:**<br>• **Theo dõi:** xem 3 chỉ số sau 24h và 72h; sau 7 ngày ghi **View (first 1 week)**<br>• **Chạy ads** (chỉ khi video đạt ngưỡng): điền bản Kế hoạch trong tab ADS, Anderson duyệt ngân sách, gửi video lên TikTok Ads Manager duyệt trước vài ngày. **Test nhỏ trước**, tốt thì tăng. Mỗi ngày ads chạy ghi một dòng vào bảng Theo dõi hằng ngày; xét ngưỡng dừng sau 2 ngày<br>• **Rút bài học** tại New Media Meeting: so 3 chỉ số với ngưỡng; mở biểu đồ retention, ghi mốc người xem rời đi nhiều nhất vào **Drop rate**, đối chiếu với câu, cảnh nào trong kịch bản. Mỗi video ra **một bài học**, chuyển về đúng chặng: hook yếu → SCRIPT; khung kể không giữ được người xem → HUNT; hình, tiếng có vấn đề → PRODUCE | Content Writer (chạy, tổng hợp), Anderson (duyệt ngân sách), Media Manager (chốt bài học) | View (first 1 week); kế hoạch và số liệu ads; bài học chuyển về đúng chặng |
+### 1. REVIEW — Duyệt video trước khi đăng
+
+**Ai làm:** Content Writer (chốt), Anderson (góp ý), Editor (sửa) · **Đầu ra:** File final trong NAS `social/`
+
+Content Writer và Anderson xem hết video, đối chiếu với kịch bản. Hai câu hỏi đầu tiên: *3 giây đầu có đúng lời hứa của Tên video và thumbnail không?* và *có quãng nào quá 15 giây mà không có điểm mới không?* Content Writer **gộp mọi góp ý thành một danh sách**, mỗi ý có **timestamp + muốn sửa thành gì**, gửi Editor. Editor sửa, gửi lại. Đạt thì Content Writer chốt; Editor export final vào NAS `social/` đúng [chuẩn đặt tên](../media-produce/source-management-policy.md), điền **Output source URI**, **Date**, tick **Đã dựng**, **−1** vào *Số vid source chưa dựng*
+
+### 2. POST — Đăng video
+
+**Ai làm:** Content Writer · **Đầu ra:** Video trên kênh, hàng trong tab Lịch đẩy vid
+
+Lấy file từ **Output source URI**. Đăng đúng **Kênh**, đúng **Ngày up** trong tab Lịch đẩy vid. Caption lấy từ **Caption idea** của kịch bản; cover dùng đúng thumbnail. Đăng xong: điền **Link Tik Tok**, **Trạng thái** = `Đã upload`
+
+### 3. BOOST — Theo dõi, chạy ads, rút bài học
+
+**Ai làm:** Content Writer (chạy, tổng hợp), Anderson (duyệt ngân sách), Media Manager (chốt bài học) · **Đầu ra:** View (first 1 week); kế hoạch và số liệu ads; bài học chuyển về đúng chặng
+
+- **Theo dõi:** xem 3 chỉ số sau 24h và 72h; sau 7 ngày ghi **View (first 1 week)**
+- **Chạy ads** (chỉ khi video đạt ngưỡng): điền bản Kế hoạch trong tab ADS, Anderson duyệt ngân sách, gửi video lên TikTok Ads Manager duyệt trước vài ngày. **Test nhỏ trước**, tốt thì tăng. Mỗi ngày ads chạy ghi một dòng vào bảng Theo dõi hằng ngày; xét ngưỡng dừng sau 2 ngày
+- **Rút bài học** tại New Media Meeting: so 3 chỉ số với ngưỡng; mở biểu đồ retention, ghi mốc người xem rời đi nhiều nhất vào **Drop rate**, đối chiếu với câu, cảnh nào trong kịch bản. Mỗi video ra **một bài học**, chuyển về đúng chặng: hook yếu → SCRIPT; khung kể không giữ được người xem → HUNT; hình, tiếng có vấn đề → PRODUCE
 
 > **Xong REVIEW là đăng luôn.** Content Writer vừa chốt vừa đăng, không có bước chờ nào ở giữa.
 

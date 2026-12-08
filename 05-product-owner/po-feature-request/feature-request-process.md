@@ -2,7 +2,7 @@
 type: delivery
 tags: [process, project-management, client-management, workflow]
 created-date: 2026-11-19
-updated-date: 2026-12-03
+updated-date: 2026-12-08
 author: anderson
 status: Nháp
 ---
@@ -58,12 +58,41 @@ flowchart LR
 
 ## Steps
 
-| # | Việc làm | Ai làm | Đầu ra |
-|---|----------|--------|--------|
-| 1 | **UNDERSTAND — Họp làm rõ yêu cầu & nhắn xác nhận sau họp:** Các tính năng mới thường được thảo luận trực tiếp trong buổi họp với khách. Sau buổi họp, PO viết **BRD** (Mục 1–3 của [mẫu BRD chuẩn](./template/feature-request-brd-template.md)) theo [hướng dẫn viết BRD](./feature-request-handbook.md#viết-brd-sau-buổi-họp--3-phần-bắt-buộc), có thể dùng [AI Instruction](./template/feature-request-brd-ai-instruction.md) để viết nháp — đặt tên Milestone cho tính năng mới theo bước DEFINE của [Tạo Milestone](../po-milestone-create/milestone-create-process.md) — đồng thời **gửi tin nhắn cho khách** đính kèm BRD, báo rõ quy trình tiếp theo của Cyberk (Estimate trong 24h → Proposal) và nêu trước mức phí mở rộng tiêu chuẩn **`$25/giờ`** để khách biết chừng. | PO | Tài liệu **BRD** + Tin nhắn báo quy trình tiếp theo & đơn giá `$25/giờ` |
-| 2 | **ESTIMATE — Ước lượng công sức & rủi ro (chuẩn ≤ 24h):** Dựa trên BRD, PO và Tech Lead chạy bước BREAKDOWN → ESTIMATE của [Tạo Milestone](../po-milestone-create/milestone-create-process.md) để có danh sách task và số giờ thật *(giữ nội bộ)*. Từ đó Tech Lead gom task thành 4 hạng mục và lập báo cáo ước lượng số giờ làm việc của team trong vòng **24 giờ**, bắt buộc cộng **buffer 30%–50%** cho các phát sinh liên quan để đánh giá rủi ro mở rộng scope. Báo cáo phải bao gồm đủ 4 hạng mục:<br>• Thiết kế UX/UI cần mở rộng<br>• Thiết kế hệ thống cần thay đổi *(nếu có)*<br>• Source code và side effects cần chỉnh sửa<br>• Team effort / Số giờ mà team cần xử lý cho yêu cầu mới | Tech Lead | **Báo cáo Estimate** (4 hạng mục + tổng giờ kèm buffer 30%–50%) |
-| 3 | **APPROVAL — Duyệt ngân sách & mức chi phí:** PO trình BRD + Báo cáo Estimate cho AM. AM duyệt ngân sách mở rộng và chốt mức chi phí áp dụng cho khách hàng *(tính theo đơn giá chuẩn **`$25/giờ`** hoặc tài trợ miễn phí tuỳ hoàn cảnh dự án)*. Có phê duyệt, PO hẹn khách **buổi họp Proposal** — tin nhắn hẹn không kèm con số. | AM (Anderson / Brian) | Phê duyệt ngân sách + **Mức chi phí mở rộng** + Lịch họp Proposal |
-| 4 | **PROPOSAL — Họp trình bày phương án & chốt Email confirm:** Proposal là **một buổi họp** *(call hoặc gặp trực tiếp)*, không gửi báo giá qua tin nhắn. Trong buổi họp, PO share màn hình, trình bày **BRD** cho khách hàng kèm theo **chi phí mở rộng yêu cầu dự án** (`số giờ × $25/giờ`, hoặc thông báo tài trợ miễn phí), giải thích rõ từng hạng mục thay đổi cụ thể ở bước Estimate:<br>• Thiết kế UX/UI cần mở rộng<br>• Thiết kế hệ thống cần thay đổi *(nếu có)*<br>• Source code và side effects cần chỉnh sửa<br>• Team effort / Số giờ mà team cần xử lý cho yêu cầu mới<br>Đi qua khối lượng việc trước, nói giá sau, để khách thấy mức giá là reasonable. Ngay sau khi khách gật đầu đồng ý về chi phí trong buổi họp, PO **bắt buộc gửi 1 Email chốt confirm** (CC AM) để khách reply xác nhận chính thức bằng văn bản. | PO | Buổi họp Proposal hoàn tất, khách nắm rõ BRD, 4 hạng mục & chi phí → **Reply xác nhận qua Email** |
+### 1. UNDERSTAND — Họp làm rõ yêu cầu & nhắn xác nhận sau họp
+
+**Ai làm:** PO · **Đầu ra:** Tài liệu **BRD** + Tin nhắn báo quy trình tiếp theo & đơn giá `$25/giờ`
+
+Các tính năng mới thường được thảo luận trực tiếp trong buổi họp với khách. Sau buổi họp, PO viết **BRD** (Mục 1–3 của [mẫu BRD chuẩn](./template/feature-request-brd-template.md)) theo [hướng dẫn viết BRD](./feature-request-handbook.md#viết-brd-sau-buổi-họp--3-phần-bắt-buộc), có thể dùng [AI Instruction](./template/feature-request-brd-ai-instruction.md) để viết nháp — đặt tên Milestone cho tính năng mới theo bước DEFINE của [Tạo Milestone](../po-milestone-create/milestone-create-process.md) — đồng thời **gửi tin nhắn cho khách** đính kèm BRD, báo rõ quy trình tiếp theo của Cyberk (Estimate trong 24h → Proposal) và nêu trước mức phí mở rộng tiêu chuẩn **`$25/giờ`** để khách biết chừng.
+
+### 2. ESTIMATE — Ước lượng công sức & rủi ro (chuẩn ≤ 24h)
+
+**Ai làm:** Tech Lead · **Đầu ra:** **Báo cáo Estimate** (4 hạng mục + tổng giờ kèm buffer 30%–50%)
+
+Dựa trên BRD, PO và Tech Lead chạy bước BREAKDOWN → ESTIMATE của [Tạo Milestone](../po-milestone-create/milestone-create-process.md) để có danh sách task và số giờ thật *(giữ nội bộ)*. Từ đó Tech Lead gom task thành 4 hạng mục và lập báo cáo ước lượng số giờ làm việc của team trong vòng **24 giờ**, bắt buộc cộng **buffer 30%–50%** cho các phát sinh liên quan để đánh giá rủi ro mở rộng scope. Báo cáo phải bao gồm đủ 4 hạng mục:
+
+- Thiết kế UX/UI cần mở rộng
+- Thiết kế hệ thống cần thay đổi *(nếu có)*
+- Source code và side effects cần chỉnh sửa
+- Team effort / Số giờ mà team cần xử lý cho yêu cầu mới
+
+### 3. APPROVAL — Duyệt ngân sách & mức chi phí
+
+**Ai làm:** AM (Anderson / Brian) · **Đầu ra:** Phê duyệt ngân sách + **Mức chi phí mở rộng** + Lịch họp Proposal
+
+PO trình BRD + Báo cáo Estimate cho AM. AM duyệt ngân sách mở rộng và chốt mức chi phí áp dụng cho khách hàng *(tính theo đơn giá chuẩn **`$25/giờ`** hoặc tài trợ miễn phí tuỳ hoàn cảnh dự án)*. Có phê duyệt, PO hẹn khách **buổi họp Proposal** — tin nhắn hẹn không kèm con số.
+
+### 4. PROPOSAL — Họp trình bày phương án & chốt Email confirm
+
+**Ai làm:** PO · **Đầu ra:** Buổi họp Proposal hoàn tất, khách nắm rõ BRD, 4 hạng mục & chi phí → **Reply xác nhận qua Email**
+
+Proposal là **một buổi họp** *(call hoặc gặp trực tiếp)*, không gửi báo giá qua tin nhắn. Trong buổi họp, PO share màn hình, trình bày **BRD** cho khách hàng kèm theo **chi phí mở rộng yêu cầu dự án** (`số giờ × $25/giờ`, hoặc thông báo tài trợ miễn phí), giải thích rõ từng hạng mục thay đổi cụ thể ở bước Estimate:
+
+- Thiết kế UX/UI cần mở rộng
+- Thiết kế hệ thống cần thay đổi *(nếu có)*
+- Source code và side effects cần chỉnh sửa
+- Team effort / Số giờ mà team cần xử lý cho yêu cầu mới
+
+Đi qua khối lượng việc trước, nói giá sau, để khách thấy mức giá là reasonable. Ngay sau khi khách gật đầu đồng ý về chi phí trong buổi họp, PO **bắt buộc gửi 1 Email chốt confirm** (CC AM) để khách reply xác nhận chính thức bằng văn bản.
 
 ---
 

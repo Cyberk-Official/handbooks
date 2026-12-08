@@ -2,7 +2,7 @@
 type: process
 tags: [hr, warning, formal, disciplinary]
 created-date: 2026-09-06
-updated-date: 2026-11-30
+updated-date: 2026-12-08
 author: anderson
 status: Nháp
 ---
@@ -36,16 +36,41 @@ Khác với email cảnh báo nhẹ (hr-member-issue), cảnh cáo chính thức
 
 ## Steps
 
-| # | Việc làm | Ai làm | Đầu ra |
-|---|----------|--------|--------|
-| 1 | Leader tổng hợp hồ sơ đầy đủ: email cảnh báo trước (nếu có) + bằng chứng sự việc mới + tác động thực tế | Brian / Hương | Hồ sơ gửi Anderson |
-| 2 | Anderson review hồ sơ — xác nhận đủ cơ sở để cảnh cáo chính thức | Anderson | Xác nhận tiến hành |
-| 3 | Anderson triệu tập họp 3 bên: Anderson + Leader + Nhân viên | Anderson | Lịch họp đã set |
-| 4 | Trong họp: Anderson trình bày hồ sơ, nhân viên giải trình đầy đủ, ghi biên bản | Anderson | Biên bản họp có đủ 3 chữ ký |
-| 5 | Anderson ký **Quyết định cảnh cáo** — ghi rõ: sự việc, hậu quả, yêu cầu cải thiện, thời hạn, hệ quả nếu tiếp tục | Anderson | Văn bản chính thức |
-| 6 | Nhân viên ký nhận — xác nhận đã đọc, hiểu, và không phải đồng ý | Nhân viên | Chữ ký nhận văn bản |
-| 7 | Lưu vào hồ sơ pháp lý nhân sự | Leader + Anderson | Hồ sơ hoàn chỉnh |
-| 8 | Theo dõi 30 ngày — Leader báo cáo Anderson hàng tuần | Leader | Báo cáo tracking |
+### 1. Leader tổng hợp hồ sơ đầy đủ
+
+**Ai làm:** Brian / Hương · **Đầu ra:** Hồ sơ gửi Anderson
+
+- Leader tổng hợp hồ sơ đầy đủ: email cảnh báo trước (nếu có) + bằng chứng sự việc mới + tác động thực tế
+
+### 2. Anderson review hồ sơ — xác nhận đủ cơ sở để cảnh cáo chính thức
+
+**Ai làm:** Anderson · **Đầu ra:** Xác nhận tiến hành
+
+### 3. Anderson triệu tập họp 3 bên: Anderson + Leader + Nhân viên
+
+**Ai làm:** Anderson · **Đầu ra:** Lịch họp đã set
+
+### 4. Trong họp: Anderson trình bày hồ sơ, nhân viên giải trình đầy đủ, ghi biên bản
+
+**Ai làm:** Anderson · **Đầu ra:** Biên bản họp có đủ 3 chữ ký
+
+### 5. Anderson ký **Quyết định cảnh cáo**
+
+**Ai làm:** Anderson · **Đầu ra:** Văn bản chính thức
+
+- Anderson ký **Quyết định cảnh cáo** — ghi rõ: sự việc, hậu quả, yêu cầu cải thiện, thời hạn, hệ quả nếu tiếp tục
+
+### 6. Nhân viên ký nhận — xác nhận đã đọc, hiểu, và không phải đồng ý
+
+**Ai làm:** Nhân viên · **Đầu ra:** Chữ ký nhận văn bản
+
+### 7. Lưu vào hồ sơ pháp lý nhân sự
+
+**Ai làm:** Leader + Anderson · **Đầu ra:** Hồ sơ hoàn chỉnh
+
+### 8. Theo dõi 30 ngày — Leader báo cáo Anderson hàng tuần
+
+**Ai làm:** Leader · **Đầu ra:** Báo cáo tracking
 
 ## Rules
 

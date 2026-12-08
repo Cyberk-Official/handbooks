@@ -2,7 +2,7 @@
 type: hr
 tags: [onboarding, newbie]
 created-date: 2026-08-25
-updated-date: 2026-11-30
+updated-date: 2026-12-08
 author: anderson
 status: Nháp
 ---
@@ -52,18 +52,49 @@ flowchart LR
 
 ## Steps
 
-| # | Việc | Ai | Đầu ra | Timeline |
-|---|------|----|--------|----------|
-| 1 | Nhận bàn giao máy làm việc, kiểm tra tình trạng & phụ kiện, ký xác nhận với HR/Admin (xem [Nhận & Cài đặt máy](device-setup-handbook.md)) | HR/Admin → Bạn | Máy & phụ kiện đã kiểm tra, ký bàn giao | Sáng ngày 1 |
-| 2 | Reset máy về trạng thái sạch (nếu còn user/dữ liệu cũ) và thiết lập bảo mật máy (mật khẩu mới, Touch ID/Windows Hello, Auto-Lock ≤ 5 phút, đúng quy định Apple ID/MS Account) | Bạn | Máy sạch 100% và được bảo mật đúng chuẩn | Sáng ngày 1 |
-| 3 | Nhận email công ty + mật khẩu WiFi từ Manager/Buddy | Manager → Bạn | Có email + WiFi | Sáng ngày 1 |
-| 4 | Tạo Chrome Profile riêng cho công việc, đăng nhập email công ty | Bạn | Chrome profile sẵn sàng | Sáng ngày 1 |
-| 5 | Cài Telegram, join các nhóm công ty/dự án | Bạn | Nhận được tin nhắn từ team | Sáng ngày 1 |
-| 6 | Đi ăn trưa cùng team | Buddy rủ | Làm quen đồng nghiệp | Trưa ngày 1 |
-| 7 | Đọc tài liệu onboarding: trang phục, cơm trưa, horenso | Bạn | Nắm được "luật chơi" cơ bản | Chiều ngày 1 |
-| 8 | Nhận task đầu tiên (nhỏ, đơn giản) | Manager assign | Làm quen workflow | Chiều ngày 1 |
-| 9 | Đọc The Cyberk Way: sứ mệnh, giá trị cốt lõi, cơ cấu tổ chức | Bạn | Hiểu công ty mình đang ở | Tuần 1–2 |
-| 10 | Đọc Policy: WFH, nghỉ phép, lương, overtime, bảo mật | Bạn | Biết quyền lợi và nghĩa vụ | Tuần 1–2 |
+### 1. Nhận bàn giao máy làm việc
+
+**Ai làm:** HR/Admin → Bạn · **Đầu ra:** Máy & phụ kiện đã kiểm tra, ký bàn giao · **Timeline:** Sáng ngày 1
+
+- Nhận bàn giao máy làm việc, kiểm tra tình trạng & phụ kiện, ký xác nhận với HR/Admin (xem [Nhận & Cài đặt máy](device-setup-handbook.md))
+
+### 2. Reset máy về trạng thái sạch và thiết lập bảo mật máy
+
+**Ai làm:** Bạn · **Đầu ra:** Máy sạch 100% và được bảo mật đúng chuẩn · **Timeline:** Sáng ngày 1
+
+- Reset máy về trạng thái sạch (nếu còn user/dữ liệu cũ) và thiết lập bảo mật máy (mật khẩu mới, Touch ID/Windows Hello, Auto-Lock ≤ 5 phút, đúng quy định Apple ID/MS Account)
+
+### 3. Nhận email công ty + mật khẩu WiFi từ Manager/Buddy
+
+**Ai làm:** Manager → Bạn · **Đầu ra:** Có email + WiFi · **Timeline:** Sáng ngày 1
+
+### 4. Tạo Chrome Profile riêng cho công việc, đăng nhập email công ty
+
+**Ai làm:** Bạn · **Đầu ra:** Chrome profile sẵn sàng · **Timeline:** Sáng ngày 1
+
+### 5. Cài Telegram, join các nhóm công ty/dự án
+
+**Ai làm:** Bạn · **Đầu ra:** Nhận được tin nhắn từ team · **Timeline:** Sáng ngày 1
+
+### 6. Đi ăn trưa cùng team
+
+**Ai làm:** Buddy rủ · **Đầu ra:** Làm quen đồng nghiệp · **Timeline:** Trưa ngày 1
+
+### 7. Đọc tài liệu onboarding: trang phục, cơm trưa, horenso
+
+**Ai làm:** Bạn · **Đầu ra:** Nắm được "luật chơi" cơ bản · **Timeline:** Chiều ngày 1
+
+### 8. Nhận task đầu tiên (nhỏ, đơn giản)
+
+**Ai làm:** Manager assign · **Đầu ra:** Làm quen workflow · **Timeline:** Chiều ngày 1
+
+### 9. Đọc The Cyberk Way: sứ mệnh, giá trị cốt lõi, cơ cấu tổ chức
+
+**Ai làm:** Bạn · **Đầu ra:** Hiểu công ty mình đang ở · **Timeline:** Tuần 1–2
+
+### 10. Đọc Policy: WFH, nghỉ phép, lương, overtime, bảo mật
+
+**Ai làm:** Bạn · **Đầu ra:** Biết quyền lợi và nghĩa vụ · **Timeline:** Tuần 1–2
 
 ---
 

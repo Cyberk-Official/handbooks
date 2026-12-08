@@ -2,7 +2,7 @@
 type: delivery
 tags: [board, google-sheet, project-management, process, setup]
 created-date: 2026-09-01
-updated-date: 2026-11-30
+updated-date: 2026-12-08
 author: anderson
 status: Nháp
 ---
@@ -55,11 +55,29 @@ flowchart LR
 
 ## Steps
 
-| # | Việc làm | Ai làm | Đầu ra | Timeline |
-|---|----------|--------|--------|----------|
-| 1 | **TEMPLATE — Copy template chuẩn của Cyberk:** Mở [`TEMPLATE`](https://docs.google.com/spreadsheets/d/1PA2c5UgSfVdYbqnafB0_hLelpRm8gluAt0MIA2W8vlg) → *Tệp → Tạo bản sao* → đặt tên `[Project]-Management` → lưu vào folder [Project Management](https://drive.google.com/drive/folders/1Yo-AivRaa4vDYkOE9-UEP5W3nNjzlj5S). Xoá task mẫu và tên dự án cũ ở các tab sprint và tab `Members` | PO | **Board mới** đúng chuẩn, đã sạch dữ liệu mẫu | Ngay sau khi ký hợp đồng |
-| 2 | **ESTIMATE — Ước lượng số giờ cho từng hạng mục:** Với mỗi Milestone trong PRD hoặc proposal đã ký, chạy [quy trình Tạo Milestone](../po-milestone-create/milestone-create-process.md) *(`DEFINE → BREAKDOWN → ESTIMATE`)*. Milestone nào đã được estimate từ trước thì dán thẳng vào board | PO + Tech Lead | **Danh sách task** đủ Milestones, Tasks, **Estimate (h)** | Sau TEMPLATE |
-| 3 | **PLAN — Xếp task vào sprint & ước lượng ngày hoàn thành:** PO xếp Milestone theo thứ tự ưu tiên *(Key Success Features bôi đỏ, nằm trên cùng — xem [4 mức ưu tiên](../po-planning/planning-handbook.md))*, rồi xếp task vào `sprint_1`, `sprint_2`... và ghi **Expected done date** dự kiến dựa trên Estimate và thứ tự phụ thuộc:<br>• Task nền tảng xong trước, task phụ thuộc xong sau<br>• Task QA của một Milestone xong sau các task dev của Milestone đó<br>• Việc không vừa tuần này thì đưa sang sprint sau với ngày cụ thể<br>Cột Assignee để trống — team nhận việc trong buổi Planning. Xong, PO cấp quyền chỉnh sửa cho team và gửi link board vào group Internal để team đọc trước | PO + Tech Lead | **Board sẵn sàng cho buổi Planning** + link đã gửi team | Trước buổi Internal Planning ít nhất 1 ngày |
+### 1. TEMPLATE — Copy template chuẩn của Cyberk
+
+**Ai làm:** PO · **Đầu ra:** **Board mới** đúng chuẩn, đã sạch dữ liệu mẫu · **Timeline:** Ngay sau khi ký hợp đồng
+
+Mở [`TEMPLATE`](https://docs.google.com/spreadsheets/d/1PA2c5UgSfVdYbqnafB0_hLelpRm8gluAt0MIA2W8vlg) → *Tệp → Tạo bản sao* → đặt tên `[Project]-Management` → lưu vào folder [Project Management](https://drive.google.com/drive/folders/1Yo-AivRaa4vDYkOE9-UEP5W3nNjzlj5S). Xoá task mẫu và tên dự án cũ ở các tab sprint và tab `Members`
+
+### 2. ESTIMATE — Ước lượng số giờ cho từng hạng mục
+
+**Ai làm:** PO + Tech Lead · **Đầu ra:** **Danh sách task** đủ Milestones, Tasks, **Estimate (h)** · **Timeline:** Sau TEMPLATE
+
+Với mỗi Milestone trong PRD hoặc proposal đã ký, chạy [quy trình Tạo Milestone](../po-milestone-create/milestone-create-process.md) *(`DEFINE → BREAKDOWN → ESTIMATE`)*. Milestone nào đã được estimate từ trước thì dán thẳng vào board
+
+### 3. PLAN — Xếp task vào sprint & ước lượng ngày hoàn thành
+
+**Ai làm:** PO + Tech Lead · **Đầu ra:** **Board sẵn sàng cho buổi Planning** + link đã gửi team · **Timeline:** Trước buổi Internal Planning ít nhất 1 ngày
+
+PO xếp Milestone theo thứ tự ưu tiên *(Key Success Features bôi đỏ, nằm trên cùng — xem [4 mức ưu tiên](../po-planning/planning-handbook.md))*, rồi xếp task vào `sprint_1`, `sprint_2`... và ghi **Expected done date** dự kiến dựa trên Estimate và thứ tự phụ thuộc:
+
+- Task nền tảng xong trước, task phụ thuộc xong sau
+- Task QA của một Milestone xong sau các task dev của Milestone đó
+- Việc không vừa tuần này thì đưa sang sprint sau với ngày cụ thể
+
+Cột Assignee để trống — team nhận việc trong buổi Planning. Xong, PO cấp quyền chỉnh sửa cho team và gửi link board vào group Internal để team đọc trước
 
 ---
 

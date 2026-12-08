@@ -2,6 +2,7 @@
 type: qa
 tags: [qa-report, client-report, workflow, handbook]
 created-date: 2026-12-02
+updated-date: 2026-12-08
 author: anderson
 status: Nháp
 ---
@@ -81,17 +82,59 @@ flowchart LR
 
 ## Steps
 
-| # | Việc | Ai | Đầu ra | Timeline |
-|---|---|---|---|---|
-| 1 | **Chuẩn bị:** chốt scope (scenario nào), môi trường, tài khoản test; tạo thư mục `qa-bugs-report/<client>-<yyyy-mm-dd>/` | QA | Thư mục lần chạy, danh sách scenario | Trước khi chạy |
-| 2 | **Chạy test:** AI chạy, QA tự làm các bước nhạy cảm. Mỗi scenario: Expected, Actual, các check, 1–4 ảnh | AI + QA | Kết quả thô + ảnh chụp | Theo lần chạy |
-| 3 | **Viết báo cáo nội bộ** theo cấu trúc ở [theme.md §3](./template/theme.md) | AI | `<Client> QA Report <date> (internal).md` | ≤ 1 giờ sau khi chạy xong |
-| 4 | **Review nội bộ:** soát severity theo [sổ tay severity](../qa-bugs-handling/bug-severity-sla-handbook.md); tạo ticket GitHub cho P0/P1 theo [quy trình log bug](../qa-bugs-logs/qa-bugs-logs-process.md); sửa câu Actual cho dễ hiểu | QA | MD đã chốt | ≤ 30 phút |
-| 5 | **Dựng báo cáo khách:** copy `template.html`, điền nội dung từ MD, nhúng ảnh, đặt tổng số trang | AI | `<Client> QA Report <date>.html` | ≤ 30 phút |
-| 6 | **Kiểm tra:** chạy [checklist theme.md §10](./template/theme.md); xuất PDF và xem từng trang | QA | Báo cáo sạch, PDF | ≤ 20 phút |
-| 7 | **Duyệt** (chỉ khi có P0/P1): verdict ở Executive summary và trang Next steps | PO | Đồng ý gửi | Trong ngày |
-| 8 | **Gửi khách:** gửi PDF (hoặc file HTML) vào team chat của khách, kèm tin nhắn tóm tắt | QA | Tin nhắn đã gửi | Trong vòng 1 ngày làm việc sau lần chạy |
-| 9 | **Theo dõi:** re-test các fix; ghi bài học vào Run notes 🔒 của lần sau | QA | Lần chạy tiếp theo | Theo SLA từng severity |
+### 1. Chuẩn bị
+
+**Ai làm:** QA · **Đầu ra:** Thư mục lần chạy, danh sách scenario · **Timeline:** Trước khi chạy
+
+- chốt scope (scenario nào), môi trường, tài khoản test; tạo thư mục `qa-bugs-report/<client>-<yyyy-mm-dd>/`
+
+### 2. Chạy test
+
+**Ai làm:** AI + QA · **Đầu ra:** Kết quả thô + ảnh chụp · **Timeline:** Theo lần chạy
+
+- AI chạy, QA tự làm các bước nhạy cảm. Mỗi scenario: Expected, Actual, các check, 1–4 ảnh
+
+### 3. Viết báo cáo nội bộ
+
+**Ai làm:** AI · **Đầu ra:** `<Client> QA Report <date> (internal).md` · **Timeline:** ≤ 1 giờ sau khi chạy xong
+
+- Viết báo cáo nội bộ theo cấu trúc ở [theme.md §3](./template/theme.md)
+
+### 4. Review nội bộ
+
+**Ai làm:** QA · **Đầu ra:** MD đã chốt · **Timeline:** ≤ 30 phút
+
+- soát severity theo [sổ tay severity](../qa-bugs-handling/bug-severity-sla-handbook.md); tạo ticket GitHub cho P0/P1 theo [quy trình log bug](../qa-bugs-logs/qa-bugs-logs-process.md); sửa câu Actual cho dễ hiểu
+
+### 5. Dựng báo cáo khách
+
+**Ai làm:** AI · **Đầu ra:** `<Client> QA Report <date>.html` · **Timeline:** ≤ 30 phút
+
+- copy `template.html`, điền nội dung từ MD, nhúng ảnh, đặt tổng số trang
+
+### 6. Kiểm tra
+
+**Ai làm:** QA · **Đầu ra:** Báo cáo sạch, PDF · **Timeline:** ≤ 20 phút
+
+- chạy [checklist theme.md §10](./template/theme.md); xuất PDF và xem từng trang
+
+### 7. Duyệt
+
+**Ai làm:** PO · **Đầu ra:** Đồng ý gửi · **Timeline:** Trong ngày
+
+- (chỉ khi có P0/P1): verdict ở Executive summary và trang Next steps
+
+### 8. Gửi khách
+
+**Ai làm:** QA · **Đầu ra:** Tin nhắn đã gửi · **Timeline:** Trong vòng 1 ngày làm việc sau lần chạy
+
+- gửi PDF (hoặc file HTML) vào team chat của khách, kèm tin nhắn tóm tắt
+
+### 9. Theo dõi
+
+**Ai làm:** QA · **Đầu ra:** Lần chạy tiếp theo · **Timeline:** Theo SLA từng severity
+
+- re-test các fix; ghi bài học vào Run notes 🔒 của lần sau
 
 ---
 

@@ -2,7 +2,7 @@
 type: media
 tags: [media, produce, process]
 created-date: 2026-11-28
-updated-date: 2026-11-30
+updated-date: 2026-12-08
 author: anderson
 status: Nháp
 ---
@@ -63,11 +63,29 @@ flowchart LR
 
 ## Steps
 
-| # | Việc làm | Ai làm | Đầu ra |
-|---|----------|--------|--------|
-| 1 | **SHOOT — Quay:** Quay đủ mọi SCENE theo cột Kịch Bản: đúng Visual, đọc đúng VO (được nói theo giọng mình, giữ nguyên ý). Trước khi bấm máy:<br>• Mặc đúng [trang phục khi quay](./produce-handbook.md#trang-phục-khi-quay)<br>• Quay ở **góc quay cố định** tại công ty, **ưu tiên ban ngày** để có ánh sáng tự nhiên; quay trong văn phòng thì **thêm đèn**<br>• Người nói luôn có mặt trong khung hình (góc màn hình hoặc split-screen), không cắt khỏi người nói quá lâu<br>Câu VO nào nói không được thì sửa tại chỗ, ghi lại để Content Writer cập nhật kịch bản, **trừ câu `[HOOK – KHÔNG ĐỔI]`: nói đúng từng chữ**. **Quay dư:** cả hậu trường và những lần quay hỏng, để có b-roll lưu trên NAS. Quay xong: thêm hàng mới ở tab PRODUCE, điền **Video**; tick **Đã quay**, **+1** vào *Số vid source chưa dựng* | VJ | Footage thô đủ mọi SCENE |
-| 2 | **PACK — Lưu source lên NAS công ty đúng quy chuẩn:** VJ dựng thô để Editor nắm nhịp, đóng gói theo [quy chuẩn NAS](./source-management-policy.md) (folder `YYYY-MM-DD/ten-du-an_ten-vj_ten-clip/` gồm `source/`, file dựng thô `.mp4`/`.mov`, file kịch bản copy từ cột Kịch Bản) và bàn giao cho Editor qua Telegram. **Editor lưu gói lên NAS công ty tại `sources/YYYY-MM-DD/`**, gộp chung folder ngày nếu đã có, rồi điền đường dẫn vào cột **Input Source URI** | VJ (đóng gói) → Editor (lưu NAS) | Gói source đúng chuẩn, nằm trên NAS `sources/` |
-| 3 | **EDIT — Dựng hoàn chỉnh:** Dựng tinh theo Visual và Sound của kịch bản: popup text, motion graphics, nhạc, hiệu ứng, màu. Làm thumbnail đúng chuẩn (căn lề, cỡ chữ nhất quán, **có logo Cyberk**), **cùng lời hứa với hook và Tên video**, điền link vào cột **Thumpnail**. Công cụ AI (tìm stock footage, motion, font) được dùng, nhưng **Editor phải xem lại output trước khi đưa vào video**. Gửi link bản dựng cho Content Writer & Anderson qua Telegram | Editor | Bản dựng chờ review + thumbnail |
+### 1. SHOOT — Quay
+
+**Ai làm:** VJ · **Đầu ra:** Footage thô đủ mọi SCENE
+
+Quay đủ mọi SCENE theo cột Kịch Bản: đúng Visual, đọc đúng VO (được nói theo giọng mình, giữ nguyên ý). Trước khi bấm máy:
+
+- Mặc đúng [trang phục khi quay](./produce-handbook.md#trang-phục-khi-quay)
+- Quay ở **góc quay cố định** tại công ty, **ưu tiên ban ngày** để có ánh sáng tự nhiên; quay trong văn phòng thì **thêm đèn**
+- Người nói luôn có mặt trong khung hình (góc màn hình hoặc split-screen), không cắt khỏi người nói quá lâu
+
+Câu VO nào nói không được thì sửa tại chỗ, ghi lại để Content Writer cập nhật kịch bản, **trừ câu `[HOOK – KHÔNG ĐỔI]`: nói đúng từng chữ**. **Quay dư:** cả hậu trường và những lần quay hỏng, để có b-roll lưu trên NAS. Quay xong: thêm hàng mới ở tab PRODUCE, điền **Video**; tick **Đã quay**, **+1** vào *Số vid source chưa dựng*
+
+### 2. PACK — Lưu source lên NAS công ty đúng quy chuẩn
+
+**Ai làm:** VJ (đóng gói) → Editor (lưu NAS) · **Đầu ra:** Gói source đúng chuẩn, nằm trên NAS `sources/`
+
+VJ dựng thô để Editor nắm nhịp, đóng gói theo [quy chuẩn NAS](./source-management-policy.md) (folder `YYYY-MM-DD/ten-du-an_ten-vj_ten-clip/` gồm `source/`, file dựng thô `.mp4`/`.mov`, file kịch bản copy từ cột Kịch Bản) và bàn giao cho Editor qua Telegram. **Editor lưu gói lên NAS công ty tại `sources/YYYY-MM-DD/`**, gộp chung folder ngày nếu đã có, rồi điền đường dẫn vào cột **Input Source URI**
+
+### 3. EDIT — Dựng hoàn chỉnh
+
+**Ai làm:** Editor · **Đầu ra:** Bản dựng chờ review + thumbnail
+
+Dựng tinh theo Visual và Sound của kịch bản: popup text, motion graphics, nhạc, hiệu ứng, màu. Làm thumbnail đúng chuẩn (căn lề, cỡ chữ nhất quán, **có logo Cyberk**), **cùng lời hứa với hook và Tên video**, điền link vào cột **Thumpnail**. Công cụ AI (tìm stock footage, motion, font) được dùng, nhưng **Editor phải xem lại output trước khi đưa vào video**. Gửi link bản dựng cho Content Writer & Anderson qua Telegram
 
 > **Xong EDIT là tự sang PUBLISH.** Editor đã gửi link bản dựng là bước REVIEW ở đầu chặng PUBLISH bắt đầu, không cần chờ ai cho phép.
 

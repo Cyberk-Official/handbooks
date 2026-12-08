@@ -2,7 +2,7 @@
 type: process
 tags: [hr, termination, offboarding, left]
 created-date: 2026-09-06
-updated-date: 2026-11-30
+updated-date: 2026-12-08
 author: anderson
 status: Nháp
 ---
@@ -47,54 +47,99 @@ Chấm dứt hợp đồng là quyết định nặng nề — nhưng đôi khi 
 
 ### Phần A — Chuẩn bị (Trước khi thông báo)
 
-| # | Việc làm | Ai làm | Đầu ra |
-|---|----------|--------|--------|
-| 1 | Anderson họp nội bộ với Leader + CTO: xác nhận quyết định, đánh giá rủi ro dự án | Anderson | Quyết định chính thức nội bộ |
-| 2 | CTO lập danh sách quyền truy cập cần thu hồi: GitHub, server, tools, email, Telegram | CTO | Checklist thu hồi |
-| 3 | Leader lập kế hoạch bàn giao: ai tiếp nhận task nào, timeline bàn giao | Leader | Kế hoạch bàn giao |
+#### 1. Anderson họp nội bộ với Leader + CTO: xác nhận quyết định, đánh giá rủi ro dự án
+
+**Ai làm:** Anderson · **Đầu ra:** Quyết định chính thức nội bộ
+
+#### 2. CTO lập danh sách quyền truy cập cần thu hồi: GitHub, server, tools, email, Telegram
+
+**Ai làm:** CTO · **Đầu ra:** Checklist thu hồi
+
+#### 3. Leader lập kế hoạch bàn giao: ai tiếp nhận task nào, timeline bàn giao
+
+**Ai làm:** Leader · **Đầu ra:** Kế hoạch bàn giao
 
 ### Phần B — Thông báo với nhân viên
 
-| # | Việc làm | Ai làm | Đầu ra |
-|---|----------|--------|--------|
-| 4 | Anderson gặp 1:1 riêng với nhân viên — thông báo quyết định, nêu lý do rõ ràng dựa trên hồ sơ đã có | Anderson | Nhân viên được thông báo trực tiếp |
-| 5 | Lắng nghe nhân viên giải trình lần cuối — Anderson có thể điều chỉnh nếu có thông tin mới | Anderson | Công bằng đến cùng |
-| 6 | Thống nhất ngày cuối làm việc và timeline bàn giao (thường 1–2 tuần) | Anderson + Nhân viên | Ngày cuối đã xác nhận |
+#### 4. Anderson gặp 1:1 riêng với nhân viên — thông báo quyết định, nêu lý do rõ ràng dựa trên hồ sơ đã có
+
+**Ai làm:** Anderson · **Đầu ra:** Nhân viên được thông báo trực tiếp
+
+#### 5. Lắng nghe nhân viên giải trình lần cuối — Anderson có thể điều chỉnh nếu có thông tin mới
+
+**Ai làm:** Anderson · **Đầu ra:** Công bằng đến cùng
+
+#### 6. Thống nhất ngày cuối làm việc và timeline bàn giao (thường 1–2 tuần)
+
+**Ai làm:** Anderson + Nhân viên · **Đầu ra:** Ngày cuối đã xác nhận
 
 ### Phần C — Bàn giao & Offboarding (1–2 tuần)
 
-| # | Việc làm | Ai làm | Đầu ra |
-|---|----------|--------|--------|
-| 7 | Nhân viên bàn giao task đang làm: document, code, context | Nhân viên + Leader | Tài liệu bàn giao |
-| 8 | Nhân viên chuyển giao kiến thức dự án: họp với người tiếp nhận | Nhân viên + Người nhận | Session bàn giao |
-| 9 | Kiểm tra không còn code WIP chưa push, không còn branch chưa merge | CTO | Codebase sạch |
+#### 7. Nhân viên bàn giao task đang làm: document, code, context
+
+**Ai làm:** Nhân viên + Leader · **Đầu ra:** Tài liệu bàn giao
+
+#### 8. Nhân viên chuyển giao kiến thức dự án: họp với người tiếp nhận
+
+**Ai làm:** Nhân viên + Người nhận · **Đầu ra:** Session bàn giao
+
+#### 9. Kiểm tra không còn code WIP chưa push, không còn branch chưa merge
+
+**Ai làm:** CTO · **Đầu ra:** Codebase sạch
 
 ### Phần D — Thu hồi quyền truy cập (Ngày cuối cùng)
 
-| # | Việc làm | Ai làm | Đầu ra |
-|---|----------|--------|--------|
-| 10 | Thu hồi GitHub access — remove khỏi org và tất cả repo | CTO / Leader | GitHub ✅ |
-| 11 | Remove khỏi Telegram group dự án và nội bộ | Leader | Telegram ✅ |
-| 12 | Vô hiệu hóa email công ty (nếu có) | Leader | Email ✅ |
-| 13 | Thu hồi quyền cloud/server (AWS, Fly.io, Railway...) | CTO | Cloud ✅ |
-| 14 | Đổi mật khẩu các shared account mà nhân viên biết | CTO | Security ✅ |
-| 15 | Thu hồi thiết bị công ty (nếu có) | Leader | Thiết bị ✅ |
+#### 10. Thu hồi GitHub access — remove khỏi org và tất cả repo
+
+**Ai làm:** CTO / Leader · **Đầu ra:** GitHub ✅
+
+#### 11. Remove khỏi Telegram group dự án và nội bộ
+
+**Ai làm:** Leader · **Đầu ra:** Telegram ✅
+
+#### 12. Vô hiệu hóa email công ty (nếu có)
+
+**Ai làm:** Leader · **Đầu ra:** Email ✅
+
+#### 13. Thu hồi quyền cloud/server (AWS, Fly.io, Railway...)
+
+**Ai làm:** CTO · **Đầu ra:** Cloud ✅
+
+#### 14. Đổi mật khẩu các shared account mà nhân viên biết
+
+**Ai làm:** CTO · **Đầu ra:** Security ✅
+
+#### 15. Thu hồi thiết bị công ty (nếu có)
+
+**Ai làm:** Leader · **Đầu ra:** Thiết bị ✅
 
 ### Phần E — Thủ tục pháp lý & tài chính
 
-| # | Việc làm | Ai làm | Đầu ra |
-|---|----------|--------|--------|
-| 16 | Tính toán và thanh toán đầy đủ: lương còn lại, phép chưa nghỉ, bất kỳ khoản nào theo hợp đồng | Anderson | Thanh toán hoàn tất |
-| 17 | Ký biên bản thanh lý hợp đồng lao động | Anderson + Nhân viên | Biên bản ký 2 bên |
-| 18 | Cấp xác nhận thôi việc nếu nhân viên yêu cầu | Anderson | Giấy xác nhận |
+#### 16. Tính toán và thanh toán đầy đủ: lương còn lại, phép chưa nghỉ, bất kỳ khoản nào theo hợp đồng
+
+**Ai làm:** Anderson · **Đầu ra:** Thanh toán hoàn tất
+
+#### 17. Ký biên bản thanh lý hợp đồng lao động
+
+**Ai làm:** Anderson + Nhân viên · **Đầu ra:** Biên bản ký 2 bên
+
+#### 18. Cấp xác nhận thôi việc nếu nhân viên yêu cầu
+
+**Ai làm:** Anderson · **Đầu ra:** Giấy xác nhận
 
 ### Phần F — Nội bộ sau khi nhân viên rời
 
-| # | Việc làm | Ai làm | Đầu ra |
-|---|----------|--------|--------|
-| 19 | Anderson thông báo ngắn gọn cho team — không chia sẻ lý do chi tiết | Anderson | Team biết, không đồn đoán |
-| 20 | Lưu hồ sơ toàn bộ (từ Issue/Warning/Retraining đến Termination) | Leader | Hồ sơ đầy đủ |
-| 21 | Đánh giá nội bộ: vấn đề này có thể ngăn chặn từ đầu không? Cập nhật quy trình nếu cần | Anderson + Leader | Lesson learned |
+#### 19. Anderson thông báo ngắn gọn cho team — không chia sẻ lý do chi tiết
+
+**Ai làm:** Anderson · **Đầu ra:** Team biết, không đồn đoán
+
+#### 20. Lưu hồ sơ toàn bộ (từ Issue/Warning/Retraining đến Termination)
+
+**Ai làm:** Leader · **Đầu ra:** Hồ sơ đầy đủ
+
+#### 21. Đánh giá nội bộ: vấn đề này có thể ngăn chặn từ đầu không? Cập nhật quy trình nếu cần
+
+**Ai làm:** Anderson + Leader · **Đầu ra:** Lesson learned
 
 ## Rules
 

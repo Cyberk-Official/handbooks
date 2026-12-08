@@ -2,7 +2,7 @@
 type: sales
 tags: [sales, process, client-audit, broker, lead]
 created-date: 2026-12-06
-updated-date: 2026-12-06
+updated-date: 2026-12-08
 author: anderson
 status: Nháp
 ---
@@ -53,11 +53,23 @@ flowchart LR
 
 ## Steps
 
-| # | Việc làm | Ai làm | Đầu ra | Timeline |
-|---|----------|--------|--------|----------|
-| 1 | **SEARCH — Tra thông tin công khai:** cho AI chạy deep research với tên công ty, tên người liên hệ, website. Sales đọc lại và kiểm tra 4 nhóm: pháp nhân, tiền, ý định build, lịch sử với Cyberk (`clients/`, `invoices/`) | Sales, AI | Ghi chú 4 nhóm, mỗi kết luận kèm link nguồn | 20 phút |
-| 2 | **ASK — Xin brief và hỏi người biết khách:** xin project brief hoặc PRD trong nhóm chat chung với khách, để làm đầu vào cho research. Khách từ broker thì hỏi riêng broker cảm nhận và có nên làm demo không. Khách tự đến thì hỏi khách 2–3 câu về timeline, người ra quyết định và ngân sách dự kiến | Sales, Broker | Brief của khách. Ý kiến của broker hoặc câu trả lời của khách | Trong ngày |
-| 3 | **RATE — Chấm MEDDIC, xếp hạng và quyết định demo:** chấm MEDDIC sơ bộ, mỗi ô ghi Biết / Đoán / Chưa biết. Xếp hạng A/B/C, xếp nhóm khách, chọn demo: build mới, dùng bản dựng sẵn, hoặc không demo. Gửi Anderson duyệt nếu là hạng A hoặc C | Sales, Anderson duyệt | Một dòng trong tab Audit của sheet [Cyberk Overviews](https://docs.google.com/spreadsheets/d/1LltPRDfQwDAtt2BiXZrYwWxB_6GJZ9I6Fkrd2fqynZ4/edit). Client note trong `clients/<Tên>.md` | Trong ngày nhận lead |
+### 1. SEARCH — Tra thông tin công khai
+
+**Ai làm:** Sales, AI · **Đầu ra:** Ghi chú 4 nhóm, mỗi kết luận kèm link nguồn · **Timeline:** 20 phút
+
+- cho AI chạy deep research với tên công ty, tên người liên hệ, website. Sales đọc lại và kiểm tra 4 nhóm: pháp nhân, tiền, ý định build, lịch sử với Cyberk (`clients/`, `invoices/`)
+
+### 2. ASK — Xin brief và hỏi người biết khách
+
+**Ai làm:** Sales, Broker · **Đầu ra:** Brief của khách. Ý kiến của broker hoặc câu trả lời của khách · **Timeline:** Trong ngày
+
+- xin project brief hoặc PRD trong nhóm chat chung với khách, để làm đầu vào cho research. Khách từ broker thì hỏi riêng broker cảm nhận và có nên làm demo không. Khách tự đến thì hỏi khách 2–3 câu về timeline, người ra quyết định và ngân sách dự kiến
+
+### 3. RATE — Chấm MEDDIC, xếp hạng và quyết định demo
+
+**Ai làm:** Sales, Anderson duyệt · **Đầu ra:** Một dòng trong tab Audit của sheet [Cyberk Overviews](https://docs.google.com/spreadsheets/d/1LltPRDfQwDAtt2BiXZrYwWxB_6GJZ9I6Fkrd2fqynZ4/edit). Client note trong `clients/<Tên>.md` · **Timeline:** Trong ngày nhận lead
+
+- chấm MEDDIC sơ bộ, mỗi ô ghi Biết / Đoán / Chưa biết. Xếp hạng A/B/C, xếp nhóm khách, chọn demo: build mới, dùng bản dựng sẵn, hoặc không demo. Gửi Anderson duyệt nếu là hạng A hoặc C
 
 Các cột của tab Audit: Ngày · Lead · Nguồn (broker nào) · Pháp nhân · Tiền · Ý định build · Lịch sử với Cyberk · Ý kiến broker · Nhóm khách · MEDDIC (số ô đã Biết / 6) · Hạng · Demo · Người audit · Link client note.
 

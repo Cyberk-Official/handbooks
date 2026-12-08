@@ -2,6 +2,7 @@
 type: qa
 tags: [bugs, github, logging, process]
 created-date: 2026-09-11
+updated-date: 2026-12-08
 author: Kate
 ---
 
@@ -63,15 +64,47 @@ flowchart LR
 
 ## Steps
 
-| # | Việc | Ai | Đầu ra | Timeline |
-|---|------|----|--------|----------|
-| 1 | **Tái hiện & Thu thập dữ liệu ban đầu:** Xác định các bước kích hoạt lỗi, chuẩn bị tài khoản test và dữ liệu đầu vào | QA | Chuỗi thao tác tái hiện lỗi ổn định | 15–30 phút sau khi phát hiện |
-| 2 | **Đối chiếu Requirement / Specs / Design:** Kiểm tra lại PRD, User Story, tài liệu API spec và bản thiết kế Figma mới nhất để đảm bảo lỗi phát sinh thực sự sai lệch so với tài liệu hiện tại (loại trừ trường hợp tính năng mới đổi spec) | QA | Xác nhận chính xác: Bug vs Change Request / Intended Behavior | 5–15 phút |
-| 3 | **Trích xuất bằng chứng kỹ thuật:** Chụp ảnh khoanh vùng lỗi, quay video/GIF thao tác, lấy Console error và Network payload (Request/Response) | QA | File ảnh, video, JSON logs | Cùng lúc với bước 1 & 2 |
-| 4 | **Đánh giá mức độ nghiêm trọng (Severity):** Đối chiếu với [Bảng phân loại P0–P3](../qa-bugs-handling/bug-severity-sla-handbook.md) để gán severity chuẩn | QA | Mức Severity xác định (P0/P1/P2/P3) | Ngay trước khi viết report |
-| 5 | **Soạn thảo Bug Issue:** Sử dụng template chuẩn trên GitHub repo tương ứng. Viết tiêu đề đúng format, điền đầy đủ Description, Steps to Reproduce, Expected vs Actual (dẫn chứng spec), Evidence | QA | Draft Issue hoàn chỉnh nội dung | 5–10 phút |
-| 6 | **Thiết lập Metadata & Phân công:** Gán nhãn (`bug`, `severity:pX`, `module:*`, `source:*`), Assign Developer phụ trách, chọn Milestone/Sprint và đưa vào Project Board | QA | GitHub Issue chính thức được publish | Ngay sau bước 5 |
-| 7 | **Thông báo & Điều phối:** Nếu là **P0/P1**, ping ngay link issue vào nhóm Telegram dự án tag Dev + PO. Nếu là **P2/P3**, theo dõi trên Board | QA | Dev & PO nhận được thông báo | Ngay sau khi issue tạo thành công |
+### 1. Tái hiện & Thu thập dữ liệu ban đầu
+
+**Ai làm:** QA · **Đầu ra:** Chuỗi thao tác tái hiện lỗi ổn định · **Timeline:** 15–30 phút sau khi phát hiện
+
+- Xác định các bước kích hoạt lỗi, chuẩn bị tài khoản test và dữ liệu đầu vào
+
+### 2. Đối chiếu Requirement / Specs / Design
+
+**Ai làm:** QA · **Đầu ra:** Xác nhận chính xác: Bug vs Change Request / Intended Behavior · **Timeline:** 5–15 phút
+
+- Kiểm tra lại PRD, User Story, tài liệu API spec và bản thiết kế Figma mới nhất để đảm bảo lỗi phát sinh thực sự sai lệch so với tài liệu hiện tại (loại trừ trường hợp tính năng mới đổi spec)
+
+### 3. Trích xuất bằng chứng kỹ thuật
+
+**Ai làm:** QA · **Đầu ra:** File ảnh, video, JSON logs · **Timeline:** Cùng lúc với bước 1 & 2
+
+- Chụp ảnh khoanh vùng lỗi, quay video/GIF thao tác, lấy Console error và Network payload (Request/Response)
+
+### 4. Đánh giá mức độ nghiêm trọng (Severity)
+
+**Ai làm:** QA · **Đầu ra:** Mức Severity xác định (P0/P1/P2/P3) · **Timeline:** Ngay trước khi viết report
+
+- Đối chiếu với [Bảng phân loại P0–P3](../qa-bugs-handling/bug-severity-sla-handbook.md) để gán severity chuẩn
+
+### 5. Soạn thảo Bug Issue
+
+**Ai làm:** QA · **Đầu ra:** Draft Issue hoàn chỉnh nội dung · **Timeline:** 5–10 phút
+
+- Sử dụng template chuẩn trên GitHub repo tương ứng. Viết tiêu đề đúng format, điền đầy đủ Description, Steps to Reproduce, Expected vs Actual (dẫn chứng spec), Evidence
+
+### 6. Thiết lập Metadata & Phân công
+
+**Ai làm:** QA · **Đầu ra:** GitHub Issue chính thức được publish · **Timeline:** Ngay sau bước 5
+
+- Gán nhãn (`bug`, `severity:pX`, `module:*`, `source:*`), Assign Developer phụ trách, chọn Milestone/Sprint và đưa vào Project Board
+
+### 7. Thông báo & Điều phối
+
+**Ai làm:** QA · **Đầu ra:** Dev & PO nhận được thông báo · **Timeline:** Ngay sau khi issue tạo thành công
+
+- Nếu là **P0/P1**, ping ngay link issue vào nhóm Telegram dự án tag Dev + PO. Nếu là **P2/P3**, theo dõi trên Board
 
 ---
 

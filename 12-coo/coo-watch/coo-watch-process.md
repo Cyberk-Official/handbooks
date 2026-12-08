@@ -2,7 +2,7 @@
 type: delivery
 tags: [process, project-management, workflow]
 created-date: 2026-11-30
-updated-date: 2026-11-30
+updated-date: 2026-12-08
 author: neo
 status: Nháp
 ---
@@ -53,11 +53,25 @@ flowchart LR
 
 ## Steps
 
-| # | Việc làm | Ai làm | Đầu ra |
-|---|----------|--------|--------|
-| 1 | **ANNOUNCE — Thông báo quy trình cần thực hành:** *(Trước và đầu buổi họp)* gửi team **trước buổi họp** những quy trình mới team cần thực hành *(từ bước [DEPLOY](../coo-fix/coo-fix-process.md))*, kèm link handbook. Khi buổi họp bắt đầu, hướng dẫn mọi người cách làm. Sửa được gì thì **sửa ngay cùng team** theo tinh thần *lead by example* — VD quy trình mới yêu cầu estimate theo giờ cho mỗi task → ngồi estimate một Milestone cùng cả team ngay trong buổi họp | COO | Team biết cần thực hành quy trình nào |
-| 2 | **WATCH — Lắng nghe & ghi chú:** *(Trong buổi họp)* để team tự họp Retrospective, COO lắng nghe. **Ngay khi** phát hiện vấn đề mới hoặc ý tưởng cải tiến mới, ghi vào tab Operation của [Cyberk Overviews](https://docs.google.com/spreadsheets/d/1LltPRDfQwDAtt2BiXZrYwWxB_6GJZ9I6Fkrd2fqynZ4/edit?gid=859723289#gid=859723289) | COO | Ghi chú vấn đề và ý tưởng cải tiến trong tab Operation |
-| 3 | **CORRECT — Chỉ ra vấn đề & thảo luận cách khắc phục:** *(Cuối buổi họp)* COO cho team biết team đang gặp vấn đề ở quy trình nào, buổi họp chưa ổn ở chỗ nào, rồi thảo luận cùng team cách khắc phục. Nếu chính quy trình không ổn khiến mọi người không thể làm theo → thảo luận biện pháp sửa quy trình, đưa sang [FIX](../coo-fix/coo-fix-process.md).<br>Cùng team thảo luận **cách giải quyết vấn đề cho khách hàng và mục tiêu delivery**: Milestone nào có nguy cơ trễ, cần làm gì để kịp hạn, cần ai hỗ trợ | COO + team | Cách khắc phục quy trình và kế hoạch giữ deadline đã thống nhất với team |
+### 1. ANNOUNCE — Thông báo quy trình cần thực hành
+
+**Ai làm:** COO · **Đầu ra:** Team biết cần thực hành quy trình nào
+
+*(Trước và đầu buổi họp)* gửi team **trước buổi họp** những quy trình mới team cần thực hành *(từ bước [DEPLOY](../coo-fix/coo-fix-process.md))*, kèm link handbook. Khi buổi họp bắt đầu, hướng dẫn mọi người cách làm. Sửa được gì thì **sửa ngay cùng team** theo tinh thần *lead by example* — VD quy trình mới yêu cầu estimate theo giờ cho mỗi task → ngồi estimate một Milestone cùng cả team ngay trong buổi họp
+
+### 2. WATCH — Lắng nghe & ghi chú
+
+**Ai làm:** COO · **Đầu ra:** Ghi chú vấn đề và ý tưởng cải tiến trong tab Operation
+
+*(Trong buổi họp)* để team tự họp Retrospective, COO lắng nghe. **Ngay khi** phát hiện vấn đề mới hoặc ý tưởng cải tiến mới, ghi vào tab Operation của [Cyberk Overviews](https://docs.google.com/spreadsheets/d/1LltPRDfQwDAtt2BiXZrYwWxB_6GJZ9I6Fkrd2fqynZ4/edit?gid=859723289#gid=859723289)
+
+### 3. CORRECT — Chỉ ra vấn đề & thảo luận cách khắc phục
+
+**Ai làm:** COO + team · **Đầu ra:** Cách khắc phục quy trình và kế hoạch giữ deadline đã thống nhất với team
+
+*(Cuối buổi họp)* COO cho team biết team đang gặp vấn đề ở quy trình nào, buổi họp chưa ổn ở chỗ nào, rồi thảo luận cùng team cách khắc phục. Nếu chính quy trình không ổn khiến mọi người không thể làm theo → thảo luận biện pháp sửa quy trình, đưa sang [FIX](../coo-fix/coo-fix-process.md).
+
+Cùng team thảo luận **cách giải quyết vấn đề cho khách hàng và mục tiêu delivery**: Milestone nào có nguy cơ trễ, cần làm gì để kịp hạn, cần ai hỗ trợ
 
 ---
 

@@ -2,7 +2,7 @@
 type: delivery
 tags: [process, project-management, communication, workflow]
 created-date: 2026-11-30
-updated-date: 2026-11-30
+updated-date: 2026-12-08
 author: neo
 status: Nháp
 ---
@@ -54,11 +54,35 @@ flowchart LR
 
 ## Steps
 
-| # | Việc làm | Ai làm | Đầu ra |
-|---|----------|--------|--------|
-| 1 | **GATHER — Gom dữ liệu vào tab Operation của file [Cyberk Overviews](https://docs.google.com/spreadsheets/d/1LltPRDfQwDAtt2BiXZrYwWxB_6GJZ9I6Fkrd2fqynZ4/edit?gid=859723289#gid=859723289):** *(16:00 – 16:10)*<br>• Mở file Management từng dự án: Milestone gần nhất, hạn, tiến độ. **Tiến độ (%) = trung bình cột Progress của tất cả các dòng task trong dự án** — xem [cách tính](./coo-report-handbook.md#làm-sao-biết-dự-án-trễ-bao-nhiêu-ngày)<br>• Xem lại ghi chú CHECK buổi sáng và các buổi họp WATCH trong ngày<br>• Xem lại báo cáo hôm qua: vấn đề nào còn treo, giải pháp nào Anderson đã duyệt<br>Ghi những gì gom được vào tab **Operation**, cột ngày hôm nay, theo 4 dòng **Tiến độ · Hiện tượng · Giải pháp · Chờ quyết định** — đây là nơi lưu dữ liệu vận hành chung của Ban điều hành, báo cáo được viết ra từ đây | COO | Dữ liệu trong ngày đã có trong Cyberk Overviews |
-| 2 | **WRITE — Viết báo cáo** *(16:10 – 16:25)* bằng cách copy [mẫu trống](./template/daily-report.md), điền 3 mục bằng gạch đầu dòng:<br>**1. Tiến độ** — mỗi dự án một dòng: [trạng thái](#status), trễ khoảng bao nhiêu ngày, vấn đề critical<br>**2. Hiện tượng** — dấu hiệu không ổn: áp dụng quy trình nào thì sinh ra hiện tượng gì; dự án mới hoặc có thay đổi thì có hệ quả lạ gì. Báo cả kết quả triển khai các quy trình vừa [DEPLOY](../coo-fix/coo-fix-process.md)<br>**3. Giải pháp** — đề xuất quy trình nên đổi thế nào, mỗi đề xuất một câu đơn giản. Đánh dấu chỗ **cần anh quyết**<br>Xem [mẫu đã điền](./template/daily-report-dummy.md) nếu chưa quen | COO | Báo cáo 1 trang |
-| 3 | **SEND — Dùng skill `export-pdf` xuất PDF thẳng từ báo cáo và gửi Anderson trên Telegram lúc 16:30.** Không cần chỉnh tay định dạng. Bản `.md` lưu vào `coo/reports/daily/YYYY-MM-DD.md` | COO + AI | Anderson nhận PDF + bản lưu theo ngày |
+### 1. GATHER — Gom dữ liệu vào tab Operation của file [Cyberk Overviews](https://docs.google.com/spreadsheets/d/1LltPRDfQwDAtt2BiXZrYwWxB_6GJZ9I6Fkrd2fqynZ4/edit?gid=859723289#gid=859723289)
+
+**Ai làm:** COO · **Đầu ra:** Dữ liệu trong ngày đã có trong Cyberk Overviews
+
+*(16:00 – 16:10)*
+
+- Mở file Management từng dự án: Milestone gần nhất, hạn, tiến độ. **Tiến độ (%) = trung bình cột Progress của tất cả các dòng task trong dự án** — xem [cách tính](./coo-report-handbook.md#làm-sao-biết-dự-án-trễ-bao-nhiêu-ngày)
+- Xem lại ghi chú CHECK buổi sáng và các buổi họp WATCH trong ngày
+- Xem lại báo cáo hôm qua: vấn đề nào còn treo, giải pháp nào Anderson đã duyệt
+
+Ghi những gì gom được vào tab **Operation**, cột ngày hôm nay, theo 4 dòng **Tiến độ · Hiện tượng · Giải pháp · Chờ quyết định** — đây là nơi lưu dữ liệu vận hành chung của Ban điều hành, báo cáo được viết ra từ đây
+
+### 2. WRITE — Viết báo cáo
+
+**Ai làm:** COO · **Đầu ra:** Báo cáo 1 trang
+
+*(16:10 – 16:25)* bằng cách copy [mẫu trống](./template/daily-report.md), điền 3 mục bằng gạch đầu dòng:
+
+- **1. Tiến độ** — mỗi dự án một dòng: [trạng thái](#status), trễ khoảng bao nhiêu ngày, vấn đề critical
+- **2. Hiện tượng** — dấu hiệu không ổn: áp dụng quy trình nào thì sinh ra hiện tượng gì; dự án mới hoặc có thay đổi thì có hệ quả lạ gì. Báo cả kết quả triển khai các quy trình vừa [DEPLOY](../coo-fix/coo-fix-process.md)
+- **3. Giải pháp** — đề xuất quy trình nên đổi thế nào, mỗi đề xuất một câu đơn giản. Đánh dấu chỗ **cần anh quyết**
+
+Xem [mẫu đã điền](./template/daily-report-dummy.md) nếu chưa quen
+
+### 3. SEND — Dùng skill `export-pdf` xuất PDF thẳng từ báo cáo và gửi Anderson trên Telegram lúc 16:30
+
+**Ai làm:** COO + AI · **Đầu ra:** Anderson nhận PDF + bản lưu theo ngày
+
+Không cần chỉnh tay định dạng. Bản `.md` lưu vào `coo/reports/daily/YYYY-MM-DD.md`
 
 ### Status
 

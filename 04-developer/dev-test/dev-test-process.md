@@ -72,11 +72,23 @@ flowchart LR
 
 ## Steps
 
-| # | Việc làm | Ai làm | Đầu ra | Timeline |
-|---|----------|--------|--------|----------|
-| 1 | **CODE — Code task và tìm case của mình:** Làm task đang `Doing` theo [Daily Routine](../dev-routine/routine-process.md). Mở tab `Testcase` trên board dự án, lọc cột `Feature/ Func` và `Sub-Func 1` theo phần mình vừa code, ghi lại danh sách ID cần chạy *(VD `TC_010 → TC_017` cho Email - Login)*. Phần mình làm chưa có case → tự viết case đúng format, báo QA Tổng (Hương) ngay, **trước khi** TEST *(xem [Sổ tay](./dev-test-handbook.md#phan-minh-lam-chua-co-test-case-thi-sao))* | Developer | Code đã commit; danh sách TC sẽ chạy | Trong lúc làm task |
-| 2 | **TEST — Chạy đúng từng test case:** Mở sản phẩm đang chạy, tự thao tác theo **đúng từng** TC trong danh sách trên môi trường sẽ dùng để demo, làm theo cột `Description` và các gợi ý ở cột `Note` *(VD "Test đủ: thiếu @, thiếu domain..." là phải thử đủ từng giá trị)*. Bắt được bug → log GitHub Issue ngay theo [quy trình log bug](../../06-qa/qa-bugs-logs/qa-bugs-logs-process.md) *(dev đóng vai QA trong quy trình đó)*. Bug nằm trong task của mình → sửa luôn, PR ghi `Fixes #<issue>`, rồi chạy lại case | Developer | Kết quả cuối của từng TC: Pass / Fail / Pending / Blocked; mỗi bug một GitHub Issue | Ngay sau CODE, trước khi chuyển `Done` |
-| 3 | **REPORT — Báo cáo kết quả vào tab `Testcase`:** Với mỗi TC đã chạy: chọn `Result` từ dropdown, điền `Executor` *(tên mình, viết giống cột Assignee trên board)*, `Execute date` *(VD `4-Dec-2026`)*. Case nào đã log bug ở bước TEST → điền số issue vào `Bug ID` *(VD `#142`)*, kể cả khi bug đã sửa và case giờ `Pass`. `Pending` / `Blocked` → thêm lý do ở cuối ô `Note`. Xong mới chuyển task sang `Done`, Progress `100%` trên board | Developer | Tab `Testcase` đúng thực tế; task `Done` | Ngay sau TEST, không để cuối ngày |
+### 1. CODE — Code task và tìm case của mình
+
+**Ai làm:** Developer · **Đầu ra:** Code đã commit; danh sách TC sẽ chạy · **Timeline:** Trong lúc làm task
+
+- Làm task đang `Doing` theo [Daily Routine](../dev-routine/routine-process.md). Mở tab `Testcase` trên board dự án, lọc cột `Feature/ Func` và `Sub-Func 1` theo phần mình vừa code, ghi lại danh sách ID cần chạy *(VD `TC_010 → TC_017` cho Email - Login)*. Phần mình làm chưa có case → tự viết case đúng format, báo QA Tổng (Hương) ngay, **trước khi** TEST *(xem [Sổ tay](./dev-test-handbook.md#phan-minh-lam-chua-co-test-case-thi-sao))*
+
+### 2. TEST — Chạy đúng từng test case
+
+**Ai làm:** Developer · **Đầu ra:** Kết quả cuối của từng TC: Pass / Fail / Pending / Blocked; mỗi bug một GitHub Issue · **Timeline:** Ngay sau CODE, trước khi chuyển `Done`
+
+- Mở sản phẩm đang chạy, tự thao tác theo **đúng từng** TC trong danh sách trên môi trường sẽ dùng để demo, làm theo cột `Description` và các gợi ý ở cột `Note` *(VD "Test đủ: thiếu @, thiếu domain..." là phải thử đủ từng giá trị)*. Bắt được bug → log GitHub Issue ngay theo [quy trình log bug](../../06-qa/qa-bugs-logs/qa-bugs-logs-process.md) *(dev đóng vai QA trong quy trình đó)*. Bug nằm trong task của mình → sửa luôn, PR ghi `Fixes #<issue>`, rồi chạy lại case
+
+### 3. REPORT — Báo cáo kết quả vào tab `Testcase`
+
+**Ai làm:** Developer · **Đầu ra:** Tab `Testcase` đúng thực tế; task `Done` · **Timeline:** Ngay sau TEST, không để cuối ngày
+
+- Với mỗi TC đã chạy: chọn `Result` từ dropdown, điền `Executor` *(tên mình, viết giống cột Assignee trên board)*, `Execute date` *(VD `4-Dec-2026`)*. Case nào đã log bug ở bước TEST → điền số issue vào `Bug ID` *(VD `#142`)*, kể cả khi bug đã sửa và case giờ `Pass`. `Pending` / `Blocked` → thêm lý do ở cuối ô `Note`. Xong mới chuyển task sang `Done`, Progress `100%` trên board
 
 > **Tại sao test trên môi trường demo, không chỉ trên local?**
 > Bước DEMO hôm sau show sản phẩm thật. Case pass trên local nhưng fail trên môi trường dev — thiếu biến môi trường, thiếu migration, CORS — vẫn là fail trước mặt team. Test đúng chỗ sẽ demo thì kết quả REPORT mới có nghĩa.
@@ -85,11 +97,23 @@ flowchart LR
 
 Khi task cuối của Milestone đã `Done`, owner Milestone chạy lại **toàn bộ** case của Milestone một lượt. Vẫn đi `CODE → TEST → REPORT`, phạm vi là cả Milestone thay vì một task.
 
-| # | Việc làm | Ai làm | Đầu ra | Timeline |
-|---|----------|--------|--------|----------|
-| 1 | **CODE — Chốt danh sách case của Milestone:** Mọi task của Milestone đã `Done`. Lọc tab `Testcase` lấy mọi case của các `Feature/ Func`, `Sub-Func 1` thuộc Milestone, cộng case của module khác mà Milestone có đụng vào *(VD sửa chung hàm validate, đổi schema)* | Owner Milestone | Danh sách case của Milestone | Ngay khi task cuối `Done` |
-| 2 | **TEST — Chạy lại toàn bộ, lặp tới khi sạch:** Chạy lại cả danh sách trên môi trường dev/staging, case từng có `Bug ID` chạy trước. Bug → log GitHub Issue, quay lại CODE sửa, rồi TEST lại case đó và các case cùng `Sub-Func 1`. Lặp cho đến khi không còn case `Fail` | Owner Milestone *(dev cùng Milestone hỗ trợ)* | Mọi case của Milestone có kết quả mới | Trước Expected done date của Milestone |
-| 3 | **REPORT — Report vào tab `Testcase`, báo Milestone xong:** Cập nhật `Result`, `Executor`, `Execute date`, `Bug ID` cho mọi case đã chạy lại. Nhắn PO trên Telegram: tên Milestone, số case Pass / Fail / Pending / Blocked, bug còn mở. Buổi DEMO hôm sau show **cả luồng của Milestone**, không chỉ task cuối | Owner Milestone → PO | Tab `Testcase` cập nhật; PO xác nhận Milestone xong khi các task QA UI, QA của Milestone cũng đã `Done` | Cùng ngày với TEST |
+#### 1. CODE — Chốt danh sách case của Milestone
+
+**Ai làm:** Owner Milestone · **Đầu ra:** Danh sách case của Milestone · **Timeline:** Ngay khi task cuối `Done`
+
+- Mọi task của Milestone đã `Done`. Lọc tab `Testcase` lấy mọi case của các `Feature/ Func`, `Sub-Func 1` thuộc Milestone, cộng case của module khác mà Milestone có đụng vào *(VD sửa chung hàm validate, đổi schema)*
+
+#### 2. TEST — Chạy lại toàn bộ, lặp tới khi sạch
+
+**Ai làm:** Owner Milestone *(dev cùng Milestone hỗ trợ)* · **Đầu ra:** Mọi case của Milestone có kết quả mới · **Timeline:** Trước Expected done date của Milestone
+
+- Chạy lại cả danh sách trên môi trường dev/staging, case từng có `Bug ID` chạy trước. Bug → log GitHub Issue, quay lại CODE sửa, rồi TEST lại case đó và các case cùng `Sub-Func 1`. Lặp cho đến khi không còn case `Fail`
+
+#### 3. REPORT — Report vào tab `Testcase`, báo Milestone xong
+
+**Ai làm:** Owner Milestone → PO · **Đầu ra:** Tab `Testcase` cập nhật; PO xác nhận Milestone xong khi các task QA UI, QA của Milestone cũng đã `Done` · **Timeline:** Cùng ngày với TEST
+
+- Cập nhật `Result`, `Executor`, `Execute date`, `Bug ID` cho mọi case đã chạy lại. Nhắn PO trên Telegram: tên Milestone, số case Pass / Fail / Pending / Blocked, bug còn mở. Buổi DEMO hôm sau show **cả luồng của Milestone**, không chỉ task cuối
 
 > **Tại sao phải chạy lại cả Milestone, khi từng task đã test rồi?**
 > Mỗi task được test lúc nó vừa xong, trên code của hôm đó. Task thứ 8 sửa chung hàm validate với task thứ 2 — task thứ 2 lặng lẽ vỡ mà không ai chạy lại. Lượt test cả Milestone bắt đúng loại lỗi này, khi Milestone còn đang trong tay bạn và sửa còn rẻ. Milestone nào cũng sạch thì lượt chạy trước release cũng nhẹ đi rất nhiều.
@@ -98,11 +122,23 @@ Khi task cuối của Milestone đã `Done`, owner Milestone chạy lại **toà
 
 Vẫn đi đủ `CODE → TEST → REPORT`, nhưng phạm vi là **cả bản phát hành**, không phải một task. Tính ngày theo ngày release *(D)*: phải xong trước D ít nhất 1 ngày làm việc, để còn thời gian sửa.
 
-| # | Việc làm | Ai làm | Đầu ra | Timeline |
-|---|----------|--------|--------|----------|
-| 1 | **CODE — Đóng băng code, chốt phạm vi test:** Dừng merge tính năng mới vào nhánh release, chỉ nhận PR sửa bug. Duplicate tab `Testcase` thành tab mới đặt tên theo mốc *(VD `release_v1.2` hoặc `launch_2026-12-20`)*, xoá trắng `Result`, `Executor`, `Execute date`, **giữ nguyên `Bug ID` cũ**. Phạm vi: mọi case của các `Feature/ Func` có trong bản phát hành, cộng nhóm `Common` và `Security Self-Check` | Tech Lead | Tab release với danh sách case cần chạy; code đã đóng băng | D-2 |
-| 2 | **TEST — Chạy lại toàn bộ trên môi trường giống production:** Mỗi dev chạy lại case của phần mình đã làm, **case từng có `Bug ID` chạy trước** — đó là chỗ từng vỡ. Bug mới → log GitHub Issue theo [quy trình log bug](../../06-qa/qa-bugs-logs/qa-bugs-logs-process.md); P0/P1 ping Telegram ngay. Sửa bug xong → chạy lại case đó và các case cùng `Sub-Func 1`. QA chạy song song theo [quy trình kiểm thử](../../06-qa/qa-ai-testing/qa-ai-testing-process.md) | Developer *(QA song song)* | Mọi case trong phạm vi có kết quả | D-1 |
-| 3 | **REPORT — Báo cáo vào tab release, chốt Go / No-go:** Mỗi dev report vào tab release như bước REPORT thường. Tech Lead gửi PO trên Telegram: số Pass / Fail / Pending / Blocked từ bảng thống kê đầu tab, danh sách bug còn mở kèm severity, link tab. PO quyết **Go** khi 100% case có `Result` và không còn bug P0/P1 mở; ngược lại **No-go**, dời ngày và báo khách | Tech Lead → PO | Tin nhắn kết quả; quyết định Go / No-go | Cuối ngày D-1 |
+#### 1. CODE — Đóng băng code, chốt phạm vi test
+
+**Ai làm:** Tech Lead · **Đầu ra:** Tab release với danh sách case cần chạy; code đã đóng băng · **Timeline:** D-2
+
+- Dừng merge tính năng mới vào nhánh release, chỉ nhận PR sửa bug. Duplicate tab `Testcase` thành tab mới đặt tên theo mốc *(VD `release_v1.2` hoặc `launch_2026-12-20`)*, xoá trắng `Result`, `Executor`, `Execute date`, **giữ nguyên `Bug ID` cũ**. Phạm vi: mọi case của các `Feature/ Func` có trong bản phát hành, cộng nhóm `Common` và `Security Self-Check`
+
+#### 2. TEST — Chạy lại toàn bộ trên môi trường giống production
+
+**Ai làm:** Developer *(QA song song)* · **Đầu ra:** Mọi case trong phạm vi có kết quả · **Timeline:** D-1
+
+- Mỗi dev chạy lại case của phần mình đã làm, **case từng có `Bug ID` chạy trước** — đó là chỗ từng vỡ. Bug mới → log GitHub Issue theo [quy trình log bug](../../06-qa/qa-bugs-logs/qa-bugs-logs-process.md); P0/P1 ping Telegram ngay. Sửa bug xong → chạy lại case đó và các case cùng `Sub-Func 1`. QA chạy song song theo [quy trình kiểm thử](../../06-qa/qa-ai-testing/qa-ai-testing-process.md)
+
+#### 3. REPORT — Báo cáo vào tab release, chốt Go / No-go
+
+**Ai làm:** Tech Lead → PO · **Đầu ra:** Tin nhắn kết quả; quyết định Go / No-go · **Timeline:** Cuối ngày D-1
+
+- Mỗi dev report vào tab release như bước REPORT thường. Tech Lead gửi PO trên Telegram: số Pass / Fail / Pending / Blocked từ bảng thống kê đầu tab, danh sách bug còn mở kèm severity, link tab. PO quyết **Go** khi 100% case có `Result` và không còn bug P0/P1 mở; ngược lại **No-go**, dời ngày và báo khách
 
 > **Tại sao tạo tab riêng cho mỗi mốc?**
 > Tab `Testcase` luôn là kết quả mới nhất từng case. Tab `release_v1.2` là bằng chứng bản v1.2 đã được kiểm thế nào trước khi ra mắt. Ba tháng sau khách hỏi *"bản đó có test phần thanh toán không?"*, mở tab là trả lời được.

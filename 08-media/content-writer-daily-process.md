@@ -2,7 +2,7 @@
 type: media
 tags: [media, daily, process]
 created-date: 2026-11-28
-updated-date: 2026-11-30
+updated-date: 2026-12-08
 author: anderson
 status: Nháp
 notes: improve
@@ -42,11 +42,23 @@ flowchart LR
 
 ## Steps
 
-| # | Việc làm | Đầu ra |
-|---|----------|--------|
-| 1 | **HUNT — Săn video:** Lựa **5 video tiềm năng**, làm theo [quy trình săn video viral](./media-hunt/hunt-process.md) | 5 video đã giải mã trong bảng HUNT |
-| 2 | **IDEAS — Nghiên cứu Cyberk, tìm chuyện đáng để kể:** Content Writer không làm dự án, nhưng phải hiểu việc các dự án đang làm: phỏng vấn anh em, xem demo dự án, đi họp, lấy tài liệu, nhận ra cái gì hay Xem bước IDEAS trong [quy trình viết kịch bản](./media-script/script-process.md) | Idea mới trong tab `ideas` |
-| 3 | **SCRIPT — Viết kịch bản:** Viết thành kịch bản theo [quy trình viết kịch bản](./media-script/script-process.md) | Kịch bản trên Figma |
+### 1. HUNT — Săn video
+
+**Đầu ra:** 5 video đã giải mã trong bảng HUNT
+
+- Lựa **5 video tiềm năng**, làm theo [quy trình săn video viral](./media-hunt/hunt-process.md)
+
+### 2. IDEAS — Nghiên cứu Cyberk, tìm chuyện đáng để kể
+
+**Đầu ra:** Idea mới trong tab `ideas`
+
+- Content Writer không làm dự án, nhưng phải hiểu việc các dự án đang làm: phỏng vấn anh em, xem demo dự án, đi họp, lấy tài liệu, nhận ra cái gì hay Xem bước IDEAS trong [quy trình viết kịch bản](./media-script/script-process.md)
+
+### 3. SCRIPT — Viết kịch bản
+
+**Đầu ra:** Kịch bản trên Figma
+
+- Viết thành kịch bản theo [quy trình viết kịch bản](./media-script/script-process.md)
 
 ---
 
