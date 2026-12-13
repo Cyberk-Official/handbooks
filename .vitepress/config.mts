@@ -29,7 +29,14 @@ export default withMermaid(
       'solution.md',
       'metadata.md',
       'workflow/**',
+      'archived/**',
     ],
+
+    vite: {
+      build: {
+        chunkSizeWarningLimit: 2000,
+      },
+    },
 
     rewrites: buildRewrites(),
 

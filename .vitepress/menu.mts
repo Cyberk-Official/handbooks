@@ -14,7 +14,7 @@ const ROOT = fileURLToPath(new URL('..', import.meta.url))
 const MENU_FILE = path.join(ROOT, '.vitepress', 'menu.json')
 
 /** Trang không lên web — khớp với srcExclude trong config.mts */
-const NOT_PUBLISHED = [/^node_modules\//, /^\.vitepress\//, /^workflow\//, /^solution\.md$/, /^metadata\.md$/, /^README\.md$/]
+const NOT_PUBLISHED = [/^node_modules\//, /^\.vitepress\//, /^workflow\//, /^archived\//, /^solution\.md$/, /^metadata\.md$/, /^README\.md$/]
 
 type Tab = { text: string; link: string }
 type MenuItem = DefaultTheme.SidebarItem & { icon?: string; desc?: string; tabs?: Tab[]; items?: MenuItem[] }
