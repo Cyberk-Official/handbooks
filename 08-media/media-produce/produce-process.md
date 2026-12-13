@@ -131,7 +131,7 @@ Dựng tinh theo Visual và Sound của kịch bản: popup text, motion graphic
 ### EDIT
 - [ ] Dựng đúng Visual và Sound của kịch bản; output AI đã xem lại
 - [ ] Thumbnail đúng chuẩn, có logo, cùng lời hứa với hook; đã điền **Thumpnail**
-- [ ] Đã gửi link bản dựng cho Content Writer & Anderson
+- [ ] Đã gửi link bản dựng cho Content Writer (Huy)
 
 ---
 

@@ -25,24 +25,25 @@ Kể câu chuyện Cyberk làm sản phẩm như thế nào, bằng video lấy 
 
 | Vai trò | Chịu trách nhiệm gì |
 |---------|---------------------|
-| **Content Writer** | Săn video viral và chép text gốc (HUNT); đi lấy chuyện, viết kịch bản (SCRIPT); **chốt video** trước khi đăng, đăng bài, chạy ads, rút bài học (PUBLISH). Xem [Một ngày của Content Writer](./content-writer-daily-process.md) |
+| **Content Writer** | Săn video viral và chép text gốc (HUNT); đi lấy chuyện, viết kịch bản (SCRIPT); duyệt bản dựng (REVIEW vòng 1), đăng bài, chạy ads, rút bài học (PUBLISH). Xem [Một ngày của Content Writer](./content-writer-daily-process.md) |
 | **VJ** (Video Jockey) | Lên hình, quay theo kịch bản, dựng thô, đóng gói source (PRODUCE) |
 | **Editor** | Lưu source lên NAS, dựng hoàn chỉnh, làm thumbnail (PRODUCE); sửa theo góp ý, export final (đầu PUBLISH) |
 | **Media Manager** (Editor Lead) | Giữ nhịp cả quy trình, chịu trách nhiệm chặng PRODUCE, chốt bài học tại New Media Meeting |
-| **Anderson** (CEO) | Góp ý video trước khi đăng; chốt thay khi Content Writer tự quay hoặc dựng clip đó; duyệt ngân sách ads |
+| **Anna** | Duyệt video trước khi lên kênh, kiểm tra xin phép khách hàng, điền đủ tab Lịch đẩy vid, chốt đăng (REVIEW vòng 2) |
+| **Anderson** (CEO) | Quyết khi video có vấn đề về hình ảnh Cyberk hoặc pháp lý; duyệt ngân sách ads |
 
 ---
 
 ## Ai chịu trách nhiệm chặng nào
 
-Cả quy trình chỉ có **một bước duyệt**, ở đầu chặng PUBLISH. **Người duyệt không phải người làm.**
+Cả quy trình chỉ có **một bước duyệt**, ở đầu chặng PUBLISH, gồm hai vòng: Huy duyệt bản dựng, Anna duyệt trước khi lên kênh. **Người duyệt không phải người làm.**
 
 | Chặng | Người chịu trách nhiệm | Người tham gia |
 |-------|------------------------|----------------|
 | HUNT | Content Writer | Bất kỳ ai thả link video viral |
 | SCRIPT | Content Writer | Anderson / Marketing (thông điệp), PO dự án (chuyện thật, số liệu) |
 | PRODUCE | Media Manager | VJ, Editor |
-| PUBLISH | Content Writer | Anderson (góp ý, duyệt ngân sách ads), Editor (sửa, export final) |
+| PUBLISH | Content Writer | Anna (duyệt cuối, chốt đăng), Editor (sửa, export final), Anderson (duyệt ngân sách ads) |
 
 ---
 
@@ -54,7 +55,7 @@ Cả quy trình chỉ có **một bước duyệt**, ở đầu chặng PUBLISH.
 | SCRIPT → PRODUCE | Kịch bản `Đã xong` + lịch quay | Tab SCRIPT + Telegram |
 | VJ → Editor | Gói source; Editor lưu lên NAS `sources/` | Telegram → NAS, tab PRODUCE |
 | PRODUCE → PUBLISH | Link bản dựng hoàn chỉnh để duyệt | Telegram |
-| Duyệt → Đăng | Video final đã chốt trong NAS `social/` | NAS, tab PRODUCE |
+| Duyệt → Đăng | Video final Anna đã chốt trong NAS `social/`, hàng đã điền đủ | NAS, tab Lịch đẩy vid |
 | PUBLISH → HUNT, SCRIPT | Bài học: khung kể nào hiệu quả, video chết ở giây nào | New Media Meeting |
 
 Mọi tab nằm trong Google Sheet `Media-Team` ([mở bảng](https://docs.google.com/spreadsheets/d/1coHEhiNpW9bvqZFh3xiozlcXkS3iJjGUTVXe7DOnNFE/edit)).

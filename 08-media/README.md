@@ -35,9 +35,9 @@ flowchart LR
 
 ### Chỉ một bước duyệt, ngay trước khi đăng
 
-Cả quy trình chỉ có **một bước REVIEW**: duyệt video ở đầu chặng PUBLISH, ngay trước khi đăng. Content Writer chốt, Anderson góp ý. Các chặng khác không chờ ai duyệt: Content Writer tự lọc lúc xem, Content Writer tự soát rồi đẩy thẳng sang quay, Editor dựng xong là gửi duyệt. **Chạy trước, lỗi đâu sửa đó**, để không có ngày chết nào vì chờ duyệt.
+Cả quy trình chỉ có **một bước REVIEW**: duyệt video ở đầu chặng PUBLISH, ngay trước khi đăng. Hai vòng: Content Writer (Huy) duyệt bản dựng sau khi Editor dựng xong, Anna duyệt lần cuối trước khi lên kênh và điền đủ tab Lịch đẩy vid. Các chặng khác không chờ ai duyệt: Content Writer tự lọc lúc xem, Content Writer tự soát rồi đẩy thẳng sang quay, Editor dựng xong là gửi duyệt. **Chạy trước, lỗi đâu sửa đó**, để không có ngày chết nào vì chờ duyệt.
 
-> **Quy tắc:** Người duyệt không phải người làm. Content Writer tự quay hoặc dựng clip đó thì Anderson chốt thay.
+> **Quy tắc:** Người duyệt không phải người làm. Video dính tới khách hàng chỉ được đăng khi cột **Xin phép KH** là `KH đã duyệt`.
 
 | Chặng | Luồng | Người chịu trách nhiệm | Đầu ra |
 |-------|-------|------------------------|--------|
