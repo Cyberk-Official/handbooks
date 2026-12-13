@@ -10,26 +10,27 @@ status: Nháp
 # Sổ tay duyệt và đăng video
 
 **Người chịu trách nhiệm:** Content Writer
-**Cập nhật lần cuối:** 2026-11-28
+**Cập nhật lần cuối:** 2026-12-13
 **Trạng thái:** Nháp
 
-> 📝 TODO: 1–2 câu mở đầu — người đọc đang ở đâu, tại sao cần đọc trang này.
+Editor đã gửi bản dựng. Trang này giải thích cách nghĩ đằng sau [quy trình `REVIEW → POST → BOOST`](./publish-process.md): duyệt thế nào cho nhanh mà không lọt lỗi, và học gì từ số liệu sau khi đăng.
 
 ---
 
 ## REVIEW — Review cái gì trước, cái gì sau?
 
-Đây là bước duyệt duy nhất của cả quy trình, ngay trước khi đăng. Huy và Anna mỗi người tự xem đủ 7 mục dưới đây, độc lập với nhau. Đừng bắt đầu từ lỗi chính tả. Xem theo thứ tự từ lớn tới nhỏ:
+Đây là bước duyệt duy nhất của cả quy trình, ngay trước khi đăng. Huy và Anna mỗi người tự xem đủ 6 mục dưới đây, độc lập với nhau. Sáu mục trùng tên với 6 dòng "Đảm bảo" trong [quy trình](./publish-process.md), xếp từ lớn tới nhỏ:
 
-1. **Lời hứa:** 3 giây đầu có hứa đúng điều Tên video và thumbnail đã hứa không? Video có bắt đầu giữ lời hứa ngay không? Cuối video có trả lời lời hứa đó không?
-2. **Câu chuyện:** xem hết có nhớ thông điệp không? Kết có quay về thông điệp 30 ngày không?
-3. **Nhịp:** có quãng nào quá 5 giây mà không có điểm mới, khiến mình muốn tua không? Twist có rơi đúng chỗ không?
-4. **Hình và tiếng:** đủ sáng chưa, nhạc và hiệu ứng có đúng chỗ kịch bản ghi không?
-5. **Chi tiết:** chữ trên màn hình, lỗi chính tả, logo, tên người dùng thật đã làm mờ chưa.
-6. **Ranh giới:** video có dính chính trị hay quyền lợi của người khác không? Có lộ thông tin của khách không?
-7. **Xin phép khách hàng:** video có nhắc tên dự án, tên khách hàng, logo, giao diện hay màn hình sản phẩm của khách không? Có thì khách phải duyệt trước khi đăng.
+1. **Hook:** 3 giây đầu có hứa một điều rõ ràng không? Video có bắt đầu giữ lời hứa ngay không? Cuối video có trả lời lời hứa đó, và xem hết có nhớ thông điệp không?
+2. **Thumbnail:** text có đúng vị trí, có bị cắt khi upload không? Nhân vật có biểu cảm không? Lời hứa có hấp dẫn và trùng với Hook không?
+3. **Visual:** hình có sáng sủa, chuyên nghiệp không? Nền có gọn không? Sub có lỗi chính tả, có nằm trong safe zone không? Nhạc và hiệu ứng có rơi đúng chỗ kịch bản ghi không?
+4. **Nhịp:** có quãng nào quá 5 giây mà không có điểm mới, khiến mình muốn tua không? Twist có rơi đúng chỗ không?
+5. **Ranh giới:** video có dính chính trị hay quyền lợi của người khác không? Có lộ thông tin của khách, tên người dùng thật chưa làm mờ không?
+6. **Xin phép:** video có nhắc tên dự án, tên khách hàng, logo, giao diện hay màn hình sản phẩm của khách không? Có thì khách phải duyệt trước khi đăng.
 
-Lỗi ở mục 1 mà đi sửa mục 5 là phí công: sửa xong chính tả rồi vẫn phải dựng lại cả đoạn.
+Lỗi ở mục 1 mà đi sửa mục 3 là phí công: sửa xong chính tả rồi vẫn phải dựng lại cả đoạn.
+
+Một mục không đạt là điền `Failed` vào cột **Review**. Mục 6 chưa có `KH đã duyệt` thì video vẫn có thể `Passed`, nhưng chưa được đăng.
 
 ### Trạng thái cột permission
 
@@ -45,7 +46,7 @@ Lỗi ở mục 1 mà đi sửa mục 5 là phí công: sửa xong chính tả r
 
 ## REVIEW — Góp ý thế nào để Editor sửa được ngay?
 
-Mỗi ý góp có đủ hai thứ: **ở đâu** (timestamp) và **muốn thành gì**. Gửi Editor **một danh sách duy nhất**, không gửi rải rác từng tin.
+Khi điền `Failed`, gửi Editor góp ý ngay. Mỗi ý góp có đủ hai thứ: **ở đâu** (timestamp) và **muốn thành gì**. Gửi **một danh sách duy nhất**, không gửi rải rác từng tin.
 
 **❌ Cách tồi:**
 

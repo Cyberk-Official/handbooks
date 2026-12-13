@@ -43,16 +43,24 @@ flowchart LR
 
 ## Roles
 
-| Vai trò | Chịu trách nhiệm gì |
-|---------|---------------------|
-| ... | ... |
+<!-- Đúng MỘT vai cho một quy trình. Một câu: nhận gì, trả gì. Rồi 3–5 điều "nhất định không" làm,
+     cụ thể, lấy từ lỗi thật của quy trình. Gọn, rõ, không giải thích triết lý. Không lập bảng nhiều vai.
+     Người khác chỉ tham gia một việc thì ghi tên vai trò ngay trong bullet của bước đó. -->
+
+**[Tên vai]** nhận [đầu vào], trả ra [đầu ra].
+
+[Tên vai] nhất định không:
+
+- [Điều từ chối 1]
+- [Điều từ chối 2]
+- [Điều từ chối 3]
 
 ---
 
 ## Steps
 
 <!-- Mỗi bước trong Flow là đúng MỘT mục `###` ở đây, mở đầu bằng tên bước: ### 1. STEP1 — [Mô tả ngắn].
-     KHÔNG ghi dòng "Ai làm · Đầu ra": bảng Roles là nơi duy nhất ghi ai làm gì.
+     KHÔNG ghi dòng "Ai làm · Đầu ra": mục Roles đã nói quy trình thuộc về vai nào.
      Tên vai trò chỉ xuất hiện trong bullet khi bước đó có người khác tham gia. Không chia bước theo người.
      Mỗi bullet một việc, cụ thể, không trùng nhau. Không viết thành đoạn văn.
      Cột của Google Sheet ghi ngay trong bước dùng đến nó, đúng tên tab và tên cột trên sheet thật.

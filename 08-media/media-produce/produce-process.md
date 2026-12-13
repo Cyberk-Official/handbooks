@@ -2,7 +2,7 @@
 type: media
 tags: [media, produce, process]
 created-date: 2026-11-28
-updated-date: 2026-12-08
+updated-date: 2026-12-13
 author: anderson
 status: Nháp
 ---
@@ -10,26 +10,14 @@ status: Nháp
 # PRODUCE: quay và dựng video
 
 **Người chịu trách nhiệm:** Media Manager (Editor Lead)
-**Cập nhật lần cuối:** 2026-11-28
+**Cập nhật lần cuối:** 2026-12-13
 **Trạng thái:** Nháp
-
-> 📋 **Output của chặng PRODUCE:** tab **PRODUCE** trong Google Sheet `Media-Team` ([mở bảng](https://docs.google.com/spreadsheets/d/1coHEhiNpW9bvqZFh3xiozlcXkS3iJjGUTVXe7DOnNFE/edit)). Mỗi video là một hàng:
->
-> | Cột | Bước | Ai điền | Điền gì |
-> |-----|------|---------|---------|
-> | **Video** | SHOOT | VJ | Đúng **Tên video** bên tab SCRIPT |
-> | **Input Source URI** | PACK | Editor | Đường dẫn gói source trên NAS `sources/YYYY-MM-DD/...` |
-> | **Thumpnail** | EDIT | Editor | Link thumbnail |
-> | **Output source URI** | REVIEW (đầu PUBLISH) | Editor | Đường dẫn file final trên NAS `social/`, sau khi video được duyệt |
-> | **Date** | REVIEW (đầu PUBLISH) | Editor | Ngày video final được chốt |
->
-> Ngoài ra: VJ tick **Đã quay**, Editor tick **Đã dựng** ở tab SCRIPT, và cập nhật *Số vid source chưa dựng* ở tab PUBLISH (+N khi quay xong, −N khi dựng xong).
 
 ## Why
 
 Kịch bản hay vẫn có thể thành video dở nếu quay thiếu cảnh, thiếu sáng, source thất lạc, hoặc Editor dựng sai ý.
 
-Quy trình này nối VJ và Editor thành một luồng liền mạch, từ lúc bấm máy đến lúc có **bản dựng hoàn chỉnh**, sẵn sàng cho bước duyệt ngay trước khi đăng ở đầu chặng [PUBLISH](../media-publish/publish-process.md). Mục tiêu đã ghi trên tab PUBLISH: **trong tuần phải quay và dựng xong video của tuần tiếp theo**.
+Quy trình này nối VJ và Editor thành một luồng liền mạch, từ lúc bấm máy đến lúc có **file final trên NAS**, sẵn sàng cho bước duyệt ở đầu chặng [PUBLISH](../media-publish/publish-process.md). Mục tiêu đã ghi trên tab PUBLISH: **trong tuần phải quay và dựng xong video của tuần tiếp theo**.
 
 ## Trigger
 
@@ -53,35 +41,48 @@ flowchart LR
 
 ## Roles
 
-| Vai trò | Chịu trách nhiệm gì |
-|---------|---------------------|
-| **Media Manager** | Giữ nhịp chặng PRODUCE: đủ video cho tuần sau, cột *Số vid source chưa dựng* không dồn ứ |
-| **VJ** | Quay theo kịch bản (*Shoot*); dựng thô, đóng gói, bàn giao cho Editor (*Pack*) |
-| **Editor** | Lưu source lên NAS công ty đúng quy chuẩn (*Pack*); dựng hoàn chỉnh, gửi bản dựng (*Edit*). Ở đầu chặng PUBLISH: sửa theo góp ý, export final |
+**Producer** nhận kịch bản `Đã xong`, trả ra file final đáng để đăng.
+
+Producer nhất định không:
+
+- Quay khi kịch bản tồi. Trả lại Content Writer, không cố quay cho kịp lịch
+- Quay khi trang phục, ngoại hình của VJ không ổn
+- Quay khi góc máy bừa bộn hoặc khung hình tối
+- Đưa output của AI vào video khi chưa tự xem lại
+- Gửi duyệt một bản dựng mà chính mình thấy chưa đáng đăng
 
 ---
 
 ## Steps
 
+Mọi cột dưới đây nằm trong Google Sheet `Media-Team` ([mở bảng](https://docs.google.com/spreadsheets/d/1coHEhiNpW9bvqZFh3xiozlcXkS3iJjGUTVXe7DOnNFE/edit)).
+
 ### 1. SHOOT
 
-- Đúng [trang phục](./produce-handbook.md#trang-phục-khi-quay); góc quay cố định, ưu tiên ban ngày, trong văn phòng thì thêm đèn; người nói luôn có trong khung hình
-- VO: nói theo giọng mình, giữ nguyên ý; câu nào sửa thì ghi lại cho Content Writer. Riêng `[HOOK – KHÔNG ĐỔI]` nói **đúng từng chữ**
-- Quay dư hậu trường và những lần quay hỏng, làm b-roll
-- Thêm hàng ở tab PRODUCE, điền **Video**, tick **Đã quay**, **+1** vào *Số vid source chưa dựng*
+1. Kiểm tra [trang phục, ngoại hình](./produce-handbook.md#trang-phuc-khi-quay) của VJ. Không ổn thì **nhất định không quay**
+2. Chọn góc máy: lấy góc đẹp nhất, dọn bàn và nền phía sau cho gọn
+3. Chỉnh ánh sáng: quay ban ngày hoặc bật đèn, quay thử một đoạn để xem khung hình có sáng không
+4. Quay thêm hậu trường làm b-roll
+5. Ghi lại câu VO đã sửa khi quay, gửi Content Writer
+6. Cập nhật sheet: thêm hàng ở tab PRODUCE (**Video**), tick **Đã quay** ở tab SCRIPT, **+1** *Số vid source chưa dựng* ở tab PUBLISH
 
 ### 2. PACK
 
-- VJ dựng thô, đóng gói theo [quy chuẩn NAS](./source-management-policy.md) (`source/` + dựng thô + kịch bản), gửi Editor qua Telegram
-- Editor lưu lên `sources/YYYY-MM-DD/`, điền **Input Source URI**
+1. VJ dựng thô, đóng gói theo [quy chuẩn NAS](./source-management-policy.md) (`source/` + dựng thô + kịch bản), bàn giao cho Editor
+2. Editor lưu lên NAS `sources/YYYY-MM-DD/`
+3. Cập nhật sheet: **Input Source URI** ở tab PRODUCE
 
 ### 3. EDIT
 
-- Dựng theo Visual và Sound của kịch bản. Dùng AI được, nhưng xem lại output trước khi đưa vào video
-- Thumbnail: đúng chuẩn, có logo Cyberk, **hứa cùng một điều với hook và Tên video**; điền link vào **Thumpnail**
-- Gửi link bản dựng cho Huy và Anna qua Telegram
-
-> Xong EDIT là sang PUBLISH, không chờ ai cho phép.
+1. Dựng theo Visual và Sound của kịch bản
+2. Xem lại output của AI trước khi đưa vào video
+3. Làm sub: soát chính tả, đặt chữ trong safe zone của TikTok
+4. Làm thumbnail: text đúng vị trí, nhân vật có biểu cảm, có logo Cyberk
+5. Tự xem lại bản dựng theo tiêu chí của [bước REVIEW](../media-publish/publish-process.md)
+6. Export final vào NAS `social/` đúng [chuẩn đặt tên](./source-management-policy.md)
+7. Cập nhật sheet: **Thumpnail**, **Output source URI**, **Date** ở tab PRODUCE, tick **Đã dựng** ở tab SCRIPT, **−1** *Số vid source chưa dựng* ở tab PUBLISH
+8. Gửi link bản dựng cho Huy và Anna qua Telegram
+9. Review `Failed`: sửa theo góp ý, export đè file final, gửi lại
 
 ---
 
@@ -91,11 +92,8 @@ flowchart LR
 |---------|-------|
 | **Quay đủ mọi SCENE trong kịch bản** trước khi đóng gói | Thiếu một cảnh là phải hẹn quay lại, cả dây chuyền chờ |
 | **Mọi source phải nằm trên NAS công ty, đủ 3 thành phần, đặt tên đúng chuẩn.** Không giữ source riêng trên máy cá nhân hay gửi file qua Telegram | Source mất là không dựng lại hay tái sử dụng được. Xem thêm lý do trong [quy chuẩn NAS](./source-management-policy.md) |
-| **Output của công cụ AI phải được Editor xem lại** trước khi đưa vào video | AI tìm stock footage và làm motion nhanh, nhưng dễ ra hình lệch ý hoặc trông "slop". Video gắn với tên Cyberk |
-| **Câu hook nói đúng từng chữ như kịch bản** | Câu mở đầu quyết định ai ở lại, đã được viết kỹ từ trước. Các câu VO khác được nói theo giọng VJ |
-| **Thumbnail và hook phải hứa cùng một điều** | Thumbnail hứa một đằng, video mở đầu một nẻo thì người xem thấy bị lừa và bấm thoát ngay |
-| **Thumbnail căn lề, cỡ chữ nhất quán, có logo Cyberk** | Thumbnail cũ lệch, cỡ chữ lung tung, không có logo; người xem không nhận ra là kênh Cyberk |
-| **Tab PRODUCE, cột Đã quay, Đã dựng và *Số vid source chưa dựng* phải cập nhật ngay** khi xong việc | Media Manager nhìn bảng là biết tuần sau đủ video chưa, không phải hỏi |
+| **Bản dựng phải tự đạt tiêu chí của bước REVIEW trước khi gửi duyệt** | Editor và người duyệt dùng chung một bộ tiêu chí. Mỗi lần `Failed` là mất một vòng sửa và trễ lịch đăng |
+| **Cập nhật sheet ngay khi xong việc** | Media Manager nhìn bảng là biết tuần sau đủ video chưa, không phải hỏi |
 
 ---
 
@@ -114,5 +112,5 @@ flowchart LR
 
 - [Cẩm nang Quay & Dựng](./produce-handbook.md)
 - [Quản lý Nguồn Media & NAS](./source-management-policy.md)
-- [Chặng trước: Viết kịch bản](../media-script/script-process.md)
-- [Chặng tiếp theo: Đăng & Chạy ads](../media-publish/publish-process.md)
+- [Chặng trước: SCRIPT](../media-script/script-process.md)
+- [Chặng tiếp theo: PUBLISH](../media-publish/publish-process.md)

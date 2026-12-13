@@ -29,7 +29,7 @@ Chỉ đo **3 chỉ số**:
 
 ## Trigger
 
-Editor đã gửi link bản dựng hoàn chỉnh (cuối chặng [Quay & Dựng](../media-produce/produce-process.md)).
+Editor đã export final và gửi link bản dựng (cuối chặng [PRODUCE](../media-produce/produce-process.md)).
 
 ---
 
@@ -52,7 +52,7 @@ flowchart LR
 | Vai trò | Chịu trách nhiệm gì |
 |---------|---------------------|
 | **Content Writer (Huy)** | Duyệt video (*Review*); đăng (*Post*); theo dõi số liệu, chạy ads, tổng hợp bài học (*Boost*) |
-| **Editor** | Sửa theo góp ý, export final vào NAS `social/` (*Review*) |
+| **Editor** | Sửa và export lại khi Review `Failed` (xem bước EDIT của [PRODUCE](../media-produce/produce-process.md)) |
 | **Anna** | Duyệt video, độc lập với Huy (*Review*) |
 | **Anderson** | Quyết khi video có vấn đề về hình ảnh Cyberk hoặc pháp lý (*Review*); duyệt ngân sách ads (*Boost*) |
 | **Media Manager** | Chốt bài học tại New Media Meeting (*Boost*) |
@@ -71,7 +71,7 @@ Mọi cột dưới đây nằm trong Google Sheet `Media-Team` ([mở bảng](h
 - Đảm bảo Nhịp: không quãng nào quá 5 giây mà không có điểm mới
 - Đảm bảo Ranh giới: không chính trị, không quyền lợi người khác, không lộ thông tin khách
 - Đảm bảo Xin phép: video có tên dự án, tên khách hàng, logo hay màn hình sản phẩm của khách thì khách phải duyệt trước khi đăng; ghi vào cột **permission** ở tab PUBLISH ([giải thích trạng thái](./publish-handbook.md#trang-thai-cot-permission))
-- Điền cột **Review** ở tab PUBLISH: `Passed` / `Failed`
+- Điền cột **Review** ở tab PUBLISH: `Passed` / `Failed`; `Failed` thì gửi góp ý cho Editor
 
 ### 2. POST
 

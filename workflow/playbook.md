@@ -117,11 +117,45 @@ DEMO → CODE → TEST
 
 Tại sao tốt: 3 từ, đọc một lần là nhớ. Chi tiết từng bước nằm ở phần Steps ngay bên dưới.
 
+### Roles: một quy trình, một vai, kèm danh sách "nhất định không"
+
+Mỗi quy trình thuộc về **đúng một vai** (VD: chặng PRODUCE thuộc về Producer). Mục Roles chỉ viết về vai đó, không lập bảng liệt kê mọi người có mặt trong quy trình.
+
+- **Một câu trách nhiệm:** vai này nhận gì vào, trả gì ra.
+- **Danh sách "nhất định không":** 3–5 điều vai này từ chối làm, kể cả khi bị dí lịch.
+- **Viết gọn, rõ, dễ nhớ.** Không giải thích triết lý, không dùng từ trừu tượng.
+- Mỗi dòng "nhất định không" phải cụ thể, lấy từ lỗi thật hoặc rủi ro thật của quy trình đó. Không viết chung chung kiểu "không làm ẩu".
+- Người khác chỉ tham gia một việc thì ghi tên vai trò ngay trong bullet của bước đó, không thêm vào Roles.
+
+❌ Tồi:
+
+```
+| Vai trò | Chịu trách nhiệm gì |
+| Media Manager | Giữ nhịp chặng PRODUCE |
+| VJ | Quay theo kịch bản, dựng thô, đóng gói |
+| Editor | Lưu source lên NAS, dựng hoàn chỉnh |
+```
+
+Tại sao tồi: ba vai chia nhau một quy trình nên không ai là người chặn cuối. Bảng chỉ nhắc lại Steps, không nói ai được quyền dừng dây chuyền khi chất lượng không đạt.
+
+✅ Tốt:
+
+```
+**Producer** nhận kịch bản `Đã xong`, trả ra file final đáng để đăng.
+
+Producer nhất định không:
+- Quay khi kịch bản tồi. Trả lại Content Writer, không cố quay cho kịp lịch
+- Quay khi trang phục, ngoại hình của VJ không ổn
+- Gửi duyệt một bản dựng mà chính mình thấy chưa đáng đăng
+```
+
+Tại sao tốt: một vai, một câu, và ai đọc cũng biết vai này phải nói không ở đâu.
+
 ### Steps viết theo vai trò, không lặp lại "ai làm"
 
-Quy trình ở CyberK là **role-based**: bảng **Roles** là nơi duy nhất ghi ai làm gì. Phần Steps chỉ ghi việc.
+Quy trình ở CyberK là **role-based**: mục **Roles** đã nói quy trình thuộc về vai nào. Phần Steps chỉ ghi việc.
 
-- **Không ghi dòng "Ai làm · Đầu ra" dưới từng bước.** Bảng Roles đã nói rồi; lặp lại ở mỗi bước là lãng phí. Tên vai trò chỉ xuất hiện trong một bullet khi bước đó có **người khác** tham gia (VD: `Editor lưu lên NAS`, `Anderson duyệt ngân sách`).
+- **Không ghi dòng "Ai làm · Đầu ra" dưới từng bước.** Mục Roles đã nói rồi; lặp lại ở mỗi bước là lãng phí. Tên vai trò chỉ xuất hiện trong một bullet khi bước đó có **người khác** tham gia (VD: `Editor lưu lên NAS`, `Anderson duyệt ngân sách`).
 - **Không chia bước theo người.** Hai người cùng làm một bước (VD: hai người cùng duyệt) thì chạy **cùng một bộ bullet**, độc lập nhau. Không tách "vòng 1 / vòng 2".
 - **Mỗi bullet một việc, không trùng nhau.** Viết cụ thể, dạng `Đảm bảo X: tiêu chí đo được`. Không khẩu hiệu, không in đậm từ dẫn đầu dòng, không viết thành đoạn văn.
 - **Cột của Google Sheet ghi ngay trong bước dùng đến nó** (VD: `Điền cột **Review** ở tab PUBLISH: Passed / Failed`). Không gom thành khung "Output" ở đầu trang. Tên tab và tên cột phải **khớp đúng từng chữ** với sheet thật.
@@ -279,17 +313,19 @@ Bảy template tương ứng 7 loại tài liệu. Copy nguyên khối khi tạo
 [Sơ đồ mermaid tối đa 4 bước, mỗi bước MỘT từ in hoa: STEP1 → STEP2 → STEP3 → STEP4]
 
 ## Roles
-| Vai trò | Chịu trách nhiệm gì |
-|---------|---------------------|
-| ...     | ...                 |
-[Định nghĩa vai trò TRƯỚC khi liệt kê bước]
+**[Tên vai]** nhận [đầu vào], trả ra [đầu ra].
+
+[Tên vai] nhất định không:
+- [Điều từ chối 1 — cụ thể, lấy từ lỗi thật]
+- [Điều từ chối 2]
+[Đúng MỘT vai cho một quy trình. 3–5 dòng "nhất định không". Không lập bảng nhiều vai]
 
 ## Steps
 ### 1. STEP1 — [Mô tả ngắn]
 - [Việc 1 — mỗi bullet một việc, cụ thể, kiểm được]
 - [Vai trò khác] [việc của họ] — chỉ ghi tên vai trò khi có người khác tham gia
 - Điền cột **[Tên cột]** ở tab [TÊN TAB]: [giá trị]
-[Mỗi bước trong Flow là đúng một mục ###, mở đầu bằng tên bước. KHÔNG ghi dòng "Ai làm · Đầu ra": bảng Roles đã nói ai làm gì. Cột của sheet ghi ngay trong bước dùng đến nó, đúng tên trên sheet. Dùng bullet (-) hoặc đánh số (1.) nếu thao tác con có thứ tự bắt buộc. Không tách mục Timeline]
+[Mỗi bước trong Flow là đúng một mục ###, mở đầu bằng tên bước. KHÔNG ghi dòng "Ai làm · Đầu ra": mục Roles đã nói quy trình thuộc về vai nào. Cột của sheet ghi ngay trong bước dùng đến nó, đúng tên trên sheet. Dùng bullet (-) hoặc đánh số (1.) nếu thao tác con có thứ tự bắt buộc. Không tách mục Timeline]
 
 ## Rules
 | Quy tắc | Lý do |
@@ -471,7 +507,8 @@ Các quy tắc cần tuân thủ:
 - [ ] Công cụ đúng tên: **Telegram** (không Slack), **Google Sheet** cho board dự án (không Jira)
 - [ ] Mỗi hướng dẫn quan trọng có cặp **tồi + tốt** kèm giải thích — **ví dụ tồi đặt trước**
 - [ ] (Process) Flow **tối đa 4 bước**, mỗi bước **một từ in hoa**, không icon, không chú thích trong ô
-- [ ] (Process) Mỗi bước trong Flow là đúng một mục `###` ở Steps, mở đầu bằng tên bước; **không có dòng "Ai làm · Đầu ra"**, ai làm gì chỉ nằm ở bảng Roles
+- [ ] (Process) Mỗi bước trong Flow là đúng một mục `###` ở Steps, mở đầu bằng tên bước; **không có dòng "Ai làm · Đầu ra"**
+- [ ] (Process) Roles chỉ có **một vai**: một câu trách nhiệm + 3–5 dòng **"nhất định không"** cụ thể
 - [ ] (Process) Mỗi bullet một việc, không trùng nhau; không chia bước theo người
 - [ ] (Process) Cột của sheet ghi ngay trong bước dùng đến nó; tên tab, tên cột khớp đúng sheet thật
 - [ ] (Process) Checklist chỉ có lỗi đã lọt (kèm nguồn gốc) hoặc lỗi không sửa lại được; không có thì bỏ mục
@@ -489,8 +526,8 @@ Ba thể loại trang, mỗi loại có công thức riêng đã được kiểm
 
 ### 4B.1. Trang QUY TRÌNH
 1. **Mở bằng mục đích, nêu tiêu chí chất lượng:** ngay đầu trang cho biết quy trình này hướng tới cái gì (VD: "để code hiệu quả, dễ hiểu, dễ bảo trì, an toàn"). Người đọc biết ngay *đích đến*.
-2. **Phân vai rạch ròi TRƯỚC khi liệt kê bước:** một quy trình tốt định nghĩa vai trò, không chỉ liệt kê bước. VD với code review: Author (người viết) → Reviewer (soát domain) → người duyệt cuối (lo kiến trúc tổng thể, tính nhất quán). Mỗi vai một trách nhiệm khác nhau.
-3. **Luồng tuần tự rõ, tối giản:** tối đa 4 bước, mỗi bước một từ in hoa. Chi tiết từng bước viết dạng heading + bullet ở phần Steps, mỗi bullet một việc; ai làm gì chỉ nằm ở bảng Roles (giữ bảng cho Roles, Rules, Exceptions).
+2. **Một vai giữ cả quy trình:** nêu vai đó nhận gì, trả gì, và 3–5 điều "nhất định không" làm. VD Producer: không quay khi kịch bản tồi, không gửi duyệt bản dựng mà chính mình thấy chưa đáng đăng. Người khác chỉ tham gia một việc thì ghi ngay trong bullet của bước đó.
+3. **Luồng tuần tự rõ, tối giản:** tối đa 4 bước, mỗi bước một từ in hoa. Chi tiết từng bước viết dạng heading + bullet ở phần Steps, mỗi bullet một việc (giữ bảng cho Rules, Exceptions).
 4. **Quy tắc cứng tách khỏi hướng dẫn mềm, tối đa 5 quy tắc, luôn kèm lý do:** VD "người viết code không được tự duyệt việc của mình" — và ghi rõ vì sao (đảm bảo khách quan). Quá 5 quy tắc thì không ai nhớ nổi — gộp lại hoặc chuyển hướng dẫn mềm sang Steps / Handbook.
 5. **Checklist chỉ ghi lỗi đã lọt:** mỗi dòng là một lỗi từng lọt qua thật (kèm nguồn gốc) hoặc lỗi sai rồi không sửa lại được. Quy trình chưa có lỗi nào như vậy thì bỏ mục Checklist.
 6. **Nhất quán tinh thần "nói lý do":** VD hướng dẫn viết comment code nên "giải thích *vì sao*, không giải thích *cái gì*".
@@ -598,7 +635,7 @@ CyberK Handbook
 *Playbook v2.4 — dành riêng cho CyberK. Đây là tài liệu sống: chính playbook này cũng nên được cải tiến khi CyberK bắt đầu viết handbook thật và rút ra bài học.*
 
 *Changelog:*
-*- v2.4 (2026-12-13): Process chuyển sang role-based: bỏ dòng Ai làm · Đầu ra trong từng bước, ai làm gì chỉ ở bảng Roles; không chia bước theo người; mỗi bullet một việc. Cột của sheet ghi ngay trong bước, đúng tên sheet thật. Checklist chỉ ghi lỗi đã lọt hoặc lỗi không sửa lại được, không có thì bỏ. Rút từ đợt sửa Media handbook.*
+*- v2.4 (2026-12-13): Process chuyển sang role-based: bỏ dòng Ai làm · Đầu ra trong từng bước, ai làm gì chỉ ở bảng Roles; không chia bước theo người; mỗi bullet một việc. Cột của sheet ghi ngay trong bước, đúng tên sheet thật. Checklist chỉ ghi lỗi đã lọt hoặc lỗi không sửa lại được, không có thì bỏ. Roles chỉ một vai cho một quy trình: một câu nhận gì trả gì, kèm danh sách "nhất định không". Rút từ đợt sửa Media handbook.*
 *- v2.3 (2026-12-08): Chuyển phần Steps trong Process từ bảng sang heading + bullet/numbered list (giữ Ai làm · Đầu ra trong từng bước, giữ bảng cho Roles/Rules/Exceptions). Thêm quy tắc tối đa 5 Rules để team nhớ được.*
 *- v2.2 (2026-12-03): Thêm 2 nguyên tắc: quy trình tối đa 4 bước, Flow mỗi bước một từ in hoa; ví dụ tồi đặt trước, ví dụ tốt đặt sau. Cập nhật template Process, Handbook, Example và checklist Phần 4.*
 *- v2.1 (2026-08-25): Thêm 3 nguyên tắc mới (1.5 Có hồn, 1.6 Audience split, 1.7 Template trống trước). Thêm loại tài liệu thứ 7: AI Instruction. Cập nhật folder structure, checklist, và ví dụ thực tế.*

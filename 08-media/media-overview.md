@@ -42,7 +42,7 @@ flowchart LR
 |---------|---------------------|
 | **Content Writer** (Huy) | Săn video viral và chép text gốc (HUNT); đi lấy chuyện, viết kịch bản (SCRIPT); duyệt video (REVIEW), đăng bài, chạy ads, rút bài học (PUBLISH) |
 | **VJ** (Video Jockey) | Lên hình, quay theo kịch bản, dựng thô, đóng gói source (PRODUCE) |
-| **Editor** | Lưu source lên NAS, dựng hoàn chỉnh, làm thumbnail (PRODUCE); sửa theo góp ý, export final (đầu PUBLISH) |
+| **Editor** | Lưu source lên NAS, dựng hoàn chỉnh, làm thumbnail, export final, sửa khi Review `Failed` (PRODUCE) |
 | **Media Manager** (Editor Lead) | Giữ nhịp cả quy trình, chịu trách nhiệm chặng PRODUCE, chốt bài học tại New Media Meeting |
 | **Anna** | Duyệt video trước khi đăng, độc lập với Huy (REVIEW) |
 | **Anderson** (CEO) | Quyết khi video có vấn đề về hình ảnh Cyberk hoặc pháp lý; duyệt ngân sách ads |
@@ -58,7 +58,7 @@ Cả quy trình chỉ có **một bước duyệt**, ở đầu chặng PUBLISH.
 | HUNT | `SCROLL → DECODE → TEXT` | Content Writer | Bất kỳ ai thả link video viral | [Quy trình](./media-hunt/hunt-process.md) |
 | SCRIPT | `IDEAS → CONTENT` | Content Writer | Anderson / Marketing (thông điệp), PO dự án (chuyện thật, số liệu) | [Quy trình](./media-script/script-process.md) |
 | PRODUCE | `SHOOT → PACK → EDIT` | Media Manager | VJ, Editor | [Quy trình](./media-produce/produce-process.md) |
-| PUBLISH | `REVIEW → POST → BOOST` | Content Writer | Anna (duyệt), Editor (sửa, export final), Anderson (duyệt ngân sách ads) | [Quy trình](./media-publish/publish-process.md) |
+| PUBLISH | `REVIEW → POST → BOOST` | Content Writer | Anna (duyệt), Anderson (duyệt ngân sách ads) | [Quy trình](./media-publish/publish-process.md) |
 
 ---
 

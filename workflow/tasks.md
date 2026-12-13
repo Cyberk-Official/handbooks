@@ -21,6 +21,8 @@ Việc còn lại sau đợt sửa Media handbook ngày 2026-12-13. Làm ở phi
 6. **Checklist chỉ ghi lỗi đã lọt** (kèm ngày và chuyện gì đã xảy ra) hoặc lỗi sai rồi không sửa lại được. Không có thì bỏ hẳn mục Checklist.
 7. **Bảng giải thích nằm ở Handbook/Reference:** trang Process chỉ một câu và link sang.
 8. **Rules tối đa 5, bỏ quy tắc chỉ nhắc lại Steps.**
+9. **Roles: một quy trình, một vai:** một câu nhận gì trả gì + 3–5 điều "nhất định không". Gọn, rõ, không giải thích triết lý. Không lập bảng nhiều vai. Mẫu: mục Roles của `08-media/media-produce/produce-process.md`.
+10. **"Đảm bảo X" chỉ dùng cho bước kiểm tra (REVIEW).** Bước làm việc viết thành danh sách hành động đánh số, dòng cuối là "Cập nhật sheet: …" gom mọi cột.
 
 ## Task 1 — Bỏ dòng "Ai làm · Đầu ra" (38 trang)
 
@@ -109,11 +111,18 @@ Với mỗi trang: đọc từng dòng checklist. Giữ dòng nào là lỗi đ�
 - [ ] `13-bootstrap/dev-bootstrap/dev-bootstrap-process.md`
 - [ ] `13-bootstrap/dev-new-repo/dev-new-repo-process.md`
 
+## Task 2B — Viết lại mục Roles theo một vai
+
+Mọi trang Process: thay bảng nhiều vai bằng một vai giữ quy trình + danh sách "nhất định không". Cần hỏi người chịu trách nhiệm từng trang để lấy các điều "nhất định không" từ lỗi thật.
+
+- [ ] `08-media`: HUNT, SCRIPT, PUBLISH (PRODUCE đã xong; còn chốt Producer là ai, sửa dòng "Người chịu trách nhiệm", Rules, Exceptions, `media-overview.md`)
+- [ ] Các team khác: làm cùng Task 1
+
 ## Task 3 — Đưa khung "📋 Output" vào từng bước
 
 - [ ] `08-media/media-hunt/hunt-process.md`
 - [ ] `08-media/media-script/script-process.md`
-- [ ] `08-media/media-produce/produce-process.md`
+- [x] `08-media/media-produce/produce-process.md` (xong 2026-12-13)
 - [ ] `08-media/media-hunt/hunt-example.md` (xem có cần giữ không: đây là trang mẫu điền)
 - [ ] `05-product-owner/po-feature-request/feature-request-handbook.md` (kiểm tra)
 - [ ] `06-qa/qa-bugs-handling/bug-handling-handbook.md` (kiểm tra)
@@ -127,8 +136,12 @@ Với mỗi trang: đọc từng dòng checklist. Giữ dòng nào là lỗi đ�
 ## Task 5 — Việc lẻ còn treo
 
 - [ ] Tab PUBLISH trên sheet `Media-Team`: thêm cột **Review** (dropdown `Passed` / `Failed`)
-- [ ] Quyết định ai export bản final lên NAS `social/` và điền **Output source URI** (bước EDIT hay đầu bước POST); hiện quy trình không còn ghi
-- [ ] `08-media/media-publish/publish-handbook.md`: thêm mục Thumbnail và Visual vào danh sách xem video cho khớp bước REVIEW; lấp các mục 📝 TODO
+- [x] Export bản final: Editor làm ở bước EDIT (xong 2026-12-13)
+- [ ] Chốt cách VJ bàn giao gói source cho Editor (Rules cấm gửi file qua Telegram, Steps hiện chỉ ghi "bàn giao")
+- [ ] Sheet `Media-Team`: cột **Thumpnail** sai chính tả, sửa thành Thumbnail trên sheet rồi sửa tài liệu theo
+- [x] `publish-handbook.md` và `produce-handbook.md`: đã khớp với quy trình mới (2026-12-13)
+- [ ] `08-media/media-publish/publish-handbook.md`: lấp các mục 📝 TODO (caption, giờ đăng, 3 mục BOOST)
+- [ ] `produce-handbook.md`: Anderson chốt 5 dấu hiệu "kịch bản tồi" (đang là đề xuất)
 - [ ] `04-developer/engineering-mindset/asimove-pipeline.md`: thiếu ảnh `.gitbook/assets/image-1.png`, đang làm `npm run docs:build` lỗi
 - [ ] 8 trang chưa có trong `.vitepress/menu.json` (engineering-mindset, design standards)
 - [ ] `workflow/titles-proposal.md` còn nhắc 2 file Media đã xoá
