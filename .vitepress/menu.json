@@ -618,7 +618,7 @@
           "desc": "Vai trò, chặng, một ngày của Content Writer"
         },
         {
-          "text": "Hunt viral videos",
+          "text": "HUNT",
           "link": "/08-media/media-hunt/hunt-process",
           "tabs": [
             {
@@ -634,10 +634,10 @@
               "link": "/08-media/media-hunt/hunt-example"
             }
           ],
-          "desc": "Tìm video đáng làm lại"
+          "desc": "Săn video viral đáng làm lại"
         },
         {
-          "text": "Write scripts",
+          "text": "SCRIPT",
           "link": "/08-media/media-script/script-process",
           "tabs": [
             {
@@ -657,10 +657,10 @@
               "link": "/08-media/media-script/script-frames-reference"
             }
           ],
-          "desc": "Khung A1–A4, hook"
+          "desc": "Viết kịch bản, khung A1–A4, hook"
         },
         {
-          "text": "Shoot and edit",
+          "text": "PRODUCE",
           "link": "/08-media/media-produce/produce-process",
           "tabs": [
             {
@@ -679,7 +679,7 @@
           "desc": "Quay, dựng, lưu NAS"
         },
         {
-          "text": "Publish and run ads",
+          "text": "PUBLISH",
           "link": "/08-media/media-publish/publish-process",
           "tabs": [
             {
@@ -691,7 +691,7 @@
               "link": "/08-media/media-publish/publish-handbook"
             }
           ],
-          "desc": "Duyệt, đăng, rút bài học"
+          "desc": "Duyệt, đăng, chạy ads, rút bài học"
         }
       ]
     },

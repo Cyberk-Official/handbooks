@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# Quy trình quay và dựng video
+# PRODUCE: quay và dựng video
 
 **Người chịu trách nhiệm:** Media Manager (Editor Lead)
 **Cập nhật lần cuối:** 2026-11-28
@@ -23,13 +23,13 @@ status: Nháp
 > | **Output source URI** | REVIEW (đầu PUBLISH) | Editor | Đường dẫn file final trên NAS `social/`, sau khi video được duyệt |
 > | **Date** | REVIEW (đầu PUBLISH) | Editor | Ngày video final được chốt |
 >
-> Ngoài ra: VJ tick **Đã quay**, Editor tick **Đã dựng** ở tab SCRIPT, và cập nhật *Số vid source chưa dựng* ở tab Lịch đẩy vid (+N khi quay xong, −N khi dựng xong).
+> Ngoài ra: VJ tick **Đã quay**, Editor tick **Đã dựng** ở tab SCRIPT, và cập nhật *Số vid source chưa dựng* ở tab PUBLISH (+N khi quay xong, −N khi dựng xong).
 
 ## Why
 
 Kịch bản hay vẫn có thể thành video dở nếu quay thiếu cảnh, thiếu sáng, source thất lạc, hoặc Editor dựng sai ý.
 
-Quy trình này nối VJ và Editor thành một luồng liền mạch, từ lúc bấm máy đến lúc có **bản dựng hoàn chỉnh**, sẵn sàng cho bước duyệt ngay trước khi đăng ở đầu chặng [PUBLISH](../media-publish/publish-process.md). Mục tiêu đã ghi trên tab Lịch đẩy vid: **trong tuần phải quay và dựng xong video của tuần tiếp theo**.
+Quy trình này nối VJ và Editor thành một luồng liền mạch, từ lúc bấm máy đến lúc có **bản dựng hoàn chỉnh**, sẵn sàng cho bước duyệt ngay trước khi đăng ở đầu chặng [PUBLISH](../media-publish/publish-process.md). Mục tiêu đã ghi trên tab PUBLISH: **trong tuần phải quay và dựng xong video của tuần tiếp theo**.
 
 ## Trigger
 
@@ -63,31 +63,25 @@ flowchart LR
 
 ## Steps
 
-### 1. SHOOT — Quay
+### 1. SHOOT
 
-**Ai làm:** VJ · **Đầu ra:** Footage thô đủ mọi SCENE
+- Đúng [trang phục](./produce-handbook.md#trang-phục-khi-quay); góc quay cố định, ưu tiên ban ngày, trong văn phòng thì thêm đèn; người nói luôn có trong khung hình
+- VO: nói theo giọng mình, giữ nguyên ý; câu nào sửa thì ghi lại cho Content Writer. Riêng `[HOOK – KHÔNG ĐỔI]` nói **đúng từng chữ**
+- Quay dư hậu trường và những lần quay hỏng, làm b-roll
+- Thêm hàng ở tab PRODUCE, điền **Video**, tick **Đã quay**, **+1** vào *Số vid source chưa dựng*
 
-Quay đủ mọi SCENE theo cột Kịch Bản: đúng Visual, đọc đúng VO (được nói theo giọng mình, giữ nguyên ý). Trước khi bấm máy:
+### 2. PACK
 
-- Mặc đúng [trang phục khi quay](./produce-handbook.md#trang-phục-khi-quay)
-- Quay ở **góc quay cố định** tại công ty, **ưu tiên ban ngày** để có ánh sáng tự nhiên; quay trong văn phòng thì **thêm đèn**
-- Người nói luôn có mặt trong khung hình (góc màn hình hoặc split-screen), không cắt khỏi người nói quá lâu
+- VJ dựng thô, đóng gói theo [quy chuẩn NAS](./source-management-policy.md) (`source/` + dựng thô + kịch bản), gửi Editor qua Telegram
+- Editor lưu lên `sources/YYYY-MM-DD/`, điền **Input Source URI**
 
-Câu VO nào nói không được thì sửa tại chỗ, ghi lại để Content Writer cập nhật kịch bản, **trừ câu `[HOOK – KHÔNG ĐỔI]`: nói đúng từng chữ**. **Quay dư:** cả hậu trường và những lần quay hỏng, để có b-roll lưu trên NAS. Quay xong: thêm hàng mới ở tab PRODUCE, điền **Video**; tick **Đã quay**, **+1** vào *Số vid source chưa dựng*
+### 3. EDIT
 
-### 2. PACK — Lưu source lên NAS công ty đúng quy chuẩn
+- Dựng theo Visual và Sound của kịch bản. Dùng AI được, nhưng xem lại output trước khi đưa vào video
+- Thumbnail: đúng chuẩn, có logo Cyberk, **hứa cùng một điều với hook và Tên video**; điền link vào **Thumpnail**
+- Gửi link bản dựng cho Huy và Anna qua Telegram
 
-**Ai làm:** VJ (đóng gói) → Editor (lưu NAS) · **Đầu ra:** Gói source đúng chuẩn, nằm trên NAS `sources/`
-
-VJ dựng thô để Editor nắm nhịp, đóng gói theo [quy chuẩn NAS](./source-management-policy.md) (folder `YYYY-MM-DD/ten-du-an_ten-vj_ten-clip/` gồm `source/`, file dựng thô `.mp4`/`.mov`, file kịch bản copy từ cột Kịch Bản) và bàn giao cho Editor qua Telegram. **Editor lưu gói lên NAS công ty tại `sources/YYYY-MM-DD/`**, gộp chung folder ngày nếu đã có, rồi điền đường dẫn vào cột **Input Source URI**
-
-### 3. EDIT — Dựng hoàn chỉnh
-
-**Ai làm:** Editor · **Đầu ra:** Bản dựng chờ review + thumbnail
-
-Dựng tinh theo Visual và Sound của kịch bản: popup text, motion graphics, nhạc, hiệu ứng, màu. Làm thumbnail đúng chuẩn (căn lề, cỡ chữ nhất quán, **có logo Cyberk**), **cùng lời hứa với hook và Tên video**, điền link vào cột **Thumpnail**. Công cụ AI (tìm stock footage, motion, font) được dùng, nhưng **Editor phải xem lại output trước khi đưa vào video**. Gửi link bản dựng cho Content Writer & Anderson qua Telegram
-
-> **Xong EDIT là tự sang PUBLISH.** Editor đã gửi link bản dựng là bước REVIEW ở đầu chặng PUBLISH bắt đầu, không cần chờ ai cho phép.
+> Xong EDIT là sang PUBLISH, không chờ ai cho phép.
 
 ---
 
@@ -113,25 +107,6 @@ Dựng tinh theo Visual và Sound của kịch bản: popup text, motion graphic
 | Editor không hiểu ý một SCENE | Hỏi Content Writer qua Telegram, kèm số SCENE. Không tự đoán |
 | *Số vid source chưa dựng* dồn ứ, Editor không kịp dựng | Media Manager báo tại New Media Meeting, điều chỉnh lịch quay tuần sau |
 | Không đủ video cho tuần sau | Media Manager báo tại New Media Meeting, kéo thêm kịch bản `Đã xong` lên quay |
-
----
-
-## Checklist
-
-### SHOOT
-- [ ] Trang phục đúng; góc quay cố định, đủ sáng
-- [ ] Đã quay đủ mọi SCENE, quay dư hậu trường; câu hook nói đúng từng chữ
-- [ ] Câu VO sửa tại chỗ đã ghi lại cho Content Writer
-- [ ] Đã thêm hàng ở tab PRODUCE (**Video**), tick **Đã quay**, +1 vào *Số vid source chưa dựng*
-
-### PACK
-- [ ] VJ: gói đủ `source/` + dựng thô + kịch bản, đặt tên đúng chuẩn, đã bàn giao
-- [ ] Editor: đã lưu lên NAS `sources/YYYY-MM-DD/`, điền **Input Source URI**
-
-### EDIT
-- [ ] Dựng đúng Visual và Sound của kịch bản; output AI đã xem lại
-- [ ] Thumbnail đúng chuẩn, có logo, cùng lời hứa với hook; đã điền **Thumpnail**
-- [ ] Đã gửi link bản dựng cho Content Writer (Huy)
 
 ---
 

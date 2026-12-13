@@ -2,7 +2,7 @@
 type: template
 tags: [handbook, template, process]
 created-date: 2026-08-25
-updated-date: 2026-12-08
+updated-date: 2026-12-13
 author: anderson
 ---
 
@@ -52,21 +52,21 @@ flowchart LR
 ## Steps
 
 <!-- Mỗi bước trong Flow là đúng MỘT mục `###` ở đây, mở đầu bằng tên bước: ### 1. STEP1 — [Mô tả ngắn].
-     Luôn nêu Ai làm + Đầu ra ngay dưới tiêu đề. Dùng bullet (`-`) cho việc làm, hoặc đánh số (`1.`) nếu thao tác con có thứ tự bắt buộc.
-     Thời điểm làm (nếu cần) ghi ngắn ngay trong ý việc làm — không tách mục Timeline. -->
+     KHÔNG ghi dòng "Ai làm · Đầu ra": bảng Roles là nơi duy nhất ghi ai làm gì.
+     Tên vai trò chỉ xuất hiện trong bullet khi bước đó có người khác tham gia. Không chia bước theo người.
+     Mỗi bullet một việc, cụ thể, không trùng nhau. Không viết thành đoạn văn.
+     Cột của Google Sheet ghi ngay trong bước dùng đến nó, đúng tên tab và tên cột trên sheet thật.
+     Bảng giải thích (trạng thái, phân loại) để ở trang Handbook/Reference, ở đây chỉ link. -->
 
 ### 1. STEP1 — [Mô tả ngắn]
 
-**Ai làm:** [Vai trò] · **Đầu ra:** [Kết quả cụ thể]
-
-- [Hành động 1 — bắt đầu bằng động từ]
-- [Hành động 2 — thời điểm/điều kiện nếu có]
+- [Việc 1 — cụ thể, kiểm được]
+- [Việc 2 — thời điểm/điều kiện nếu có]
+- Điền cột **[Tên cột]** ở tab [TÊN TAB]: [giá trị]
 
 ### 2. STEP2 — [Mô tả ngắn]
 
-**Ai làm:** [Vai trò] · **Đầu ra:** [Kết quả cụ thể]
-
-- [Hành động 1 — bắt đầu bằng động từ]
+- [Việc 1]
 
 ---
 
@@ -90,8 +90,9 @@ flowchart LR
 
 ## Checklist
 
-<!-- Mỗi bước trong Flow một dòng: - [ ] **Step1:** ... -->
-- [ ] **Step1:** ...
+<!-- CHỈ ghi lỗi đã từng lọt qua thật (kèm nguồn gốc) hoặc lỗi sai rồi không sửa lại được.
+     Quy trình mới chưa có lỗi nào như vậy thì XOÁ HẲN mục này. Không tóm tắt lại Steps. -->
+- [ ] [Lỗi cần chặn] *(YYYY-MM-DD: chuyện gì đã xảy ra)*
 
 ---
 

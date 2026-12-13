@@ -40,25 +40,25 @@ flowchart LR
 
 | Vai trò | Chịu trách nhiệm gì |
 |---------|---------------------|
-| **Content Writer** (Huy) | Săn video viral và chép text gốc (HUNT); đi lấy chuyện, viết kịch bản (SCRIPT); duyệt bản dựng (REVIEW vòng 1), đăng bài, chạy ads, rút bài học (PUBLISH) |
+| **Content Writer** (Huy) | Săn video viral và chép text gốc (HUNT); đi lấy chuyện, viết kịch bản (SCRIPT); duyệt video (REVIEW), đăng bài, chạy ads, rút bài học (PUBLISH) |
 | **VJ** (Video Jockey) | Lên hình, quay theo kịch bản, dựng thô, đóng gói source (PRODUCE) |
 | **Editor** | Lưu source lên NAS, dựng hoàn chỉnh, làm thumbnail (PRODUCE); sửa theo góp ý, export final (đầu PUBLISH) |
 | **Media Manager** (Editor Lead) | Giữ nhịp cả quy trình, chịu trách nhiệm chặng PRODUCE, chốt bài học tại New Media Meeting |
-| **Anna** | Duyệt video trước khi lên kênh, kiểm tra xin phép khách hàng, điền đủ tab Lịch đẩy vid, chốt đăng (REVIEW vòng 2) |
+| **Anna** | Duyệt video trước khi đăng, độc lập với Huy (REVIEW) |
 | **Anderson** (CEO) | Quyết khi video có vấn đề về hình ảnh Cyberk hoặc pháp lý; duyệt ngân sách ads |
 
 ---
 
 ## Ai chịu trách nhiệm chặng nào
 
-Cả quy trình chỉ có **một bước duyệt**, ở đầu chặng PUBLISH, gồm hai vòng: Huy duyệt bản dựng, Anna duyệt trước khi lên kênh. **Người duyệt không phải người làm.**
+Cả quy trình chỉ có **một bước duyệt**, ở đầu chặng PUBLISH. Huy và Anna duyệt độc lập, cùng một bộ tiêu chí. **Người duyệt không phải người làm.**
 
 | Chặng | Luồng | Người chịu trách nhiệm | Người tham gia | Đọc thêm |
 |-------|-------|------------------------|----------------|----------|
 | HUNT | `SCROLL → DECODE → TEXT` | Content Writer | Bất kỳ ai thả link video viral | [Quy trình](./media-hunt/hunt-process.md) |
 | SCRIPT | `IDEAS → CONTENT` | Content Writer | Anderson / Marketing (thông điệp), PO dự án (chuyện thật, số liệu) | [Quy trình](./media-script/script-process.md) |
 | PRODUCE | `SHOOT → PACK → EDIT` | Media Manager | VJ, Editor | [Quy trình](./media-produce/produce-process.md) |
-| PUBLISH | `REVIEW → POST → BOOST` | Content Writer | Anna (duyệt cuối, chốt đăng), Editor (sửa, export final), Anderson (duyệt ngân sách ads) | [Quy trình](./media-publish/publish-process.md) |
+| PUBLISH | `REVIEW → POST → BOOST` | Content Writer | Anna (duyệt), Editor (sửa, export final), Anderson (duyệt ngân sách ads) | [Quy trình](./media-publish/publish-process.md) |
 
 ---
 
@@ -69,8 +69,8 @@ Cả quy trình chỉ có **một bước duyệt**, ở đầu chặng PUBLISH,
 | HUNT → SCRIPT | Video viral `done` (giải mã + text gốc) | Tab HUNT |
 | SCRIPT → PRODUCE | Kịch bản `Đã xong` + lịch quay | Tab SCRIPT + Telegram |
 | VJ → Editor | Gói source; Editor lưu lên NAS `sources/` | Telegram → NAS, tab PRODUCE |
-| PRODUCE → PUBLISH | Link bản dựng hoàn chỉnh để Huy duyệt | Telegram |
-| Duyệt → Đăng | Video final Anna đã chốt trong NAS `social/`, hàng đã điền đủ | NAS, tab Lịch đẩy vid |
+| PRODUCE → PUBLISH | Link bản dựng hoàn chỉnh để duyệt | Telegram |
+| Duyệt → Đăng | Video final cả hai đã duyệt trong NAS `social/`, hàng đã điền đủ | NAS, tab PUBLISH |
 | PUBLISH → HUNT, SCRIPT | Bài học: khung kể nào hiệu quả, video chết ở giây nào | New Media Meeting |
 
 Mọi tab nằm trong Google Sheet `Media-Team` ([mở bảng](https://docs.google.com/spreadsheets/d/1coHEhiNpW9bvqZFh3xiozlcXkS3iJjGUTVXe7DOnNFE/edit)).
@@ -88,16 +88,10 @@ Việc cố định mỗi ngày là **săn, tìm chuyện, viết**. Việc duy�
 | **HUNT**: săn video | Mỗi ngày | **5 video tiềm năng** đã giải mã trong tab HUNT | [Săn video viral](./media-hunt/hunt-process.md) |
 | **IDEAS**: tìm chuyện đáng kể ở Cyberk | Mỗi ngày | Idea mới trong tab `ideas` | [Viết kịch bản](./media-script/script-process.md) |
 | **SCRIPT**: viết kịch bản | Mỗi ngày | Kịch bản trên Figma, tab SCRIPT `Đã xong` | [Viết kịch bản](./media-script/script-process.md) |
-| **REVIEW vòng 1**: duyệt bản dựng | Khi Editor gửi link | Một danh sách góp ý có timestamp gửi Editor | [Đăng & chạy ads](./media-publish/publish-process.md) |
-| **POST**: đăng video | Khi Anna chốt | Video trên kênh, đã điền Link Tik Tok | [Đăng & chạy ads](./media-publish/publish-process.md) |
+| **REVIEW**: duyệt video | Khi Editor gửi link | Một danh sách góp ý có timestamp gửi Editor | [Đăng & chạy ads](./media-publish/publish-process.md) |
+| **POST**: đăng video | Khi cả hai đã duyệt | Video trên kênh, đã điền Link Tik Tok | [Đăng & chạy ads](./media-publish/publish-process.md) |
 
 Content Writer không làm dự án, nhưng phải hiểu việc các dự án đang làm: phỏng vấn anh em, xem demo, đi họp, lấy tài liệu, nhận ra cái gì đáng kể.
-
-**Checklist cuối ngày**
-- [ ] Đã săn và giải mã 5 video tiềm năng
-- [ ] Đã thu thập chất liệu mới từ Cyberk
-- [ ] Đã viết kịch bản
-- [ ] Không có bản dựng nào chờ Huy duyệt quá 1 ngày; video Anna đã chốt đều đã đăng
 
 ---
 

@@ -180,4 +180,4 @@ Cyberk Media NAS Root/
 
 ## Links
 
-- [Quy trình Quay & Dựng](./produce-process.md): các bước SHOOT → PACK → EDIT và checklist
+- [Quy trình Quay & Dựng](./produce-process.md): các bước SHOOT → PACK → EDIT

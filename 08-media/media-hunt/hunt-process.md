@@ -7,7 +7,7 @@ author: anderson
 status: Nháp
 ---
 
-# Quy trình tìm video viral trên TikTok
+# HUNT: săn video viral trên TikTok
 
 **Người chịu trách nhiệm:** Content Writer
 **Cập nhật lần cuối:** 2026-11-28
@@ -69,8 +69,6 @@ flowchart LR
 
 ### 1. SCROLL — Lướt và lọc
 
-**Ai làm:** Content Writer, người có ý tưởng · **Đầu ra:** Cột Link
-
 Lướt TikTok có chủ đích, không phải lướt giải trí. Lọc ngay khi xem, chỉ giữ video đạt cả 3:
 
 - **Trên 500k views** *(đề xuất: đăng trong 3 tháng gần nhất)*
@@ -80,8 +78,6 @@ Lướt TikTok có chủ đích, không phải lướt giải trí. Lọc ngay k
 Không giới hạn ở video công nghệ: khung của video nấu ăn, thử thách, vlog vẫn dùng được. Điền cột **Link**, ghi số view vào **Notes**, **Status** = `todo`
 
 ### 2. DECODE — Giải mã vì sao viral
-
-**Ai làm:** Content Writer · **Đầu ra:** Cột Hook, Why Viral
 
 Điền 2 cột:
 
@@ -96,8 +92,6 @@ Rồi gói lại thành lý do chính
 **Status** = `doing`
 
 ### 3. TEXT — Chép text-script gốc
-
-**Ai làm:** Content Writer · **Đầu ra:** Cột Text per Scence, Ideas; video `done`
 
 Điền 2 cột:
 
@@ -132,22 +126,6 @@ Rồi gói lại thành lý do chính
 | Kho còn dưới 10 video `done` | Content Writer báo tại New Media Meeting, cả team cùng thả link trong tuần |
 | Đang giải mã mới thấy video không dùng được cho Cyberk | **Status** = `canceled`, ghi một dòng lý do vào **Notes** |
 | Phân vân video có hợp hình ảnh Cyberk không | Hỏi Anderson trước khi lưu |
-
----
-
-## Checklist
-
-### SCROLL
-- [ ] Video trên 500k views, khung có chỗ cho chuyện Cyberk, không làm xấu hình ảnh Cyberk
-- [ ] Đã điền **Link**, số view trong **Notes**, **Status** = `todo`
-
-### DECODE
-- [ ] **Hook** và **Why Viral** (lời hứa, chỗ khơi lại sự chú ý, cấu trúc, nhịp, cách kết), **Status** = `doing`
-
-### TEXT
-- [ ] **Text per Scence** chép nguyên văn theo từng cảnh, mỗi cảnh có vai trò
-- [ ] Đã điền **Ideas**, **Status** = `done`
-- [ ] Kho còn ít nhất 10 video `done`
 
 ---
 
