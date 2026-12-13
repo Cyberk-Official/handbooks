@@ -30,7 +30,7 @@ Marketing là kể **một câu chuyện đáng để kể**, và chuyện đán
 
 ## Trigger
 
-- **Mỗi ngày:** Content Writer làm IDEAS và viết kịch bản (xem [Một ngày của Content Writer](../content-writer-daily-process.md)).
+- **Mỗi ngày:** Content Writer làm IDEAS và viết kịch bản (xem [Một ngày của Content Writer](../media-overview.md#mot-ngay-cua-content-writer)).
 - **Mỗi tuần:** tại New Media Meeting (thứ Ba, 14:00), chọn kịch bản cho tuần sau. Mục tiêu: **trong tuần phải quay và dựng xong video của tuần tiếp theo**.
 - **Bất cứ lúc nào:** ai đó trong công ty gặp một chuyện đáng kể thì báo cho Content Writer.
 

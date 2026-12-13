@@ -37,7 +37,7 @@ Một video săn về chỉ có giá trị khi đạt 3 điều:
 
 ## Trigger
 
-- **Mỗi ngày:** Content Writer lướt TikTok có chủ đích, lựa ra **5 video tiềm năng** (xem [Một ngày của Content Writer](../content-writer-daily-process.md)).
+- **Mỗi ngày:** Content Writer lướt TikTok có chủ đích, lựa ra **5 video tiềm năng** (xem [Một ngày của Content Writer](../media-overview.md#mot-ngay-cua-content-writer)).
 - **Bất cứ lúc nào:** ai ở Cyberk lướt thấy video viral hợp với Cyberk thì thả link vào kho, Content Writer giải mã tiếp.
 
 ---
@@ -155,5 +155,5 @@ Rồi gói lại thành lý do chính
 
 - [Cẩm nang săn video viral](./hunt-handbook.md)
 - [Mẫu ghi video viral](./hunt-example.md)
-- [Vai trò team Media](../media-team-role.md)
+- [Tổng quan team Media](../media-overview.md)
 - [Chặng tiếp theo: Viết kịch bản](../media-script/script-process.md)

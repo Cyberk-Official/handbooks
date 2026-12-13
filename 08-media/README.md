@@ -14,7 +14,7 @@ Tại Cyberk, mỗi ngày đều có chuyện đáng kể: một buổi demo cho
 Mỗi video đi qua đúng 4 chặng: **`HUNT → SCRIPT → PRODUCE → PUBLISH`**. Nếu bạn mới vào team Media, đọc tuần tự từ **Chương 1 đến Chương 4**. Mỗi chương đều đi từ **Quy trình (`Process`)** → **Cẩm nang (`Handbook`)** → **Mẫu (`Example`)**.
 
 > **Quy trình có trước, người lấp dần sau.**
-> Team Media còn nhỏ, một người có thể kiêm nhiều vai. Không sao cả. Điều bắt buộc là ở mỗi chặng ai cũng biết **ai đang chịu trách nhiệm**. Xem [Vai trò team Media](./media-team-role.md).
+> Team Media còn nhỏ, một người có thể kiêm nhiều vai. Không sao cả. Điều bắt buộc là ở mỗi chặng ai cũng biết **ai đang chịu trách nhiệm**. Xem [Tổng quan team Media](./media-overview.md).
 
 ---
 
@@ -46,7 +46,7 @@ Cả quy trình chỉ có **một bước REVIEW**: duyệt video ở đầu ch�
 | **PRODUCE** | `SHOOT → PACK → EDIT` | Media Manager | Bản dựng hoàn chỉnh, source trên NAS |
 | **PUBLISH** | `REVIEW → POST → BOOST` | Content Writer | Video đã duyệt và đăng; số liệu, ads, bài học quay về HUNT và SCRIPT |
 
-> **Content Writer** làm cả 3 việc: săn video viral (HUNT), viết kịch bản (SCRIPT), duyệt và đăng (PUBLISH). Xem [Một ngày của Content Writer](./content-writer-daily-process.md).
+> **Content Writer** làm cả 3 việc: săn video viral (HUNT), viết kịch bản (SCRIPT), duyệt và đăng (PUBLISH). Xem [Một ngày của Content Writer](./media-overview.md#mot-ngay-cua-content-writer).
 
 ---
 
@@ -92,5 +92,4 @@ Cả quy trình chỉ có **một bước REVIEW**: duyệt video ở đầu ch�
 
 ## 🧰 Tài liệu dùng chung
 
-- [Vai trò team Media](./media-team-role.md): ai làm gì, ai kiêm vai nào, bàn giao giữa các chặng
-- [Một ngày của Content Writer](./content-writer-daily-process.md): HUNT → IDEAS → SCRIPT mỗi ngày *(nháp)*
+- [Tổng quan team Media](./media-overview.md): ai làm gì, ai chịu trách nhiệm chặng nào, bàn giao giữa các chặng, một ngày của Content Writer

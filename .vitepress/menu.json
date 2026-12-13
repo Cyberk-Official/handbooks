@@ -613,14 +613,9 @@
       "collapsed": true,
       "items": [
         {
-          "text": "Team roles",
-          "link": "/08-media/media-team-role",
-          "desc": "Ai làm gì trong team Media"
-        },
-        {
-          "text": "A content writer's day",
-          "link": "/08-media/content-writer-daily-process",
-          "desc": "Một ngày làm việc mẫu"
+          "text": "Overview",
+          "link": "/08-media/media-overview",
+          "desc": "Vai trò, chặng, một ngày của Content Writer"
         },
         {
           "text": "Hunt viral videos",
